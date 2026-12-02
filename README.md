@@ -89,6 +89,10 @@ Local preview only: `cd docs && python3 -m http.server 8000`, then open http://l
 
 `GROUP_URL_OVERRIDES` in `build.py` fixes bad URLs in that file. Right now it overrides **Seattle HRT**, because the source file has `3027412373218989` and the override uses `30274123732189899`. **Confirm which one is right** before publishing.
 
+## Weekly batch -> articles pipeline
+
+See **AUTOMATION.md** (scaffold, write, verify, link captions, release, daily publish via cloud agent bundle).
+
 ## Publishing
 
 GitHub repo `joemillslagle1/thehormonehealthnetwork-site`. Pages serves `docs/` from `main`, and Rio handles DNS. `docs/CNAME` contains `thehormonehealthnetwork.com`. `docs/.nojekyll` is present so Pages publishes the files as built.
