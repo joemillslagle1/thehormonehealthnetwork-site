@@ -1,0 +1,587 @@
+1. JAMA Intern Med. 2015 Apr;175(4):542-8. doi: 10.1001/jamainternmed.2014.8187.
+
+Association between sauna bathing and fatal cardiovascular and all-cause 
+mortality events.
+
+Laukkanen T(1), Khan H(2), Zaccardi F(3), Laukkanen JA(1).
+
+Author information:
+(1)Institute of Public Health and Clinical Nutrition, University of Eastern 
+Finland, Kuopio.
+(2)Department of Medicine, Emory University, Atlanta, Georgia.
+(3)Institute of Internal Medicine and Diabetes Care Unit, Catholic University 
+School of Medicine, Rome, Italy.
+
+Comment in
+    JAMA Intern Med. 2015 Apr;175(4):548. doi: 10.1001/jamainternmed.2014.8206.
+    Nat Rev Cardiol. 2015 May;12(5):257. doi: 10.1038/nrcardio.2015.35.
+    Dtsch Med Wochenschr. 2015 Jun;140(13):970-1. doi: 10.1055/s-0041-102300.
+    JAMA Intern Med. 2015 Oct;175(10):1718. doi: 
+10.1001/jamainternmed.2015.3426.
+    JAMA Intern Med. 2015 Oct;175(10):1718-9. doi: 
+10.1001/jamainternmed.2015.3429.
+    JAMA Intern Med. 2015 Oct;175(10):1719-20. doi: 
+10.1001/jamainternmed.2015.3432.
+
+IMPORTANCE: Sauna bathing is a health habit associated with better hemodynamic 
+function; however, the association of sauna bathing with cardiovascular and 
+all-cause mortality is not known.
+OBJECTIVE: To investigate the association of frequency and duration of sauna 
+bathing with the risk of sudden cardiac death (SCD), fatal coronary heart 
+disease (CHD), fatal cardiovascular disease (CVD), and all-cause mortality.
+DESIGN, SETTING, AND PARTICIPANTS: We performed a prospective cohort study 
+(Finnish Kuopio Ischemic Heart Disease Risk Factor Study) of a population-based 
+sample of 2315 middle-aged (age range, 42-60 years) men from Eastern Finland. 
+Baseline examinations were conducted from March 1, 1984, through December 31, 
+1989.
+EXPOSURES: Frequency and duration of sauna bathing assessed at baseline.
+RESULTS: During a median follow-up of 20.7 years (interquartile range, 18.1-22.6 
+years), 190 SCDs, 281 fatal CHDs, 407 fatal CVDs, and 929 all-cause mortality 
+events occurred. A total of 601, 1513, and 201 participants reported having a 
+sauna bathing session 1 time per week, 2 to 3 times per week, and 4 to 7 times 
+per week, respectively. The numbers (percentages) of SCDs were 61 (10.1%), 119 
+(7.8%), and 10 (5.0%) in the 3 groups of the frequency of sauna bathing. The 
+respective numbers were 89 (14.9%), 175 (11.5%), and 17 (8.5%) for fatal CHDs; 
+134 (22.3%), 249 (16.4%), and 24 (12.0%) for fatal CVDs; and 295 (49.1%), 572 
+(37.8%), and 62 (30.8%) for all-cause mortality events. After adjustment for CVD 
+risk factors, compared with men with 1 sauna bathing session per week, the 
+hazard ratio of SCD was 0.78 (95% CI, 0.57-1.07) for 2 to 3 sauna bathing 
+sessions per week and 0.37 (95% CI, 0.18-0.75) for 4 to 7 sauna bathing sessions 
+per week (P for trend = .005). Similar associations were found with CHD, CVD, 
+and all-cause mortality (P for trend ≤.005). Compared with men having a sauna 
+bathing session of less than 11 minutes, the adjusted hazard ratio for SCD was 
+0.93 (95% CI, 0.67-1.28) for sauna bathing sessions of 11 to 19 minutes and 0.48 
+(95% CI, 0.31-0.75) for sessions lasting more than 19 minutes (P for trend 
+= .002); significant inverse associations were also observed for fatal CHDs and 
+fatal CVDs (P for trend ≤.03) but not for all-cause mortality events.
+CONCLUSIONS AND RELEVANCE: Increased frequency of sauna bathing is associated 
+with a reduced risk of SCD, CHD, CVD, and all-cause mortality. Further studies 
+are warranted to establish the potential mechanism that links sauna bathing and 
+cardiovascular health.
+
+DOI: 10.1001/jamainternmed.2014.8187
+PMID: 25705824 [Indexed for MEDLINE]
+
+
+2. J Clin Endocrinol Metab. 2001 Feb;86(2):724-31. doi: 10.1210/jcem.86.2.7219.
+
+Longitudinal effects of aging on serum total and free testosterone levels in 
+healthy men. Baltimore Longitudinal Study of Aging.
+
+Harman SM(1), Metter EJ, Tobin JD, Pearson J, Blackman MR; Baltimore 
+Longitudinal Study of Aging.
+
+Author information:
+(1)The Intramural Research Program, National Institute on Aging, National 
+Institutes of Health, Baltimore, Maryland 21224, USA. harman@kronofoundation.org
+
+Many studies have shown cross-sectional (and two small studies, longitudinal) 
+declines in total and/or free testosterone (T) levels, with age, in men. The 
+extent to which decline in T is the result of the aging process per se, as 
+opposed to chronic illness, medication use, and other age-related factors, 
+remains controversial. The frequency with which aging leads to T levels 
+consistent with hypogonadism has also not been defined. These issues bear on the 
+potential use of T replacement in aging men, because aging and hypogonadism 
+have, in common, reduced bone and lean body mass and muscle strength and 
+increased total and abdominal fat. We measured T and sex hormone-binding 
+globulin (SHBG), by RIA, in stored samples from 890 men in the Baltimore 
+Longitudinal Study on Aging. Using a mixed-effects model, we found independent 
+effects of age and date of sampling to reduce T levels. After compensating for 
+date effects, which investigation suggested was artifactual, we observed 
+significant, independent, age-invariant, longitudinal effects of age on both T 
+and free T index (free T index = T/SHBG), with an average change of -0.124 
+nmol/L.yr and -0.0049 nmol T/nmol SHBG.yr. T, but not free T index, also 
+decreased with increasing body mass index. Use of beta-blocking drugs was 
+associated with higher T and higher free T index levels. Using total T criteria, 
+incidence of hypogonadal T levels increased to about 20% of men over 60, 30% 
+over 70 and 50% over 80 yr of age, and even greater percentages when free T 
+index criteria were employed. Our observations of health factor independent, 
+age-related longitudinal decreases in T and free T, resulting in a high 
+frequency of hypogonadal values, suggest that further investigation of T 
+replacement in aged men, perhaps targeted to those with the lowest serum T 
+concentrations, are justified.
+
+DOI: 10.1210/jcem.86.2.7219
+PMID: 11158037 [Indexed for MEDLINE]
+
+
+3. Lancet. 2015 Jul 18;386(9990):266-73. doi: 10.1016/S0140-6736(14)62000-6. Epub
+ 2015 May 13.
+
+Prognostic value of grip strength: findings from the Prospective Urban Rural 
+Epidemiology (PURE) study.
+
+Leong DP(1), Teo KK(2), Rangarajan S(3), Lopez-Jaramillo P(4), Avezum A Jr(5), 
+Orlandini A(6), Seron P(7), Ahmed SH(8), Rosengren A(9), Kelishadi R(10), Rahman 
+O(11), Swaminathan S(12), Iqbal R(13), Gupta R(14), Lear SA(15), Oguz A(16), 
+Yusoff K(17), Zatonska K(18), Chifamba J(19), Igumbor E(20), Mohan V(21), Anjana 
+RM(21), Gu H(22), Li W(22), Yusuf S(2); Prospective Urban Rural Epidemiology 
+(PURE) Study investigators.
+
+Collaborators: Yusuf S, Rangarajan S, Teo KK, Chow CK, O'Donnell M, Mente A, 
+Leong D, Smyth A, Joseph P, Islam S, Zhang M, Hu W, Wong G, Dayal L, Casanova A, 
+Dehghan M, DeJesus J, Lewis G, Mackie P, Chin SL, Farago L, Kay I, Agapay D, 
+Solano R, Ramacham S, Kandy N, Rimac J, Trottier S, ElSheikh W, Mustaha M, 
+Tongana T, Aoucheva N, Swallow J, Ramezani E, Aliberti A, Lindeman J, McQueen M, 
+Hall K, Keys J, Wang X, Keneth J, Devanath A, Diaz R, Orlandini A, Linetsky B, 
+Toscanelli S, Casaccia G, Maini Cuneo JM, Rahman O, Yusuf R, Azad AK, Rabbani 
+KA, Cherry HM, Mannan A, Hassan I, Talukdar AT, Tooheen RB, Khan MU, Sintaha M, 
+Choudhury T, Haque R, Parvin S, Avezum A, Oliveira GB, Marcilio CS, Mattos AC, 
+Teo K, Yusuf S, Dejesus J, Agapay D, Tongana T, Solano R, Kay I, Trottier S, 
+Rimac J, Elsheikh W, Heldman L, Ramezani E, Dagenais G, Poirier P, Turbide G, 
+Auger D, LeBlanc De Bluts A, Proulx MC, Cayer M, Bonneville N, Lear S, Gasevic 
+D, Corber E, de Jong V, Vukmirovich I, Wielgosz A, Fodor G, Pipe A, Shane A, 
+Lanas F, Seron P, Martinez S, Valdebenito A, Oliveros M, Li W, Liu L, Chen C, 
+Wang X, Zhao W, Zhang H, Jia X, Hu B, Sun Y, Bo J, Zhao X, Chang X, Chen T, Chen 
+H, Chang X, Deng Q, Cheng X, Deng Q, He X, Hu B, Jia X, Li J, Li J, Liu X, Ren 
+B, Sun Y, Wang W, Wang Y, Yang J, Zhai Y, Zhang H, Zhao X, Zhu M, Lu F, Wu J, Li 
+Y, Hou Y, Zhang L, Guo B, Liao X, Zhang S, Bian R, Tian X, Li D, Chen D, Wu J, 
+Xiao Y, Liu T, Zhang P, Dong C, Li N, Ma X, Yang Y, Lei R, Fu M, He J, Liu Y, 
+Xing X, Zhou Q, Lopez-Jaramillo P, Camacho Lopez PA, Garcia R, Jurado LJ, 
+Gómez-Arbeláez D, Arguello JF, Dueñas R, Silva S, Pradilla LP, Ramirez F, Molina 
+DI, Cure-Cure C, Perez M, Hernandez E, Arcos E, Fernandez S, Narvaez C, Paez J, 
+Sotomayor A, Garcia H, Sanchez G, David T, Rico A, Mony P, Vaz M, Bharathi AV, 
+Swaminathan S, Shankar K, Kurpad AV, Jayachitra KG, Kumar N, Hospital HA, Mohan 
+V, Deepa M, Parthiban K, Anitha M, Hemavathy S, Rahulashankiruthiyayan T, Anitha 
+D, Sridevi K, Gupta R, Panwar RB, Mohan I, Rastogi P, Rastogi S, Bhargava R, 
+Kumar R, Thakur JS, Patro B, Lakshmi PV, Mahajan R, Chaudary P, Raman Kutty V, 
+Vijayakumar K, Ajayan K, Rajasree G, Renjini AR, Deepu A, Sandhya B, Asha S, 
+Soumya HS, Kelishadi R, Bahonar A, Mohammadifard N, Heidari H, Yusoff K, Ismail 
+TS, Ng KK, Devi A, Nasir NM, Yasin MM, Miskan M, Rahman EA, Arsad MK, Ariffin F, 
+Razak SA, Majid FA, Bakar NA, Yacob MY, Zainon N, Salleh R, Ramli MK, Halim NA, 
+Norlizan SR, Ghazali NM, Arshad MN, Razali R, Ali S, Othman HR, Hafar CW, Pit A, 
+Danuri N, Basir F, Zahari SN, Abdullah H, Arippin MA, Zakaria NA, Noorhassim I, 
+Hasni MJ, Azmi MT, Zaleha MI, Hazdi KY, Rizam AR, Sazman W, Azman A, Iqbal R, 
+Afridi A, Khawaja R, Raza A, Kazmi K, Zatonski W, Szuba A, Zatonska K, Ilow R, 
+Ferus M, Regulska-Ilow B, Różańska D, Wolyniec M, Kruger A, Voster HH, Schutte 
+AE, Wentzel-Viljoen E, Eloff FC, de Ridder H, Moss H, Potgieter J, Roux AA, 
+Watson M, de Wet G, Olckers A, Jerling JC, Pieters M, Hoekstra T, Puoane T, 
+Igumbor E, Tsolekile L, Sanders D, Naidoo P, Steyn N, Peer N, Mayosi B, Rayner 
+B, Lambert V, Levitt N, Kolbe-Alexander T, Ntyintyane L, Hughes G, Swart R, 
+Fourie J, Muzigaba M, Xapa S, Gobile N, Ndayi K, Jwili B, Ndibaza K, Egbujie B, 
+Rosengren A, Bengtsson Boström K, Lindblad U, Langkilde P, Gustavsson A, 
+Andreasson M, Snällman M, Wirdemann L, Pettersson K, Moberg E, Oguz A, Akalin 
+AA, Calik KB, Imeryuz N, Temizhan A, Alphan E, Gunes E, Sur H, Karsidag K, Gulec 
+S, Altuntas Y, Yusufali AM, Almahmeed W, Swidan H, Darwish EA, Hashemi AR, 
+Al-Khaja N, Muscat-Baron JM, Ahmed SH, Mamdouh TM, Darwish WM, Abdelmotagali MH, 
+Omer Awed SA, Movahedi GA, Hussain F, Al Shaibani H, Gharabou RI, Youssef DF, 
+Nawati AZ, Abu Salah ZA, Abdalla RF, Al Shuwaihi SM, Al Omairi MA, Cadigal OD, 
+Alejandrino RS, Chifamba J, Gwaunza L, Terera G, Mahachi C, Murambiwa P, 
+Machiweni T, Mapanga R.
+
+Author information:
+(1)Population Health Research Institute, McMaster University, Hamilton, ON, 
+Canada; Hamilton Health Sciences, Hamilton, ON, Canada. Electronic address: 
+leongd@phri.ca.
+(2)Population Health Research Institute, McMaster University, Hamilton, ON, 
+Canada; Hamilton Health Sciences, Hamilton, ON, Canada.
+(3)Population Health Research Institute, McMaster University, Hamilton, ON, 
+Canada.
+(4)Fundacion Oftalmologica de Santander and Medical School, Universidad de 
+Santander, Colombia.
+(5)Dante Pazzanese Institute of Cardiology, São Paulo University, Brazil.
+(6)ECLA Foundation, Instituto Cardiovascular de Rosario, Rosario, Argentina.
+(7)Universidad de La Frontera, Temuco, Chile.
+(8)Dubai Health Authority, Dubai, United Arab Emirates.
+(9)Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden.
+(10)Isfahan Cardiovascular Research Center, Isfahan Cardiovascular Research 
+Institute, Isfahan University of Medical Sciences, Isfahan, Iran.
+(11)Independent University, Dhaka, Bangladesh.
+(12)St. John's Medical College, St. John's Research Institute, Bangalore, India.
+(13)Department of Community Health Sciences and Medicine, Aga Khan University, 
+Karachi, Pakistan.
+(14)Fortis Escorts Hospital, Jaipur, India.
+(15)Department of Biomedical Physiology and Kinesiology, Simon Fraser 
+University, Burnaby, BC, Canada.
+(16)Department of Internal Medicine, Istanbul Medeniyet University, Istanbul, 
+Turkey.
+(17)Universiti Teknologi MARA, Sungai Buloh, Selangor, Malaysia; UCSI 
+University, Cheras, Kuala Kumpur, Malaysia.
+(18)Department of Social Medicine, Medical University of Wrocław, Wrocław, 
+Poland.
+(19)University of Zimbabwe, Harare, Zimbabwe.
+(20)School of Public Health, University of the Western Cape, Cape Town, South 
+Africa.
+(21)Madras Diabetes Research Foundation, Chennai, India.
+(22)State Key Laboratory of Cardiovascular Disease, Fuwai Hospital, National 
+Center for Cardiovascular Diseases, Chinese Academy of Medical Sciences & Peking 
+Union Medical College, Beijing, China.
+
+Comment in
+    Lancet. 2015 Jul 18;386(9990):226-7. doi: 10.1016/S0140-6736(14)62349-7.
+    Nat Rev Cardiol. 2015 Jul;12(7):379. doi: 10.1038/nrcardio.2015.84.
+    Praxis (Bern 1994). 2015 Sep 2;104(18):984. doi: 10.1024/1661-8157/a002117.
+    Natl Med J India. 2015 Nov-Dec;28(6):287-9.
+    Heart Lung. 2020 Nov - Dec;49(6):853-854. doi: 10.1016/j.hrtlng.2020.05.011.
+
+BACKGROUND: Reduced muscular strength, as measured by grip strength, has been 
+associated with an increased risk of all-cause and cardiovascular mortality. 
+Grip strength is appealing as a simple, quick, and inexpensive means of 
+stratifying an individual's risk of cardiovascular death. However, the 
+prognostic value of grip strength with respect to the number and range of 
+populations and confounders is unknown. The aim of this study was to assess the 
+independent prognostic importance of grip strength measurement in 
+socioculturally and economically diverse countries.
+METHODS: The Prospective Urban-Rural Epidemiology (PURE) study is a large, 
+longitudinal population study done in 17 countries of varying incomes and 
+sociocultural settings. We enrolled an unbiased sample of households, which were 
+eligible if at least one household member was aged 35-70 years and if household 
+members intended to stay at that address for another 4 years. Participants were 
+assessed for grip strength, measured using a Jamar dynamometer. During a median 
+follow-up of 4.0 years (IQR 2.9-5.1), we assessed all-cause mortality, 
+cardiovascular mortality, non-cardiovascular mortality, myocardial infarction, 
+stroke, diabetes, cancer, pneumonia, hospital admission for pneumonia or chronic 
+obstructive pulmonary disease (COPD), hospital admission for any respiratory 
+disease (including COPD, asthma, tuberculosis, and pneumonia), injury due to 
+fall, and fracture. Study outcomes were adjudicated using source documents by a 
+local investigator, and a subset were adjudicated centrally.
+FINDINGS: Between January, 2003, and December, 2009, a total of 142,861 
+participants were enrolled in the PURE study, of whom 139,691 with known vital 
+status were included in the analysis. During a median follow-up of 4.0 years 
+(IQR 2.9-5.1), 3379 (2%) of 139,691 participants died. After adjustment, the 
+association between grip strength and each outcome, with the exceptions of 
+cancer and hospital admission due to respiratory illness, was similar across 
+country-income strata. Grip strength was inversely associated with all-cause 
+mortality (hazard ratio per 5 kg reduction in grip strength 1.16, 95% CI 
+1.13-1.20; p<0.0001), cardiovascular mortality (1.17, 1.11-1.24; p<0.0001), 
+non-cardiovascular mortality (1.17, 1.12-1.21; p<0.0001), myocardial infarction 
+(1.07, 1.02-1.11; p=0.002), and stroke (1.09, 1.05-1.15; p<0.0001). Grip 
+strength was a stronger predictor of all-cause and cardiovascular mortality than 
+systolic blood pressure. We found no significant association between grip 
+strength and incident diabetes, risk of hospital admission for pneumonia or 
+COPD, injury from fall, or fracture. In high-income countries, the risk of 
+cancer and grip strength were positively associated (0.916, 0.880-0.953; 
+p<0.0001), but this association was not found in middle-income and low-income 
+countries.
+INTERPRETATION: This study suggests that measurement of grip strength is a 
+simple, inexpensive risk-stratifying method for all-cause death, cardiovascular 
+death, and cardiovascular disease. Further research is needed to identify 
+determinants of muscular strength and to test whether improvement in strength 
+reduces mortality and cardiovascular disease.
+FUNDING: Full funding sources listed at end of paper (see Acknowledgments).
+
+Copyright © 2015 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S0140-6736(14)62000-6
+PMID: 25982160 [Indexed for MEDLINE]
+
+
+4. Clin Nutr ESPEN. 2020 Aug;38:43-49. doi: 10.1016/j.clnesp.2020.04.010. Epub
+2020  May 6.
+
+The effect of berberine supplementation on obesity parameters, inflammation and 
+liver function enzymes: A systematic review and meta-analysis of randomized 
+controlled trials.
+
+Asbaghi O(1), Ghanbari N(1), Shekari M(2), Reiner Ž(3), Amirani E(4), 
+Hallajzadeh J(5), Mirsafaei L(6), Asemi Z(7).
+
+Author information:
+(1)Student Research Committee, Lorestan University of Medical Sciences, 
+Khorramabad, Iran.
+(2)Departments of Nutrition, Faculty of Health, Qazvin University of Medical 
+Sciences Qazvin, Iran.
+(3)Department of Internal Medicine, University Hospital Centre Zagreb, School of 
+Medicine, University of Zagreb, Zagreb, Croatia.
+(4)Research Center for Biochemistry and Nutrition in Metabolic Diseases, Kashan 
+University of Medical Sciences, Kashan, I.R Iran.
+(5)Department of Biochemistry and Nutrition, Research Center for Evidence-Based 
+Health Management, Maragheh University of Medical Sciences, Maragheh, Iran. 
+Electronic address: jamal.hallaj@yahoo.com.
+(6)Department of Cardiology, Ramsar Campus, Mazandaran University of Medical 
+Sciences, Sari, Iran.
+(7)Research Center for Biochemistry and Nutrition in Metabolic Diseases, Kashan 
+University of Medical Sciences, Kashan, I.R Iran. Electronic address: 
+asemi_r@yahoo.com.
+
+INTRODUCTION: So far, no study has summarized the findings on the effects of 
+berberine intake on anthropometric parameters, C-reactive protein (CRP) and 
+liver enzymes. This systematic review and meta-analysis were done based upon 
+randomized controlled trials (RCTs) to analyze the effects of berberine on 
+anthropometric parameters, CRP and liver enzymes.
+METHOD: Following databases were searched for eligible studies published from 
+inception to 30 July 2019: MEDLINE, EMBASE, Web of Science, Cochrane Library, 
+PubMed and Google scholar. Necessary data were extracted. Data were pooled by 
+the inverse variance method and expressed as mean difference with 95% Confidence 
+Intervals (95% CI).
+RESULT: 12 studies were included. Berberine treatment moderately but 
+significantly decreased body weight (WMD = -2.07 kg, 95% CI -3.09, -1.05, 
+P < 0.001), body mass index (BMI) (WMD = -0.47 kg/m2, 95% CI -0.70, -0.23, 
+P < 0.001), waist circumference (WC) (WMD = -1.08 cm, 95% CI -1.97, -0.19, 
+P = 0.018) and C-reactive protein (CRP) concentrations (WMD = -0.42 mg/L, 95% CI 
+-0.82, -0.03, P = 0.034). However, berberine intake did not affect liver 
+enzymes, including alanine aminotransferase (ALT) (WMD = -1.66 I/U, 95% CI 
+-3.98, 0.65, P = 0.160) and aspartate aminotransferase (AST) (WMD = -0.87 I/U, 
+95% CI -2.56, 0.82, P = 0.311).
+CONCLUSION: This meta-analysis found a significant reduction of body weight, 
+BMI, WC and CRP levels associated with berberine intake which may have played an 
+indirect role in improved clinical symptoms in diseases with metabolic 
+disorders. Berberine administration had no significant effect on ALT and AST 
+levels.
+
+Copyright © 2020 European Society for Clinical Nutrition and Metabolism. 
+Published by Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.clnesp.2020.04.010
+PMID: 32690176 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of Competing Interest All the 
+authors declared that they have no conflicts of interest.
+
+
+5. J Clin Endocrinol Metab. 2024 Jul 12;109(8):1975-1983. doi: 
+10.1210/clinem/dgae334.
+
+Prostate Risk and Monitoring During Testosterone Replacement Therapy.
+
+Bhasin S(1), Thompson IM(2).
+
+Author information:
+(1)Research Program in Men's Health: Aging and Metabolism, Boston Claude D. 
+Pepper Older Americans Independence Center, Brigham and Women's Hospital, 
+Harvard Medical School, Boston, MA 02115, USA.
+(2)Department of Urology, CHRISTUS Santa Rosa Health System and The University 
+of Texas Health Science Center, San Antonio, TX 78229, USA.
+
+ABSTRACT: Men with hypogonadism have reduced risk of prostate cancer mortality; 
+whether testosterone treatment increases the risk of prostate safety events in 
+men with hypogonadism remains controversial. Several studies including 4 larger 
+randomized trials-the Testosterone Trials, TEstosterone and Atherosclerosis 
+Progression in Aging Men (TEAAM) trial, Testosterone for Diabetes Mellitus 
+trial, and Testosterone Replacement therapy for Assessment of long-term Vascular 
+Events and efficacy ResponSE in hypogonadal men (TRAVERSE) trial-treated men 
+with testosterone or placebo for 1 year or longer and reported prospectively 
+ascertained prostate safety data. The TRAVERSE Trial, because of its large size, 
+longer duration, and adjudication of prostate events, has provided comprehensive 
+data on the risk of adverse prostate events during testosterone replacement 
+therapy (TRT). Among men with hypogonadism, carefully screened to exclude those 
+at high risk of prostate cancer, the incidences of high-grade or any prostate 
+cancer, acute urinary retention, surgical procedure for benign prostatic 
+hyperplasia, prostate biopsy, or new pharmacologic therapy for lower urinary 
+tract symptoms were low and did not differ between the testosterone and placebo 
+groups. Testosterone did not worsen lower urinary tract symptoms. TRT was 
+associated with a greater increase in prostate-specific antigen than placebo in 
+the first year of treatment.
+CONCLUSION: Testosterone treatment of men with hypogonadism, screened to exclude 
+those at high risk of prostate cancer, is associated with low risk of adverse 
+prostate events. Baseline evaluation of prostate cancer risk and a standardized 
+monitoring plan can minimize the risk of unnecessary prostate biopsy while 
+enabling the detection of high-grade prostate cancers in men receiving TRT.
+
+© The Author(s) 2024. Published by Oxford University Press on behalf of the 
+Endocrine Society. All rights reserved. For commercial re-use, please contact 
+reprints@oup.com for reprints and translation rights for reprints. All other 
+permissions can be obtained through our RightsLink service via the Permissions 
+link on the article page on our site—for further information please contact 
+journals.permissions@oup.com. See the journal About page for additional terms.
+
+DOI: 10.1210/clinem/dgae334
+PMID: 38753865 [Indexed for MEDLINE]
+
+
+6. JAMA Intern Med. 2015 Apr;175(4):531-9. doi: 10.1001/jamainternmed.2014.8063.
+
+Duration of menopausal vasomotor symptoms over the menopause transition.
+
+Avis NE(1), Crawford SL(2), Greendale G(3), Bromberger JT(4), Everson-Rose 
+SA(5), Gold EB(6), Hess R(7), Joffe H(8), Kravitz HM(9), Tepper PG(4), Thurston 
+RC(10); Study of Women's Health Across the Nation.
+
+Collaborators: Sowers M, Finkelstein J, Neer R, Kravitz HM, Powell L, Gold EB, 
+Greendale G, Derby C, Wildman R, Santoro N, Weiss G, Matthews K, Rossi W, 
+Sherman S, Ory M, McConnell D, Brooks MM, Sutton-Tyrrell K, McKinlay S, Johnson 
+S, Gallagher C.
+
+Author information:
+(1)Department of Social Sciences and Health Policy, Division of Public Health 
+Sciences, Wake Forest School of Medicine, Winston-Salem, North Carolina.
+(2)Division of Preventive and Behavioral Medicine, Department of Medicine, 
+University of Massachusetts Medical Center, Worcester.
+(3)Division of Geriatric Medicine, David Geffen School of Medicine at UCLA, 
+University of California, Los Angeles.
+(4)Department of Epidemiology, University of Pittsburgh School of Public Health, 
+Pittsburgh, Pennsylvania.
+(5)Department of Medicine, University of Minnesota Medical School, Minneapolis.
+(6)Division of Epidemiology, Department of Public Health Sciences, UC Davis 
+School of Medicine, University of California, Davis.
+(7)Department of Medicine, University of Utah Schools of the Health Sciences, 
+Salt Lake City.
+(8)Department of Psychiatry, Brigham and Women's Hospital and Dana Farber Cancer 
+Institute, Boston, Massachusetts.
+(9)Departments of Psychiatry and Preventive Medicine, Rush University Medical 
+Center, Chicago, Illinois.
+(10)Department of Psychiatry, University of Pittsburgh School of Medicine, 
+Pittsburgh, Pennsylvania.
+
+Comment in
+    JAMA Intern Med. 2015 Apr;175(4):540-1. doi: 
+10.1001/jamainternmed.2014.8099.
+    BMJ. 2015 Feb 16;350:h893. doi: 10.1136/bmj.h893.
+    JAMA Intern Med. 2015 Sep;175(9):1586. doi: 10.1001/jamainternmed.2015.3577.
+
+IMPORTANCE: The expected duration of menopausal vasomotor symptoms (VMS) is 
+important to women making decisions about possible treatments.
+OBJECTIVES: To determine total duration of frequent VMS (≥ 6 days in the 
+previous 2 weeks) (hereafter total VMS duration) during the menopausal 
+transition, to quantify how long frequent VMS persist after the final menstrual 
+period (FMP) (hereafter post-FMP persistence), and to identify risk factors for 
+longer total VMS duration and longer post-FMP persistence.
+DESIGN, SETTING, AND PARTICIPANTS: The Study of Women's Health Across the Nation 
+(SWAN) is a multiracial/multiethnic observational study of the menopausal 
+transition among 3302 women enrolled at 7 US sites. From February 1996 through 
+April 2013, women completed a median of 13 visits. Analyses included 1449 women 
+with frequent VMS.
+MAIN OUTCOMES AND MEASURES: Total VMS duration (in years) (hot flashes or night 
+sweats) and post-FMP persistence (in years) into postmenopause.
+RESULTS: The median total VMS duration was 7.4 years. Among 881 women who 
+experienced an observable FMP, the median post-FMP persistence was 4.5 years. 
+Women who were premenopausal or early perimenopausal when they first reported 
+frequent VMS had the longest total VMS duration (median, >11.8 years) and 
+post-FMP persistence (median, 9.4 years). Women who were postmenopausal at the 
+onset of VMS had the shortest total VMS duration (median, 3.4 years). Compared 
+with women of other racial/ethnic groups, African American women reported the 
+longest total VMS duration (median, 10.1 years). Additional factors related to 
+longer duration of VMS (total VMS duration or post-FMP persistence) were younger 
+age, lower educational level, greater perceived stress and symptom sensitivity, 
+and higher depressive symptoms and anxiety at first report of VMS.
+CONCLUSIONS AND RELEVANCE: Frequent VMS lasted more than 7 years during the 
+menopausal transition for more than half of the women and persisted for 4.5 
+years after the FMP. Individual characteristics (eg, being premenopausal and 
+having greater negative affective factors when first experiencing VMS) were 
+related to longer-lasting VMS. Health care professionals should counsel women to 
+expect that frequent VMS could last more than 7 years, and they may last longer 
+for African American women.
+
+DOI: 10.1001/jamainternmed.2014.8063
+PMCID: PMC4433164
+PMID: 25686030 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of Interest Disclosures: No other 
+disclosures were reported.
+
+
+7. Lancet. 2018 Jan 20;391(10117):230-240. doi: 10.1016/S0140-6736(17)32137-2.
+Epub  2017 Nov 9.
+
+Effects of teriparatide and risedronate on new fractures in post-menopausal 
+women with severe osteoporosis (VERO): a multicentre, double-blind, 
+double-dummy, randomised controlled trial.
+
+Kendler DL(1), Marin F(2), Zerbini CAF(3), Russo LA(4), Greenspan SL(5), Zikan 
+V(6), Bagur A(7), Malouf-Sierra J(8), Lakatos P(9), Fahrleitner-Pammer A(10), 
+Lespessailles E(11), Minisola S(12), Body JJ(13), Geusens P(14), Möricke R(15), 
+López-Romero P(2).
+
+Author information:
+(1)University of British Columbia, Vancouver, Canada. Electronic address: 
+davidkendler@gmail.com.
+(2)Lilly Research Center, Madrid, Spain.
+(3)Centro Paulista de Investigaçao Clínica, São Paulo, Brazil.
+(4)CCBR Brasil Centro de Analises e Pesquisas Clinicas, Rio de Janeiro, Brazil.
+(5)Osteoporosis Center, University of Pittsburgh, Pittsburgh, PA, USA.
+(6)Department of Internal Medicine, General University Hospital, Prague, Czech 
+Republic.
+(7)Centro de Osteopatías Comlit, Buenos Aires, Argentina.
+(8)Hospital Sant Pau, Barcelona, Spain.
+(9)Semmelweis University Medical School, Budapest, Hungary.
+(10)Division of Endocrinology and Metabolism, Medical University of Graz, Graz, 
+Austria.
+(11)University Orléans, Orléans, France.
+(12)Policlinico Umberto I, Rome, Italy.
+(13)CHU Brugmann, ULB, Brussels, Belgium.
+(14)Maastricht University Medical Center, Maastricht, Netherlands.
+(15)Institut Präventive Medizin & Klinische Forschung, Magdeburg, Germany.
+
+Erratum in
+    Lancet. 2018 Jan 20;391(10117):204. doi: 10.1016/S0140-6736(17)33099-4.
+    Lancet. 2018 Dec 1;392(10162):2352. doi: 10.1016/S0140-6736(18)32944-1.
+
+Comment in
+    Lancet. 2018 Jan 20;391(10117):184-186. doi: 10.1016/S0140-6736(17)32167-0.
+    Lancet. 2018 May 12;391(10133):1895. doi: 10.1016/S0140-6736(18)30754-2.
+    Lancet. 2018 May 12;391(10133):1896. doi: 10.1016/S0140-6736(18)30756-6.
+
+BACKGROUND: No clinical trials have compared osteoporosis drugs with incident 
+fractures as the primary outcome. We compared the anti-fracture efficacy of 
+teriparatide with risedronate in patients with severe osteoporosis.
+METHODS: In this double-blind, double-dummy trial, we enrolled post-menopausal 
+women with at least two moderate or one severe vertebral fracture and a bone 
+mineral density T score of less than or equal to -1·50. Participants were 
+randomly assigned to receive 20 μg of teriparatide once daily plus oral weekly 
+placebo or 35 mg of oral risedronate once weekly plus daily injections of 
+placebo for 24 months. The primary outcome was new radiographic vertebral 
+fractures. Secondary, gated outcomes included new and worsened radiographic 
+vertebral fractures, clinical fractures (a composite of non-vertebral and 
+symptomatic vertebral), and non-vertebral fractures. This study is registered 
+with ClinicalTrials.gov (NCT01709110) and EudraCT (2012-000123-41).
+FINDINGS: We enrolled 680 patients in each group. At 24 months, new vertebral 
+fractures occurred in 28 (5·4%) of 680 patients in the teriparatide group and 64 
+(12·0%) of 680 patients in the risedronate group (risk ratio 0·44, 95% CI 
+0·29-0·68; p<0·0001). Clinical fractures occurred in 30 (4·8%) of 680 patients 
+in the teriparatide group compared with 61 (9·8%) of 680 in the risedronate 
+group (hazard ratio 0·48, 95% CI 0·32-0·74; p=0·0009). Non-vertebral fragility 
+fractures occurred in 25 (4·0%) patients in the teriparatide group and 38 (6·1%) 
+in the risedronate group (hazard ratio 0·66; 95% CI 0·39-1·10; p=0·10).
+INTERPRETATION: Among post-menopausal women with severe osteoporosis, the risk 
+of new vertebral and clinical fractures is significantly lower in patients 
+receiving teriparatide than in those receiving risedronate.
+FUNDING: Lilly.
+
+Copyright © 2018 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S0140-6736(17)32137-2
+PMID: 29129436 [Indexed for MEDLINE]
+
+
+8. JCI Insight. 2019 Mar 7;4(5):e124865. doi: 10.1172/jci.insight.124865. 
+eCollection 2019 Mar 7.
+
+Changes in body composition and weight during the menopause transition.
+
+Greendale GA(1), Sternfeld B(2), Huang M(1), Han W(1), Karvonen-Gutierrez C(3), 
+Ruppert K(4), Cauley JA(5), Finkelstein JS(6), Jiang SF(2), Karlamangla AS(1).
+
+Author information:
+(1)Department of Medicine, Division of Geriatrics, UCLA, Los Angeles, 
+California, USA.
+(2)Division of Research, Kaiser Permanente, Oakland, California, USA.
+(3)Department of Epidemiology, School of Public Health, University of Michigan, 
+Ann Arbor, Michigan, USA.
+(4)Graduate School of Public Health, Epidemiology Data Center, University of 
+Pittsburgh, Pittsburgh, Pennsylvania, USA.
+(5)Department of Epidemiology, Graduate School of Public Health, University of 
+Pittsburgh, Pittsburgh, Pennsylvania, USA.
+(6)Department of Medicine, Endocrine Unit, Massachusetts General Hospital, 
+Boston, Massachusetts, USA.
+
+BACKGROUND: The relation between the menopause transition (MT) and changes in 
+body composition or weight remains uncertain. We hypothesized that, independent 
+of chronological aging, the MT would have a detrimental influence on body 
+composition.
+METHODS: Participants were from the longitudinal Study of Women's Health Across 
+the Nation (SWAN) cohort. We assessed body composition by dual energy x-ray 
+absorptiometry. Multivariable mixed effects regressions fitted piece-wise linear 
+models to repeated measures of outcomes as a function of time before or after 
+the final menstrual period (FMP). Covariates were age at FMP, race, study site, 
+and hormone therapy.
+RESULTS: Fat and lean mass increased prior to the MT. At the start of the MT, 
+rate of fat gain doubled, and lean mass declined; gains and losses continued 
+until 2 years after the FMP. After that, the trajectories of fat and lean mass 
+decelerated to zero slope. Weight climbed linearly during premenopause without 
+acceleration at the MT. Its trajectory became flat after the MT.
+CONCLUSION: Accelerated gains in fat mass and losses of lean mass are MT-related 
+phenomena. The rate of increase in the sum of fat mass and lean mass does not 
+differ between premenopause and the MT; thus, there is no discernable change in 
+rate of weight gain at the start of the MT.
+FUNDING: NIH, Department of Health and Human Services (DHHS), through the 
+National Institute on Aging, National Institute of Nursing Research, and NIH 
+Office of Research on Women's Health (U01NR004061, U01AG012505, U01AG012535, 
+U01AG012531, U01AG012539, U01AG012546, U01AG012553, U01AG012554, and 
+U01AG012495).
+
+DOI: 10.1172/jci.insight.124865
+PMCID: PMC6483504
+PMID: 30843880 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of interest: The authors have declared 
+that no conflict of interest exists.

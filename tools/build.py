@@ -1,0 +1,791 @@
+#!/usr/bin/env python3
+"""Static site generator for The Hormone Health Network.
+
+    python3 tools/build.py            # build docs/ (articles dated today or earlier)
+    python3 tools/build.py --all      # also include future-dated (scheduled) articles
+
+Content lives in content/ (Markdown with a simple front-matter block).
+Output goes to docs/ (the GitHub Pages publish root, served from main).
+"""
+import argparse, datetime as dt, hashlib, html, json, math, os, re, shutil, sys
+from email.utils import format_datetime
+import markdown
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import graphics  # noqa: E402
+
+CONTENT = os.path.join(ROOT, "content")
+ASSETS = os.path.join(ROOT, "assets")
+OUT = os.path.join(ROOT, "docs")
+WORKSPACE = os.path.dirname(ROOT)
+GROUPS_MD = os.path.join(WORKSPACE, "fb_covers", "group_urls.md")
+SITE_URL = "https://thehormonehealthnetwork.com"
+SITE_NAME = "The Hormone Health Network"
+DOMAIN = "thehormonehealthnetwork.com"
+FB_PAGE = "https://www.facebook.com/profile.php?id=61596656152270"
+E = html.escape
+
+# Known corrections to group_urls.md (see README)
+GROUP_URL_OVERRIDES = {
+    "Seattle HRT": "https://www.facebook.com/groups/30274123732189899",
+}
+
+CITY_STATE = {
+    "FL": ["Sarasota", "Tampa", "St Pete", "Ft Myers", "Naples", "Lakewood Ranch", "Miami", "Jacksonville", "Orlando",
+           "Jupiter", "Palm Beach", "Boca Raton", "Fort Lauderdale", "Winter Park", "Lakeland", "Ocala", "The Villages",
+           "Gainesville", "St Augustine", "Daytona Beach", "Melbourne", "Port St Lucie", "Tallahassee", "Pensacola",
+           "Destin", "Panama City", "Bradenton", "Venice", "North Port", "Port Charlotte", "Cape Coral", "Bonita Springs",
+           "Clearwater", "Brandon"],
+    "SC": ["Greenville SC", "Charleston"], "CA": ["Los Angeles", "San Diego"], "TX": ["Dallas", "Houston"],
+    "NY": ["New York", "Buffalo"], "PA": ["Philadelphia", "Pittsburgh"], "IL": ["Chicago", "Peoria"],
+    "OH": ["Cincinnati", "Columbus OH"], "GA": ["Atlanta", "Augusta GA"], "NC": ["Charlotte", "Raleigh"],
+    "MI": ["Detroit", "Grand Rapids"], "NJ": ["Newark NJ", "Jersey City"], "VA": ["Richmond VA", "Virginia Beach"],
+    "WA": ["Seattle", "Vancouver WA"], "AZ": ["Phoenix", "Tucson"], "TN": ["Nashville", "Memphis"],
+    "MA": ["Boston", "Worcester"], "IN": ["Indianapolis", "Fort Wayne"], "MO": ["St Louis", "Kansas City MO"],
+    "MD": ["Bethesda", "Baltimore"], "CO": ["Denver"],
+}
+STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
+               "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
+               "MI": "Michigan", "NJ": "New Jersey", "VA": "Virginia", "WA": "Washington", "AZ": "Arizona",
+               "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
+               "CO": "Colorado"}
+
+ICONS = {  # 24x24 stroke icons, drawn by hand
+    "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',
+    "venus": '<circle cx="12" cy="9" r="5.5"/><path d="M12 14.5V21M9 18h6"/>',
+    "heartpulse": '<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/><path d="M6 12h3l1.5-2.5 2 5 1.5-2.5h4"/>',
+    "scale": '<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 9.5a5 5 0 0 1 8 0"/><path d="M12 12l1.6-2.6"/>',
+    "chain": '<circle cx="5.5" cy="12" r="2.5"/><circle cx="12" cy="7" r="2.5"/><circle cx="18.5" cy="12" r="2.5"/><circle cx="12" cy="17.5" r="2.5"/><path d="M7.5 10.5l2.4-2M14 8.5l2.5 2M16.6 13.6l-2.6 2.4M10 16l-2.5-2.4"/>',
+    "hourglass": '<path d="M7 3.5h10M7 20.5h10M8 3.5c0 4.5 8 4.5 8 8.5s-8 4-8 8.5M16 3.5c0 4.5-8 4.5-8 8.5s8 4 8 8.5"/>',
+    "hair": '<path d="M5 20c0-6 2-9 2-14M10 20c0-6 2-9 2-15M15 20c0-6 2-9 2-14M19.5 20c0-5 1-7 1-10"/>',
+    "butterfly": '<path d="M12 7v12"/><path d="M12 9c-1.5-3-6.5-4.5-8-2.5S5 13 9 13c-3 .5-4 4-2 5s4.5-1.5 5-4"/><path d="M12 9c1.5-3 6.5-4.5 8-2.5S19 13 15 13c3 .5 4 4 2 5s-4.5-1.5-5-4"/>',
+    "moon": '<path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/><path d="M16 4v3M14.5 5.5h3"/>',
+    "sparkle": '<path d="M12 3c.8 4.6 2.4 6.2 7 7-4.6.8-6.2 2.4-7 7-.8-4.6-2.4-6.2-7-7 4.6-.8 6.2-2.4 7-7z"/><path d="M19 16.5c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5z"/>',
+    "capsule": '<rect x="2.8" y="8.2" width="18.4" height="7.6" rx="3.8" transform="rotate(-40 12 12)"/><path d="M9.2 9.2l5.6 5.6"/>',
+    "vial": '<path d="M9 3.5h6M10 3.5v12a2 2 0 0 0 4 0v-12"/><path d="M10 11h4"/><path d="M5 20.5h14"/>',
+    "dumbbell": '<path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/>',
+}
+UI = {
+    "search": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+    "menu": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    "close": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    "chev": '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg>',
+    "ext": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+    "check": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.5L16 9.5"/></svg>',
+}
+
+
+def icon(name):
+    return ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" '
+            'stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + '</svg>')
+
+
+def ti(topic, extra=""):
+    return f'<span class="ti" style="--t-color:{topic["color"]};--t-tint:{topic["tint"]}" {extra}>{icon(topic["icon"])}</span>'
+
+
+# ---------------------------------------------------------------- content
+def parse_front_matter(text, path):
+    if not text.startswith("---"):
+        raise ValueError(f"{path}: missing front matter")
+    _, fm, body = text.split("---", 2)
+    meta, key = {}, None
+    for line in fm.strip("\n").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if line.startswith("- ") or line.startswith("  - "):
+            meta.setdefault(key, [])
+            meta[key].append(line.split("- ", 1)[1].strip())
+            continue
+        k, _, v = line.partition(":")
+        key = k.strip()
+        v = v.strip()
+        meta[key] = v if v else []
+    return meta, body.strip()
+
+
+def smart(s):
+    s = re.sub(r'(^|[\s(\[])"', '\\1\u201c', s)
+    s = s.replace('"', '\u201d')
+    s = re.sub(r"(\w)'", "\\1\u2019", s)
+    s = re.sub(r"(^|\s)'", "\\1\u2018", s)
+    return s.replace("'", "\u2019")
+
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def load_topics():
+    with open(os.path.join(CONTENT, "topics.json")) as f:
+        topics = json.load(f)
+    return topics, {t["slug"]: t for t in topics}
+
+
+def load_articles(topic_map, include_future, today):
+    arts = []
+    adir = os.path.join(CONTENT, "articles")
+    for fn in sorted(os.listdir(adir)):
+        if not fn.endswith(".md"):
+            continue
+        p = os.path.join(adir, fn)
+        with open(p, encoding="utf-8") as f:
+            meta, body = parse_front_matter(f.read(), p)
+        for req in ("title", "slug", "date", "topic", "dek", "hero_alt"):
+            if not meta.get(req):
+                raise ValueError(f"{fn}: missing {req}")
+        if meta["topic"] not in topic_map:
+            raise ValueError(f"{fn}: unknown topic {meta['topic']}")
+        d = dt.date.fromisoformat(meta["date"])
+        if d > today and not include_future:
+            continue
+        also = [s.strip() for s in (meta.get("also") or "").split(",") if s.strip()] if isinstance(meta.get("also"), str) else []
+        for s in also:
+            if s not in topic_map:
+                raise ValueError(f"{fn}: unknown also-topic {s}")
+        sources = []
+        for s in meta.get("sources") or []:
+            label, _, url = s.rpartition("|")
+            sources.append((label.strip() or url.strip(), url.strip()))
+        if not sources:
+            raise ValueError(f"{fn}: no sources")
+        words = len(re.findall(r"\w+", body))
+        arts.append({
+            "file": fn, "title": smart(meta["title"]), "seo_title": smart(meta.get("seo_title") or meta["title"]),
+            "slug": meta["slug"], "date": d, "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
+            "topic": meta["topic"], "also": also, "dek": smart(meta["dek"]), "kind": meta.get("kind") or "Explainer",
+            "hero": meta.get("hero") or "auto", "hero_alt": meta["hero_alt"], "featured": meta.get("featured") == "true",
+            "takeaways": [smart(x) for x in meta.get("takeaways") or []], "sources": sources, "body": body, "words": words,
+            "minutes": max(2, math.ceil(words / 220)), "keywords": meta.get("keywords") or "",
+            "url": f"/{meta['topic']}/{meta['slug']}/",
+        })
+    arts.sort(key=lambda a: (a["date"], a["file"]), reverse=True)
+    seen = set()
+    for a in arts:
+        if a["url"] in seen:
+            raise ValueError("duplicate url " + a["url"])
+        seen.add(a["url"])
+    return arts
+
+
+def load_pages():
+    pages = []
+    pdir = os.path.join(CONTENT, "pages")
+    for fn in sorted(os.listdir(pdir)):
+        if fn.endswith(".md"):
+            with open(os.path.join(pdir, fn), encoding="utf-8") as f:
+                meta, body = parse_front_matter(f.read(), fn)
+            meta["body"] = body
+            pages.append(meta)
+    return pages
+
+
+def load_groups():
+    city_state = {c: s for s, cs in CITY_STATE.items() for c in cs}
+    groups = []
+    with open(GROUPS_MD, encoding="utf-8") as f:
+        for line in f:
+            m = re.match(r"\s*-\s*(.+?):\s*(https://www\.facebook\.com/groups/\d+)/?\s*$", line)
+            if not m:
+                continue
+            name, url = m.group(1).strip(), m.group(2)
+            url = GROUP_URL_OVERRIDES.get(name, url)
+            city = re.split(r"\s+(?:Hormones\b|HRT\b|Health Optimization\b)", name)[0].strip()
+            state = city_state.get(city)
+            if not state:
+                raise ValueError(f"No state for city '{city}' (group '{name}'). Add it to CITY_STATE in tools/build.py")
+            groups.append({"name": name, "url": url + "/", "city": city, "state": state})
+    return groups
+
+
+def city_label(city):
+    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
+        .replace("St Augustine", "St. Augustine").replace("Port St Lucie", "Port St. Lucie").replace("St Louis", "St. Louis")
+
+
+# ---------------------------------------------------------------- templates
+class Ctx:
+    pass
+
+
+def fmt_date(d):
+    return d.strftime("%B %-d, %Y")
+
+
+def head(c, title, desc, path, og_image, og_type="website", extra_ld=None, noindex=False):
+    full_title = title if title.endswith(SITE_NAME) else f"{title} | {SITE_NAME}"
+    canon = SITE_URL + path
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (extra_ld or []))
+    img = SITE_URL + og_image
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(full_title)}</title>
+<meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{canon}">
+{'<meta name="robots" content="noindex">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'}
+<meta name="theme-color" content="#fbf8f3">
+<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{E(title)}">
+<meta name="twitter:description" content="{E(desc)}">
+<meta name="twitter:image" content="{img}">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="{SITE_URL}/feed.xml">
+<link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v={c.css_v}">
+{ld}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+"""
+
+
+def header(c, current_topic=None):
+    mega = "".join(
+        f'<a href="/{t["slug"]}/">{ti(t)}<span><b>{E(t["name"])}</b><small>{E(t["short"])}</small></span></a>' for t in c.topics)
+    drawer_topics = "".join(f'<li><a href="/{t["slug"]}/">{ti(t)}{E(t["name"])}</a></li>' for t in c.topics)
+    rail = "".join(
+        f'<li><a href="/{t["slug"]}/"{" aria-current=\"page\"" if t["slug"] == current_topic else ""}>{E(t["name"])}</a></li>'
+        for t in c.topics)
+    mark = graphics.mark_svg(attrs='aria-hidden="true" focusable="false"')
+    return f"""<header class="site-header">
+ <div class="wrap header-inner">
+  <a class="brand" href="/" aria-label="{SITE_NAME}, home">{mark}<span class="brand-text"><span class="brand-the">The</span>Hormone Health Network</span></a>
+  <nav class="main-nav" aria-label="Main">
+   <ul>
+    <li class="has-menu"><button type="button" aria-expanded="false" aria-controls="topics-menu">Topics{UI["chev"]}</button>
+     <div id="topics-menu" class="mega" hidden>{mega}</div></li>
+    <li><a href="/articles/">Latest</a></li>
+    <li><a href="/groups/">Find your group</a></li>
+    <li><a href="/about/">About</a></li>
+   </ul>
+  </nav>
+  <a class="icon-btn" href="/search/" aria-label="Search articles">{UI["search"]}</a>
+  <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu" data-open='{UI["menu"]}' data-close='{UI["close"]}'>{UI["menu"]}</button>
+ </div>
+ <div id="drawer" class="drawer" hidden>
+  <div class="wrap">
+   <form class="searchbar" action="/search/" method="get" role="search"><label class="skip" for="drawer-q">Search</label><input id="drawer-q" name="q" type="search" placeholder="Search TRT, HRT, GLP-1s…" autocomplete="off"><button type="submit">Search</button></form>
+   <h2>Topics</h2>
+   <ul class="drawer-topics">{drawer_topics}</ul>
+   <h2>More</h2>
+   <ul><li><a href="/articles/">Latest articles</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/contact/">Contact</a></li></ul>
+  </div>
+ </div>
+</header>
+<nav class="topic-rail" aria-label="Topics"><ul>{rail}</ul></nav>
+"""
+
+
+def footer(c):
+    tl = "".join(f'<li><a href="/{t["slug"]}/">{E(t["name"])}</a></li>' for t in c.topics)
+    mark = graphics.mark_svg(bg="#fbf8f3", fg="#16202e", ac="#c8553d", attrs='aria-hidden="true" focusable="false"')
+    return f"""<footer class="site-footer">
+ <div class="wrap">
+  <div class="foot-grid">
+   <div class="foot-brand"><a class="brand" href="/">{mark}<span class="brand-text"><span class="brand-the">The</span>Hormone Health Network</span></a>
+    <p>Straight-talk, source-backed education on hormones, HRT, TRT, ED, GLP-1s, peptides and healthy aging.</p></div>
+   <div><h2>Explore</h2><ul><li><a href="/articles/">Latest articles</a></li><li><a href="/topics/">All topics</a></li><li><a href="/search/">Search</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>
+   <div><h2>Topics</h2><ul class="cols-2">{tl}</ul></div>
+   <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+  </div>
+  <div class="foot-legal">
+   <p>The content on this site is for educational purposes only and is not medical advice, diagnosis or treatment. Always talk with a licensed healthcare provider before starting, stopping or changing any medication, supplement or therapy. <a href="/medical-disclaimer/">Read the full disclaimer</a>.</p>
+   <p>&copy; {c.today.year} {SITE_NAME}. All rights reserved.</p>
+  </div>
+ </div>
+</footer>
+<script src="/assets/site.js?v={c.js_v}" defer></script>
+</body>
+</html>
+"""
+
+
+def card(c, a, variant=""):
+    t = c.topic_map[a["topic"]]
+    cls = "card" + (" " + variant if variant else "")
+    lazy = 'loading="lazy" decoding="async"' if variant != "feature" else 'fetchpriority="high"'
+    p = "" if variant == "row" else f'<p>{E(a["dek"])}</p>'
+    return f"""<article class="{cls}" style="--t-color:{t['color']}">
+ <div class="thumb"><img src="/img/articles/{a['slug']}-card.webp" alt="" width="800" height="450" {lazy}></div>
+ <div class="body">
+  <a class="tag" href="/{t['slug']}/">{E(t['name'])}</a>
+  <h3><a href="{a['url']}">{E(a['title'])}</a></h3>
+  {p}
+  <div class="meta"><span class="kind">{E(a['kind'])}</span><time datetime="{a['date'].isoformat()}">{a['date'].strftime('%b %-d, %Y')}</time><span>{a['minutes']} min read</span></div>
+ </div>
+</article>"""
+
+
+def org_ld():
+    return {"@type": "Organization", "@id": SITE_URL + "/#org", "name": SITE_NAME, "url": SITE_URL + "/",
+            "logo": {"@type": "ImageObject", "url": SITE_URL + "/img/logo-mark-512.png", "width": 512, "height": 512},
+            "sameAs": [FB_PAGE]}
+
+
+def crumbs_ld(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE_URL + u} for i, (n, u) in enumerate(items)]}
+
+
+def crumbs_html(items):
+    parts = []
+    for i, (n, u) in enumerate(items):
+        if i == len(items) - 1:
+            parts.append(f'<span aria-current="page">{E(n)}</span>')
+        else:
+            parts.append(f'<a href="{u}">{E(n)}</a><span aria-hidden="true">›</span>')
+    return '<nav class="crumbs" aria-label="Breadcrumb">' + "".join(parts) + "</nav>"
+
+
+def write(path, content):
+    full = os.path.join(OUT, path.strip("/"), "index.html") if path.endswith("/") else os.path.join(OUT, path.strip("/"))
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(content)
+    return full
+
+
+def unlink_missing(htm, c):
+    """Turn links to articles that aren't in this build (e.g. still scheduled) into plain text."""
+    built = {a["url"] for a in c.articles}
+    def fix(m):
+        href = m.group(1)
+        parts = href.strip("/").split("/")
+        if len(parts) == 2 and parts[0] in c.topic_map and href not in built:
+            return m.group(2)
+        return m.group(0)
+    return re.sub(r'<a href="(/[^"#?]*)">(.*?)</a>', fix, htm)
+
+
+def md(text):
+    return markdown.markdown(text, extensions=["extra", "smarty", "sane_lists", "toc"],
+                             extension_configs={"toc": {"permalink": False}})
+
+
+# ---------------------------------------------------------------- pages
+def build_home(c):
+    arts = c.articles
+    feats = [a for a in arts if a["featured"]] or arts[:1]
+    feature = feats[0]
+    side = [a for a in arts if a is not feature][:4]
+    latest = [a for a in arts if a is not feature and a not in side][:9]
+    tiles = "".join(
+        f'<a class="tile" href="/{t["slug"]}/" style="--t-color:{t["color"]};--t-tint:{t["tint"]}">{ti(t)}'
+        f'<strong>{E(t["name"])}</strong><span class="tile-desc">{E(t["short"])}</span>'
+        f'<span class="count">{c.counts[t["slug"]]} article{"s" if c.counts[t["slug"]] != 1 else ""} →</span></a>'
+        for t in c.topics)
+    tiles += ('<a class="tile tile-dark" href="/groups/">'
+              '<span class="ti" style="--t-color:#16202e;--t-tint:#fff">' + icon("heartpulse") + '</span>'
+              f'<strong>Find your local group</strong><span class="tile-desc">Free hormone &amp; wellness groups in {c.city_count} cities.</span>'
+              '<span class="count">Browse cities →</span></a>')
+    pills = "".join(f'<a href="/search/?q={q}">{E(l)}</a>' for q, l in (
+        ("tadalafil", "Tadalafil"), ("tirzepatide", "Tirzepatide"), ("hot+flashes", "Hot flashes"),
+        ("thyroid", "Thyroid labs"), ("rapamycin", "Rapamycin"), ("minoxidil", "Minoxidil")))
+    ld = [{"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "@id": SITE_URL + "/#website", "url": SITE_URL + "/", "name": SITE_NAME,
+         "publisher": {"@id": SITE_URL + "/#org"},
+         "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search/?q={search_term_string}",
+                             "query-input": "required name=search_term_string"}}, org_ld()]}]
+    desc = ("Clear, source-backed education on testosterone and TRT, menopause and HRT, ED, GLP-1 weight loss, "
+            "peptides, hair loss, thyroid and longevity. No hype, just what the research says.")
+    art = '<svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#1d6b67" stroke-width="1.4">' + \
+        "".join(f'<circle cx="200" cy="200" r="{r}" opacity="{0.5 - i*0.06:.2f}"/>' for i, r in enumerate(range(40, 200, 26))) + \
+        '</g><path d="M0 250 C 60 200, 110 200, 160 250 S 260 300, 310 250 S 380 200, 400 220" fill="none" stroke="#e0785f" stroke-width="3"/></svg>'
+    body = f"""{head(c, SITE_NAME + ': Hormones, HRT, TRT, GLP-1s & Longevity, Explained', desc, '/', '/img/og-default.jpg', extra_ld=ld)}
+{header(c)}
+<main id="main">
+<section class="hero"><div class="wrap">{art}
+ <p class="eyebrow">Evidence-based hormone &amp; wellness education</p>
+ <h1>Hormone health, explained <em>without the hype.</em></h1>
+ <p class="lede">TRT, HRT, ED, GLP-1s, peptides and longevity, broken down in plain English with the sources to back it up.</p>
+ <form class="searchbar" action="/search/" method="get" role="search"><label class="skip" for="hero-q">Search articles</label><input id="hero-q" name="q" type="search" placeholder="Search any topic, drug or question" autocomplete="off"><button type="submit">Search</button></form>
+ <div class="hero-pills" aria-label="Popular searches">{pills}</div>
+ <ul class="trust">
+  <li>{UI["check"]}<span><b>Every article cites its sources</b>, linked so you can read them yourself.</span></li>
+  <li>{UI["check"]}<span><b>Studies, not slogans.</b> We say when it's mice, a small trial or company data.</span></li>
+  <li>{UI["check"]}<span><b>Education, not prescriptions.</b> Decisions belong with you and a licensed provider.</span></li>
+ </ul>
+</div></section>
+<section class="section band"><div class="wrap">
+ <div class="section-head"><h2>Featured</h2><a href="/articles/">All articles →</a></div>
+ <div class="featured-wrap">{card(c, feature, "feature")}<div class="side-list">{''.join(card(c, a, "row") for a in side)}</div></div>
+</div></section>
+<section class="section"><div class="wrap">
+ <div class="section-head"><h2>Explore by topic</h2><a href="/topics/">All topics →</a></div>
+ <div class="tiles">{tiles}</div>
+</div></section>
+<section class="section"><div class="wrap">
+ <div class="section-head"><h2>Latest articles</h2><a href="/articles/">See everything →</a></div>
+ <div class="grid cols">{''.join(card(c, a) for a in latest)}</div>
+</div></section>
+<section class="section"><div class="wrap">{cta_box(c)}</div></section>
+</main>
+{footer(c)}"""
+    write("/", body)
+
+
+def cta_box(c, heading="Find your people, locally"):
+    return f"""<div class="cta"><div><p class="eyebrow" style="color:#f3b49f">Free local communities</p><h2>{E(heading)}</h2>
+ <p>Join a free local group to talk hormones, HRT, weight loss and wellness with people in your area. {c.city_count} cities across {c.state_count} states and counting.</p></div>
+ <a class="btn" href="/groups/">Find your local group →</a></div>"""
+
+
+def build_topic(c, t):
+    arts = [a for a in c.articles if a["topic"] == t["slug"]]
+    extra = [a for a in c.articles if t["slug"] in a["also"] and a not in arts]
+    items = arts + extra
+    others = "".join(f'<a href="/{o["slug"]}/">{E(o["name"])}</a>' for o in c.topics if o is not t)
+    if items:
+        listing = f'<div class="grid cols">{"".join(card(c, a) for a in items)}</div>'
+    else:
+        listing = '<div class="empty"><p><b>New articles are on the way.</b></p><p>Search the site or browse the related topics below in the meantime.</p></div>'
+    soon = ""
+    if len(items) < 3:
+        soon = '<p class="muted" style="margin-top:18px">More guides for this topic are coming soon.</p>'
+    ld = [crumbs_ld([("Home", "/"), (t["name"], f"/{t['slug']}/")]),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["name"], "url": f"{SITE_URL}/{t['slug']}/",
+           "description": t["intro"][:300], "isPartOf": {"@id": SITE_URL + "/#website"},
+           "hasPart": [{"@type": "Article", "headline": a["title"], "url": SITE_URL + a["url"]} for a in items[:30]]}]
+    desc = t["intro"].split(". ")[0][:150].rstrip(".") + ". " + t["short"]
+    body = f"""{head(c, t['name'] + ': Research, Guides & News', desc[:160], f"/{t['slug']}/", f"/img/og/{t['slug']}.jpg", extra_ld=ld)}
+{header(c, t['slug'])}
+<main id="main">
+<section class="hub-head" style="--t-color:{t['color']};--t-tint:{t['tint']}"><div class="wrap">
+ {crumbs_html([("Home", "/"), (t["name"], f"/{t['slug']}/")])}
+ {ti(t)}
+ <h1>{E(t['name'])}</h1>
+ <p>{E(t['intro'])}</p>
+</div></section>
+<section class="section"><div class="wrap">
+ <div class="section-head"><h2>{len(items)} article{'s' if len(items) != 1 else ''}</h2></div>
+ {listing}{soon}
+</div></section>
+<section class="section"><div class="wrap"><h2>Explore more topics</h2><div class="chips">{others}</div></div></section>
+<section class="section"><div class="wrap">{cta_box(c)}</div></section>
+</main>
+{footer(c)}"""
+    write(f"/{t['slug']}/", body)
+
+
+def build_topics_index(c):
+    tiles = "".join(
+        f'<a class="tile" href="/{t["slug"]}/" style="--t-color:{t["color"]};--t-tint:{t["tint"]}">{ti(t)}'
+        f'<strong>{E(t["name"])}</strong><span class="tile-desc">{E(t["short"])}</span>'
+        f'<span class="count">{c.counts[t["slug"]]} articles →</span></a>' for t in c.topics)
+    body = f"""{head(c, 'All Topics', 'Browse every topic we cover: testosterone, menopause and HRT, ED, GLP-1s, peptides, longevity, hair loss, thyroid, sleep, skin, supplements, labs and fitness.', '/topics/', '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Topics", "/topics/")])])}
+{header(c)}
+<main id="main"><section class="section"><div class="wrap">
+{crumbs_html([("Home", "/"), ("Topics", "/topics/")])}
+<h1>All topics</h1><p class="muted" style="max-width:60ch">If a wellness clinic offers it, we aim to cover it, with sources you can check.</p>
+<div class="tiles" style="margin-top:22px">{tiles}</div></div></section></main>
+{footer(c)}"""
+    write("/topics/", body)
+
+
+def build_latest(c):
+    body = f"""{head(c, 'Latest Articles', 'Every article from The Hormone Health Network, newest first: hormone, HRT, TRT, GLP-1, peptide and longevity research explained.', '/articles/', '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Latest", "/articles/")])])}
+{header(c)}
+<main id="main"><section class="section"><div class="wrap">
+{crumbs_html([("Home", "/"), ("Latest articles", "/articles/")])}
+<h1>Latest articles</h1><p class="muted">{len(c.articles)} articles, newest first.</p>
+<div class="grid cols" style="margin-top:20px">{''.join(card(c, a) for a in c.articles)}</div></div></section></main>
+{footer(c)}"""
+    write("/articles/", body)
+
+
+def related_for(c, a, n=3):
+    same = [x for x in c.articles if x is not a and x["topic"] == a["topic"]]
+    near = [x for x in c.articles if x is not a and x not in same and (a["topic"] in x["also"] or x["topic"] in a["also"] or set(a["also"]) & set(x["also"]))]
+    rest = [x for x in c.articles if x is not a and x not in same and x not in near]
+    return (same + near + rest)[:n]
+
+
+def build_article(c, a):
+    t = c.topic_map[a["topic"]]
+    body_html = unlink_missing(md(a["body"]), c)
+    tk = "".join(f"<li>{md(x)[3:-4]}</li>" for x in a["takeaways"])
+    srcs = "".join(
+        f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(l)}</a></li>' for l, u in a["sources"])
+    rel = related_for(c, a)
+    also = "".join(f'<a href="/{s}/">{E(c.topic_map[s]["name"])}</a>' for s in a["also"])
+    w, h = c.hero_sizes[a["slug"]]
+    url = SITE_URL + a["url"]
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"][:110], "description": a["dek"],
+           "image": [SITE_URL + f"/img/articles/{a['slug']}-og.jpg", SITE_URL + f"/img/articles/{a['slug']}.webp"],
+           "datePublished": a["date"].isoformat(), "dateModified": a["updated"].isoformat(),
+           "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/about/"},
+           "publisher": org_ld(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+           "articleSection": t["name"], "wordCount": a["words"], "inLanguage": "en-US",
+           "citation": [u for _, u in a["sources"]]},
+          crumbs_ld([("Home", "/"), (t["name"], f"/{t['slug']}/"), (a["title"], a["url"])])]
+    share_txt = E(a["title"])
+    desc = a["dek"] if len(a["dek"]) <= 160 else a["dek"][:157].rsplit(" ", 1)[0] + "…"
+    page = f"""{head(c, a['seo_title'], desc, a['url'], f"/img/articles/{a['slug']}-og.jpg", og_type='article', extra_ld=ld)}
+{header(c, t['slug'])}
+<main id="main" style="--t-color:{t['color']}">
+<article>
+<header class="article-head"><div class="wrap">
+ {crumbs_html([("Home", "/"), (t["name"], f"/{t['slug']}/"), (a["title"], a["url"])])}
+ <a class="tag" href="/{t['slug']}/">{E(t['name'])}</a>
+ <h1>{E(a['title'])}</h1>
+ <p class="dek">{E(a['dek'])}</p>
+ <div class="byline"><span>By the Hormone Health Network team</span><span class="dot">•</span><time datetime="{a['date'].isoformat()}">{fmt_date(a['date'])}</time><span class="dot">•</span><span>{a['minutes']} min read</span><span class="dot">•</span><span class="kind">{E(a['kind'])}</span></div>
+</div></header>
+<figure class="hero-fig"><img src="/img/articles/{a['slug']}.webp" alt="{E(a['hero_alt'])}" width="{w}" height="{h}" fetchpriority="high"></figure>
+<div class="article-body">
+ <aside class="takeaways" aria-labelledby="kt"><h2 id="kt">Key takeaways</h2><ul>{tk}</ul></aside>
+ {body_html}
+ <section class="sources" aria-labelledby="src"><h2 id="src">Sources</h2><ol>{srcs}</ol></section>
+ <div class="disclaimer" role="note"><strong>Educational only, not medical advice.</strong>This article is for general education and isn't a substitute for advice from your own doctor or a licensed provider who knows your history. Don't start, stop or change any medication, hormone, peptide or supplement based on what you read here. <a href="/medical-disclaimer/">Full medical disclaimer</a>.</div>
+</div>
+<div class="article-foot">
+ <div class="share"><span>Share:</span><a href="https://www.facebook.com/sharer/sharer.php?u={url}" rel="noopener" target="_blank">Facebook</a><a href="https://x.com/intent/post?url={url}&amp;text={share_txt}" rel="noopener" target="_blank">X</a><a href="mailto:?subject={share_txt}&amp;body={url}">Email</a><button type="button" data-copy>Copy link</button></div>
+ {'<p class="muted" style="font-size:.9rem">Also filed under: </p><div class="chips">' + also + '</div>' if also else ''}
+</div>
+</article>
+<section class="section"><div class="wrap">{cta_box(c, "Talk about this with people near you")}</div></section>
+<section class="section"><div class="wrap"><div class="section-head"><h2>Keep reading</h2><a href="/{t['slug']}/">More in {E(t['name'])} →</a></div>
+<div class="grid cols">{''.join(card(c, x) for x in rel)}</div></div></section>
+</main>
+{footer(c)}"""
+    write(a["url"], page)
+
+
+def build_groups(c):
+    by_state = {}
+    for g in c.groups:
+        by_state.setdefault(g["state"], {}).setdefault(g["city"], []).append(g)
+    order = sorted(by_state, key=lambda s: (s != "FL", STATE_NAMES[s]))
+    chips = '<button type="button" data-state="all" aria-pressed="true">All states</button>' + "".join(
+        f'<button type="button" data-state="{s}" aria-pressed="false">{STATE_NAMES[s]}</button>' for s in order)
+    blocks = []
+    for s in order:
+        cities = by_state[s]
+        cards = []
+        for city in sorted(cities, key=lambda x: city_label(x)):
+            gl = "".join(f'<li><a href="{E(g["url"])}" rel="noopener" target="_blank">{E(g["name"])}{UI["ext"]}</a></li>' for g in cities[city])
+            search = (city_label(city) + " " + city + " " + STATE_NAMES[s] + " " + s + " " + " ".join(g["name"] for g in cities[city])).lower()
+            cards.append(f'<div class="city" data-search="{E(re.sub(r"[^a-z0-9 ]", " ", search))}"><h3>{E(city_label(city))}, {s}</h3><ul>{gl}</ul></div>')
+        blocks.append(f'<section class="state-block" data-state="{s}"><h2>{STATE_NAMES[s]} <small>{len(cities)} cit{"ies" if len(cities) != 1 else "y"}</small></h2><div class="cities">{"".join(cards)}</div></section>')
+    desc = (f"Find a free local hormone, HRT, weight loss and wellness group near you. {c.city_count} cities across "
+            f"{c.state_count} states, from Florida to Washington.")
+    body = f"""{head(c, 'Find Your Local Hormone & HRT Group', desc, '/groups/', '/img/og/groups.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Find your local group", "/groups/")])])}
+{header(c)}
+<main id="main"><section class="section"><div class="wrap">
+{crumbs_html([("Home", "/"), ("Find your local group", "/groups/")])}
+<p class="eyebrow">Free local communities</p>
+<h1>Find your local group</h1>
+<p style="max-width:62ch;color:var(--ink-2)">Our free Facebook groups are where people swap questions, share experiences and keep up with new research on hormones, HRT, TRT, weight loss and wellness. Pick your city below. Most cities have two groups: <b>Hormones - Weight Loss - Wellness</b> for everyone, and <b>HRT</b> for hormone therapy talk.</p>
+<div class="groups-tools">
+ <div class="searchbar"><label class="skip" for="group-filter">Filter by city or state</label><input id="group-filter" type="search" placeholder="Type your city or state…" autocomplete="off"><span id="group-count" class="muted" style="padding:0 12px;font-size:.85rem;white-space:nowrap"></span></div>
+ <div class="state-chips" role="group" aria-label="Filter by state">{chips}</div>
+</div>
+{''.join(blocks)}
+<div class="empty no-results"><p><b>No group in that city yet.</b></p><p>New cities are added regularly. Try a nearby city or state.</p></div>
+<p class="muted" style="font-size:.85rem;margin-top:24px">Groups are hosted on Facebook and open in a new tab. Group discussions are peer conversation, not medical advice.</p>
+</div></section></main>
+{footer(c)}"""
+    write("/groups/", body)
+
+
+def build_search(c):
+    chips = "".join(f'<a href="/{t["slug"]}/">{E(t["name"])}</a>' for t in c.topics)
+    body = f"""{head(c, 'Search', 'Search every article on The Hormone Health Network.', '/search/', '/img/og-default.jpg', noindex=True)}
+{header(c)}
+<main id="main"><section class="section"><div class="wrap" style="max-width:820px">
+<h1>Search</h1>
+<form id="search-form" class="searchbar" role="search" action="/search/" method="get"><label class="skip" for="q">Search articles</label><input id="q" name="q" type="search" placeholder="Try “tadalafil”, “hot flashes”, “thyroid labs”" autocomplete="off"><button type="submit">Search</button></form>
+<p id="search-status" class="muted" role="status" aria-live="polite" style="margin-top:14px"></p>
+<ul id="search-results" class="search-results"></ul>
+<noscript><p>Search needs JavaScript. You can browse by topic instead.</p></noscript>
+<h2 style="margin-top:36px;font-size:1.2rem">Browse topics</h2><div class="chips">{chips}</div>
+</div></section></main>
+{footer(c)}"""
+    write("/search/", body)
+
+
+def build_pages(c):
+    for p in c.pages:
+        path = f"/{p['slug']}/"
+        bodyhtml = unlink_missing(md(p["body"]), c)
+        page = f"""{head(c, p['title'], p['description'], path, '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), (p["title"], path)])])}
+{header(c)}
+<main id="main"><div class="prose">
+{crumbs_html([("Home", "/"), (p["title"], path)])}
+<h1>{E(p['title'])}</h1>
+{bodyhtml}
+</div>
+<section class="section"><div class="wrap">{cta_box(c)}</div></section></main>
+{footer(c)}"""
+        write(path, page)
+
+
+def build_404(c):
+    page = f"""{head(c, 'Page not found', 'That page could not be found.', '/404.html', '/img/og-default.jpg', noindex=True)}
+{header(c)}
+<main id="main"><div class="prose" style="text-align:center;padding-top:60px">
+<p class="eyebrow">404</p><h1>We couldn't find that page.</h1><p>It may have moved. Try a search or start from the home page.</p>
+<form class="searchbar" action="/search/" method="get" role="search" style="margin:20px auto;max-width:480px"><label class="skip" for="nf-q">Search</label><input id="nf-q" name="q" type="search" placeholder="Search articles"><button type="submit">Search</button></form>
+<p><a class="btn" href="/">Go to the home page</a></p></div></main>
+{footer(c)}"""
+    with open(os.path.join(OUT, "404.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+
+
+def build_meta_files(c):
+    urls = [("/", c.today), ("/topics/", c.today), ("/articles/", c.today), ("/groups/", c.today)]
+    urls += [(f"/{t['slug']}/", c.today) for t in c.topics]
+    urls += [(a["url"], a["updated"]) for a in c.articles]
+    urls += [(f"/{p['slug']}/", c.today) for p in c.pages]
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u, d in urls:
+        sm.append(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{d.isoformat()}</lastmod></url>")
+    sm.append("</urlset>")
+    open(os.path.join(OUT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /search/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+    open(os.path.join(OUT, "CNAME"), "w").write(DOMAIN + "\n")
+    open(os.path.join(OUT, ".nojekyll"), "w").write("")
+    # search index
+    idx = []
+    for a in c.articles:
+        t = c.topic_map[a["topic"]]
+        plain = re.sub(r"[#*_>\[\]()`]|https?://\S+", " ", a["body"])
+        kw = " ".join([a["keywords"] if isinstance(a["keywords"], str) else "", " ".join(c.topic_map[s]["name"] for s in a["also"]),
+                       " ".join(a["takeaways"]), plain])
+        kw = re.sub(r"\s+", " ", kw)[:2500]
+        idx.append({"t": a["title"], "d": a["dek"], "u": a["url"], "c": t["name"], "col": t["color"], "k": kw,
+                    "p": a["date"].isoformat()})
+    with open(os.path.join(OUT, "search-index.json"), "w", encoding="utf-8") as f:
+        json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
+    # RSS
+    items = []
+    for a in c.articles[:30]:
+        pub = format_datetime(dt.datetime.combine(a["date"], dt.time(9, 0), tzinfo=dt.timezone(dt.timedelta(hours=-5))))
+        items.append(f"<item><title>{E(a['title'])}</title><link>{SITE_URL}{a['url']}</link><guid>{SITE_URL}{a['url']}</guid>"
+                     f"<pubDate>{pub}</pubDate><category>{E(c.topic_map[a['topic']]['name'])}</category><description>{E(a['dek'])}</description></item>")
+    rss = (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{SITE_NAME}</title><link>{SITE_URL}/</link>'
+           f"<description>Source-backed education on hormones, HRT, TRT, ED, GLP-1s, peptides and longevity.</description>"
+           f"<language>en-us</language>{''.join(items)}</channel></rss>")
+    open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write(rss)
+
+
+# ---------------------------------------------------------------- images
+def newer(src, dst):
+    return not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst)
+
+
+def build_images(c):
+    img = os.path.join(OUT, "img")
+    adir = os.path.join(img, "articles")
+    ogdir = os.path.join(img, "og")
+    gen = os.path.join(ASSETS, "img", "generated")
+    for d in (adir, ogdir, gen):
+        os.makedirs(d, exist_ok=True)
+    graphics.make_logo_assets(img)
+    ink = (22, 32, 46)
+    graphics.social_card(os.path.join(img, "og-default.jpg"), "Hormone health, explained without the hype",
+                         "Evidence-based education", (29, 107, 103), ink, seed=3,
+                         subtitle="TRT · HRT · ED · GLP-1s · Peptides · Longevity")
+    graphics.social_card(os.path.join(ogdir, "groups.jpg"), "Find your local hormone & HRT group", "Free local communities",
+                         (179, 74, 52), ink, seed=9, subtitle=f"{c.city_count} cities across {c.state_count} states")
+    for i, t in enumerate(c.topics):
+        graphics.social_card(os.path.join(ogdir, f"{t['slug']}.jpg"), t["name"], "Topic hub", graphics.hex2rgb(t["color"]),
+                             graphics.mix(graphics.hex2rgb(t["color"]), ink, 0.6), seed=i + 11, subtitle=t["short"])
+    c.hero_sizes = {}
+    for a in c.articles:
+        t = c.topic_map[a["topic"]]
+        if a["hero"] == "auto":
+            src = os.path.join(gen, a["slug"] + ".jpg")
+            fm_src = os.path.join(CONTENT, "articles", a["file"])
+            if newer(fm_src, src):
+                graphics.fallback_hero(src, a["title"], t["name"], t["color"], t["tint"],
+                                       int(hashlib.md5(a["slug"].encode()).hexdigest()[:6], 16))
+        else:
+            src = os.path.join(WORKSPACE, a["hero"])
+            if not os.path.exists(src):
+                raise FileNotFoundError(f"{a['file']}: hero not found {src}")
+        hero = os.path.join(adir, a["slug"] + ".webp")
+        if newer(src, hero):
+            graphics.web_hero(src, hero)
+        from PIL import Image
+        with Image.open(hero) as im:
+            c.hero_sizes[a["slug"]] = im.size
+        cardp = os.path.join(adir, a["slug"] + "-card.webp")
+        if newer(src, cardp):
+            graphics.contain_on_backdrop(src, (800, 450), cardp, "WEBP", 78)
+        ogp = os.path.join(adir, a["slug"] + "-og.jpg")
+        if newer(src, ogp):
+            graphics.contain_on_backdrop(src, (1200, 630), ogp, "JPEG", 82)
+    # prune images for articles not in this build
+    keep = {a["slug"] for a in c.articles}
+    for fn in os.listdir(adir):
+        base = re.sub(r"(-card\.webp|-og\.jpg|\.webp)$", "", fn)
+        if base not in keep:
+            os.remove(os.path.join(adir, fn))
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--all", action="store_true", help="include future-dated articles")
+    ap.add_argument("--date", help="treat this YYYY-MM-DD as today (for previews)")
+    args = ap.parse_args()
+    c = Ctx()
+    c.today = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
+    c.topics, c.topic_map = load_topics()
+    c.articles = load_articles(c.topic_map, args.all, c.today)
+    c.pages = load_pages()
+    c.groups = load_groups()
+    c.city_count = len({g["city"] for g in c.groups})
+    c.state_count = len({g["state"] for g in c.groups})
+    c.counts = {t["slug"]: sum(1 for a in c.articles if a["topic"] == t["slug"] or t["slug"] in a["also"]) for t in c.topics}
+
+    os.makedirs(OUT, exist_ok=True)
+    for fn in os.listdir(OUT):  # clean everything except the image cache
+        if fn == "img":
+            continue
+        p = os.path.join(OUT, fn)
+        shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+    shutil.copytree(ASSETS, os.path.join(OUT, "assets"), ignore=shutil.ignore_patterns("img"))
+    c.css_v = hashlib.md5(open(os.path.join(ASSETS, "site.css"), "rb").read()).hexdigest()[:8]
+    c.js_v = hashlib.md5(open(os.path.join(ASSETS, "site.js"), "rb").read()).hexdigest()[:8]
+
+    build_images(c)
+    build_home(c)
+    for t in c.topics:
+        build_topic(c, t)
+    build_topics_index(c)
+    build_latest(c)
+    for a in c.articles:
+        build_article(c, a)
+    build_groups(c)
+    build_search(c)
+    build_pages(c)
+    build_404(c)
+    build_meta_files(c)
+
+    print(f"Built {len(c.articles)} articles, {len(c.topics)} topics, {len(c.pages)} pages, "
+          f"{len(c.groups)} groups in {c.city_count} cities -> {OUT}")
+    for t in c.topics:
+        prim = sum(1 for a in c.articles if a["topic"] == t["slug"])
+        print(f"  {t['name']}: {prim} primary, {c.counts[t['slug']]} incl. cross-listed")
+
+
+if __name__ == "__main__":
+    main()

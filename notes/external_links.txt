@@ -1,0 +1,11 @@
+Content: 68 articles, internal links checked against 90 valid URLs
+Site: 91 HTML files, 9379 internal href/src checked; search index 68 entries
+Checking 104 external source URLs...
+WARN  403 (likely bot-blocking/timeout, verify in a browser) https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive
+WARN  403 (likely bot-blocking/timeout, verify in a browser) https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-powerful-weight-loss
+WARN  403 (likely bot-blocking/timeout, verify in a browser) https://www.aging-us.com/article/206235
+WARN  403 (likely bot-blocking/timeout, verify in a browser) https://www.forbes.com/sites/brucelee/2026/11/07/rfk-jrs-hhs-allows-compounding-pharmacies-to-sell-these-6-peptides/
+WARN  403 (likely bot-blocking/timeout, verify in a browser) https://www.nejm.org/doi/full/10.1056/NEJMoa2215025
+WARN  403 (likely bot-blocking/timeout, verify in a browser) https://www.science.org/doi/10.1126/science.aed8952
+WARN  000 (likely bot-blocking/timeout, verify in a browser) https://www.washingtonpost.com/health/2026/11/11/menopause-relief-takes-big-hit-amid-estrogen-patch-shortage-heres-what-know/
+OK, no broken links
