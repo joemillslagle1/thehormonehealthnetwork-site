@@ -1,0 +1,703 @@
+#### 2026-11-11_peptide_news.txt
+🔥 BIG peptide news. HHS just said it won't go after licensed compounding pharmacies making 6 peptides: BPC-157, TB-500, KPV, MOTS-c, Semax and Epitalon.
+
+Real talk though: this is NOT FDA approval. Most of these still don't have much human research behind them. It covers licensed pharmacies following strict rules, not "research use only" gray-market vials. Huge shift, but go in smart and work with a real provider 💪🏻
+
+Which of these 6 are you most curious about? 👇
+Source: https://www.forbes.com/sites/brucelee/2026/11/07/rfk-jrs-hhs-allows-compounding-pharmacies-to-sell-these-6-peptides/
+
+#### 2026-11-11_tadalafil_part1.txt
+Most people only know tadalafil as the "weekend pill." But it's FDA-approved for more than ED. It's also approved for enlarged prostate (BPH) symptoms and pulmonary hypertension 🔥
+
+A review of 15 randomized trials found that a low 5 mg daily dose improved BPH urinary symptoms and quality of life versus placebo over 12 weeks, with no difference in serious side effects. It works by keeping blood vessels relaxed and open, so blood flow is the whole story here.
+
+It's not for everyone. Never take it with nitrates, be careful with BP meds, and get it prescribed. More on this one in the next posts 💪🏻
+
+Did you know tadalafil was used for prostate health? 👇
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8545998/
+
+#### 2026-11-12_glp1_naion_news.txt
+🚨 FDA update for anyone on a GLP-1 (Ozempic, Wegovy, Mounjaro, Zepbound and the rest).
+
+On Nov 9 the FDA told every GLP-1 maker to add a label warning about NAION, a rare eye condition that can cause sudden, painless vision loss in one eye.
+
+Keep it in perspective: it's rare. In the FDA's review of 126 trials, it showed up about 6.4 times per 100,000 patient-years on a GLP-1 vs 3.8 on placebo or other meds. The takeaway: if you ever wake up with sudden blurry or missing vision in one eye, call your provider right away. No panic, just know the sign 💪🏻
+
+Did your provider bring up vision when you started your GLP-1? 👇
+Source: https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential
+
+#### 2026-11-12_modafinil_vs_caffeine.txt
+Most people stack coffee all day and still hit a wall. Then the ads call modafinil "clean focus." That's marketing, not a mechanism.
+
+They're not the same tool. Caffeine blocks the brain's "you're getting tired" signal (adenosine). Modafinil is a prescription wakefulness medicine that mainly acts on the dopamine transporter, with effects on norepinephrine, histamine, and orexin too. It lasts a lot longer — about a 15-hour half-life after repeated doses, versus caffeine's 3 to 6 hours.
+
+It's FDA-approved for narcolepsy, leftover sleepiness in sleep apnea (it doesn't treat the airway blockage), and shift work disorder. Schedule IV, prescription only. Headache and insomnia are common, rare serious rashes can happen, and it can make hormonal birth control less effective while you're on it and for a month after. In sleep-deprived healthy adults, caffeine often holds its own for basic alertness.
+
+Swipe through. This is education, not a recommendation — talk it through with your provider.
+
+Sources:
+FDA Provigil (modafinil) prescribing information (rev. Feb 2025): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0391f182-1958-9fef-a944-53b229ce99e7
+Volkow et al., JAMA 2009 (DAT in humans): https://pubmed.ncbi.nlm.nih.gov/19176440/
+Hersey et al., 2025 mechanism review: https://pmc.ncbi.nlm.nih.gov/articles/PMC12004278/
+Wisor, 2013 (catecholaminergic action): https://pmc.ncbi.nlm.nih.gov/articles/PMC3791559/
+Willson, 2018 (caffeine half-life, adenosine): https://pmc.ncbi.nlm.nih.gov/articles/PMC6247400/
+Ferré, 2016 (caffeine tolerance): https://pmc.ncbi.nlm.nih.gov/articles/PMC4846529/
+Wesensten et al., 2002 (modafinil vs caffeine in sleep loss): https://pubmed.ncbi.nlm.nih.gov/11862356/
+Dagan & Doljansky, 2006 (200 mg vs 200 mg): https://pubmed.ncbi.nlm.nih.gov/17050212/
+Nourbakhsh et al. / TRIUMPHANT-MS (MS fatigue): https://www.pcori.org/evidence-updates/comparing-treatments-multiple-sclerosis-related-fatigue
+Goss et al., 2013 (depression adjunct): https://pubmed.ncbi.nlm.nih.gov/24330897/
+Battleday & Brem, 2015 (cognition in healthy adults): https://pubmed.ncbi.nlm.nih.gov/26381811/
+
+#### 2026-11-13_estrogen_patch_shortage_news.txt
+🚨 Heads up, ladies: estrogen patches are still hard to find. The Washington Post reports a months-long, nationwide shortage of estrogen patches for menopause relief, and it's now spreading to other forms of hormone therapy too.
+
+Why it's happening: more women than ever are turning to patches for hot flashes, night sweats and other menopause symptoms, and supply hasn't caught up. If your pharmacy is out, call around, ask your pharmacist what brands or strengths they do have, and loop in your provider before switching to a different form. Don't just stop and white-knuckle it 💪🏻
+
+Has the shortage hit you or someone you know? What helped you find it? 👇
+
+Source: https://www.washingtonpost.com/health/2026/11/11/menopause-relief-takes-big-hit-amid-estrogen-patch-shortage-heres-what-know/
+
+#### 2026-11-13_testosterone_women_vs_men.txt
+People treat testosterone like it's only a "male hormone." It's not. Women make it too — in the ovaries and the adrenal glands. The difference is the amount, the evidence, and the playbook.
+
+A typical male lab range is roughly 300 to 1,000 ng/dL. Premenopausal women are usually closer to 15 to 55 ng/dL, depending on the lab. That's about one-tenth to one-fifteenth as much circulating in the blood. So when women are treated, the starting dose is usually about one-tenth of a standard male gel dose, then adjusted so levels stay in a normal female range. More is not better. Voice deepening and other changes at high doses can be hard to reverse.
+
+In men, FDA-approved use is for hypogonadism — consistently low morning levels plus symptoms, confirmed on a second test. In women, there is still no FDA-approved testosterone product in the U.S. The evidence that actually holds up is for low sexual desire that causes distress in postmenopausal women, after a real workup. It's off-label. The data do not support using it in women as a mood booster, a bone drug, or a muscle shortcut.
+
+It needs labs and follow-up either way. In men, hematocrit, fertility, blood pressure, and prostate checks matter. In February 2025 the FDA removed the boxed warning about heart attacks and strokes after the TRAVERSE trial, and added a warning that testosterone can raise blood pressure.
+
+Swipe through. This is education, not a recommendation — talk it through with your provider.
+
+Sources:
+Endocrine Society 2018 guideline (male hypogonadism): https://pubmed.ncbi.nlm.nih.gov/29562364/
+AUA testosterone deficiency guideline: https://www.auanet.org/guidelines-and-quality/guidelines/testosterone-deficiency-guideline
+Global Consensus Position Statement on testosterone for women, 2019: https://pmc.ncbi.nlm.nih.gov/articles/PMC6821450/
+ISSWSH 2021 guideline (testosterone for HSDD in women): https://pmc.ncbi.nlm.nih.gov/articles/PMC8064950/
+Islam et al., Lancet Diabetes & Endocrinology 2019 (women, RCT meta-analysis): https://pubmed.ncbi.nlm.nih.gov/31353194/
+Lincoff et al., NEJM 2023 (TRAVERSE): https://www.nejm.org/doi/full/10.1056/NEJMoa2215025
+FDA class-wide testosterone labeling changes, Feb 28, 2025: https://www.fda.gov/drugs/drug-alerts-and-statements/fda-issues-class-wide-labeling-changes-testosterone-products
+Braunstein et al., 2011 (premenopausal reference ranges): https://pubmed.ncbi.nlm.nih.gov/21699618/
+Haring et al., JCEM 2012 (LC-MS/MS ranges in women): https://pubmed.ncbi.nlm.nih.gov/22162469/
+
+#### 2026-11-14_ldn_low_dose_naltrexone.txt
+🔥 Naltrexone at its normal dose is known for addiction treatment. At a tiny dose, researchers are looking at something totally different: inflammation and chronic pain.
+
+Low-dose naltrexone (LDN) is usually about 4.5 mg at night, roughly 1/10 of the usual dose. A Stanford-led review says it may calm inflammation in the nervous system by acting on immune cells in the brain, separate from its normal opioid-blocking job, and it's been studied in fibromyalgia, Crohn's, MS and complex regional pain syndrome. It's cheap and generally well tolerated (vivid dreams are the most common side effect), but the authors are clear it's still experimental with small trials, and it can interfere with opioid pain meds. Worth knowing about, and worth asking your provider about 💪🏻
+
+Ever heard of LDN, or has your provider brought it up? 👇
+
+Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3962576/
+
+#### 2026-11-14_thyroid_t4_news.txt
+🧠 New thyroid data worth knowing about. At the American Thyroid Association meeting this month, University of Michigan researchers surveyed 907 adults with hypothyroidism, and the people on levothyroxine (T4) alone reported better quality of life than those on T4 + T3 combos or desiccated thyroid.
+
+Real talk though: this was a one-time survey, not a head-to-head trial. The researchers said they don't know when people switched meds, and folks who felt rough on T4 may be the exact ones who moved to a combo in the first place. So it's not a reason to change anything on your own. If you still feel off with "normal" labs, that's a convo to have with your provider 💪🏻
+
+What's your thyroid setup: T4 only, T4 + T3, or desiccated? 👇
+
+Source: https://www.healio.com/news/endocrinology/20261112/levothyroxine-monotherapy-tied-to-better-quality-of-life-than-combination-treatment
+
+#### 2026-11-15_earlier_bedtime_news.txt
+😴 New from NYU: going to bed earlier was tied to more weight loss, even when people didn't sleep any longer.
+
+Researchers followed 196 adults with prediabetes who usually slept under 6.5 hours. In an 8-week lifestyle program, falling asleep earlier was linked to greater weight loss, independent of total sleep time. Each hour earlier was associated with about 1.3 pounds lost over those 8 weeks. An earlier bedtime may cut late-night snacking and may ease the stress hormone cortisol and the hunger hormone ghrelin. Blood sugar didn't change in this trial, and it's one study, but it's a simple habit a lot of us can work on 💪🏻
+
+Are you usually in bed early, or does your schedule keep you up late? 👇
+
+Source: https://nursing.nyu.edu/w/news/press-release/earlier-bedtime-linked-weight-loss-prediabetes
+
+#### 2026-11-15_metformin_longevity.txt
+🔥 Metformin is one of the most common diabetes meds out there. Cheap, generic, been around forever. So why are longevity researchers so into it?
+
+Here's the deal: it can switch on AMPK, your cells' energy sensor, and may help with cellular cleanup, gut bacteria and inflammation. Animal data looks promising, and people with diabetes who take it tend to have fewer heart attacks, strokes and deaths. But it's not proven to extend human life, the big TAME trial still needs funding, and experts don't recommend healthy people take it just for longevity. Swipe through for the full breakdown 💪🏻
+
+Would you ever consider a med like this for longevity, or are you sticking with training, sleep and food? 👇
+
+Source: https://www.medicalnewstoday.com/articles/tame-trial-common-diabetes-drug-extend-human-life-span-aging
+
+#### 2026-11-16_er100_reprogramming_news.txt
+🔥 First human data is in on a "cell rewind" therapy.
+
+Life Biosciences is testing ER-100, a gene therapy that uses three reprogramming factors (OSK) to try to reset aged or damaged eye cells to a younger state. It's the first partial epigenetic reprogramming therapy to reach human trials. Early Phase 1 results in 3 glaucoma patients: well tolerated through 8 weeks, no serious side effects, and early signs of better visual field scores in 2 of them.
+
+Big caveat: that's 3 people, it's a safety study, and this is about eyes, not a whole-body anti-aging shot. But this is the first real-world test of an idea longevity researchers have chased for years. 💪🏻
+
+Would you ever sign up for a trial like this if it targeted aging itself?
+
+Source: https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/
+#### 2026-11-16_rapamycin_pearl.txt
+Rapamycin: the old transplant drug the longevity world can't stop talking about 👀 (swipe through)
+
+The PEARL trial gave 114 healthy adults ages 50-85 a placebo or low-dose rapamycin (5 mg or 10 mg once a week) for 48 weeks. The main goal, cutting visceral belly fat, was a miss. But women on 10 mg gained lean mass and reported less pain, the 5 mg group reported better well-being and general health, and side effects looked similar to placebo (mild stomach upset was the most common).
+
+Promising, not proven. It's a small study and rapamycin is a prescription drug, so this is a conversation for your doctor, not a DIY project. 🔥
+
+Would you consider rapamycin for healthy aging, or is it too early for you?
+
+Source: https://www.aging-us.com/article/206235
+#### 2026-11-17_centenarian_gut_microbiome_news.txt
+🔥 New longevity research just dropped. UC San Diego scientists found that people who make it to 100+ have gut bacteria that are extra busy modifying bile acids (stuff your liver makes to digest fat, which also acts like a signal in the body).
+
+Then they boosted that same gut activity in older mice with an engineered bacteria. Result: better insulin sensitivity, and later less fat and more lean mass.
+
+Real talk: this is mouse work plus a look back at existing human data. It doesn't prove gut bugs make you live longer. But it's a cool sign your gut could be a lever for aging well 💪🏻
+
+What are you doing for your gut health right now? 👇
+Source: https://today.ucsd.edu/story/gut-microbiome-activity-linked-to-exceptional-longevity-may-support-healthier-aging
+#### 2026-11-17_nad_boosters.txt
+NMN vs NR vs nicotinamide. Which NAD+ booster actually works? 🔥
+
+A Nature Metabolism study put all 3 head to head in 65 healthy adults for 2 weeks. NR and NMN both roughly doubled blood NAD+. Nicotinamide (the cheap one) didn't give a lasting bump and caused a short-term spike in homocysteine.
+
+Wild part: your gut bacteria turn NR and NMN into nicotinic acid, and that's what raises NAD+. Small, short study, and it measured NAD+ levels, not aging itself. Swipe through 👉
+
+Are you taking NMN, NR or neither? 👇
+Source: https://www.nature.com/articles/s42255-025-01421-8
+#### 2026-11-18_peptide_pushback_news.txt
+🔥 Peptide update. Last week we covered HHS letting licensed pharmacies compound 6 peptides: BPC-157, TB-500, KPV, MOTS-c, Semax and Epitalon. Now the pushback is here.
+
+The Endocrine Society (about 18,000 hormone doctors and scientists) just asked HHS not to move forward with it. Their big point: there's very little human research on any of the six. Per their letter, only BPC-157 has a human study, and it had just 16 people.
+
+It's still an interim policy, so this one's still playing out. Whatever side you land on, know what's actually been tested before you jump in 💪🏻
+
+Where do you stand: more access now, or more research first? 👇
+Source: https://www.endocrine.org/advocacy/society-letters/2026/enforcement-discretion-policy-regarding-503a-compounding
+
+#### 2026-11-18_perimenopause_early_shift.txt
+Perimenopause may start WAY earlier than you think. Like, 10+ years earlier ⏳
+
+A Nature Medicine study looked at more than 300 million lab tests from over a million women. Key hormones started shifting more than a decade before the final period: AMH dropped faster around 15 years out, FSH climbed around 14 years out, and estradiol started falling around 12 years out. Then right at the last period, bone, liver, kidney and cholesterol markers jumped in a step, not a slow slide.
+
+Feeling "off" in your late 30s or 40s? It might not be just stress. These are averages, not your personal timeline, but it's worth tracking and talking about 🔥 Swipe through 👉
+
+When did you first notice your body changing? 👇
+Source: https://www.nature.com/articles/s41591-026-04614-0
+
+#### 2026-11-19_retatrutide_news.txt
+Retatrutide is the weight-loss drug everyone's talking about 🔥 and Lilly just broke ground on a $3.5B plant to make it.
+
+So what is it? A once-weekly shot that hits THREE hormone receptors at once: GIP, GLP-1 and glucagon. That's why you hear it called a "triple agonist."
+
+The numbers: in Lilly's Phase 3 TRIUMPH-1 trial (adults with obesity, no diabetes), people on the top 12 mg dose lost an average of 28.3% of their body weight over 80 weeks. That's about 70 lbs, vs 2.2% on placebo. The most common side effects were gut stuff like nausea, diarrhea and constipation.
+
+Big catch: it's still investigational. It's NOT FDA approved and can't be legally sold for human use yet. These are Lilly's own reported results, so keep that in mind. Exciting? Yes. Ready for prime time? Not yet 💪🏻
+
+Would you try a triple agonist once it's approved, or stick with what's already working for you? 👇
+Source: https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-powerful-weight-loss
+
+#### 2026-11-19_sit_to_rise.txt
+Can you sit down on the floor and get back up without using your hands? Try it right now 👇
+
+It's called the sit-to-rise test. Researchers scored 2,002 adults ages 51 to 80 from 0 to 10 and followed them for about 6 years. You get 5 points for getting down and 5 for getting back up, and you lose a point every time you use a hand or a knee for help.
+
+The results were wild 🔥 The lowest scorers (0-3) had roughly 5x the death risk of the top scorers (8-10), even after adjusting for age, sex and BMI. And every 1 point higher on the test was tied to about 21% better survival.
+
+Takeaway: the test checks your strength and flexibility, and both are worth training as you age 💪🏻 This shows a link, not proof that the test itself adds years. If balance or joints are an issue, try it on a soft surface with someone nearby. Swipe through 👉
+
+What did you score? Drop your number 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/23242910/
+
+#### 2026-11-20_hrt_label_update.txt
+The scary HRT warning label got a major rewrite, and it happened one year ago this month 📢
+
+Quick backstory: after the big WHI trials in the early 2000s, menopause hormone therapy carried the FDA's strongest warning (the "boxed warning") for heart disease, breast cancer and probable dementia. But the women in those trials averaged 63, while most women start HRT for hot flashes somewhere between 45 and 55.
+
+So in Nov 2025, the FDA asked makers to pull the heart disease, breast cancer and dementia language out of the boxed warning, along with the old "lowest dose for the shortest time" line. The endometrial cancer boxed warning stays for systemic estrogen-alone products, and heart and breast cancer info is still in the label. Labels now also say to consider starting for moderate to severe hot flashes before 60 or within 10 years of menopause.
+
+Takeaway: less fear, more context 🔥 HRT is still a personal call with your provider based on your age, timing and health history. Swipe through 👉
+
+Did that old warning label ever make you (or someone you know) skip HRT? 👇
+Source: https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations
+
+#### 2026-11-20_low_t_cancer_risk_news.txt
+Low T might be telling you more than you think 👀
+
+A big international analysis pooled data from 26,000+ men across 11 long-running studies in Australia, the US and Europe. Men in the lowest fifth for testosterone had an 18% higher risk of dying from cancer down the road vs men in the highest fifth, even after adjusting for age and other health factors. Risk started climbing once levels dropped below about 8.6 nmol/L (roughly 250 ng/dL).
+
+Plot twist: natural testosterone levels were NOT linked to prostate cancer risk. Low SHBG and low LH were.
+
+Big caveat: this shows a link, not cause and effect. The researchers were clear there's no evidence yet that taking testosterone lowers cancer risk. So if your labs come back low, treat it as a reason for a full checkup, not just a number to fix 💪🏻
+
+Do you know your testosterone number, or have you never had it checked? 👇
+Source: https://www.sciencedaily.com/releases/2026/11/261104012301.htm
+
+#### 2026-11-21_coffee_thyroid_pill.txt
+Coffee with your thyroid pill? That combo might be costing you ☕
+
+Researchers in Italy looked at 8 women whose TSH stayed too high while they were taking levothyroxine with coffee or espresso. When the team tested it head to head, taking the pill with coffee cut absorption by about 27-36% compared to water. Taking it with water and waiting 60 minutes before coffee? Absorption looked basically the same as water alone.
+
+Takeaway: if your thyroid labs look off and nobody can figure out why, your morning routine is worth a look 🔥 Pill with water, give it time, then enjoy your coffee. Talk to your provider before changing how you take any med.
+
+Be honest: do you take your thyroid pill with your coffee? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/18341376/
+
+#### 2026-11-21_pcos_fiber_news.txt
+Fiber vs PCOS hormones? New study in Science says your gut might be in on it 🔥
+
+In a 12-week trial, women with PCOS (now being called PMOS) took a daily blend of three fibers: inulin, resistant starch and beta-glucan. The fiber group ended up with lower androgen levels, including testosterone, and better ovulation. The twist: the fiber boosted a gut bug that breaks androgens down into inactive forms, and the researchers confirmed that pathway in mice.
+
+Takeaway: still early research, and it's a specific blend, not a cure 💪🏻 But it's a cool reminder that what you feed your gut can play a role in your hormones. Got PCOS? Run any big diet or supplement changes by your provider first.
+
+Have you ever noticed a difference in your PCOS symptoms when you changed your diet? 👇
+Source: https://www.science.org/doi/10.1126/science.aed8952
+
+#### 2026-11-22_protein_per_meal.txt
+Getting older? Your muscles want a bigger protein hit per meal 🥩
+
+Researchers pooled lab data on healthy older men (around 71) and young men (around 22). In the young guys, muscle building maxed out at about 0.24 g of protein per kg of body weight in one meal. The older men needed about 0.40 g/kg, a lot more, because aging muscle gets less responsive to small doses.
+
+For a 180-lb guy that's roughly 30-35 g of protein in a meal. That's a real portion of chicken, eggs or cottage cheese, not a few bites 💪🏻 Heads up: this study only looked at men, and if you've got kidney issues, check with your provider before bumping protein.
+
+Be honest: how much protein is actually on your plate at breakfast? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/25056502/
+
+#### 2026-11-22_tirzepatide_maintenance_news.txt
+Lose more early, keep more later? New tirzepatide data says that might be the pattern 🔥
+
+In a follow-up look at Lilly's SURMOUNT-MAINTAIN trial, adults took tirzepatide (Zepbound) for 60 weeks. Then for one year they either stayed on their dose, stepped down to 5 mg, or stopped. The more weight people lost in those first 60 weeks, the better their odds of keeping at least 75% of it off. Every extra 1% lost early bumped those odds by about 12-15%.
+
+Real numbers: 117 of 138 people who stayed on the higher dose kept most of their loss off. With the step-down to 5 mg, 77 of 142 did.
+
+Quick reality check: this was an after-the-fact analysis presented at ObesityWeek, so it's a pattern worth studying, not a rule. Your maintenance plan is a conversation with your provider 💪🏻
+
+What's harder for you: losing the weight or keeping it off? 👇
+Source: https://www.healio.com/news/endocrinology/20261119/early-weight-loss-with-tirzepatide-may-raise-odds-for-longterm-maintenance
+
+#### 2026-11-23_er100_day56.txt
+"Reverse aging" gene therapy hits Day 56 with no serious side effects. So what does that actually mean? 🔥
+
+First, what it's NOT: it's not clearing amyloid, boosting collagen, wiping out senescent cells, lengthening telomeres or fighting oxidative stress. It's something different called partial epigenetic reprogramming.
+
+The company is Life Biosciences and the therapy is ER-100. It's being tested in a real Phase 1 trial in people with glaucoma, not just cells in a dish. One eye gets a single injection that carries three genes called OSK, and patients take an oral antibiotic (doxycycline) daily for 56 days to switch those genes on. The goal: nudge the eye's nerve cells back toward a younger gene pattern without turning them all the way back into stem cells.
+
+What Day 56 showed: 3 people, lowest dose. No serious side effects, no dose-limiting problems, and the safety board OK'd moving up to a higher dose. Two of the three also showed early improvement on a visual-field test.
+
+Quick reality check: this is a tiny, open-label safety study with no control group, so it doesn't prove aging was reversed. And "FDA-cleared" means the FDA let the trial start, not that it's approved or for sale. Cool first step. Way too early to call it a fountain of youth 💪🏻
+
+Would you try a therapy like this once there's more data, or wait and see? 👇
+Source: https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/
+
+#### 2026-11-23_menopause_cbti.txt
+Menopause wrecking your sleep? The best-tested fix isn't a pill 😴
+
+Researchers took 106 women in perimenopause or post-menopause who had insomnia plus daily hot flashes. Half did CBT-I, short for cognitive behavioral therapy for insomnia: 6 phone sessions over 8 weeks covering sleep schedules, bedroom habits and the worried thoughts that keep you up. The other half got menopause education calls.
+
+The results were big. At 8 weeks, 70% of the CBT-I group were out of the insomnia range, compared with 24% in the education group, and the gains held at 6 months. They fell asleep faster and spent less time awake at night. Hot flashes didn't happen less often, but they bothered women a lot less.
+
+Bottom line: CBT-I is drug-free, it works by phone and it holds up over time. If sleep has gone sideways in your 40s or 50s, it's worth asking your provider about 🔥
+
+Have you ever tried CBT-I, or is this the first you're hearing of it? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/27213646/
+
+#### 2026-11-24_semaglutide_eating_news.txt
+Weight-loss meds and your relationship with food 👀
+
+A new Penn Medicine study looked at something people don't talk about enough: what semaglutide does to eating behaviors and body image, not just the scale.
+
+120 adults with obesity got semaglutide 2.4 mg or placebo, plus the same diet and activity coaching, for 60 weeks. The semaglutide group lost about 15% of their body weight vs about 3% on placebo, AND they saw bigger drops in loss-of-control eating, eating disorder symptoms and worries about weight and shape 🔥
+
+Quick reality check: this is one study in people seeking obesity treatment, so it doesn't make semaglutide an eating disorder treatment. Any med decision is a talk with your provider 💪🏻
+
+Has a weight-loss med (or anything else) changed the way you think about food? 👇
+Source: https://www.pennmedicine.org/news/semaglutide-may-improve-disordered-eating-behaviors
+#### 2026-11-24_tesamorelin.txt
+There IS an FDA-approved peptide that goes after belly fat 🎯 Meet tesamorelin.
+
+It's a GHRH analog, meaning it signals your pituitary to release more of your OWN growth hormone instead of giving growth hormone directly.
+
+In the big NEJM trial, 412 adults with HIV and extra belly fat took a daily 2 mg shot or placebo for 26 weeks. Visceral fat (the deep stuff around your organs) dropped 15.2% on tesamorelin and went UP 5% on placebo. Triglycerides fell and IGF-1 jumped 81% 🔥
+
+The fine print: this was in people with HIV-related belly fat, which is what it's approved for, not general weight loss. Side effects were similar overall, but more people on tesamorelin dropped out because of one. Swipe through for the breakdown, and bring the research to your provider before chasing any peptide 💪🏻
+
+Did you know there was an FDA-approved peptide for belly fat? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/18057338/
+#### 2026-11-25_perimenopause_bmi_news.txt
+New perimenopause research just dropped, and it's a good one 🔥
+
+In nearly 2,000 women in perimenopause (data from the Flo app), a higher BMI was linked to more intense symptoms, especially hot flashes and night sweats. Anxiety, depression, smoking and lower income tracked with worse symptoms too, while more physical activity tracked with fewer.
+
+Quick caveat: this is a snapshot study, so it shows a link, not cause and effect. The researchers say longer studies are needed to see if changing these factors actually eases symptoms.
+
+Takeaway: perimenopause isn't only about hormones. Weight, mood, movement and lifestyle all look like part of the picture 💪🏻
+
+What's been the toughest perimenopause symptom for you or someone you know?
+
+Source: https://menopause.org/press-releases/higher-body-mass-index-associated-with-worse-symptoms-during-perimenopause
+#### 2026-11-25_t_boosters.txt
+That "testosterone booster" on the shelf? Let's talk about it 👀
+
+Researchers took 50 popular T-booster supplements and checked every ingredient against the published research. 90% claimed to boost T. Only 24.8% had data showing T actually goes up, 61.5% had no T data at all, and 10.1% had data pointing to LOWER T. A lot of them also packed megadoses of vitamins, and 13 products went over the safe upper limit for zinc, vitamin B3 or magnesium.
+
+Bottom line: a bold label isn't proof. If you want to know where your T stands, get real bloodwork and talk to a licensed provider before you spend money on hype 💪🏻
+
+Ever tried a T booster? Did you notice anything, or was it a waste of money?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/31385468/
+#### 2026-11-26_creatine_perimenopause_news.txt
+Lifting + creatine in perimenopause? New study just dropped 🔥
+
+Researchers at UNC split 51 women in perimenopause (average age 46) into three groups: heavy lifting + creatine, heavy lifting + a placebo, or no training. After 6 weeks, both lifting groups got noticeably stronger. Only the creatine group also showed a measurable bump in muscle size, and sleep didn't change either way.
+
+Quick caveat: small group, only 6 weeks, so it's an early look, not the final word.
+
+Takeaway: the lifting is doing the heavy lifting here 💪🏻 Creatine looked like a nice add-on for muscle size.
+
+Are you lifting through perimenopause or menopause? Anyone tried creatine?
+
+Source: https://www.mdpi.com/2072-6643/18/23/3923
+
+#### 2026-11-26_sleep_regularity.txt
+Holiday weekend = sleep schedule chaos. Here's why that might matter ⏰
+
+A big UK Biobank study tracked the sleep of nearly 61,000 adults with wrist trackers. Over about 6 years, the more regular sleepers (going to bed and waking up at similar times day to day) had a 20-48% lower risk of death than the least regular group. And regularity predicted that risk better than total hours of sleep did 🔥
+
+It's a link, not proof of cause and effect. But a steady sleep schedule is simple, free, and worth trying, even through the holidays 💪🏻
+
+Be honest: how different is your weekend bedtime from your weekday one?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/37738616/
+
+#### 2026-11-27_mht_demand_news.txt
+Menopause hormone therapy is having a moment 🔥
+
+A new study in JAMA dug into U.S. pharmacy data and found monthly prescriptions for menopause hormone therapy (women 40 to 74) went from about 2 million in 2023 to 4.9 million now. That's more than double. Most of the growth came from patches, gels, vaginal estrogen and progesterone. Pills stayed about flat.
+
+Takeaway: a lot more women are getting their symptoms taken seriously and asking about options 💪🏻 The study only counted prescriptions, so it can't say why it's happening or who it's right for. That part is still a one-on-one convo with your provider.
+
+Have you talked to your doctor about hormone therapy, or are you still on the fence?
+
+Source: https://www.sciencenews.org/article/menopause-hormone-therapy-demand-up
+
+#### 2026-11-27_trt_sex_life.txt
+Does TRT boost your sex life? Yes... and no 👀
+
+A big 2-year trial (part of the TRAVERSE study) gave 1,161 men with low T and a low sex drive either testosterone gel or a placebo gel. The testosterone group had more sexual activity, a stronger sex drive and fewer low-T symptoms, and those gains held up through 2 years 🔥 But erections didn't improve compared with placebo.
+
+Takeaway: testosterone helped the wanting, not the mechanics. If erections are the issue, that's worth its own look with your doctor. These were men with confirmed low T, so the results may not apply if your levels are normal.
+
+Swipe through for the full scorecard 💪🏻 Did TRT change your drive, your energy, or nothing at all?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/37589949/
+
+#### 2026-11-28_biotin_thyroid_labs.txt
+Taking biotin for hair, skin and nails? Your thyroid labs might want a word 🚨
+
+Biotin is in a ton of hair, skin and nail supplements, and it can interfere with some of the lab tests used to measure TSH and thyroid hormones. The 2026 European Thyroid Association guideline on lab interference lists biotin as one of the known culprits. The result can look like a thyroid problem that isn't there, or hide one that is, and that can lead to the wrong diagnosis or a dose change you didn't need.
+
+And it's not just thyroid. The FDA has flagged biotin interference with other blood tests too.
+
+Easy fix: tell your provider and the lab about every supplement you take, biotin included, and ask whether you should pause it before your blood draw 💪🏻
+
+Did you know a supplement could mess with your bloodwork?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/42466561/
+
+#### 2026-11-28_sleep_hotflash_news.txt
+Rough nights and more hot flashes? New research says they travel together 😴🔥
+
+Researchers at the Australian National University looked at diet, exercise and sleep in women going through perimenopause and menopause (average age 56). Of all those lifestyle factors, sleep quality had the strongest link to how often hot flashes hit AND how much they messed with daily life: work, mood, focus, relationships, all of it.
+
+Quick caveat: this kind of study can't tell us which comes first. Hot flashes wreck sleep, and bad sleep may make hot flashes feel worse. Probably a bit of both.
+
+Takeaway: sleep deserves a real spot in the menopause conversation, right next to hormones, food and training 💪🏻
+
+Ladies, what's helped your sleep the most through perimenopause or menopause?
+
+Source: https://science.anu.edu.au/news-events/news/poor-sleep-quality-strongest-factor-hot-flash-frequency-and-disruption-daily-life
+
+#### 2026-11-29_retatrutide_knee_news.txt
+Retatrutide is back in the news, and this time it's about knees 🦵🔥
+
+Two phase 3 trials led by Northwestern and published in the New England Journal of Medicine tested Lilly's experimental weekly shot (it hits receptors for three different natural hormones) in more than 1,000 people with painful knee osteoarthritis plus overweight or obesity. On the highest dose, people lost about a quarter of their body weight on average. In the pooled analysis, about two-thirds had their knee pain cut in half or better, vs 38% on placebo. Blood pressure, lipids and inflammation improved too.
+
+Reality check: retatrutide is still NOT FDA approved, the trials were funded by Lilly, and we don't know yet if it slows the arthritis itself or helps people who aren't overweight.
+
+The lead researcher's own take: diet, exercise and strength work still come first. Less load on the knee = less pain 💪🏻
+
+Anyone here had knee pain get better after losing weight?
+
+Source: https://news.feinberg.northwestern.edu/2026/11/24/experimental-weight-loss-drug-eases-painful-knee-osteoarthritis-in-two-clinical-trials/
+
+#### 2026-11-29_vo2max_longevity.txt
+Want one number that says a lot about how long you'll live? Meet VO2max 🔥
+
+VO2max is how much oxygen your body can use when you're working hard. Think of it as the size of your fitness engine. Cleveland Clinic researchers looked at more than 122,000 adults who did treadmill tests and followed them for a median of about 8 years. The lower the fitness, the higher the risk of dying. The least fit group had about 5x the risk of the elite group, and low fitness was as risky as, or riskier than, smoking or diabetes. And there was no ceiling: the fittest people did best.
+
+Caveat: it's an observational study, so fitness is a strong signal, not a guarantee.
+
+Good news: VO2max is trainable at any age. Mix easy cardio with a session or two a week that gets you breathing hard 💪🏻 Swipe through for the breakdown.
+
+What's your go-to cardio: walking, cycling, rowing, something else?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/30646252/
+
+#### 2026-11-30_protein_testosterone_news.txt
+Plant protein vs animal protein... and your testosterone? New study is getting buzz 👀
+
+Researchers in Finland looked at 2,546 men ages 42 to 60 and compared what they ate with their testosterone levels. Men eating more plant protein tended to have slightly higher total testosterone. More total protein, more animal protein, and especially more dairy protein went with slightly lower levels. Meat, fish and eggs on their own showed no clear link.
+
+Big caveats: the differences were small, food was tracked for only 4 days, the data are from the 1980s, and it's a snapshot study, so it can't prove protein caused anything. Even the researchers say it doesn't mean you should overhaul your diet.
+
+Takeaway: don't ditch your steak and eggs over this one. Sleep, training, body weight and real bloodwork matter way more for T 💪🏻
+
+Where does most of your protein come from: animal, plant, or a mix?
+
+Source: https://www.thehealthy.com/news/protein-testosterone-finland-study-november-2026/
+
+#### 2026-11-30_veozah_nonhormonal.txt
+Can't take hormones, or just don't want to? There's a non-hormonal hot flash pill 🔥❄️
+
+It's called fezolinetant (brand name Veozah). Instead of replacing estrogen, it blocks a brain signal (NK3) that helps run your internal thermostat, the one that goes haywire in menopause. In the SKYLIGHT 1 trial, 527 women having 7 or more moderate-to-severe hot flashes a day were randomized to fezolinetant or placebo. Both doses cut how often and how hard hot flashes hit, with improvement showing up in the first week and holding for a year.
+
+Important note: liver enzyme bumps were rare in the trial, but the FDA later added a liver warning, so liver bloodwork is part of the deal. Talk to a licensed provider about whether it fits you.
+
+Takeaway: hormones aren't the only tool. There are real options 💪🏻
+
+Have you or someone you know tried a non-hormonal option for hot flashes?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/36924778/
+
+#### 2026-12-01_tirzepatide_lifting_news.txt
+On tirzepatide? Here's your sign to hit the weights 🏋️🔥
+
+A new randomized trial in Nature Medicine put 120 adults with overweight or obesity on tirzepatide for 40 weeks. Half also lifted 3x a week, half kept their usual routine. Both groups lost about the same weight (around 22 kg, roughly 49 lbs) and the same fat. The difference: the lifters lost about 1 kg less lean mass, and their strength went UP on bench press, lat pulldown and leg extension, while the non-lifters got weaker.
+
+Caveat: lean mass isn't exactly the same thing as muscle, and this is one trial. But it lines up with everything we know about protecting muscle.
+
+Takeaway: the shot handles the scale. The weights protect your muscle and strength 💪🏻
+
+If you're on a GLP-1, are you lifting? What does your week look like?
+
+Source: https://www.nature.com/articles/s41591-026-04752-5
+
+#### 2026-12-01_tirzepatide_vs_semaglutide.txt
+Zepbound vs Wegovy, finally head-to-head. Here's who came out on top 🥊
+
+In the SURMOUNT-5 trial, 751 adults with obesity (no diabetes) were randomized to the max tolerated dose of tirzepatide (Zepbound) or semaglutide (Wegovy) for 72 weeks. Tirzepatide: about 20.2% of body weight lost. Semaglutide: about 13.7%. Waists came down about 18.4 cm (7.2 in) vs 13.0 cm (5.1 in). Side effects were mostly GI for both, mostly mild to moderate, and mostly during the dose ramp-up.
+
+Fine print: the trial was open-label and funded by Lilly, which makes tirzepatide. And "better on average" doesn't mean better for everyone. Cost, access, side effects and your own response all matter.
+
+Both are powerful tools. Pair either one with protein and strength training to protect your muscle 💪🏻 Swipe for the numbers.
+
+If you've been on one (or both), which worked better for you?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/40353578/
+
+#### 2026-12-02_ghk_cu_copper_peptide.txt
+GHK-Cu, the copper peptide all over skincare and social media. What does the science actually say? 🧪
+
+GHK is a tiny peptide your body makes on its own, and it grabs onto copper (that's the "Cu"). Levels drop as we age. In lab and animal research it's been linked to more collagen and elastin, better wound healing and calmer inflammation, which is why it shows up in so many serums and creams.
+
+Now the honest part: most of the human data are topical skin studies. Injectable GHK-Cu isn't well studied, and a lot of the big claims online come from lab work, not people.
+
+Takeaway: as a skincare ingredient, it has a reasonable story. For injections, the evidence just isn't there yet. Talk to a licensed provider before you try anything 💪🏻
+
+Have you tried a copper peptide serum? Notice any difference?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/29986520/
+
+#### 2026-12-02_vitamin_d_summer_news.txt
+Getting your vitamin D checked this winter? Timing might matter more than you think ☀️
+
+Vitamin D actually works like a hormone in the body. A new Uppsala University study in PLOS Medicine followed just over 12,000 older adults in Sweden for about 10 years. People with low vitamin D in the SUMMER had a higher risk of fractures and death, even after accounting for age, sex and body size. Low levels measured in WINTER didn't show that same risk, likely because levels naturally dip when there's less sun.
+
+Caveat: it shows a link, not cause and effect. And the researchers aren't saying everyone needs a summer test. They're saying the time of year changes how you should read your number.
+
+Takeaway: if your levels are low even in summer, that's worth a real conversation with your provider about supplementing 💪🏻
+
+Do you know your vitamin D number? Ever had it checked?
+
+Source: https://www.uu.se/en/press/press-releases/2026/2026-11-25-low-vitamin-d-levels-in-the-summer-may-be-a-warning-sign
+
+#### 2026-12-03_lighter_lifting_news.txt
+Think lifting only counts if it's super heavy? New study says think again 🏋️
+
+Researchers at the University of Western Australia had 40 adults over 55 do supervised resistance and impact training twice a week for 12 weeks (leg press, deadlift, bench press, drop jumps). After 4 weeks of easing in, people picked either high intensity or low-to-moderate intensity, with total work matched. Both groups got stronger on chest press and leg press and held onto their muscle and quality of life. The high-intensity group gained a bit more leg strength relative to body weight.
+
+Caveats: small pilot, people chose their own group, and 12 of the 40 didn't finish. Still, it lines up with the latest sports medicine guidance: the best program is the one you'll actually stick with.
+
+Takeaway: if heavy weights beat you up, go lighter and keep showing up. Consistency wins 💪🏻
+
+What's your style: heavy with low reps, or lighter with more reps?
+
+Source: https://www.eurekalert.org/news-releases/1153413
+
+#### 2026-12-03_sauna_longevity.txt
+Sauna 4 to 7 times a week was linked to living longer 🔥🧖
+
+A Finnish study followed 2,315 men ages 42 to 60 for about 20 years. The more often they used the sauna, the lower their risk of dying from any cause. Over the follow-up, about 49% of the once-a-week guys died, vs about 38% of the 2-3x a week group and about 31% of the 4-7x a week group, and the link held after adjusting for other risk factors.
+
+Big caveat: this is observational. Guys who sauna a lot might be healthier or more relaxed in other ways. And it was only men in Finland, where sauna is a way of life.
+
+Takeaway: if you enjoy it and your provider says you're good to go, sauna is a pretty great habit. Hydrate and skip the alcohol beforehand 💪🏻
+
+Sauna, steam room, cold plunge, or none of the above?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/25705824/
+
+#### 2026-12-04_estradiol_brain_news.txt
+Menopause, hormones and your brain: new data just dropped 🧠
+
+Researchers in Toronto looked at about 14,000 women and compared memory between those on different kinds of menopause hormone therapy and those on none. Estradiol-based therapy (the form that's chemically identical to the estrogen your body makes) was tied to better episodic memory than products with a mix of natural and synthetic estrogens. In women carrying the APOE4 Alzheimer's risk gene, estradiol users also showed thicker cortex and less white-matter damage on brain scans.
+
+Caveats: this was presented at the Neuroscience 2026 meeting and hasn't been peer reviewed yet. It's observational, and hormone therapy didn't change the risk of progressing to dementia. Experts say a randomized trial is needed before anyone calls it protective.
+
+Takeaway: the TYPE of hormone therapy may matter, and research is finally looking at that. Worth a conversation with a provider who knows menopause 💪🏻
+
+Did brain fog or memory changes show up for you in perimenopause or menopause?
+
+Source: https://www.nature.com/articles/d41586-026-03667-y
+
+#### 2026-12-04_low_t_by_age.txt
+How common is low T as men age? The numbers might surprise you 📉
+
+The Baltimore Longitudinal Study of Aging tracked testosterone in 890 men over many years. Total T dropped steadily with age, and the share of men with levels in the low range climbed fast: about 20% of men over 60, about 30% over 70 and about 50% over 80. Using free testosterone, the percentages were even higher.
+
+Important: one low number isn't the whole story. A diagnosis takes symptoms plus repeat morning bloodwork, and things like body weight, sleep and medications can drag T down too.
+
+Takeaway: if you're feeling off (low energy, low drive, losing muscle), get real labs and talk to a licensed provider instead of guessing 💪🏻
+
+Guys, have you had your testosterone checked? What finally made you test?
+
+Source: https://pubmed.ncbi.nlm.nih.gov/11158037/
+
+#### 2026-12-05_grip_strength.txt
+Your grip might say more about your health than you think 🤝
+
+A huge study followed almost 140,000 adults ages 35 to 70 across 17 countries for about 4 years. Every 5 kg (about 11 lb) drop in grip strength was tied to a 16% higher risk of dying during follow-up. Grip strength even predicted death from any cause better than systolic blood pressure did.
+
+It's observational, so grip is a signal, not a magic lever. But it's a cheap, quick check on overall strength, and strength is trainable at any age. Carries, deadlifts, rows, dead hangs, it all counts 🔥
+
+Ever tested your grip strength? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/25982160/
+
+#### 2026-12-05_probiotics_menopause_news.txt
+Can gut bacteria help with menopause symptoms? A new trial says... a little 🦠
+
+Researchers in Spain gave 245 women in perimenopause or early postmenopause either a daily 3-strain probiotic or a placebo for 3 months. Both groups improved, but the probiotic group improved a bit more overall, with the clearest edge on sleep problems and low mood. Hot flashes? No extra benefit over placebo.
+
+Keep it in perspective: the extra benefit was about 1 point on a 44-point symptom scale, and the trial was funded by the company that makes the formula. Interesting, not a game changer, and not a swap for real menopause care 💪🏻
+
+Have you tried a probiotic for menopause symptoms? Notice anything? 👇
+Source: https://www.news-medical.net/news/20261127/Probiotics-may-ease-menopause-symptoms-but-not-hot-flushes.aspx
+
+#### 2026-12-06_berberine.txt
+Berberine gets called "nature's Ozempic." Let's check the receipts 🌿
+
+A review pooled 12 randomized trials of berberine supplements. On average, people lost about 2 kg (around 4.5 lb) more than the comparison groups, with about half a point off BMI and about 1 cm off the waist. CRP, a marker of inflammation, dipped a little too.
+
+So yes, it did something. But it's a small effect, and it's not a GLP-1 medication. Thinking about trying it? Run it by your provider first, like any supplement 💪🏻
+
+Have you tried berberine? What did you notice? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/32690176/
+
+#### 2026-12-06_senolytics_liver_news.txt
+"Zombie cells" and aging: new research worth knowing about 🧟
+
+As we age, some cells stop dividing but refuse to die off. They're called senescent cells, aka zombie cells, and they hang around stirring up inflammation. A new University of Minnesota study in Nature Aging found these cells help drive age-related liver cancer. A senolytic combo, dasatinib + quercetin (D+Q), cleared them out and cut liver tumors in preclinical models.
+
+Big caveat: this was lab and animal work, not people. Dasatinib is a prescription leukemia drug, and the researchers say large human trials are needed before this is used to prevent anything. Still, it's another piece of the "clear out the zombie cells" longevity puzzle 🔥
+
+Had you heard of senolytics before this? 👇
+Source: https://med.umn.edu/news/new-university-minnesota-research-uncovers-potentially-promising-strategy-reduce-age-related-liver-cancer-risk
+
+#### 2026-12-07_surgery_vs_meds_news.txt
+Weight-loss surgery vs medication: a 14-year look 📊
+
+A long-term analysis of 256 adults with type 2 diabetes and obesity compared bariatric surgery with medical and lifestyle treatment. After 14 years, 57% of the surgery group were out of the obesity range (BMI under 30 plus a healthier waist size) without weight-loss meds, vs 13% of the medical group. The data were presented at ObesityWeek.
+
+Big asterisk: the study started in 2007, so most of the medical group never had today's stronger GLP-1 meds. The researchers say a head-to-head of surgery vs the newer drugs is the next step. Both are tools, and the right one depends on the person 💪🏻
+
+If you had to choose, surgery or medication? 👇
+Source: https://www.healio.com/news/endocrinology/20261125/for-obesity-remission-surgery-may-be-best-option
+
+#### 2026-12-07_trt_prostate.txt
+Does testosterone cause prostate cancer? Let's look at the actual data 👇
+
+A review of the big TRT trials, led by the TRAVERSE study, looked at prostate safety in men with low T who were screened first to rule out high prostate cancer risk. High-grade prostate cancer was rare and about the same on testosterone as on placebo. Testosterone also didn't make urinary symptoms worse.
+
+One thing to know: PSA went up more on TRT in the first year. That's why a baseline prostate check and a set monitoring plan matter before and during treatment 💪🏻 Swipe through for the breakdown.
+
+Were you ever told TRT causes prostate cancer? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/38753865/
+
+#### 2026-12-08_glp1r_genes_news.txt
+Why do some people barely lose weight on semaglutide? Genes might be part of it 🧬
+
+Researchers matched DNA data with health records for 13,725 adults on GLP-1 meds. Just 33 of them carried rare changes in the GLP-1 receptor gene. On semaglutide, those carriers lost about 2.4% of their body weight vs 8.8% for similar non-carriers. On tirzepatide, which also works through a second receptor (GIP), carriers lost 13.3% vs 15.2%, close to normal.
+
+Keep it real: these gene changes are rare, the groups were tiny, and this is real-world records data, not a trial. There's no routine test for this yet. But it's a cool clue about why responses vary so much 🔥
+
+Have you ever felt like a "non-responder" on a GLP-1? 👇
+Source: https://www.nature.com/articles/s42255-026-01656-z
+
+#### 2026-12-08_hot_flash_duration.txt
+"It'll pass in a year or two." For a lot of women, hot flashes stick around way longer 😳
+
+The SWAN study followed 1,449 women with frequent hot flashes or night sweats through the menopause transition. The median total duration was 7.4 years, and they kept going a median of 4.5 years after the final period. Women whose hot flashes started early, while still having regular periods or in early perimenopause, had them the longest: a median of more than 11.8 years.
+
+Translation: if yours are dragging on, you're not imagining it, and you don't have to just tough it out. It's worth bringing up with your provider 💪🏻
+
+How long have your hot flashes lasted (or did they)? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/25686030/
+
+#### 2026-12-09_hormone_disruptors_news.txt
+Hormone disruptors: a new global report says the evidence is stronger than ever 🧪
+
+The UN Environment Programme and the World Health Organization just released their first big update on endocrine-disrupting chemicals (EDCs) since 2012. These are chemicals that can mimic or block your body's own hormones. The report says the evidence now more strongly links them to effects on fertility, thyroid and other hormone regulation, metabolism, brain development and immunity.
+
+Wild stat: more than 350,000 chemicals and mixtures are registered for use worldwide, and only a small fraction have been checked for hormone-disrupting effects. Pregnancy and childhood are the most sensitive windows. Your hormones respond to more than meds and lifestyle. Environment counts too 🔥
+
+Do you pay attention to chemical exposures at home, like plastics or fragrances? 👇
+Source: https://www.eurospe.org/espe-welcomes-new-unep-who-report-on-endocrine-disrupting-chemicals/
+
+#### 2026-12-09_tadalafil_part2.txt
+Tadalafil Part 2: how it actually works ⚙️
+
+Quick recap from Part 1: tadalafil is more than a "weekend pill." Now the how. Your body releases nitric oxide, which makes a messenger called cGMP that relaxes the smooth muscle in blood vessels so blood flows more freely. An enzyme called PDE5 breaks cGMP down. Tadalafil blocks PDE5, so cGMP sticks around and vessels stay relaxed. The same effect shows up in prostate and bladder tissue, though the label says exactly how it helps BPH isn't fully known.
+
+Why it's called long-acting: its average half-life is about 17.5 hours. That also means it lingers. The label says at least 48 hours should pass after a dose before nitrates are even considered in an emergency. So never mix it with nitrates, be careful with BP meds, and get it prescribed 💪🏻 Part 3 next week.
+
+What do you want us to cover next on tadalafil? 👇
+Source: https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021368s20s21lbl.pdf
+
+#### 2026-12-10_nmn_neurons_news.txt
+NMN news, but read the fine print first 🔋
+
+Researchers at OIST in Japan studied nerve cells from young and older mice. In the older nerves, the mitochondria (the cell's power plants) made less ATP, the cell's energy currency. With less energy, proteins clumped up and trapped the instructions the nerve needs to build new proteins. Adding NMN, a NAD+ precursor that can help boost ATP, brought production of two key proteins back.
+
+Important: these were mouse nerve cells in a lab dish, not people, and the researchers call it very early research. So it's a cool look at energy and aging, not proof that an NMN supplement does this in you.
+
+Are you taking an NAD+ booster right now? 👇
+Source: https://www.oist.jp/news-center/news/2026/11/30/alleviating-aging-effects-neurons-atp
+
+#### 2026-12-10_teriparatide.txt
+Most osteoporosis meds slow bone loss. This peptide helps BUILD bone 🦴
+
+Teriparatide is a parathyroid hormone peptide given as a daily shot. In the VERO trial, 1,360 postmenopausal women with severe osteoporosis and existing spine fractures got either daily teriparatide or a weekly risedronate pill (a common bone med) for 2 years. New spine fractures: 5.4% on teriparatide vs 12.0% on risedronate. Clinical fractures were roughly cut in half too.
+
+It's a prescription for severe osteoporosis, not a wellness peptide, and the trial was funded by its maker. But it's a great example of a peptide with big trial data behind it 💪🏻
+
+Did you know some peptides are prescription bone meds? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/29129436/
+
+#### 2026-12-11_menopause_belly.txt
+Same diet, same workouts, but suddenly more belly? It's not a willpower problem 🙌🏻
+
+The SWAN study tracked women's body composition with DXA scans through the menopause transition. When the transition started, the rate of fat gain doubled and lean mass started dropping. Those shifts kept going until about 2 years after the final period, then leveled off. The scale didn't speed up, but what the weight was made of changed.
+
+That's why it can feel like your body changed overnight. Muscle is the part you can fight for, so lifting and protein matter even more here 💪🏻 Swipe through for the breakdown.
+
+Did you notice a body composition shift in perimenopause? 👇
+Source: https://pubmed.ncbi.nlm.nih.gov/30843880/
+
+#### 2026-12-11_orforglipron_sleep_apnea_news.txt
+The GLP-1 pill just showed results for sleep apnea 😴
+
+In two year-long trials (ATTAIN-OSA, published in JAMA), adults with moderate to severe sleep apnea and obesity or overweight took orforglipron (Foundayo), the once-daily GLP-1 pill, or a placebo. In people not using a CPAP, breathing interruptions dropped about 44% on average, and about 1 in 3 reached remission or mild sleep apnea. They also lost about 11.5% of their body weight.
+
+Worth knowing: the results come from the drugmaker, stomach side effects were the most common issue, and sleep apnea isn't an approved use for it yet. The company plans to file with the FDA by the end of 2026.
+
+Do you or someone you know deal with sleep apnea? 👇
+Source: https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive
+
