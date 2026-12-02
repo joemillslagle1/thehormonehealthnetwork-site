@@ -10,6 +10,7 @@ Output goes to docs/ (the GitHub Pages publish root, served from main).
 import argparse, datetime as dt, hashlib, html, json, math, os, re, shutil, sys
 from email.utils import format_datetime
 import markdown
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -138,6 +139,10 @@ def load_articles(topic_map, include_future, today):
         if meta["topic"] not in topic_map:
             raise ValueError(f"{fn}: unknown topic {meta['topic']}")
         d = dt.date.fromisoformat(meta["date"])
+        if str(meta.get("draft", "")).lower() == "true":
+            # Staged by tools/batch_to_articles.py but not released yet (batch not approved / body not finished).
+            print(f"  [draft, not built] {fn}")
+            continue
         if d > today and not include_future:
             continue
         also = [s.strip() for s in (meta.get("also") or "").split(",") if s.strip()] if isinstance(meta.get("also"), str) else []
@@ -300,7 +305,7 @@ def footer(c):
   <div class="foot-grid">
    <div class="foot-brand"><a class="brand" href="/">{mark}<span class="brand-text"><span class="brand-the">The</span>Hormone Health Network</span></a>
     <p>Straight-talk, source-backed education on hormones, HRT, TRT, ED, GLP-1s, peptides and healthy aging.</p></div>
-   <div><h2>Explore</h2><ul><li><a href="/articles/">Latest articles</a></li><li><a href="/topics/">All topics</a></li><li><a href="/search/">Search</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>
+   <div><h2>Explore</h2><ul><li><a href="/articles/">Latest articles</a></li><li><a href="/topics/">All topics</a></li><li><a href="/search/">Search</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="{FB_PAGE}" rel="noopener" target="_blank">Facebook Page</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>
    <div><h2>Topics</h2><ul class="cols-2">{tl}</ul></div>
    <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>
   </div>
@@ -440,10 +445,11 @@ def build_home(c):
     write("/", body)
 
 
-def cta_box(c, heading="Find your people, locally"):
+def cta_box(c, heading="Find your people, locally", page_link=False):
+    page = (f'<a class="btn alt" href="{FB_PAGE}" rel="noopener" target="_blank">Follow us on Facebook</a>' if page_link else "")
     return f"""<div class="cta"><div><p class="eyebrow" style="color:#f3b49f">Free local communities</p><h2>{E(heading)}</h2>
  <p>Join a free local group to talk hormones, HRT, weight loss and wellness with people in your area. {c.city_count} cities across {c.state_count} states and counting.</p></div>
- <a class="btn" href="/groups/">Find your local group →</a></div>"""
+ <div class="cta-actions"><a class="btn" href="/groups/">Find your local group →</a>{page}</div></div>"""
 
 
 def build_topic(c, t):
@@ -559,7 +565,7 @@ def build_article(c, a):
  {'<p class="muted" style="font-size:.9rem">Also filed under: </p><div class="chips">' + also + '</div>' if also else ''}
 </div>
 </article>
-<section class="section"><div class="wrap">{cta_box(c, "Talk about this with people near you")}</div></section>
+<section class="section"><div class="wrap">{cta_box(c, "Talk about this with people near you", page_link=True)}</div></section>
 <section class="section"><div class="wrap"><div class="section-head"><h2>Keep reading</h2><a href="/{t['slug']}/">More in {E(t['name'])} →</a></div>
 <div class="grid cols">{''.join(card(c, x) for x in rel)}</div></div></section>
 </main>
@@ -747,7 +753,7 @@ def main():
     ap.add_argument("--date", help="treat this YYYY-MM-DD as today (for previews)")
     args = ap.parse_args()
     c = Ctx()
-    c.today = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
+    c.today = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(ZoneInfo("America/New_York")).date()
     c.topics, c.topic_map = load_topics()
     c.articles = load_articles(c.topic_map, args.all, c.today)
     c.pages = load_pages()
