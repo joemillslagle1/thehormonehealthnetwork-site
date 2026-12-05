@@ -277,6 +277,7 @@ def header(c, current_topic=None):
    <ul>
     <li class="has-menu"><button type="button" aria-expanded="false" aria-controls="topics-menu">Topics{UI["chev"]}</button>
      <div id="topics-menu" class="mega" hidden>{mega}</div></li>
+    <li><a href="/labs-testing/">Labs &amp; Testing</a></li>
     <li><a href="/articles/">Latest</a></li>
     <li><a href="/groups/">Find your group</a></li>
     <li><a href="/about/">About</a></li>
@@ -403,14 +404,14 @@ def build_home(c):
               '<span class="count">Browse cities →</span></a>')
     pills = "".join(f'<a href="/search/?q={q}">{E(l)}</a>' for q, l in (
         ("tadalafil", "Tadalafil"), ("tirzepatide", "Tirzepatide"), ("hot+flashes", "Hot flashes"),
-        ("thyroid", "Thyroid labs"), ("rapamycin", "Rapamycin"), ("minoxidil", "Minoxidil")))
+        ("thyroid", "Thyroid labs"), ("calcium+score", "Calcium score"), ("rapamycin", "Rapamycin"), ("minoxidil", "Minoxidil")))
     ld = [{"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "@id": SITE_URL + "/#website", "url": SITE_URL + "/", "name": SITE_NAME,
          "publisher": {"@id": SITE_URL + "/#org"},
          "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search/?q={search_term_string}",
                              "query-input": "required name=search_term_string"}}, org_ld()]}]
     desc = ("Clear, source-backed education on testosterone and TRT, menopause and HRT, ED, GLP-1 weight loss, "
-            "peptides, hair loss, thyroid and longevity. No hype, just what the research says.")
+            "peptides, hair loss, thyroid, lab testing and longevity. No hype, just what the research says.")
     art = '<svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#1d6b67" stroke-width="1.4">' + \
         "".join(f'<circle cx="200" cy="200" r="{r}" opacity="{0.5 - i*0.06:.2f}"/>' for i, r in enumerate(range(40, 200, 26))) + \
         '</g><path d="M0 250 C 60 200, 110 200, 160 250 S 260 300, 310 250 S 380 200, 400 220" fill="none" stroke="#e0785f" stroke-width="3"/></svg>'
@@ -420,7 +421,7 @@ def build_home(c):
 <section class="hero"><div class="wrap">{art}
  <p class="eyebrow">Evidence-based hormone &amp; wellness education</p>
  <h1>Hormone health, explained <em>without the hype.</em></h1>
- <p class="lede">TRT, HRT, ED, GLP-1s, peptides and longevity, broken down in plain English with the sources to back it up.</p>
+ <p class="lede">TRT, HRT, ED, GLP-1s, peptides, lab testing and longevity, broken down in plain English with the sources to back it up.</p>
  <form class="searchbar" action="/search/" method="get" role="search"><label class="skip" for="hero-q">Search articles</label><input id="hero-q" name="q" type="search" placeholder="Search any topic, drug or question" autocomplete="off"><button type="submit">Search</button></form>
  <div class="hero-pills" aria-label="Popular searches">{pills}</div>
  <ul class="trust">
