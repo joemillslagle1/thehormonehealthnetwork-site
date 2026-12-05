@@ -38,7 +38,7 @@ CITY_STATE = {
            "Gainesville", "St Augustine", "Daytona Beach", "Melbourne", "Port St Lucie", "Tallahassee", "Pensacola",
            "Destin", "Panama City", "Bradenton", "Venice", "North Port", "Port Charlotte", "Cape Coral", "Bonita Springs",
            "Clearwater", "Brandon"],
-    "SC": ["Greenville SC", "Charleston"], "CA": ["Los Angeles", "San Diego"], "TX": ["Dallas", "Houston"],
+    "SC": ["Greenville SC", "Charleston", "Clemson - Seneca"], "CA": ["Los Angeles", "San Diego"], "TX": ["Dallas", "Houston"],
     "NY": ["New York", "Buffalo"], "PA": ["Philadelphia", "Pittsburgh"], "IL": ["Chicago", "Peoria"],
     "OH": ["Cincinnati", "Columbus OH"], "GA": ["Atlanta", "Augusta GA"], "NC": ["Charlotte", "Raleigh"],
     "MI": ["Detroit", "Grand Rapids"], "NJ": ["Newark NJ", "Jersey City"], "VA": ["Richmond VA", "Virginia Beach"],
@@ -46,12 +46,13 @@ CITY_STATE = {
     "MA": ["Boston", "Worcester"], "IN": ["Indianapolis", "Fort Wayne"], "MO": ["St Louis", "Kansas City MO"],
     "MD": ["Bethesda", "Baltimore"], "CO": ["Denver", "Colorado Springs"],
     "WI": ["Milwaukee", "Madison WI"], "MN": ["Minneapolis", "Duluth"],
+    "AL": ["Birmingham", "Huntsville"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
                "MI": "Michigan", "NJ": "New Jersey", "VA": "Virginia", "WA": "Washington", "AZ": "Arizona",
                "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
-               "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota"}
+               "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota", "AL": "Alabama"}
 
 ICONS = {  # 24x24 stroke icons, drawn by hand
     "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',
