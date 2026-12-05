@@ -45,13 +45,13 @@ CITY_STATE = {
     "WA": ["Seattle", "Vancouver WA"], "AZ": ["Phoenix", "Tucson"], "TN": ["Nashville", "Memphis"],
     "MA": ["Boston", "Worcester"], "IN": ["Indianapolis", "Fort Wayne"], "MO": ["St Louis", "Kansas City MO"],
     "MD": ["Bethesda", "Baltimore"], "CO": ["Denver", "Colorado Springs"],
-    "WI": ["Milwaukee", "Madison WI"],
+    "WI": ["Milwaukee", "Madison WI"], "MN": ["Minneapolis", "Duluth"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
                "MI": "Michigan", "NJ": "New Jersey", "VA": "Virginia", "WA": "Washington", "AZ": "Arizona",
                "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
-               "CO": "Colorado", "WI": "Wisconsin"}
+               "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota"}
 
 ICONS = {  # 24x24 stroke icons, drawn by hand
     "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',
