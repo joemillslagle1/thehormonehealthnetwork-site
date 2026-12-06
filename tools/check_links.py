@@ -32,7 +32,7 @@ def front(path):
 
 # 1. content cross-links
 topics = {t["slug"] for t in json.loads((CONTENT / "topics.json").read_text())}
-valid = {"/", "/articles/", "/topics/", "/groups/", "/search/"}
+valid = {"/", "/articles/", "/topics/", "/groups/", "/search/", "/tools/", "/tools/trt-options/", "/tools/lab-ranges/"}
 valid |= {f"/{t}/" for t in topics}
 valid |= {f"/{p.stem}/" for p in (CONTENT / "pages").glob("*.md")}
 arts = list((CONTENT / "articles").glob("*.md"))

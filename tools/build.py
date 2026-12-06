@@ -278,6 +278,7 @@ def header(c, current_topic=None):
     <li class="has-menu"><button type="button" aria-expanded="false" aria-controls="topics-menu">Topics{UI["chev"]}</button>
      <div id="topics-menu" class="mega" hidden>{mega}</div></li>
     <li><a href="/labs-testing/">Labs &amp; Testing</a></li>
+    <li><a href="/tools/">Tools</a></li>
     <li><a href="/articles/">Latest</a></li>
     <li><a href="/groups/">Find your group</a></li>
     <li><a href="/about/">About</a></li>
@@ -292,7 +293,7 @@ def header(c, current_topic=None):
    <h2>Topics</h2>
    <ul class="drawer-topics">{drawer_topics}</ul>
    <h2>More</h2>
-   <ul><li><a href="/articles/">Latest articles</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/contact/">Contact</a></li></ul>
+   <ul><li><a href="/articles/">Latest articles</a></li><li><a href="/tools/">Tools</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/contact/">Contact</a></li></ul>
   </div>
  </div>
 </header>
@@ -308,7 +309,7 @@ def footer(c):
   <div class="foot-grid">
    <div class="foot-brand"><a class="brand" href="/">{mark}<span class="brand-text"><span class="brand-the">The</span>Hormone Health Network</span></a>
     <p>Straight-talk, source-backed education on hormones, HRT, TRT, ED, GLP-1s, peptides and healthy aging.</p></div>
-   <div><h2>Explore</h2><ul><li><a href="/articles/">Latest articles</a></li><li><a href="/topics/">All topics</a></li><li><a href="/search/">Search</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="{FB_PAGE}" rel="noopener" target="_blank">Facebook Page</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>
+   <div><h2>Explore</h2><ul><li><a href="/articles/">Latest articles</a></li><li><a href="/topics/">All topics</a></li><li><a href="/search/">Search</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="{FB_PAGE}" rel="noopener" target="_blank">Facebook Page</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>
    <div><h2>Topics</h2><ul class="cols-2">{tl}</ul></div>
    <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>
   </div>
@@ -442,6 +443,7 @@ def build_home(c):
  <div class="section-head"><h2>Latest articles</h2><a href="/articles/">See everything →</a></div>
  <div class="grid cols">{''.join(card(c, a) for a in latest)}</div>
 </div></section>
+{subscribe_section()}
 <section class="section"><div class="wrap">{cta_box(c)}</div></section>
 </main>
 {footer(c)}"""
@@ -453,6 +455,35 @@ def cta_box(c, heading="Find your people, locally", page_link=False):
     return f"""<div class="cta"><div><p class="eyebrow" style="color:#f3b49f">Free local communities</p><h2>{E(heading)}</h2>
  <p>Join a free local group to talk hormones, HRT, weight loss and wellness with people in your area. {c.city_count} cities across {c.state_count} states and counting.</p></div>
  <div class="cta-actions"><a class="btn" href="/groups/">Find your local group →</a>{page}</div></div>"""
+
+
+# Paste the provider's embeddable sign-up form HTML here once the account exists.
+# Until then subscribe_box() returns "" so the 5:30 AM publisher will not show a
+# non-working form. Email-only is enough; turn on double opt-in in the dashboard.
+SUBSCRIBE_EMBED = ""
+
+
+def subscribe_box():
+    """Weekly-roundup sign-up box. Used on the homepage, the end of every article,
+    and the /tools/ pages. Stays empty until SUBSCRIBE_EMBED is filled."""
+    if not SUBSCRIBE_EMBED.strip():
+        return ""
+    return f"""<div class="subscribe">
+  <p class="eyebrow">Free weekly roundup</p>
+  <h2>Get new articles and tools in your inbox</h2>
+  <p>One email a week with links to that week's guides and any new tools. You can unsubscribe anytime.</p>
+  <div class="subscribe-form">
+  {SUBSCRIBE_EMBED}
+  </div>
+</div>"""
+
+
+def subscribe_section(narrow=False):
+    box = subscribe_box()
+    if not box:
+        return ""
+    wrap = "wrap article-subscribe" if narrow else "wrap"
+    return f'<section class="section"><div class="{wrap}">{box}</div></section>'
 
 
 def build_topic(c, t):
@@ -568,6 +599,7 @@ def build_article(c, a):
  {'<p class="muted" style="font-size:.9rem">Also filed under: </p><div class="chips">' + also + '</div>' if also else ''}
 </div>
 </article>
+{subscribe_section(narrow=True)}
 <section class="section"><div class="wrap">{cta_box(c, "Talk about this with people near you", page_link=True)}</div></section>
 <section class="section"><div class="wrap"><div class="section-head"><h2>Keep reading</h2><a href="/{t['slug']}/">More in {E(t['name'])} →</a></div>
 <div class="grid cols">{''.join(card(c, x) for x in rel)}</div></div></section>
@@ -662,6 +694,7 @@ def build_meta_files(c):
     urls += [(f"/{t['slug']}/", c.today) for t in c.topics]
     urls += [(a["url"], a["updated"]) for a in c.articles]
     urls += [(f"/{p['slug']}/", c.today) for p in c.pages]
+    urls += [(p, c.today) for p in getattr(c, "tool_pages", [])]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, d in urls:
         sm.append(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{d.isoformat()}</lastmod></url>")
@@ -680,17 +713,47 @@ def build_meta_files(c):
         kw = re.sub(r"\s+", " ", kw)[:2500]
         idx.append({"t": a["title"], "d": a["dek"], "u": a["url"], "c": t["name"], "col": t["color"], "k": kw,
                     "p": a["date"].isoformat()})
+    for u, t_, d_ in getattr(c, "tool_search", []):
+        idx.append({"t": t_, "d": d_, "u": u, "c": "Tools", "col": "#1d6b67", "k": d_, "p": c.today.isoformat()})
     with open(os.path.join(OUT, "search-index.json"), "w", encoding="utf-8") as f:
         json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
-    # RSS
-    items = []
-    for a in c.articles[:30]:
-        pub = format_datetime(dt.datetime.combine(a["date"], dt.time(9, 0), tzinfo=dt.timezone(dt.timedelta(hours=-5))))
-        items.append(f"<item><title>{E(a['title'])}</title><link>{SITE_URL}{a['url']}</link><guid>{SITE_URL}{a['url']}</guid>"
-                     f"<pubDate>{pub}</pubDate><category>{E(c.topic_map[a['topic']]['name'])}</category><description>{E(a['dek'])}</description></item>")
-    rss = (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{SITE_NAME}</title><link>{SITE_URL}/</link>'
+    # RSS: newest 20 articles and tools, with hero images for email digests
+    et = ZoneInfo("America/New_York")
+    nine = dt.time(9, 0)
+
+    def rss_item(title, url, day, category, dek, image_path):
+        pub = format_datetime(dt.datetime.combine(day, nine, tzinfo=et))
+        img = SITE_URL + image_path
+        local = os.path.join(OUT, image_path.lstrip("/"))
+        length = os.path.getsize(local) if os.path.isfile(local) else 0
+        mime = "image/jpeg" if image_path.lower().endswith((".jpg", ".jpeg")) else "image/webp"
+        return (f"<item><title>{E(title)}</title><link>{SITE_URL}{url}</link>"
+                f'<guid isPermaLink="true">{SITE_URL}{url}</guid>'
+                f"<pubDate>{pub}</pubDate><category>{E(category)}</category>"
+                f"<description>{E(dek)}</description>"
+                f'<enclosure url="{E(img)}" type="{mime}" length="{length}"/>'
+                f'<media:content url="{E(img)}" medium="image" type="{mime}"/></item>')
+
+    entries = []
+    for a in c.articles:
+        entries.append((a["date"], rss_item(
+            a["title"], a["url"], a["date"], c.topic_map[a["topic"]]["name"], a["dek"],
+            f"/img/articles/{a['slug']}-og.jpg")))
+    import build_tools
+    for t_ in getattr(build_tools, "TOOL_FEED", []):
+        if t_["date"] <= c.today:
+            entries.append((t_["date"], rss_item(
+                t_["title"], t_["url"], t_["date"], t_["category"], t_["dek"], t_["image"])))
+    entries.sort(key=lambda x: x[0], reverse=True)
+    items = [xml for _, xml in entries[:20]]
+    built = format_datetime(dt.datetime.now(et))
+    rss = (f'<?xml version="1.0" encoding="UTF-8"?>'
+           f'<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">'
+           f"<channel><title>{SITE_NAME}</title><link>{SITE_URL}/</link>"
+           f'<atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>'
            f"<description>Source-backed education on hormones, HRT, TRT, ED, GLP-1s, peptides and longevity.</description>"
-           f"<language>en-us</language>{''.join(items)}</channel></rss>")
+           f"<language>en-us</language><lastBuildDate>{built}</lastBuildDate>"
+           f"{''.join(items)}</channel></rss>")
     open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write(rss)
 
 
@@ -786,6 +849,9 @@ def main():
     build_groups(c)
     build_search(c)
     build_pages(c)
+    import build_tools  # interactive tools: tools/build_tools.py + tools/tools_data/ + assets/tools*.{css,js}
+    c.tool_pages, _ = build_tools.build_tools(c, sys.modules[__name__], OUT, ASSETS)
+    c.tool_search = build_tools.TOOL_SEARCH
     build_404(c)
     build_meta_files(c)
 
