@@ -133,6 +133,14 @@ h3{font-size:1.2rem}
 .cta .btn.alt:hover{background:rgba(255,255,255,.12)}
 .cta::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;border:2px solid rgba(255,255,255,.12);box-shadow:0 0 0 40px rgba(255,255,255,.03),0 0 0 80px rgba(255,255,255,.025)}
 
+/* Weekly newsletter sign-up. Hidden until SUBSCRIBE_EMBED in build.py is filled. */
+.subscribe{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:28px 22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.subscribe h2{margin:0 0 .35em}
+.subscribe>p{margin:0 0 1em;color:var(--ink-2);max-width:52ch}
+.subscribe .eyebrow{color:var(--teal)}
+.subscribe-form{position:relative;z-index:1;max-width:520px}
+.article-subscribe{max-width:760px}
+
 /* Topic hub */
 .hub-head{background:var(--t-tint);padding:34px 0 30px;border-bottom:1px solid var(--line)}
 .hub-head .ti{width:56px;height:56px;border-radius:16px;background:#fff;margin-bottom:14px}
