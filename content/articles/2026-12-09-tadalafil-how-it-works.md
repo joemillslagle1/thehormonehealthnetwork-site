@@ -1,6 +1,7 @@
 ---
 title: Tadalafil Part 2: How It Actually Works (and Why It's Called Long-Acting)
-seo_title: How Does Tadalafil (Cialis) Work? PDE5, cGMP, Half-Life and Nitrate Safety Explained
+seo_title: How Tadalafil (Cialis) Works: PDE5, Half-Life & Nitrates
+description: Tadalafil blocks PDE5 so a vessel-relaxing messenger sticks around. Its half-life is about 17.5 hours, so it's long-acting and can't be mixed with nitrates.
 slug: tadalafil-how-it-works
 date: 2026-12-09
 topic: ed-sexual-health

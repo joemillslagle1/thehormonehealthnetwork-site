@@ -18,6 +18,8 @@ from urllib.parse import urlparse, unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "docs"
+if "--site" in sys.argv:  # check a preview build, e.g. python3 tools/build.py --drafts --out /tmp/p && check_links.py --site /tmp/p
+    SITE = Path(sys.argv[sys.argv.index("--site") + 1]).resolve()
 CONTENT = ROOT / "content"
 errors, warnings = [], []
 
@@ -35,9 +37,11 @@ topics = {t["slug"] for t in json.loads((CONTENT / "topics.json").read_text())}
 valid = {"/", "/articles/", "/topics/", "/groups/", "/search/", "/tools/", "/tools/trt-options/", "/tools/lab-ranges/"}
 valid |= {f"/{t}/" for t in topics}
 valid |= {f"/{p.stem}/" for p in (CONTENT / "pages").glob("*.md")}
-arts = list((CONTENT / "articles").glob("*.md"))
+arts = list((CONTENT / "articles").glob("*.md")) + list((CONTENT / "pillars").glob("*.md"))
 for p in arts:
     meta, _ = front(p)
+    if p.parent.name == "pillars":
+        continue  # a pillar lives at its topic hub URL, already valid
     valid.add(f"/{meta['topic']}/{meta['slug']}/")
 sources = set()
 for p in arts:

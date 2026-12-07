@@ -24,7 +24,9 @@ Requirements: Python 3 with `markdown` and `Pillow` (both already on the box). T
 
 ```
 content/
-  topics.json          13 topic hubs (slug, name, color, icon, intro)
+  topics.json          topic hubs (slug, name, color, icon, intro). "hidden_until_content": true hides a topic until it has an article or pillar
+  pillars/<topic>.md   long guide rendered on a topic hub page above the article cards (e.g. content/pillars/hormones.md for /hormones/)
+  img/                 images used inside article bodies: ![alt](name.png "Caption") becomes /img/guides/name.webp
   articles/*.md        one Markdown file per article (front matter + body)
   pages/*.md           about, medical-disclaimer, privacy, contact
 assets/                site.css, site.js, fonts (woff2), generated hero graphics
@@ -46,7 +48,8 @@ notes/                 sourcing notes, fetched source text, hero mapping
 ```markdown
 ---
 title: Headline in Title Case
-seo_title: Optional longer title for Google (defaults to title)
+seo_title: Short <title> for Google, 60 characters or fewer, main keyword first (defaults to title; the build appends " | Hormone Health Network" only if it still fits)
+description: Meta description, about 150 characters (110-165). Required; the build prints a warning when it is missing or off length
 slug: url-slug
 date: 2026-12-14
 topic: testosterone-trt            # primary hub slug from topics.json
@@ -55,7 +58,7 @@ kind: News                         # News | Explainer | Guide
 featured: true                     # optional, puts it in the home Featured block
 hero: fb_preview/batch_x/2026-12-14_post.png   # path relative to the parent of this repo, or "auto"
 hero_alt: Describe the graphic for screen readers
-dek: One or two sentence summary (also used as the meta description)
+dek: One or two sentence summary shown under the headline (the meta description is the separate description field)
 keywords: words that help on-site search
 takeaways:
 - Key takeaway one
@@ -71,6 +74,14 @@ Body in Markdown. Use ## for section headings. Link to other articles with
 3. Run the build, then the link checker. Commit and push `docs/` when you're ready.
 
 Content rules: every claim needs a source in `sources:`. Don't invent studies, numbers or quotes. Stay politically neutral. Use the voice from the Facebook posts: casual, direct, upbeat.
+
+## Bylines, dates and SEO lint
+
+Every article and pillar shows the brand byline "Hormone Health Network Editorial Team" (links to /editorial-policy/), the Published date and, when `updated:` is set, an Updated date. Article schema uses the same Organization author. Don't put a personal name in a byline. Set `updated: YYYY-MM-DD` only for meaningful changes.
+
+`python3 tools/build.py` ends with an "SEO lint" block: pages whose `<title>` is over 62 characters or whose meta description is outside 110-165 characters. Fix those before publishing.
+
+Preview staged work without touching `docs/`: `cp -r docs /tmp/p && python3 tools/build.py --drafts --date YYYY-MM-DD --out /tmp/p && python3 tools/check_links.py --site /tmp/p`.
 
 ## Check links and take screenshots
 

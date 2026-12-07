@@ -69,7 +69,7 @@ Model file: `content/articles/2026-12-02-ghk-cu-copper-peptide.md`.
 * **Internal links:** `[text](/topic-slug/article-slug/)` to 1-3 related existing articles (build/check_links fail on broken ones).
 * **Company links:** no vendor promotion by default. Exceptions Joe approved on Dec 5, 2026: Prenuvo in scan/MRI-related articles, and Superpower's DEXA bone density page in DEXA/scan articles. The GetBloodWorx ban still stands.
 * **Image rule:** `hero:` = the post's own graphic, path relative to `/workspace` (e.g. `fb_preview/batch_2026-12-12/2026-12-12_topic.png`; for carousels use `..._slide1.png`). Those are built in Python/Pillow, unique per post. If a post has no suitable graphic use `hero: auto` (branded Pillow title card). Never AI-generated images. `build.py` makes the 16:9 hero, card thumbnail and 1200x630 social image from it.
-* **Front matter fields:** `title, slug, date, topic, also, kind (News|Explainer|Guide), post, batch, hero, hero_alt, dek, keywords, takeaways, sources` (`featured: true` only for a standout, max 1 per week). `date` must equal the post's date (never later: the article has to be live when the post goes out).
+* **Front matter fields:** `title, seo_title, description, slug, date, topic, also, kind (News|Explainer|Guide), post, batch, hero, hero_alt, dek, keywords, takeaways, sources`. **`seo_title` is required: 60 characters or fewer, main keyword first. `description` is required: about 150 characters (110-165), plain sentence, no hype.** The build prints an "SEO lint" block at the end; fix every warning it lists for your new pages. The byline is added by the build ("Hormone Health Network Editorial Team"); never write a personal name. Do not add an `updated:` date unless the article changed in a meaningful way (`featured: true` only for a standout, max 1 per week). `date` must equal the post's date (never later: the article has to be live when the post goes out).
 * **Duplicate check:** `scaffold` skips a post whose slug already exists; also search `content/articles` for the same drug/topic and link to the earlier article instead of repeating it.
 
 ## 4. Publish steps (daily, and whenever articles are released)
@@ -122,3 +122,18 @@ Rules:
 * `build.py` `hero not found`: the `hero:` path must exist under `/workspace`.
 * New city/group missing on `/groups/`: see README ("Local groups page").
 * A caption's PMID differs from the article's: fix the article (source of truth is PubMed), then tell Joe if a live caption is wrong; do not edit live posts.
+
+## 7. Hormone hub queue (2 pages a day, started Dec 8, 2026)
+
+Joe approved a plan to build the best hormone information hub on the web. Alongside the post-linked news articles, publish **2 hub pages a day** from `notes/seo_topic_queue.md`. The plan is in `notes/seo/hormone_information_plan.md` (local only, not in git).
+
+Each daily run, after the news articles and before the build in section 4:
+
+1. `python3 tools/seo_queue.py due` prints today's items (2 on time; if earlier days were missed, up to 4 to catch up, oldest first). It skips conditions (on hold), blocked items and anything already used.
+2. **Item status `staged`** (P-01 pillar, P-02 list, P-03 types): they are already written and verified. Run `python3 tools/seo_queue.py release <ID>`; it removes `draft: true`, sets the date to today and marks the queue `used`. Then follow section 4 for them.
+3. **Item status `open`:** write the page to the gates in the queue header (1,200+ words, profiles 1,400-2,000, an original table or chart, every claim from PubMed/guidelines/MedlinePlus/NIDDK/NIH/FDA, no "medically reviewed" claim, no Ignite, no GetBloodWorx, neutral). Articles go in `content/articles/<today>-<slug>.md` with `topic:` and `slug:` from the item's url (`/hormones/cortisol/` = topic `hormones`, slug `cortisol`; `/labs-testing/tsh-test/` = topic `labs-testing`). `U-*` items and P-04 (/glands/) are pillars at `content/pillars/<topic>.md`; copy the front matter of `content/pillars/hormones.md` and leave out `hero`. Set `seo_title` (60 or fewer), `description` (about 150) and `dek`. Images inside a body: put a PNG built with Pillow in `content/img/` and write `![alt](name.png "Caption")`.
+4. Verify: `python3 tools/verify_sources.py <files>` must say PASS; `python3 tools/check_links.py` OK. When you finish a page, `python3 tools/seo_queue.py done <ID> <file>`.
+5. Publish with the normal bundle (section 4). New sections (`/hormones/`, `/glands/`, `/symptoms/`, `/life-stages/`, `/conditions/`) appear in the nav, topics index and sitemap by themselves once they have a live page. Do not hand-edit `docs/` or `topics.json` for that.
+6. In the daily report to Joe, list the hub pages published (title + URL) next to the news articles.
+
+Never push or merge anything outside section 4. Do not publish condition pages (on hold) or the glossary (blocked) from the queue.

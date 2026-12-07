@@ -1,7 +1,7 @@
 ---
 title: Contact
 slug: contact
-description: How to reach The Hormone Health Network and join the conversation in your local group.
+description: How to reach The Hormone Health Network: message us on Facebook, join a free local group, suggest a topic or send a correction for an article.
 ---
 We'd love to hear from you, whether it's a question you want us to cover, a study we should look at or a correction.
 

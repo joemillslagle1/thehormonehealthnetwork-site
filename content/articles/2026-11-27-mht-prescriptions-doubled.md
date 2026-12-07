@@ -1,6 +1,7 @@
 ---
 title: Menopause Hormone Therapy Prescriptions Have More Than Doubled. Here's What's Driving It
-seo_title: Menopause Hormone Therapy Prescriptions More Than Doubled (JAMA Study)
+seo_title: Menopause Hormone Therapy Prescriptions Doubled: JAMA
+description: Monthly U.S. menopause hormone therapy prescriptions rose from about 2 million in 2023 to 4.9 million. See what's driving the jump, from patches to gels.
 slug: menopause-hormone-therapy-prescriptions-doubled
 date: 2026-11-27
 topic: menopause-hrt

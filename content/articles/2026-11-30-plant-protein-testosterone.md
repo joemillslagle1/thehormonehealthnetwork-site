@@ -1,6 +1,7 @@
 ---
 title: Plant Protein vs Animal Protein and Your Testosterone: Should You Change Your Diet?
-seo_title: Does Protein Type Affect Testosterone? Finnish Study of 2,546 Men Explained
+seo_title: Does Protein Type Affect Testosterone? Finnish Study
+description: A Finnish study of 2,546 men linked plant protein to slightly higher testosterone and dairy protein to slightly lower. The differences were small.
 slug: plant-protein-testosterone
 date: 2026-11-30
 topic: testosterone-trt

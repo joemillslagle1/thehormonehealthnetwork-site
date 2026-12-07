@@ -1,6 +1,7 @@
 ---
 title: The FDA Added an Eye Warning to GLP-1 Labels. Here's What NAION Is and How Rare It Is
-seo_title: GLP-1 NAION Eye Warning: What the FDA Label Change Means for Ozempic, Wegovy & Zepbound
+seo_title: GLP-1 NAION Eye Warning: What the FDA Label Says
+description: The FDA added a NAION warning, a rare cause of sudden vision loss in one eye, to GLP-1 labels. Learn how rare it is and which warning signs to know.
 slug: glp1-naion-eye-warning
 date: 2026-11-12
 topic: glp1-weight-loss

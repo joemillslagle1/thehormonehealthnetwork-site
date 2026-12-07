@@ -1,6 +1,7 @@
 ---
 title: Hematocrit on TRT: Why It Goes Up, and When It Matters
-seo_title: Hematocrit on TRT: Why Testosterone Raises It, the 54% Line, and What Guidelines Say
+seo_title: Hematocrit on TRT: Why It Rises & the 54% Line
+description: Hematocrit is the lab that climbs most on testosterone. See why TRT raises it, where the Endocrine Society draws its lines, and why shots raise it more.
 slug: hematocrit-on-trt
 date: 2026-12-05
 topic: labs-testing

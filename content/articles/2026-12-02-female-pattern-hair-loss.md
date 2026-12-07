@@ -1,6 +1,7 @@
 ---
 title: Female Pattern Hair Loss: Signs, Causes and the Treatments That Work
-seo_title: Female Pattern Hair Loss Treatment: Minoxidil, Spironolactone and Other Options
+seo_title: Female Pattern Hair Loss: Signs, Causes & Treatments
+description: A widening part or thinner ponytail can signal female pattern hair loss, the most common type in women. See the causes and the treatments that work best early.
 slug: female-pattern-hair-loss
 date: 2026-12-02
 topic: hair-loss

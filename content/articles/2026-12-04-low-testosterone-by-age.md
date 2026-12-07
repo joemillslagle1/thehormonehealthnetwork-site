@@ -1,6 +1,7 @@
 ---
 title: How Common Is Low T as Men Age? The Numbers Might Surprise You
-seo_title: Low Testosterone by Age: How Common Is Low T at 60, 70 and 80? (BLSA Data)
+seo_title: Low Testosterone by Age: How Common Is Low T at 60-80?
+description: In the Baltimore Longitudinal Study of Aging, low total testosterone showed up in about 20% of men over 60, 30% over 70 and 50% over 80. See what it means.
 slug: low-testosterone-by-age
 date: 2026-12-04
 topic: testosterone-trt

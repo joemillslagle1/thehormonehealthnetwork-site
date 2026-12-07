@@ -1,6 +1,7 @@
 ---
 title: Taking Biotin for Hair, Skin and Nails? Your Thyroid Labs Might Want a Word
-seo_title: Biotin and Thyroid Tests: How Biotin Causes False TSH, Free T4 & T3 Results
+seo_title: Biotin and Thyroid Tests: False TSH, Free T4 & T3 Results
+description: Biotin can interfere with some TSH and thyroid hormone lab tests, making a problem look real or hiding one that is. Here's how to avoid a misleading result.
 slug: biotin-thyroid-lab-interference
 date: 2026-11-28
 topic: thyroid-metabolism

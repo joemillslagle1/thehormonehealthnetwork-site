@@ -1,9 +1,9 @@
 ---
 title: Privacy Policy
 slug: privacy
-description: How The Hormone Health Network handles your information. We don't run accounts, forms or ads on this site.
+description: How The Hormone Health Network handles your information when you visit this site. We don't run accounts, forms or ads, and we collect only basic visit counts.
 ---
-*Last updated: December 2, 2026*
+*Last updated: December 6, 2026*
 
 The Hormone Health Network respects your privacy. This page explains what happens when you visit this site.
 
@@ -31,9 +31,13 @@ Our articles link to outside sources, like medical journals, government agencies
 
 This site is meant for adults and isn't directed to children under 13.
 
+## Analytics
+
+This site uses GoatCounter, a privacy-friendly analytics service with no cookies, to count page views. GoatCounter does not sell personal data and does not store IP addresses.
+
 ## Changes
 
-If we add features that change how information is handled, such as analytics or a newsletter, we'll update this page first.
+If we add features that change how information is handled, such as a newsletter, we'll update this page first.
 
 ## Questions
 

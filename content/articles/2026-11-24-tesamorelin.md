@@ -1,6 +1,7 @@
 ---
 title: Meet Tesamorelin: The FDA-Approved Peptide That Targets Belly Fat
-seo_title: Tesamorelin for Visceral Belly Fat: How It Works & What the NEJM Trial Found
+seo_title: Tesamorelin for Belly Fat: How It Works & NEJM Trial
+description: Tesamorelin, an FDA-approved GHRH analog, signals your pituitary to release more growth hormone. In a big NEJM trial it cut visceral fat 15.2% in 26 weeks.
 slug: tesamorelin-belly-fat-peptide
 date: 2026-11-24
 topic: peptides

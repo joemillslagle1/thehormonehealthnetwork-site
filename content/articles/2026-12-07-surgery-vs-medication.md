@@ -1,6 +1,7 @@
 ---
 title: Weight-Loss Surgery vs Medication: What a 14-Year Look Found
-seo_title: Bariatric Surgery vs Medical Therapy: 14-Year Obesity Remission Results (ARMMS-T2D)
+seo_title: Bariatric Surgery vs Medication: 14-Year ARMMS-T2D Results
+description: After 14 years, 57% who had bariatric surgery were out of the obesity range without weight-loss meds, vs 13% on medical care. Most never had today's GLP-1s.
 slug: bariatric-surgery-vs-medication-14-years
 date: 2026-12-07
 topic: glp1-weight-loss

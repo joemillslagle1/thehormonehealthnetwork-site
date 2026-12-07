@@ -1,6 +1,7 @@
 ---
 title: Same Diet, Same Workouts, More Belly? It's Not a Willpower Problem
-seo_title: Menopause Belly Fat and Muscle Loss: What the SWAN Body Composition Study Found
+seo_title: Menopause Belly Fat and Muscle Loss: SWAN Body Study
+description: SWAN tracked body composition through menopause: fat gain rate doubled and lean mass started dropping, even though weight didn't speed up. See what it means.
 slug: menopause-belly-fat
 date: 2026-12-11
 topic: menopause-hrt

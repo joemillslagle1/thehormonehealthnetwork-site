@@ -1,6 +1,7 @@
 ---
 title: “Zombie Cells” and Aging: New Research Ties Them to Age-Related Liver Cancer
-seo_title: Senolytics and Zombie Cells: Dasatinib + Quercetin and Age-Related Liver Cancer Study
+seo_title: Senolytics & Zombie Cells: Age-Related Liver Cancer Study
+description: A University of Minnesota study tied "zombie" cells to age-related liver cancer, and a senolytic combo cut tumors in preclinical models. Not human data yet.
 slug: senolytics-zombie-cells-liver
 date: 2026-12-06
 topic: longevity

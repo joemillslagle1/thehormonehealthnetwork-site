@@ -1,6 +1,7 @@
 ---
 title: Low Testosterone Linked to Higher Cancer Death Risk in 26,000+ Men. Here's the Fine Print
-seo_title: Low Testosterone and Cancer Death Risk: What a 26,000-Man Analysis Found
+seo_title: Low Testosterone and Cancer Death Risk: 26,000-Man Study
+description: Men in the lowest fifth for testosterone had an 18% higher risk of dying from cancer, but natural T wasn't tied to prostate cancer. Read the fine print.
 slug: low-testosterone-cancer-death-risk
 date: 2026-11-20
 topic: testosterone-trt

@@ -1,6 +1,7 @@
 ---
 title: Berberine Gets Called "Nature's Ozempic." Let's Check the Receipts
-seo_title: Is Berberine Nature's Ozempic? Meta-Analysis of 12 Trials on Weight Loss
+seo_title: Berberine for Weight Loss: Is It Nature's Ozempic?
+description: A review of 12 randomized trials found berberine led to about 2 kg more weight loss than comparison groups. That's real but small, and it isn't a GLP-1 drug.
 slug: berberine-natures-ozempic
 date: 2026-12-06
 topic: vitamins-iv-supplements

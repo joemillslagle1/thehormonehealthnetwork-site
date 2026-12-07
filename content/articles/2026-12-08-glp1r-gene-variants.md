@@ -1,6 +1,7 @@
 ---
 title: Why Do Some People Barely Lose Weight on Semaglutide? Genes Might Be Part of It
-seo_title: GLP-1 Receptor Gene Variants and Semaglutide vs Tirzepatide Response (Nature Metabolism)
+seo_title: GLP-1 Receptor Gene Variants and Semaglutide Response
+description: In 13,725 adults on GLP-1s, those with rare receptor gene changes lost about 2.4% on semaglutide vs 8.8% for non-carriers. Tirzepatide worked about as well.
 slug: glp1-receptor-gene-variants
 date: 2026-12-08
 topic: glp1-weight-loss

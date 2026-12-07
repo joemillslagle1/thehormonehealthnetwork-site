@@ -1,6 +1,7 @@
 ---
 title: Same Time, Every Night? Why Sleep Regularity May Matter More Than Hours
-seo_title: Sleep Regularity vs Sleep Duration: UK Biobank Study on Mortality Risk
+seo_title: Sleep Regularity vs Duration: UK Biobank Mortality Study
+description: In nearly 61,000 adults, the most regular sleepers had a 20% to 48% lower risk of death, and regularity beat total sleep hours as a predictor. See the data.
 slug: sleep-regularity-longevity
 date: 2026-11-26
 topic: sleep-energy-recovery

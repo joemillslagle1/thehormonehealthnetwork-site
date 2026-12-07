@@ -211,6 +211,8 @@ def cmd_scaffold(args):
             srcs.append(f"- TODO label (Author et al., Journal Year: Title) | {u.rstrip('.,')}")
         fm = f"""---
 title: TODO headline in Title Case
+seo_title: TODO 60 characters or fewer, main keyword first
+description: TODO about 150 characters (110-165), plain sentence
 slug: {slug}
 date: {p['date']}
 topic: {topic}
@@ -220,7 +222,7 @@ batch: {os.path.basename(bdir)}
 draft: true
 hero: {hero}
 hero_alt: TODO describe the graphic for screen readers
-dek: TODO one or two sentence summary (also the meta description)
+dek: TODO one or two sentence summary shown under the headline
 keywords: TODO
 takeaways:
 - TODO takeaway one

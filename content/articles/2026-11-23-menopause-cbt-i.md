@@ -1,6 +1,7 @@
 ---
 title: Menopause Wrecking Your Sleep? The Best-Tested Fix Isn't a Pill
-seo_title: CBT-I for Menopause Insomnia: Trial Results, How It Works & How to Find It
+seo_title: CBT-I for Menopause Insomnia: Trial Results & How to Start
+description: In 106 women with insomnia and hot flashes, phone-based CBT-I got 70% out of the insomnia range at 8 weeks vs 24% with education calls. See how it works.
 slug: menopause-insomnia-cbt-i
 date: 2026-11-23
 topic: menopause-hrt

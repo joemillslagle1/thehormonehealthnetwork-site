@@ -1,6 +1,7 @@
 ---
 title: Retatrutide and Knee Pain: Two Phase 3 Trials Show Big Relief for Knee Osteoarthritis
-seo_title: Retatrutide for Knee Osteoarthritis: Phase 3 NEJM Trial Results Explained
+seo_title: Retatrutide for Knee Osteoarthritis: Phase 3 NEJM Trials
+description: In two phase 3 trials with 1,000+ people, top-dose retatrutide led to about a quarter of body weight lost and cut knee pain in half for about two-thirds.
 slug: retatrutide-knee-osteoarthritis
 date: 2026-11-29
 topic: glp1-weight-loss

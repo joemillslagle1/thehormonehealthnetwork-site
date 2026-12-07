@@ -1,6 +1,7 @@
 ---
 title: Low-Dose Naltrexone (LDN): A Familiar Drug Being Studied for a Totally Different Job
-seo_title: Low-Dose Naltrexone (LDN) for Inflammation & Chronic Pain: What the Research Says
+seo_title: Low-Dose Naltrexone (LDN): What the Research Shows
+description: At about a tenth of its addiction dose, naltrexone is being studied for inflammation and chronic pain. Here's what LDN research shows and what isn't known.
 slug: low-dose-naltrexone-ldn
 date: 2026-11-14
 topic: sleep-energy-recovery

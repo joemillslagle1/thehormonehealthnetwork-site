@@ -1,6 +1,7 @@
 ---
 title: Whole-Body MRI Scans: What They Check, What They Cost, and Whether They're Worth It
-seo_title: Whole-Body MRI Scan Guide: Prices (Prenuvo, Ezra, Neko), What It Finds, and What Radiologists Say
+seo_title: Whole-Body MRI Scans: Cost, What They Find & Limits
+description: Whole-body MRI is the hottest longevity purchase. See what it covers and misses, what Prenuvo, Ezra and Neko charge, and why radiology groups say skip it.
 slug: whole-body-mri-guide
 date: 2026-12-05
 topic: longevity
@@ -91,7 +92,7 @@ Here's what the companies listed publicly as of **December 5, 2026**. Prices cha
 
 A few notes on that list:
 
-- If you want to check current packages and times yourself, [Prenuvo](https://prenuvo.com/){:rel="noopener nofollow" target="_blank"} lists its whole-body MRI scans on its site. It describes a scan that covers major organ systems, with no radiation or contrast, typically done in under an hour.
+- If you want to check current packages and times yourself, [Prenuvo](https://prenuvo.com/){:rel="noopener nofollow" target="_blank"} lists its whole-body MRI scans on its site. It describes a scan that covers major organ systems, with no radiation or contrast, typically done in under an hour. We have no financial relationship with Prenuvo, and this is an editorial link, not an ad.
 - **Ezra and Function Health** now operate together. Function lists Ezra as its imaging partner and gives members a lower MRI price.
 - **Neko Health** is in the table because people lump it in with the MRI companies, but its own site says it's radiation-free and uses no MRI. It's a different kind of check, closer to a high-tech physical.
 - Some **hospital and academic centers** also offer whole-body MRI now, according to RSNA, so it's worth asking whether a health system near you does it.

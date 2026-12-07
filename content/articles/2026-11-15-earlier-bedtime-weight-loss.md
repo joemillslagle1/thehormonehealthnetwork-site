@@ -1,6 +1,7 @@
 ---
 title: Earlier Bedtime, More Weight Lost? What a New NYU Study Found
-seo_title: Earlier Bedtime Linked to More Weight Loss in Adults With Prediabetes (NYU Study)
+seo_title: Earlier Bedtime and Weight Loss in Prediabetes (NYU)
+description: In adults with prediabetes who slept under 6.5 hours, falling asleep earlier was tied to more weight loss, even with the same total sleep. See the NYU findings.
 slug: earlier-bedtime-weight-loss
 date: 2026-11-15
 topic: sleep-energy-recovery

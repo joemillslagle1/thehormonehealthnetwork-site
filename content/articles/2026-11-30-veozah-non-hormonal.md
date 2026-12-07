@@ -1,6 +1,7 @@
 ---
 title: Can't Take Hormones? Meet Veozah, the Non-Hormonal Hot Flash Pill
-seo_title: Veozah (Fezolinetant) for Hot Flashes: How It Works, Trial Results and Liver Warning
+seo_title: Veozah for Hot Flashes: How It Works, Results & Liver Risk
+description: Fezolinetant blocks a brain signal that helps run your internal thermostat. It cut hot flashes within a week in SKYLIGHT 1. See results and the liver warning.
 slug: veozah-fezolinetant-non-hormonal
 date: 2026-11-30
 topic: menopause-hrt

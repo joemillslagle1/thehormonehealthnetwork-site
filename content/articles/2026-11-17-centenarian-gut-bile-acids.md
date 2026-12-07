@@ -1,6 +1,7 @@
 ---
 title: People Who Live to 100 Have Busier Gut Bugs. Here's What Researchers Found
-seo_title: Centenarian Gut Microbiome & Bile Acids: New UC San Diego Longevity Research
+seo_title: Centenarian Gut Microbiome & Bile Acids: UCSD Study
+description: UC San Diego scientists found that people who reach 100 have gut bacteria busy modifying bile acids, and boosting that helped older mice's metabolism.
 slug: centenarian-gut-bile-acids
 date: 2026-11-17
 topic: longevity

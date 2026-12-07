@@ -1,6 +1,7 @@
 ---
 title: Shedding on a GLP-1? It May Be the Weight Loss, Not Your Follicles Giving Up
-seo_title: GLP-1 Hair Loss and Telogen Effluvium: Why Shedding Happens on Weight-Loss Meds and What Helps
+seo_title: GLP-1 Hair Loss: Telogen Effluvium and What Helps
+description: Shedding on a GLP-1 often fits telogen effluvium, a temporary shed months after rapid weight loss. See how it works, the label, and when to get checked.
 slug: glp1-weight-loss-hair-shedding
 date: 2026-12-04
 topic: hair-loss

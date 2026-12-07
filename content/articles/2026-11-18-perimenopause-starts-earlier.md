@@ -1,6 +1,7 @@
 ---
 title: Perimenopause May Start 10+ Years Before Your Last Period, Says a Study of 300 Million Lab Tests
-seo_title: Perimenopause Starts Earlier Than You Think: AMH, FSH & Estradiol Shifts (Nature Medicine)
+seo_title: Perimenopause Starts Earlier: AMH, FSH & Estradiol Shifts
+description: A Nature Medicine analysis of 300 million lab tests found key hormones shift more than a decade before the final period. See what changes, and when.
 slug: perimenopause-starts-earlier
 date: 2026-11-18
 topic: menopause-hrt

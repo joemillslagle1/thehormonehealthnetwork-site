@@ -1,6 +1,7 @@
 ---
 title: Metformin and Longevity: Why Aging Researchers Are Watching an Old Diabetes Drug
-seo_title: Metformin for Longevity: AMPK, the TAME Trial & What the Evidence Shows
+seo_title: Metformin for Longevity: AMPK, TAME Trial & Evidence
+description: Metformin is cheap, generic and a favorite in longevity science. See how it may work, what the TAME trial aims to test, and what is still unproven.
 slug: metformin-longevity-tame
 date: 2026-11-15
 topic: longevity

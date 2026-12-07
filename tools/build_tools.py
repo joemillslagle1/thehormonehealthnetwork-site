@@ -86,8 +86,16 @@ def tool_ld(B, title, desc, path, extra=None):
     return ld
 
 
+META_DESC = {
+    "/tools/trt-options/": "Answer seven quick questions for an educational rundown of TRT options (injections, gels, oral, pellets) with the labs checked and questions for your doctor.",
+    "/tools/lab-ranges/": "Look up 30 common hormone, thyroid and health lab markers: what each measures, reference ranges with sources, what moves the number and how to prep.",
+    "/tools/": "Free, private tools from The Hormone Health Network: a tap-through TRT options guide and a lab-range lookup for hormone, thyroid and health markers.",
+}
+
+
 def shell(c, B, title, desc, path, crumbs_title, main_html, css_v, js_v, script=None):
-    head = B.head(c, title, desc, path, "/img/og-default.jpg", extra_ld=tool_ld(B, crumbs_title, desc, path))
+    meta = META_DESC.get(path, desc)  # hand-written ~150-char meta descriptions (the full text stays in the schema)
+    head = B.head(c, title, meta, path, "/img/og-default.jpg", extra_ld=tool_ld(B, crumbs_title, desc, path))
     sub = B.subscribe_section()
     page = f"""{head}
 {B.header(c, 'labs-testing')}

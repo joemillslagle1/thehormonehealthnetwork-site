@@ -1,6 +1,7 @@
 ---
 title: Your Grip Might Say More About Your Health Than You Think
-seo_title: Grip Strength and Mortality: What the 140,000-Person PURE Study Found
+seo_title: Grip Strength and Mortality: 140,000-Person PURE Study
+description: In nearly 140,000 adults across 17 countries, every 5 kg drop in grip strength was tied to a 16% higher risk of dying, beating systolic blood pressure.
 slug: grip-strength-health
 date: 2026-12-05
 topic: strength-nutrition

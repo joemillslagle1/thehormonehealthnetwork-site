@@ -1,6 +1,7 @@
 ---
 title: Most Osteoporosis Meds Slow Bone Loss. This Peptide Helps Build Bone
-seo_title: Teriparatide vs Risedronate: VERO Trial Fracture Results for Severe Osteoporosis
+seo_title: Teriparatide vs Risedronate: VERO Trial Fracture Results
+description: In the VERO trial of 1,360 postmenopausal women with severe osteoporosis, daily teriparatide cut new spine fractures to 5.4% vs 12.0% on risedronate.
 slug: teriparatide-bone-building-peptide
 date: 2026-12-10
 topic: peptides

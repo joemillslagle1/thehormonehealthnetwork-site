@@ -1,6 +1,7 @@
 ---
 title: "Estradiol on a Man's Lab Report: What It Means (and What It Doesn't)"
-seo_title: "Estradiol in Men on TRT: Do You Need to Test It, and Do You Need an Aromatase Inhibitor?"
+seo_title: Estradiol in Men on TRT: Test It? Aromatase Inhibitor?
+description: A "high E2" on a TRT panel sends many men hunting for an aromatase inhibitor. See the research: men need some estradiol, and a number isn't a diagnosis.
 slug: estradiol-mens-labs
 date: 2026-12-06
 topic: labs-testing

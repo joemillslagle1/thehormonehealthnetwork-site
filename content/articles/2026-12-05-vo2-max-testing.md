@@ -1,6 +1,7 @@
 ---
 title: VO2 Max Testing: Lab Test vs Smartwatch, What It Costs and Why Fitness Predicts Longevity
-seo_title: VO2 Max Test Guide: Lab vs Apple Watch and Wearable Accuracy, Cost, Prep, Norms by Age and the Longevity Link
+seo_title: VO2 Max Test Guide: Lab vs Smartwatch, Cost & Norms
+description: VO2 max is the best-studied fitness number for living longer. See how a lab test works, how far off your watch can be, what it costs and how to read it.
 slug: vo2-max-testing
 date: 2026-12-05
 topic: labs-testing

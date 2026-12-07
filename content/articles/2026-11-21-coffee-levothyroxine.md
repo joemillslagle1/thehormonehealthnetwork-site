@@ -1,6 +1,7 @@
 ---
 title: Coffee With Your Thyroid Pill? That Combo Might Be Costing You
-seo_title: Coffee and Levothyroxine: How Coffee Cuts Thyroid Pill Absorption & What to Do
+seo_title: Coffee and Levothyroxine: Absorption Drops 27-36%
+description: Taking levothyroxine with coffee cut absorption by about 27% to 36% versus water in one study. Waiting an hour before coffee fixed it. Here's how to time it.
 slug: coffee-levothyroxine-absorption
 date: 2026-11-21
 topic: thyroid-metabolism
