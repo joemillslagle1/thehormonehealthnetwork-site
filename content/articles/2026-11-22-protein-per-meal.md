@@ -1,6 +1,7 @@
 ---
 title: Getting Older? Your Muscles Want a Bigger Protein Hit Per Meal
-seo_title: Protein Per Meal for Older Adults: How Much to Maximize Muscle Building
+seo_title: Protein Per Meal for Older Adults: How Much for Muscle?
+description: Older men needed about 0.40 g of protein per kg in a meal to maximize muscle building, versus 0.24 g/kg for young men. See what that looks like on a plate.
 slug: protein-per-meal-older-adults
 date: 2026-11-22
 topic: strength-nutrition

@@ -1,6 +1,7 @@
 ---
 title: Low-Dose Oral Minoxidil for Hair Loss: What the Research Shows
-seo_title: Low-Dose Oral Minoxidil (LDOM) for Hair Loss: Effectiveness, Dose and Side Effects
+seo_title: Low-Dose Oral Minoxidil for Hair Loss: Does It Work?
+description: Low-dose oral minoxidil is a popular off-label hair loss treatment. Reviews suggest it can help, with benefits and side effects rising with dose. See the data.
 slug: low-dose-oral-minoxidil
 date: 2026-12-02
 topic: hair-loss

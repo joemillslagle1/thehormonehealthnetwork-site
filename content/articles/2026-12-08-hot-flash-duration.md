@@ -1,6 +1,7 @@
 ---
 title: “It’ll Pass in a Year or Two.” For Many Women, Hot Flashes Last Way Longer
-seo_title: How Long Do Hot Flashes Last? SWAN Study Found a Median of 7.4 Years
+seo_title: How Long Do Hot Flashes Last? SWAN Median Is 7.4 Years
+description: In the SWAN study of 1,449 women with frequent hot flashes, the median total duration was 7.4 years, and 11.8+ years for women whose hot flashes started early.
 slug: how-long-hot-flashes-last
 date: 2026-12-08
 topic: menopause-hrt

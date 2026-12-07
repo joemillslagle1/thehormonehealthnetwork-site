@@ -1,6 +1,7 @@
 ---
 title: VO2max: The One Fitness Number That Says a Lot About How Long You'll Live
-seo_title: VO2max and Longevity: 122,000-Person Cleveland Clinic Study Explained
+seo_title: VO2max and Longevity: 122,000-Person Cleveland Clinic Study
+description: In a Cleveland Clinic study of 122,000+ adults, the least fit had about 5 times the risk of dying of the most fit, more than smoking or diabetes. See the data.
 slug: vo2max-longevity
 date: 2026-11-29
 topic: longevity

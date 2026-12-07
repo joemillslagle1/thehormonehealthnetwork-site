@@ -13,9 +13,13 @@ The network is run by Joe Millslagle. It started as a set of local Facebook comm
 - **We say what kind of evidence it is.** A large randomized trial, a survey, a mouse study and a company press release are not the same thing, and we tell you which one you're looking at.
 - **We don't invent numbers or quotes.** If a figure appears in an article, it comes from the linked source.
 - **We stay in our lane.** Our topics are hormones, sexual health, weight loss, wellness and healthy aging. We stay neutral on politics.
-- **We update when the science changes.** New research gets added as it's published.
+- **We update when the science changes.** New research gets added as it's published, and updated articles show an updated date.
+
+Read the full [editorial policy](/editorial-policy/) to see how we pick sources, check our work and handle corrections.
 
 ## What we're not
+
+We're an independent education site. **We are not affiliated with, endorsed by or connected to the Endocrine Society or its former Hormone Health Network program (hormone.org).** We just share part of a name.
 
 We're not your doctor, and nothing here is medical advice. This site doesn't diagnose, treat or prescribe. The best use of what you read here is to walk into your next appointment with better questions. Please read our [medical disclaimer](/medical-disclaimer/).
 

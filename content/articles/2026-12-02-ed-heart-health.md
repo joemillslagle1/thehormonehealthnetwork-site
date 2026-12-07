@@ -1,6 +1,7 @@
 ---
 title: ED Can Be an Early Warning Sign for Your Heart. Here's Why
-seo_title: Erectile Dysfunction and Heart Disease: Why ED Can Be an Early Warning Sign
+seo_title: Erectile Dysfunction and Heart Disease: An Early Warning
+description: Men with ED have a higher risk of heart disease, and ED often shows up years before heart symptoms. See why it's a window to catch problems early.
 slug: ed-heart-health-warning-sign
 date: 2026-12-02
 topic: ed-sexual-health

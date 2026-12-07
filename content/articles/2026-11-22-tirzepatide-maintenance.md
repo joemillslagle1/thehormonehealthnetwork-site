@@ -1,6 +1,7 @@
 ---
 title: Lose More Early, Keep More Later? New Tirzepatide Maintenance Data
-seo_title: Tirzepatide (Zepbound) Weight Maintenance: SURMOUNT-MAINTAIN Analysis Explained
+seo_title: Tirzepatide Weight Maintenance: SURMOUNT-MAINTAIN Data
+description: People who lost more weight early on tirzepatide in SURMOUNT-MAINTAIN had better odds of keeping it off. Here's what the follow-up data mean for you.
 slug: tirzepatide-weight-maintenance
 date: 2026-11-22
 topic: glp1-weight-loss

@@ -23,6 +23,9 @@ WORKSPACE = os.path.dirname(ROOT)
 GROUPS_MD = os.path.join(WORKSPACE, "fb_covers", "group_urls.md")
 SITE_URL = "https://thehormonehealthnetwork.com"
 SITE_NAME = "The Hormone Health Network"
+BYLINE = "Hormone Health Network Editorial Team"  # brand byline; never a personal name
+TITLE_SUFFIX = " | Hormone Health Network"
+GEN = os.path.join(ASSETS, "img", "generated")  # auto hero cache (redirected for --drafts previews)
 DOMAIN = "thehormonehealthnetwork.com"
 FB_PAGE = "https://www.facebook.com/profile.php?id=61596656152270"
 E = html.escape
@@ -47,12 +50,15 @@ CITY_STATE = {
     "MD": ["Bethesda", "Baltimore"], "CO": ["Denver", "Colorado Springs"],
     "WI": ["Milwaukee", "Madison WI"], "MN": ["Minneapolis", "Duluth"],
     "AL": ["Birmingham", "Huntsville"],
+    "LA": ["New Orleans", "Baton Rouge"],
+    "KY": ["Louisville"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
                "MI": "Michigan", "NJ": "New Jersey", "VA": "Virginia", "WA": "Washington", "AZ": "Arizona",
                "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
-               "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota", "AL": "Alabama"}
+               "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota", "AL": "Alabama",
+               "LA": "Louisiana", "KY": "Kentucky"}
 
 ICONS = {  # 24x24 stroke icons, drawn by hand
     "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',
@@ -67,6 +73,11 @@ ICONS = {  # 24x24 stroke icons, drawn by hand
     "sparkle": '<path d="M12 3c.8 4.6 2.4 6.2 7 7-4.6.8-6.2 2.4-7 7-.8-4.6-2.4-6.2-7-7 4.6-.8 6.2-2.4 7-7z"/><path d="M19 16.5c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5z"/>',
     "capsule": '<rect x="2.8" y="8.2" width="18.4" height="7.6" rx="3.8" transform="rotate(-40 12 12)"/><path d="M9.2 9.2l5.6 5.6"/>',
     "vial": '<path d="M9 3.5h6M10 3.5v12a2 2 0 0 0 4 0v-12"/><path d="M10 11h4"/><path d="M5 20.5h14"/>',
+    "drop": '<path d="M12 3.5s6 6.2 6 10.5a6 6 0 0 1-12 0c0-4.3 6-10.5 6-10.5z"/><path d="M9 14.5a3 3 0 0 0 3 3"/>',
+    "orbit": '<circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"/><path d="M12 3v2M12 19v2"/>',
+    "clipboard": '<rect x="5" y="4.5" width="14" height="16" rx="2"/><path d="M9 4.5h6v2.5H9zM8.5 12h7M8.5 16h5"/>',
+    "wave": '<path d="M3 12h3l2.5-6 3.5 12 3-9 1.5 3H21"/>',
+    "cycle": '<path d="M19 12a7 7 0 0 1-12.2 4.7M5 12a7 7 0 0 1 12.2-4.7"/><path d="M17.5 3.5v4h-4M6.5 20.5v-4h4"/>',
     "dumbbell": '<path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/>',
 }
 UI = {
@@ -104,6 +115,8 @@ def parse_front_matter(text, path):
         k, _, v = line.partition(":")
         key = k.strip()
         v = v.strip()
+        if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+            v = v[1:-1].strip()  # "quoted" front-matter values: strip the YAML-style wrapper
         meta[key] = v if v else []
     return meta, body.strip()
 
@@ -126,7 +139,7 @@ def load_topics():
     return topics, {t["slug"]: t for t in topics}
 
 
-def load_articles(topic_map, include_future, today):
+def load_articles(topic_map, include_future, today, drafts=False):
     arts = []
     adir = os.path.join(CONTENT, "articles")
     for fn in sorted(os.listdir(adir)):
@@ -141,12 +154,17 @@ def load_articles(topic_map, include_future, today):
         if meta["topic"] not in topic_map:
             raise ValueError(f"{fn}: unknown topic {meta['topic']}")
         d = dt.date.fromisoformat(meta["date"])
-        if str(meta.get("draft", "")).lower() == "true":
-            # Staged by tools/batch_to_articles.py but not released yet (batch not approved / body not finished).
+        is_draft = str(meta.get("draft", "")).lower() == "true"
+        if is_draft and not drafts:
+            # Staged (tools/batch_to_articles.py or notes/seo staging) but not released yet.
             print(f"  [draft, not built] {fn}")
             continue
-        if d > today and not include_future:
+        if d > today and not include_future and not is_draft:
             continue
+        if not is_draft:
+            for fld in ("title", "seo_title", "description", "dek"):
+                if "TODO" in (meta.get(fld) or ""):
+                    raise ValueError(f"{fn}: {fld} still says TODO")
         also = [s.strip() for s in (meta.get("also") or "").split(",") if s.strip()] if isinstance(meta.get("also"), str) else []
         for s in also:
             if s not in topic_map:
@@ -160,6 +178,8 @@ def load_articles(topic_map, include_future, today):
         words = len(re.findall(r"\w+", body))
         arts.append({
             "file": fn, "title": smart(meta["title"]), "seo_title": smart(meta.get("seo_title") or meta["title"]),
+            "description": smart(meta.get("description") or ""), "draft": is_draft,
+            "_dek": smart(meta["dek"]),
             "slug": meta["slug"], "date": d, "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
             "topic": meta["topic"], "also": also, "dek": smart(meta["dek"]), "kind": meta.get("kind") or "Explainer",
             "hero": meta.get("hero") or "auto", "hero_alt": meta["hero_alt"], "featured": meta.get("featured") == "true",
@@ -167,6 +187,10 @@ def load_articles(topic_map, include_future, today):
             "minutes": max(2, math.ceil(words / 220)), "keywords": meta.get("keywords") or "",
             "url": f"/{meta['topic']}/{meta['slug']}/",
         })
+    for a in arts:
+        if not a["description"]:  # fallback so a missing field never ships a broken tag; lint flags it
+            dk = a["_dek"]
+            a["description"] = dk if len(dk) <= 160 else dk[:157].rsplit(" ", 1)[0] + "…"
     arts.sort(key=lambda a: (a["date"], a["file"]), reverse=True)
     seen = set()
     for a in arts:
@@ -174,6 +198,47 @@ def load_articles(topic_map, include_future, today):
             raise ValueError("duplicate url " + a["url"])
         seen.add(a["url"])
     return arts
+
+
+def load_pillars(topic_map, today, include_future, drafts=False):
+    """content/pillars/<topic>.md = the long guide that sits on top of a topic hub (e.g. /hormones/)."""
+    out = {}
+    pdir = os.path.join(CONTENT, "pillars")
+    if not os.path.isdir(pdir):
+        return out
+    for fn in sorted(os.listdir(pdir)):
+        if not fn.endswith(".md"):
+            continue
+        p = os.path.join(pdir, fn)
+        with open(p, encoding="utf-8") as f:
+            meta, body = parse_front_matter(f.read(), p)
+        for req in ("title", "slug", "date", "topic", "dek", "description"):
+            if not meta.get(req):
+                raise ValueError(f"{fn}: missing {req}")
+        topic = meta["topic"]
+        if topic not in topic_map or meta["slug"] != topic:
+            raise ValueError(f"{fn}: pillar slug must equal its topic slug")
+        is_draft = str(meta.get("draft", "")).lower() == "true"
+        d = dt.date.fromisoformat(meta["date"])
+        if is_draft and not drafts:
+            print(f"  [draft, not built] pillars/{fn}")
+            continue
+        if d > today and not include_future and not is_draft:
+            continue
+        sources = []
+        for s_ in meta.get("sources") or []:
+            label, _, url = s_.rpartition("|")
+            sources.append((label.strip() or url.strip(), url.strip()))
+        if not sources:
+            raise ValueError(f"{fn}: no sources")
+        words = len(re.findall(r"\w+", body))
+        out[topic] = {"file": fn, "title": smart(meta["title"]), "seo_title": smart(meta.get("seo_title") or meta["title"]),
+                      "description": smart(meta["description"]), "dek": smart(meta["dek"]), "date": d,
+                      "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
+                      "kind": meta.get("kind") or "Guide", "takeaways": [smart(x) for x in meta.get("takeaways") or []],
+                      "sources": sources, "body": body, "words": words, "minutes": max(2, math.ceil(words / 220)),
+                      "draft": is_draft, "url": f"/{topic}/", "keywords": meta.get("keywords") or ""}
+    return out
 
 
 def load_pages():
@@ -220,8 +285,18 @@ def fmt_date(d):
     return d.strftime("%B %-d, %Y")
 
 
+def title_tag(title):
+    """<title> text: keep it ~60 characters. Add the short brand suffix only when it still fits."""
+    if title.endswith(SITE_NAME) or title.endswith("Hormone Health Network"):
+        return title
+    cand = title + TITLE_SUFFIX
+    return cand if len(cand) <= 62 else title
+
+
 def head(c, title, desc, path, og_image, og_type="website", extra_ld=None, noindex=False):
-    full_title = title if title.endswith(SITE_NAME) else f"{title} | {SITE_NAME}"
+    full_title = title_tag(title)
+    if not noindex:
+        c.seo_rows.append((path, full_title, desc))
     canon = SITE_URL + path
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (extra_ld or []))
     img = SITE_URL + og_image
@@ -293,7 +368,7 @@ def header(c, current_topic=None):
    <h2>Topics</h2>
    <ul class="drawer-topics">{drawer_topics}</ul>
    <h2>More</h2>
-   <ul><li><a href="/articles/">Latest articles</a></li><li><a href="/tools/">Tools</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/contact/">Contact</a></li></ul>
+   <ul><li><a href="/articles/">Latest articles</a></li><li><a href="/tools/">Tools</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="/about/">About us</a></li><li><a href="/editorial-policy/">Editorial policy</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/contact/">Contact</a></li></ul>
   </div>
  </div>
 </header>
@@ -311,7 +386,7 @@ def footer(c):
     <p>Straight-talk, source-backed education on hormones, HRT, TRT, ED, GLP-1s, peptides and healthy aging.</p></div>
    <div><h2>Explore</h2><ul><li><a href="/articles/">Latest articles</a></li><li><a href="/topics/">All topics</a></li><li><a href="/search/">Search</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/groups/">Find your local group</a></li><li><a href="{FB_PAGE}" rel="noopener" target="_blank">Facebook Page</a></li><li><a href="/feed.xml">RSS feed</a></li></ul></div>
    <div><h2>Topics</h2><ul class="cols-2">{tl}</ul></div>
-   <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+   <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/editorial-policy/">Editorial policy</a></li><li><a href="/medical-disclaimer/">Medical disclaimer</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>
   </div>
   <div class="foot-legal">
    <p>The content on this site is for educational purposes only and is not medical advice, diagnosis or treatment. Always talk with a licensed healthcare provider before starting, stopping or changing any medication, supplement or therapy. <a href="/medical-disclaimer/">Read the full disclaimer</a>.</p>
@@ -320,6 +395,7 @@ def footer(c):
  </div>
 </footer>
 <script src="/assets/site.js?v={c.js_v}" defer></script>
+<script data-goatcounter="https://hormonehealthnetwork.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
@@ -344,7 +420,7 @@ def card(c, a, variant=""):
 def org_ld():
     return {"@type": "Organization", "@id": SITE_URL + "/#org", "name": SITE_NAME, "url": SITE_URL + "/",
             "logo": {"@type": "ImageObject", "url": SITE_URL + "/img/logo-mark-512.png", "width": 512, "height": 512},
-            "sameAs": [FB_PAGE]}
+            "publishingPrinciples": SITE_URL + "/editorial-policy/", "sameAs": [FB_PAGE]}
 
 
 def crumbs_ld(items):
@@ -376,6 +452,8 @@ def unlink_missing(htm, c):
     def fix(m):
         href = m.group(1)
         parts = href.strip("/").split("/")
+        if len(parts) == 1 and parts[0] in c.topic_map and parts[0] not in {t["slug"] for t in c.topics}:
+            return m.group(2)
         if len(parts) == 2 and parts[0] in c.topic_map and href not in built:
             return m.group(2)
         return m.group(0)
@@ -383,8 +461,43 @@ def unlink_missing(htm, c):
 
 
 def md(text):
-    return markdown.markdown(text, extensions=["extra", "smarty", "sane_lists", "toc"],
-                             extension_configs={"toc": {"permalink": False}})
+    html_ = markdown.markdown(text, extensions=["extra", "smarty", "sane_lists", "toc"],
+                              extension_configs={"toc": {"permalink": False}})
+    return inline_images(html_)
+
+
+def inline_images(html_):
+    """![alt](name.png "Caption") -> responsive WebP figure. Source images live in content/img/."""
+    from PIL import Image
+    src_dir = os.path.join(CONTENT, "img")
+    out_dir = os.path.join(OUT, "img", "guides")
+
+    def one(m):
+        tag = m.group(1)
+        attrs = dict(re.findall(r'(\w+)="([^"]*)"', tag))
+        src = attrs.get("src", "")
+        if src.startswith(("/", "http")) or not src:
+            return m.group(0)
+        sp = os.path.join(src_dir, src)
+        if not os.path.exists(sp):
+            raise FileNotFoundError(f"inline image not found: content/img/{src}")
+        stem = os.path.splitext(src)[0]
+        dp = os.path.join(out_dir, stem + ".webp")
+        os.makedirs(out_dir, exist_ok=True)
+        with Image.open(sp) as im:
+            im = im.convert("RGB")
+            if im.width > 1600:
+                im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+            if newer(sp, dp):
+                im.save(dp, "WEBP", quality=86, method=6)
+            w, h = im.size
+        cap = attrs.get("title", "")
+        fig = (f'<figure class="inline-fig"><img src="/img/guides/{stem}.webp" alt="{attrs.get("alt", "")}" '
+               f'width="{w}" height="{h}" loading="lazy" decoding="async">'
+               + (f"<figcaption>{cap}</figcaption>" if cap else "") + "</figure>")
+        return fig
+    html_ = re.sub(r"<p>(<img [^>]*>)</p>", r"\1", html_)
+    return re.sub(r"(<img [^>]*>)", one, html_)
 
 
 # ---------------------------------------------------------------- pages
@@ -411,12 +524,12 @@ def build_home(c):
          "publisher": {"@id": SITE_URL + "/#org"},
          "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search/?q={search_term_string}",
                              "query-input": "required name=search_term_string"}}, org_ld()]}]
-    desc = ("Clear, source-backed education on testosterone and TRT, menopause and HRT, ED, GLP-1 weight loss, "
-            "peptides, hair loss, thyroid, lab testing and longevity. No hype, just what the research says.")
+    desc = ("Clear, source-backed hormone information: testosterone and TRT, menopause and HRT, ED, GLP-1s, peptides, "
+            "thyroid, lab testing and longevity. No hype.")
     art = '<svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true"><g fill="none" stroke="#1d6b67" stroke-width="1.4">' + \
         "".join(f'<circle cx="200" cy="200" r="{r}" opacity="{0.5 - i*0.06:.2f}"/>' for i, r in enumerate(range(40, 200, 26))) + \
         '</g><path d="M0 250 C 60 200, 110 200, 160 250 S 260 300, 310 250 S 380 200, 400 220" fill="none" stroke="#e0785f" stroke-width="3"/></svg>'
-    body = f"""{head(c, SITE_NAME + ': Hormones, HRT, TRT, GLP-1s & Longevity, Explained', desc, '/', '/img/og-default.jpg', extra_ld=ld)}
+    body = f"""{head(c, SITE_NAME + ': Hormone Information, Explained', desc, '/', '/img/og-default.jpg', extra_ld=ld)}
 {header(c)}
 <main id="main">
 <section class="hero"><div class="wrap">{art}
@@ -503,6 +616,11 @@ def build_topic(c, t):
            "description": t["intro"][:300], "isPartOf": {"@id": SITE_URL + "/#website"},
            "hasPart": [{"@type": "Article", "headline": a["title"], "url": SITE_URL + a["url"]} for a in items[:30]]}]
     desc = t["intro"].split(". ")[0][:150].rstrip(".") + ". " + t["short"]
+    if len(desc) < 120:
+        desc = t["intro"][:157].rsplit(" ", 1)[0] + "…"
+    pil = c.pillars.get(t["slug"])
+    if pil:
+        return build_pillar(c, t, pil, items, others)
     body = f"""{head(c, t['name'] + ': Research, Guides & News', desc[:160], f"/{t['slug']}/", f"/img/og/{t['slug']}.jpg", extra_ld=ld)}
 {header(c, t['slug'])}
 <main id="main">
@@ -521,6 +639,50 @@ def build_topic(c, t):
 </main>
 {footer(c)}"""
     write(f"/{t['slug']}/", body)
+
+
+def build_pillar(c, t, pil, items, others):
+    """A topic hub with a long pillar guide on top (content/pillars/<topic>.md), article cards below."""
+    body_html = unlink_missing(md(pil["body"]), c)
+    tk = "".join(f"<li>{md(x)[3:-4]}</li>" for x in pil["takeaways"])
+    srcs = "".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(l)}</a></li>' for l, u in pil["sources"])
+    path = f"/{t['slug']}/"
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": pil["title"][:110], "description": pil["description"],
+           "image": [SITE_URL + f"/img/og/{t['slug']}.jpg"], "datePublished": pil["date"].isoformat(),
+           "dateModified": pil["updated"].isoformat(), "author": author_ld(), "publisher": org_ld(),
+           "mainEntityOfPage": {"@type": "WebPage", "@id": SITE_URL + path}, "articleSection": t["name"],
+           "wordCount": pil["words"], "inLanguage": "en-US", "citation": [u for _, u in pil["sources"]]},
+          crumbs_ld([("Home", "/"), (t["name"], path)])]
+    if items:
+        ld.append({"@context": "https://schema.org", "@type": "CollectionPage", "name": t["name"], "url": SITE_URL + path,
+                   "isPartOf": {"@id": SITE_URL + "/#website"},
+                   "hasPart": [{"@type": "Article", "headline": a["title"], "url": SITE_URL + a["url"]} for a in items[:30]]})
+    listing = (f'<section class="section"><div class="wrap"><div class="section-head"><h2>{len(items)} guide{"s" if len(items) != 1 else ""} in {E(t["name"])}</h2></div>'
+               f'<div class="grid cols">{"".join(card(c, a) for a in items)}</div></div></section>') if items else ""
+    body = f"""{head(c, pil['seo_title'], pil['description'], path, f"/img/og/{t['slug']}.jpg", og_type='article', extra_ld=ld)}
+{header(c, t['slug'])}
+<main id="main" style="--t-color:{t['color']}">
+<article>
+<header class="article-head"><div class="wrap">
+ {crumbs_html([("Home", "/"), (t["name"], path)])}
+ <a class="tag" href="{path}">{E(t['name'])}</a>
+ <h1>{E(pil['title'])}</h1>
+ <p class="dek">{E(pil['dek'])}</p>
+ {byline_html(pil)}
+</div></header>
+<div class="article-body">
+ <aside class="takeaways" aria-labelledby="kt"><h2 id="kt">Key takeaways</h2><ul>{tk}</ul></aside>
+ {body_html}
+ <section class="sources" aria-labelledby="src"><h2 id="src">Sources</h2><ol>{srcs}</ol></section>
+ <div class="disclaimer" role="note"><strong>Educational only, not medical advice.</strong>This guide is for general education and isn't a substitute for advice from your own doctor or a licensed provider who knows your history. Don't start, stop or change any medication, hormone, peptide or supplement based on what you read here. <a href="/medical-disclaimer/">Full medical disclaimer</a>.</div>
+</div>
+</article>
+{listing}
+<section class="section"><div class="wrap"><h2>Explore more topics</h2><div class="chips">{others}</div></div></section>
+<section class="section"><div class="wrap">{cta_box(c)}</div></section>
+</main>
+{footer(c)}"""
+    write(path, body)
 
 
 def build_topics_index(c):
@@ -556,6 +718,18 @@ def related_for(c, a, n=3):
     return (same + near + rest)[:n]
 
 
+def byline_html(item, extra=""):
+    pub = f'<span>Published <time datetime="{item["date"].isoformat()}">{fmt_date(item["date"])}</time></span>'
+    upd = (f'<span class="dot">•</span><span>Updated <time datetime="{item["updated"].isoformat()}">{fmt_date(item["updated"])}</time></span>'
+           if item["updated"] > item["date"] else "")
+    return (f'<div class="byline"><span>By <a href="/editorial-policy/" rel="author">{BYLINE}</a></span><span class="dot">•</span>{pub}{upd}'
+            f'<span class="dot">•</span><span>{item["minutes"]} min read</span><span class="dot">•</span><span class="kind">{E(item["kind"])}</span>{extra}</div>')
+
+
+def author_ld():
+    return {"@type": "Organization", "name": BYLINE, "url": SITE_URL + "/editorial-policy/"}
+
+
 def build_article(c, a):
     t = c.topic_map[a["topic"]]
     body_html = unlink_missing(md(a["body"]), c)
@@ -566,16 +740,16 @@ def build_article(c, a):
     also = "".join(f'<a href="/{s}/">{E(c.topic_map[s]["name"])}</a>' for s in a["also"])
     w, h = c.hero_sizes[a["slug"]]
     url = SITE_URL + a["url"]
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"][:110], "description": a["dek"],
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"][:110], "description": a["description"],
            "image": [SITE_URL + f"/img/articles/{a['slug']}-og.jpg", SITE_URL + f"/img/articles/{a['slug']}.webp"],
            "datePublished": a["date"].isoformat(), "dateModified": a["updated"].isoformat(),
-           "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL + "/about/"},
+           "author": author_ld(),
            "publisher": org_ld(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
            "articleSection": t["name"], "wordCount": a["words"], "inLanguage": "en-US",
            "citation": [u for _, u in a["sources"]]},
           crumbs_ld([("Home", "/"), (t["name"], f"/{t['slug']}/"), (a["title"], a["url"])])]
     share_txt = E(a["title"])
-    desc = a["dek"] if len(a["dek"]) <= 160 else a["dek"][:157].rsplit(" ", 1)[0] + "…"
+    desc = a["description"]
     page = f"""{head(c, a['seo_title'], desc, a['url'], f"/img/articles/{a['slug']}-og.jpg", og_type='article', extra_ld=ld)}
 {header(c, t['slug'])}
 <main id="main" style="--t-color:{t['color']}">
@@ -585,7 +759,7 @@ def build_article(c, a):
  <a class="tag" href="/{t['slug']}/">{E(t['name'])}</a>
  <h1>{E(a['title'])}</h1>
  <p class="dek">{E(a['dek'])}</p>
- <div class="byline"><span>By the Hormone Health Network team</span><span class="dot">•</span><time datetime="{a['date'].isoformat()}">{fmt_date(a['date'])}</time><span class="dot">•</span><span>{a['minutes']} min read</span><span class="dot">•</span><span class="kind">{E(a['kind'])}</span></div>
+ {byline_html(a)}
 </div></header>
 <figure class="hero-fig"><img src="/img/articles/{a['slug']}.webp" alt="{E(a['hero_alt'])}" width="{w}" height="{h}" fetchpriority="high"></figure>
 <div class="article-body">
@@ -665,7 +839,7 @@ def build_pages(c):
     for p in c.pages:
         path = f"/{p['slug']}/"
         bodyhtml = unlink_missing(md(p["body"]), c)
-        page = f"""{head(c, p['title'], p['description'], path, '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), (p["title"], path)])])}
+        page = f"""{head(c, p.get('seo_title') or p['title'], p['description'], path, '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), (p["title"], path)])])}
 {header(c)}
 <main id="main"><div class="prose">
 {crumbs_html([("Home", "/"), (p["title"], path)])}
@@ -691,7 +865,7 @@ def build_404(c):
 
 def build_meta_files(c):
     urls = [("/", c.today), ("/topics/", c.today), ("/articles/", c.today), ("/groups/", c.today)]
-    urls += [(f"/{t['slug']}/", c.today) for t in c.topics]
+    urls += [(f"/{t['slug']}/", c.pillars[t["slug"]]["updated"] if t["slug"] in c.pillars else c.today) for t in c.topics]
     urls += [(a["url"], a["updated"]) for a in c.articles]
     urls += [(f"/{p['slug']}/", c.today) for p in c.pages]
     urls += [(p, c.today) for p in getattr(c, "tool_pages", [])]
@@ -713,6 +887,11 @@ def build_meta_files(c):
         kw = re.sub(r"\s+", " ", kw)[:2500]
         idx.append({"t": a["title"], "d": a["dek"], "u": a["url"], "c": t["name"], "col": t["color"], "k": kw,
                     "p": a["date"].isoformat()})
+    for tslug, pil in c.pillars.items():
+        t = c.topic_map[tslug]
+        idx.append({"t": pil["title"], "d": pil["dek"], "u": pil["url"], "c": t["name"], "col": t["color"],
+                    "k": re.sub(r"\s+", " ", " ".join(pil["takeaways"]) + " " + pil["keywords"] + " " + re.sub(r"[#*_>\[\]()`|]|https?://\S+", " ", pil["body"]))[:2500],
+                    "p": pil["date"].isoformat()})
     for u, t_, d_ in getattr(c, "tool_search", []):
         idx.append({"t": t_, "d": d_, "u": u, "c": "Tools", "col": "#1d6b67", "k": d_, "p": c.today.isoformat()})
     with open(os.path.join(OUT, "search-index.json"), "w", encoding="utf-8") as f:
@@ -766,7 +945,7 @@ def build_images(c):
     img = os.path.join(OUT, "img")
     adir = os.path.join(img, "articles")
     ogdir = os.path.join(img, "og")
-    gen = os.path.join(ASSETS, "img", "generated")
+    gen = GEN
     for d in (adir, ogdir, gen):
         os.makedirs(d, exist_ok=True)
     graphics.make_logo_assets(img)
@@ -812,16 +991,42 @@ def build_images(c):
             os.remove(os.path.join(adir, fn))
 
 
+def seo_lint(c):
+    """Print title / meta-description length problems. Warnings only; the 5:30 routine should fix, not ignore."""
+    long_t = [(p, len(t), t) for p, t, d in c.seo_rows if len(t) > 62]
+    bad_d = [(p, len(d)) for p, t, d in c.seo_rows if not (110 <= len(d) <= 165)]
+    lens = sorted(len(t) for p, t, d in c.seo_rows)
+    print(f"SEO lint: {len(lens)} indexable pages; <title> median {lens[len(lens)//2]}, max {lens[-1]}; "
+          f"{len(long_t)} titles over 62 chars; {len(bad_d)} descriptions outside 110-165 chars")
+    for p, n, t in long_t[:40]:
+        print(f"  TITLE {n}: {p}  {t}")
+    for p, n in bad_d[:40]:
+        print(f"  DESC {n}: {p}")
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--all", action="store_true", help="include future-dated articles")
     ap.add_argument("--date", help="treat this YYYY-MM-DD as today (for previews)")
+    ap.add_argument("--drafts", action="store_true", help="also build draft: true articles/pillars (preview only; use with --out)")
+    ap.add_argument("--out", help="build into this folder instead of docs/ (previews; copy docs/ there first so images are cached)")
     args = ap.parse_args()
+    global OUT, GEN
+    if args.drafts and not args.out:
+        sys.exit("--drafts needs --out <scratch folder> so drafts can never land in docs/")
+    if args.out:
+        OUT = os.path.abspath(args.out)
+        GEN = os.path.join(OUT, "_gen")
     c = Ctx()
+    c.seo_rows = []
     c.today = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(ZoneInfo("America/New_York")).date()
-    c.topics, c.topic_map = load_topics()
-    c.articles = load_articles(c.topic_map, args.all, c.today)
+    all_topics, c.topic_map = load_topics()
+    c.articles = load_articles(c.topic_map, args.all, c.today, drafts=args.drafts)
+    c.pillars = load_pillars(c.topic_map, c.today, args.all, drafts=args.drafts)
+    # A topic flagged "hidden_until_content" only exists once it has an article or a published pillar.
+    live = {a["topic"] for a in c.articles} | {s for a in c.articles for s in a["also"]} | set(c.pillars)
+    c.topics = [t for t in all_topics if not t.get("hidden_until_content") or t["slug"] in live]
     c.pages = load_pages()
     c.groups = load_groups()
     c.city_count = len({g["city"] for g in c.groups})
@@ -854,6 +1059,7 @@ def main():
     c.tool_search = build_tools.TOOL_SEARCH
     build_404(c)
     build_meta_files(c)
+    seo_lint(c)
 
     print(f"Built {len(c.articles)} articles, {len(c.topics)} topics, {len(c.pages)} pages, "
           f"{len(c.groups)} groups in {c.city_count} cities -> {OUT}")

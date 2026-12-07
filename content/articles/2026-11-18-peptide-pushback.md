@@ -1,6 +1,7 @@
 ---
 title: Hormone Doctors Push Back on the Peptide Compounding Policy: "Not So Fast"
-seo_title: Endocrine Society Pushes Back on HHS Peptide Compounding Policy (BPC-157, TB-500)
+seo_title: Endocrine Society Pushes Back on Peptide Compounding
+description: The Endocrine Society asked HHS not to move forward with compounding six popular peptides, mainly because there's very little human research. Here's why.
 slug: endocrine-society-peptide-pushback
 date: 2026-11-18
 topic: peptides

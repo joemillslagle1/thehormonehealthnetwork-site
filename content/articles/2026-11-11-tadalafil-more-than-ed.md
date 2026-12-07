@@ -1,6 +1,7 @@
 ---
 title: Tadalafil Isn't Just the "Weekend Pill": Its Other FDA-Approved Uses
-seo_title: Tadalafil Uses Beyond ED: BPH, Pulmonary Hypertension & What Studies Show
+seo_title: Tadalafil Uses Beyond ED: BPH & Pulmonary Hypertension
+description: Tadalafil is FDA-approved for more than ED, including enlarged-prostate symptoms and pulmonary hypertension. See what a daily low dose does, with trial data.
 slug: tadalafil-more-than-ed
 date: 2026-11-11
 topic: ed-sexual-health

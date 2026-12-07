@@ -1,6 +1,7 @@
 ---
 title: Think Lifting Only Counts If It's Super Heavy? New Study Says Think Again
-seo_title: Lighter Weights for Older Adults: Low vs High Intensity Strength Training Study
+seo_title: Light vs Heavy Weights for Older Adults: 12-Week Study
+description: In adults over 55, lighter and heavier resistance training both built strength and kept muscle and quality of life when total work was matched. See the study.
 slug: lighter-lifting-older-adults
 date: 2026-12-03
 topic: strength-nutrition

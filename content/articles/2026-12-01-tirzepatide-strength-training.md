@@ -1,6 +1,7 @@
 ---
 title: On Tirzepatide? Here's Your Sign to Hit the Weights
-seo_title: Tirzepatide and Resistance Training: Nature Medicine Trial on Lean Mass and Strength
+seo_title: Tirzepatide and Strength Training: Lean Mass Trial
+description: In a 40-week trial, people on tirzepatide lost the same weight with or without lifting, but lifters kept more lean mass and got stronger. See the results.
 slug: tirzepatide-strength-training
 date: 2026-12-01
 topic: glp1-weight-loss

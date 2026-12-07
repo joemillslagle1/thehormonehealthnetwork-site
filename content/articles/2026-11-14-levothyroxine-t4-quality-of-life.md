@@ -1,6 +1,7 @@
 ---
 title: T4 Alone Came Out on Top in a New Thyroid Survey. Should You Change Your Meds?
-seo_title: Levothyroxine (T4) vs T4+T3 vs Desiccated Thyroid: New Survey Results Explained
+seo_title: Levothyroxine vs T4+T3 vs Desiccated Thyroid: Survey
+description: In a survey of 907 adults with hypothyroidism, those on levothyroxine alone reported better quality of life than combo or desiccated users. See the fine print.
 slug: levothyroxine-t4-quality-of-life
 date: 2026-11-14
 topic: thyroid-metabolism

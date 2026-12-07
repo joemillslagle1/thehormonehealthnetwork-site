@@ -1,6 +1,7 @@
 ---
 title: Getting Your Vitamin D Checked This Winter? Timing Might Matter More Than You Think
-seo_title: Vitamin D Test Timing: Low Summer Levels Linked to Fractures and Death (Uppsala Study)
+seo_title: Vitamin D Test Timing: Summer vs Winter Levels (Uppsala)
+description: In 12,000+ older adults followed about 10 years, low summer vitamin D was linked to more fractures and deaths, but low winter levels weren't. Timing matters.
 slug: vitamin-d-summer-levels
 date: 2026-12-02
 topic: vitamins-iv-supplements

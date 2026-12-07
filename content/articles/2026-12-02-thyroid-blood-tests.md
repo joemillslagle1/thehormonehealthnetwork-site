@@ -1,6 +1,7 @@
 ---
 title: Thyroid Blood Tests Explained: TSH, Free T4, T3, Reverse T3 and Antibodies
-seo_title: Thyroid Blood Tests Explained: What TSH, Free T4, T3, Reverse T3 and TPO Antibodies Mean
+seo_title: Thyroid Blood Tests: TSH, Free T4, T3 & Antibodies
+description: Thyroid labs can feel like alphabet soup. Learn what TSH, free T4, T3, reverse T3 and antibodies measure, which matter most, and how to avoid a false result.
 slug: thyroid-blood-tests-explained
 date: 2026-12-02
 topic: thyroid-metabolism

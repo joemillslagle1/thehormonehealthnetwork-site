@@ -1,6 +1,7 @@
 ---
 title: The Estrogen Patch Shortage Is Spreading. Here's What to Do if Your Pharmacy Is Out
-seo_title: Estrogen Patch Shortage 2026: Why It's Happening & What to Do
+seo_title: Estrogen Patch Shortage 2026: What to Do If Yours Is Out
+description: A months-long estrogen patch shortage is spreading to other hormone therapy forms. Here's a practical game plan if your pharmacy is out, so you don't just quit.
 slug: estrogen-patch-shortage
 date: 2026-11-13
 topic: menopause-hrt

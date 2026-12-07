@@ -1,6 +1,7 @@
 ---
 title: Modafinil vs. Caffeine: Same Goal, Very Different Tools
-seo_title: Modafinil vs Caffeine: How They Work, Half-Life, Uses & Risks
+seo_title: Modafinil vs Caffeine: How They Differ, Uses & Risks
+description: Modafinil is sold as "clean focus," but how does it really compare with coffee? See how each works, who modafinil is approved for, and the risks to know.
 slug: modafinil-vs-caffeine
 date: 2026-11-12
 topic: sleep-energy-recovery

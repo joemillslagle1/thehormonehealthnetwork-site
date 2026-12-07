@@ -1,6 +1,7 @@
 ---
 title: Can Gut Bacteria Help With Menopause Symptoms? A New Trial Says... a Little
-seo_title: Probiotics for Menopause Symptoms: 245-Woman Randomized Trial Results Explained
+seo_title: Probiotics for Menopause Symptoms: 245-Woman Trial
+description: In a 3-month trial of 245 women, a daily probiotic improved menopause symptoms slightly more than placebo, mostly sleep and mood, but not hot flashes.
 slug: probiotics-menopause-symptoms
 date: 2026-12-05
 topic: menopause-hrt

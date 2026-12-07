@@ -1,6 +1,7 @@
 ---
 title: Zepbound vs Wegovy, Finally Head-to-Head. Here's What SURMOUNT-5 Found
-seo_title: Tirzepatide vs Semaglutide (Zepbound vs Wegovy): SURMOUNT-5 Results Explained
+seo_title: Zepbound vs Wegovy: SURMOUNT-5 Head-to-Head Results
+description: In a 72-week head-to-head trial of 751 adults, tirzepatide led to about 20.2% weight loss vs 13.7% for semaglutide. Here's the fine print behind the headline.
 slug: tirzepatide-vs-semaglutide-surmount-5
 date: 2026-12-01
 topic: glp1-weight-loss

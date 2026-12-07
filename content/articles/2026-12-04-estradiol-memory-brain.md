@@ -1,6 +1,7 @@
 ---
 title: Menopause, Hormones and Your Brain. Does the Type of Hormone Therapy Matter?
-seo_title: Estradiol Hormone Therapy and Memory: New Menopause Brain Research (Neuroscience 2026)
+seo_title: Estradiol Hormone Therapy and Memory: Menopause Study
+description: In about 14,000 women, estradiol-based hormone therapy was tied to better episodic memory than mixed-estrogen products. The data aren't peer reviewed yet.
 slug: estradiol-memory-brain
 date: 2026-12-04
 topic: menopause-hrt

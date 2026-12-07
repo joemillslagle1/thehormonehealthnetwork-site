@@ -1,6 +1,7 @@
 ---
 title: Fiber vs. PCOS Hormones? A New Study in Science Says Your Gut Is in on It
-seo_title: Fiber Blend Lowered Androgens in PCOS (PMOS): New Science Study Explained
+seo_title: Fiber Blend and PCOS Androgens: New Science Study
+description: In a 12-week trial, women with PCOS taking a daily three-fiber blend had lower androgens and better ovulation, and a gut bacterium did the work. See how.
 slug: pcos-fiber-androgens
 date: 2026-11-21
 topic: thyroid-metabolism

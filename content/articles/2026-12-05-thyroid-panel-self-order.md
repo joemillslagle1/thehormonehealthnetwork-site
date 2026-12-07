@@ -1,6 +1,7 @@
 ---
 title: Ordering Your Own Thyroid Panel: TSH, Free T4, Free T3 and Antibodies (and When TSH Alone Falls Short)
-seo_title: Self-Order Thyroid Panel: TSH vs Free T4, Free T3 and TPO Antibodies, Cost, Prep and When TSH Alone Misses Things
+seo_title: Self-Order Thyroid Panel: TSH, Free T4, T3 & Antibodies
+description: You can order a thyroid panel online for $49 to $247. See what the American Thyroid Association says, when TSH alone can mislead, and how to avoid errors.
 slug: thyroid-panel-self-order
 date: 2026-12-05
 topic: labs-testing

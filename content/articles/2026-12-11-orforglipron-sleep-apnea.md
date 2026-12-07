@@ -1,6 +1,7 @@
 ---
 title: The GLP-1 Pill Just Showed Results for Sleep Apnea
-seo_title: Orforglipron (Foundayo) for Sleep Apnea: ATTAIN-OSA Phase 3 Results Explained
+seo_title: Orforglipron for Sleep Apnea: ATTAIN-OSA Phase 3 Results
+description: In two year-long trials, people with moderate to severe sleep apnea on orforglipron had about 44% fewer breathing interruptions; 1 in 3 hit remission or mild.
 slug: orforglipron-sleep-apnea
 date: 2026-12-11
 topic: glp1-weight-loss

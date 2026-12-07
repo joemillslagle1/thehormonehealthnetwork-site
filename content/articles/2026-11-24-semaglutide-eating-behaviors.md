@@ -1,6 +1,7 @@
 ---
 title: Weight-Loss Meds and Your Relationship With Food: What a New Semaglutide Study Found
-seo_title: Semaglutide and Eating Behaviors: Loss-of-Control Eating & Body Image (Penn Study)
+seo_title: Semaglutide and Eating Behaviors: Penn Medicine Study
+description: A 60-week Penn trial looked past the scale: semaglutide users had bigger drops in loss-of-control eating, eating disorder symptoms and body image worries.
 slug: semaglutide-eating-behaviors
 date: 2026-11-24
 topic: glp1-weight-loss

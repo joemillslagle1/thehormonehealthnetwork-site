@@ -1,6 +1,7 @@
 ---
 title: HHS Opens the Door for Pharmacies to Compound 6 Popular Peptides. Here's What That Does and Doesn't Mean
-seo_title: HHS Lets Pharmacies Compound BPC-157, TB-500 & 4 More Peptides: What It Means
+seo_title: HHS Peptide Compounding: BPC-157, TB-500 & 4 More
+description: HHS opened a compounding path for six popular peptides, including BPC-157 and TB-500. It isn't FDA approval, and human research is thin. Here's what it means.
 slug: hhs-compounding-six-peptides
 date: 2026-11-11
 topic: peptides

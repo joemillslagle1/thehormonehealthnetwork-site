@@ -1,6 +1,7 @@
 ---
 title: Rough Nights and More Hot Flashes? New Research Says They Travel Together
-seo_title: Poor Sleep and Hot Flashes: Sleep Quality Strongest Factor in Menopause Study
+seo_title: Poor Sleep and Hot Flashes: What the Menopause Study Found
+description: Of diet, exercise and sleep, sleep quality had the strongest link to how often hot flashes hit and how disruptive they were in an Australian study.
 slug: sleep-quality-hot-flashes
 date: 2026-11-28
 topic: menopause-hrt

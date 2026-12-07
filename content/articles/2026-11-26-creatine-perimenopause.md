@@ -1,6 +1,7 @@
 ---
 title: Lifting Plus Creatine in Perimenopause? A New 6-Week Study Weighs In
-seo_title: Creatine and Strength Training in Perimenopause: New UNC Study Results
+seo_title: Creatine and Lifting in Perimenopause: UNC 6-Week Study
+description: Women in perimenopause who lifted heavy got stronger in 6 weeks in a small UNC study. Only those adding creatine also showed a measurable muscle size gain.
 slug: creatine-lifting-perimenopause
 date: 2026-11-26
 topic: menopause-hrt

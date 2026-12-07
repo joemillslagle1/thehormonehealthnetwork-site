@@ -1,6 +1,7 @@
 ---
 title: The Coronary Calcium Score: What a Quick Heart Scan Tells You (and What It Doesn't)
-seo_title: Coronary Calcium Score (CAC) Guide: Cost, Self-Referral, Radiation and What 0, 1-99 and 100+ Mean
+seo_title: Coronary Calcium Score (CAC): Cost, Radiation & Meaning
+description: A CAC scan is a quick, no-dye CT that counts calcified plaque. See what 0, 1-99 and 100+ mean, the 2026 guideline, cost, radiation and where it falls short.
 slug: coronary-calcium-score-guide
 date: 2026-12-05
 topic: labs-testing

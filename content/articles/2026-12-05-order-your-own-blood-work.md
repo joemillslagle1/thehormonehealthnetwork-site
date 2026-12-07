@@ -1,6 +1,7 @@
 ---
 title: Ordering Your Own Blood Work: Quest, Labcorp, State Rules, Prices and a Solid Baseline Panel
-seo_title: Order Your Own Blood Tests Online: Quest vs Labcorp OnDemand, State Restrictions, Prices and What a Baseline Panel Should Include
+seo_title: Order Your Own Blood Tests: Quest vs Labcorp & Prices
+description: You can buy blood tests online and show up at a lab. See how Quest and Labcorp work, state rules, prices, and what a solid baseline panel includes.
 slug: order-your-own-blood-work
 date: 2026-12-05
 topic: labs-testing

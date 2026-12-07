@@ -1,6 +1,7 @@
 ---
 title: A1c, Fasting Insulin and HOMA-IR: How to Check Your Blood Sugar Health Before It's a Problem
-seo_title: A1c, Fasting Insulin and HOMA-IR Explained: Cost, How to Order, Prep, Normal Ranges and GLP-1 Tie-In
+seo_title: A1c, Fasting Insulin & HOMA-IR: Tests, Cost & Ranges
+description: A1c shows average blood sugar; fasting insulin and HOMA-IR aim to catch insulin resistance earlier. See what each measures, how to order, cost and cutoffs.
 slug: a1c-fasting-insulin-homa-ir
 date: 2026-12-05
 topic: labs-testing

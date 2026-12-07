@@ -1,0 +1,1027 @@
+# SEO topic queue: hormone information hub (LIVE QUEUE, read by the daily publisher)
+
+Re-paced Dec 6, 2026 (America/New_York) after Joe approved the plan. Companion to `hormone_information_plan.md`. **Pace: 2 pages a day, starting Dec 8, 2026, in addition to the post-linked news articles.** Items are in publishing order (`seq`), each with a `release` date. `python3 tools/seo_queue.py due` prints what to write today.
+
+## How to read this
+
+- **status:** `staged` (written, `draft: true` in content/, release by running `python3 tools/seo_queue.py release <id>`), `open` (not written yet), `used` (live; file and URL recorded), `skipped`.
+- **seq / release:** publishing order and target date (2 per day). If a day is missed, the next run catches up on the oldest unreleased items first (max 4 in one run).
+- **url:** live URL. New sections (`/hormones/`, `/glands/`, `/conditions/`, `/symptoms/`, `/life-stages/`) are built; each stays hidden from nav, topics index and sitemap until it has a published pillar or article.
+- **kw:** target keyword and close variants (hypotheses, not measured volumes).
+- **links:** existing article slugs to link. Verify each slug exists in content/articles/ (`tools/check_links.py` fails on a bad link). Links to future-dated pages show as plain text until live.
+- **Quality gate for every page:** 1,200+ words (profiles 1,400-2,000), one original element (table, chart, tool link or evidence grade) the top-10 pages lack, every claim cited from PubMed, guideline bodies, MedlinePlus, NIDDK, NIH, FDA or DailyMed, `tools/verify_sources.py` PASS, no company promotion beyond the approved Prenuvo (scan/MRI) and Superpower (DEXA) links, never mention Ignite, no GetBloodWorx promotion, politically neutral, graphics Pillow only. Byline is the brand byline (added by the build). No "medically reviewed" claim anywhere.
+- **Where to write it:** `/hormones/<x>/`, `/glands/<x>/`, `/symptoms/<x>/`, `/life-stages/<x>/` and `/labs-testing/<x>/` are normal articles: `content/articles/<date>-<slug>.md` with `topic:` set to the first URL segment and `slug:` the last segment. `U-*` hub-pillars and `P-04` (/glands/) are pillars: `content/pillars/<topic>.md` (no `hero`, front matter in `content/pillars/hormones.md`). Set `description:` (about 150 characters), `seo_title:` (60 characters or fewer) and `dek:` on every page.
+- On hold (not scheduled): all 30 condition pages. Blocked: the glossary (needs the engine). Skipped: C-peptide-vs-steroid-hormones (merged into /hormones/types/).
+
+## Counts
+
+| Type | Pages |
+|---|---|
+| hormone-profile | 44 |
+| condition | 30 |
+| symptom | 26 |
+| test | 16 |
+| comparison | 14 |
+| gland | 14 |
+| hub-pillar | 13 |
+| life-stage | 12 |
+| lifestyle | 12 |
+| cluster | 6 |
+| pillar | 4 |
+| original-data | 2 |
+| glossary | 1 |
+| **Total in this queue** | **194** |
+
+Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. Skipped: 1.
+
+| Phase | Pages |
+|---|---|
+| Phase 1: Foundation (Dec 8 to Jan 1, 2 pages/day) | 50 |
+| Phase 2: Expansion (Jan 2 to Jan 30, 2 pages/day) | 58 |
+| Phase 3: Depth (Jan 31 to Feb 26, 2 pages/day) | 53 |
+| Phase 4: Authority (after Phase 3) | 1 |
+
+## Phase 1: Foundation (Dec 8 to Jan 1, 2 pages/day)
+
+- **P-01** | status: staged | seq: 1 | release: 2026-12-08 | type: pillar | url: `/hormones/`
+  - title: Hormones: The Complete Guide to Types, Functions, the Full List and What Throws Them Off
+  - kw: hormone information; what are hormones; types of hormones; hormones and their functions; what is hormones in human body
+  - PAA / people-also-search it answers: What are the 7 hormones and their functions? / What can mess your hormones up? / What are 5 hormones in the body? / What are the four types of hormones?
+  - link: all Phase 1 profiles, /tools/lab-ranges/, labs-testing hub
+  - staged: content/pillars/hormones.md
+  - note: Written, source-verified (verify_sources PASS) and second-read. Staged as draft: true. Release with `python3 tools/seo_queue.py release P-01`. Pillar body renders on the /hormones/ hub above the card grid.
+- **P-02** | status: staged | seq: 2 | release: 2026-12-08 | type: pillar | url: `/hormones/list/`
+  - title: List of Hormones in the Human Body and What Each One Does
+  - kw: list of hormones in human body; list of hormones in human body and their functions; hormones and their functions
+  - PAA / people-also-search it answers: What are the 7 hormones and their functions?
+  - link: every /hormones/<x>/ profile; /glands/
+  - staged: content/articles/2026-12-08-hormones-list.md
+  - note: Written, source-verified (verify_sources PASS) and second-read. Staged as draft: true. Release with `python3 tools/seo_queue.py release P-02`. Static grouped tables; a sortable Hormone Explorer is a later upgrade.
+- **P-03** | status: staged | seq: 3 | release: 2026-12-09 | type: pillar | url: `/hormones/types/`
+  - title: Types of Hormones: Peptide, Steroid, Amine and Eicosanoid, Explained
+  - kw: types of hormones; 4 types of hormones; classification of hormones
+  - PAA / people-also-search it answers: What are the four types of hormones?
+  - link: /hormones/peptide-vs-steroid-hormones/, insulin, cortisol, adrenaline, thyroid-hormones
+  - staged: content/articles/2026-12-09-hormones-types.md
+  - note: Written, source-verified (verify_sources PASS) and second-read. Staged as draft: true. Release with `python3 tools/seo_queue.py release P-03`.
+- **P-04** | status: open | seq: 4 | release: 2026-12-09 | type: pillar | url: `/glands/`
+  - title: The Endocrine System: Glands, Hormones and How It Works
+  - kw: endocrine system; endocrine glands and their hormones; what is the endocrine system
+  - link: every /glands/<x>/ page; pillar
+  - note: Uses endocrine-system-map.png. Compare Cleveland Clinic 21201-endocrine-system.
+- **H-cortisol** | status: open | seq: 5 | release: 2026-12-10 | type: hormone-profile | url: `/hormones/cortisol/`
+  - title: Cortisol: The Stress Hormone, Explained (High, Low, Testing and Myths)
+  - kw: cortisol function; high cortisol symptoms; low cortisol symptoms; cortisol levels
+  - link: sleep-regularity-longevity, earlier-bedtime-weight-loss
+- **H-insulin** | status: open | seq: 6 | release: 2026-12-10 | type: hormone-profile | url: `/hormones/insulin/`
+  - title: Insulin: What It Does, High vs Low Levels, and Insulin Resistance
+  - kw: insulin function; what does insulin do; insulin resistance symptoms
+  - link: a1c-fasting-insulin-homa-ir, berberine-natures-ozempic, tirzepatide-vs-semaglutide-surmount-5
+- **H-testosterone** | status: open | seq: 7 | release: 2026-12-11 | type: hormone-profile | url: `/hormones/testosterone/`
+  - title: Testosterone: What It Does in Men and Women, Low T Signs and Normal Levels
+  - kw: testosterone function; low testosterone symptoms; testosterone levels by age
+  - link: total-free-testosterone-blood-test, low-testosterone-by-age, testosterone-women-vs-men, labs-before-and-on-trt
+- **H-estrogen** | status: open | seq: 8 | release: 2026-12-11 | type: hormone-profile | url: `/hormones/estrogen/`
+  - title: Estrogen: Types, Functions, High vs Low Signs (and Why Men Need It Too)
+  - kw: estrogen function; low estrogen symptoms; high estrogen symptoms; types of estrogen
+  - link: estradiol-mens-labs, estradiol-memory-brain, perimenopause-starts-earlier
+- **H-progesterone** | status: open | seq: 9 | release: 2026-12-12 | type: hormone-profile | url: `/hormones/progesterone/`
+  - title: Progesterone: What It Does, Low Progesterone Signs and Testing
+  - kw: progesterone function; low progesterone symptoms; progesterone levels
+  - link: hrt-boxed-warning-update, menopause-insomnia-cbt-i
+- **H-thyroid-hormones** | status: open | seq: 10 | release: 2026-12-12 | type: hormone-profile | url: `/hormones/thyroid-hormones/`
+  - title: Thyroid Hormones (T4 and T3): What They Do and How Doctors Measure Them
+  - kw: thyroid hormones function; T3 vs T4; thyroid hormone levels
+  - link: thyroid-blood-tests-explained, thyroid-panel-self-order, levothyroxine-t4-quality-of-life, coffee-levothyroxine-absorption
+- **P-05** | status: open | seq: 11 | release: 2026-12-13 | type: cluster | url: `/hormones/hormone-imbalance/`
+  - title: Hormone Imbalance: Symptoms, Causes, Tests and What Actually Helps (Men and Women)
+  - kw: hormone imbalance symptoms; signs of hormonal imbalance; what causes hormone imbalance
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, symptoms hub, lab-ranges tool, order-your-own-blood-work
+  - note: High-volume head term. Healthline and CC own it with short thin pages. Beat them with a symptom-by-hormone table, men vs women split, test timing, and a clear 'imbalance is not a diagnosis' framing.
+- **P-06** | status: open | seq: 12 | release: 2026-12-13 | type: cluster | url: `/hormones/what-messes-up-your-hormones/`
+  - title: What Can Mess Up Your Hormones? 12 Everyday Causes, Ranked by How Strong the Evidence Is
+  - kw: what can mess your hormones up; what disrupts hormones; things that throw off hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: sleep-regularity-longevity, endocrine-disrupting-chemicals-report, biotin-thyroid-lab-interference, pcos-fiber-androgens
+  - note: Our edge: grade each cause by evidence type (human RCT, cohort, animal, lab). Original 'evidence strength' table.
+- **H-tsh** | status: open | seq: 13 | release: 2026-12-14 | type: hormone-profile | url: `/hormones/tsh/`
+  - title: TSH (Thyroid-Stimulating Hormone): What It Is and What a High or Low TSH Means
+  - kw: what is TSH; high TSH meaning; low TSH meaning; normal TSH range
+  - link: thyroid-blood-tests-explained, biotin-thyroid-lab-interference
+- **H-growth-hormone** | status: open | seq: 14 | release: 2026-12-14 | type: hormone-profile | url: `/hormones/growth-hormone/`
+  - title: Growth Hormone: What It Does in Adults, Low GH Signs, and the Anti-Aging Claims
+  - kw: growth hormone function adults; low growth hormone symptoms; HGH
+  - link: tesamorelin-belly-fat-peptide, teriparatide-bone-building-peptide
+- **H-melatonin** | status: open | seq: 15 | release: 2026-12-15 | type: hormone-profile | url: `/hormones/melatonin/`
+  - title: Melatonin: Hormone, Not a Sleeping Pill. What It Really Does and When Timing Matters
+  - kw: what is melatonin; melatonin hormone function; how much melatonin
+  - link: sleep-regularity-longevity, earlier-bedtime-weight-loss
+- **H-oxytocin** | status: open | seq: 16 | release: 2026-12-15 | type: hormone-profile | url: `/hormones/oxytocin/`
+  - title: Oxytocin: The 'Love Hormone' Explained (Childbirth, Bonding and What's Hype)
+  - kw: oxytocin function; what is oxytocin; how to increase oxytocin
+  - link: —
+- **H-adrenaline** | status: open | seq: 17 | release: 2026-12-16 | type: hormone-profile | url: `/hormones/adrenaline/`
+  - title: Adrenaline (Epinephrine): The Fight-or-Flight Hormone and How It Differs From Cortisol
+  - kw: adrenaline function; what does adrenaline do; adrenaline vs cortisol
+  - link: —
+- **H-dhea** | status: open | seq: 18 | release: 2026-12-16 | type: hormone-profile | url: `/hormones/dhea/`
+  - title: DHEA and DHEA-S: What They Are, Testing, and the Supplement Question
+  - kw: what is DHEA; DHEA-S levels; DHEA supplement
+  - link: biomarker_series_queue item DHEA-sulfate
+- **G-hypothalamus** | status: open | seq: 19 | release: 2026-12-17 | type: gland | url: `/glands/hypothalamus/`
+  - title: Hypothalamus: Location, Hormones, Function and What Can Go Wrong
+  - kw: hypothalamus gland function; hypothalamus hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-pituitary** | status: open | seq: 20 | release: 2026-12-17 | type: gland | url: `/glands/pituitary/`
+  - title: Pituitary: Location, Hormones, Function and What Can Go Wrong
+  - kw: pituitary gland function; pituitary hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-thyroid** | status: open | seq: 21 | release: 2026-12-18 | type: gland | url: `/glands/thyroid/`
+  - title: Thyroid: Location, Hormones, Function and What Can Go Wrong
+  - kw: thyroid gland function; thyroid hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-adrenals** | status: open | seq: 22 | release: 2026-12-18 | type: gland | url: `/glands/adrenals/`
+  - title: Adrenals: Location, Hormones, Function and What Can Go Wrong
+  - kw: adrenals gland function; adrenals hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-pancreas** | status: open | seq: 23 | release: 2026-12-19 | type: gland | url: `/glands/pancreas/`
+  - title: Pancreas: Location, Hormones, Function and What Can Go Wrong
+  - kw: pancreas gland function; pancreas hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **U-testosterone-trt** | status: open | seq: 24 | release: 2026-12-19 | type: hub-pillar | url: `/testosterone-trt/`
+  - title: Testosterone and TRT: The Complete Guide (Low T, Labs, Forms, Risks)
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub. gap_topic_queue #2 covers 'Starting TRT'; this is the umbrella
+- **U-menopause-hrt** | status: open | seq: 25 | release: 2026-12-20 | type: hub-pillar | url: `/menopause-hrt/`
+  - title: Menopause and Hormone Therapy: The Complete Guide (Symptoms, MHT Forms, Risks, Non-Hormonal Options)
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **S-fatigue** | status: open | seq: 26 | release: 2026-12-20 | type: symptom | url: `/symptoms/fatigue/`
+  - title: Fatigue: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: fatigue hormone imbalance; fatigue causes; what hormone causes fatigue
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-hot-flashes** | status: open | seq: 27 | release: 2026-12-21 | type: symptom | url: `/symptoms/hot-flashes/`
+  - title: Hot Flashes: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: hot flashes hormone imbalance; hot flashes causes; what hormone causes hot flashes
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-low-libido** | status: open | seq: 28 | release: 2026-12-21 | type: symptom | url: `/symptoms/low-libido/`
+  - title: Low Libido: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: low libido hormone imbalance; low libido causes; what hormone causes low libido
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-weight-gain** | status: open | seq: 29 | release: 2026-12-22 | type: symptom | url: `/symptoms/weight-gain/`
+  - title: Weight Gain: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: weight gain hormone imbalance; weight gain causes; what hormone causes weight gain
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-irregular-periods** | status: open | seq: 30 | release: 2026-12-22 | type: symptom | url: `/symptoms/irregular-periods/`
+  - title: Irregular Periods: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: irregular periods hormone imbalance; irregular periods causes; what hormone causes irregular periods
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **L-menstrual-cycle-hormones** | status: open | seq: 31 | release: 2026-12-23 | type: life-stage | url: `/life-stages/menstrual-cycle-hormones/`
+  - title: Menstrual Cycle Hormones: What Changes and What's Normal
+  - kw: menstrual cycle hormones; hormones menstrual cycle hormones
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-perimenopause-symptoms** | status: open | seq: 32 | release: 2026-12-23 | type: life-stage | url: `/life-stages/perimenopause-symptoms/`
+  - title: Perimenopause Symptoms: What Changes and What's Normal
+  - kw: perimenopause symptoms; hormones perimenopause symptoms
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-male-hormones-aging** | status: open | seq: 33 | release: 2026-12-24 | type: life-stage | url: `/life-stages/male-hormones-aging/`
+  - title: Male Hormones Aging: What Changes and What's Normal
+  - kw: male hormones aging; hormones male hormones aging
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **X-sleep-and-hormones** | status: open | seq: 34 | release: 2026-12-24 | type: lifestyle | url: `/hormones/sleep-and-hormones/`
+  - title: Sleep And Hormones: What the Research Shows
+  - kw: sleep and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-endocrine-disruptors-guide** | status: open | seq: 35 | release: 2026-12-25 | type: lifestyle | url: `/hormones/endocrine-disruptors-guide/`
+  - title: Endocrine Disruptors Guide: What the Research Shows
+  - kw: endocrine disruptors guide
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **T-cortisol-test** | status: open | seq: 36 | release: 2026-12-25 | type: test | url: `/labs-testing/cortisol-test/`
+  - title: Cortisol Test: What It Measures, Prep and How to Read It
+  - kw: cortisol test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+  - note: Overlaps queued item: biomarker queue: Cortisol (morning). Write once; do not duplicate.
+- **T-tsh-test** | status: open | seq: 37 | release: 2026-12-26 | type: test | url: `/labs-testing/tsh-test/`
+  - title: Tsh Test: What It Measures, Prep and How to Read It
+  - kw: tsh test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+  - note: Overlaps queued item: biomarker queue: TSH. Write once; do not duplicate.
+- **T-hormone-blood-test-prep-checklist** | status: open | seq: 38 | release: 2026-12-26 | type: test | url: `/labs-testing/hormone-blood-test-prep-checklist/`
+  - title: Hormone Blood Test Prep Checklist: What It Measures, Prep and How to Read It
+  - kw: hormone blood test prep checklist
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+  - note: Overlaps queued item: tool candidate. Write once; do not duplicate.
+- **T-how-to-read-hormone-blood-test-results** | status: open | seq: 39 | release: 2026-12-27 | type: test | url: `/labs-testing/how-to-read-hormone-blood-test-results/`
+  - title: How To Read Hormone Blood Test Results: What It Measures, Prep and How to Read It
+  - kw: how to read hormone blood test results
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **C-hormones-vs-neurotransmitters** | status: open | seq: 40 | release: 2026-12-27 | type: comparison | url: `/hormones/hormones-vs-neurotransmitters/`
+  - title: Hormones Vs Neurotransmitters: Side-by-Side Comparison Table
+  - kw: hormones vs neurotransmitters; difference between hormones and neurotransmitters
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **H-glucagon** | status: open | seq: 41 | release: 2026-12-28 | type: hormone-profile | url: `/hormones/glucagon/`
+  - title: Glucagon: What It Does, High vs Low Levels and Testing
+  - kw: glucagon function; high glucagon; low glucagon; glucagon test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-fsh** | status: open | seq: 42 | release: 2026-12-28 | type: hormone-profile | url: `/hormones/fsh/`
+  - title: FSH (Follicle-Stimulating Hormone): What It Does, High vs Low Levels and Testing
+  - kw: fsh function; high fsh; low fsh; fsh test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-lh** | status: open | seq: 43 | release: 2026-12-29 | type: hormone-profile | url: `/hormones/lh/`
+  - title: LH (Luteinizing Hormone): What It Does, High vs Low Levels and Testing
+  - kw: lh function; high lh; low lh; lh test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-prolactin** | status: open | seq: 44 | release: 2026-12-29 | type: hormone-profile | url: `/hormones/prolactin/`
+  - title: Prolactin: What It Does, High vs Low Levels and Testing
+  - kw: prolactin function; high prolactin; low prolactin; prolactin test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-leptin** | status: open | seq: 45 | release: 2026-12-30 | type: hormone-profile | url: `/hormones/leptin/`
+  - title: Leptin: The Satiety Hormone: What It Does, High vs Low Levels and Testing
+  - kw: leptin function; high leptin; low leptin; leptin test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-ghrelin** | status: open | seq: 46 | release: 2026-12-30 | type: hormone-profile | url: `/hormones/ghrelin/`
+  - title: Ghrelin: The Hunger Hormone: What It Does, High vs Low Levels and Testing
+  - kw: ghrelin function; high ghrelin; low ghrelin; ghrelin test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-glp-1** | status: open | seq: 47 | release: 2026-12-31 | type: hormone-profile | url: `/hormones/glp-1/`
+  - title: GLP-1: The Gut Hormone Behind Ozempic, Wegovy and Zepbound: What It Does, High vs Low Levels and Testing
+  - kw: glp-1 function; high glp-1; low glp-1; glp-1 test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-igf-1** | status: open | seq: 48 | release: 2026-12-31 | type: hormone-profile | url: `/hormones/igf-1/`
+  - title: IGF-1: What It Does, High vs Low Levels and Testing
+  - kw: igf-1 function; high igf-1; low igf-1; igf-1 test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **G-ovaries** | status: open | seq: 49 | release: 2027-01-01 | type: gland | url: `/glands/ovaries/`
+  - title: Ovaries: Location, Hormones, Function and What Can Go Wrong
+  - kw: ovaries gland function; ovaries hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-testes** | status: open | seq: 50 | release: 2027-01-01 | type: gland | url: `/glands/testes/`
+  - title: Testes: Location, Hormones, Function and What Can Go Wrong
+  - kw: testes gland function; testes hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+
+## Phase 2: Expansion (Jan 2 to Jan 30, 2 pages/day)
+
+- **H-gip** | status: open | seq: 51 | release: 2027-01-02 | type: hormone-profile | url: `/hormones/gip/`
+  - title: GIP: The Other Gut Hormone (Why Tirzepatide Hits Two): What It Does, High vs Low Levels and Testing
+  - kw: gip function; high gip; low gip; gip test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-parathyroid-hormone** | status: open | seq: 52 | release: 2027-01-02 | type: hormone-profile | url: `/hormones/parathyroid-hormone/`
+  - title: Parathyroid Hormone (PTH): What It Does, High vs Low Levels and Testing
+  - kw: parathyroid hormone function; high parathyroid hormone; low parathyroid hormone; parathyroid hormone test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-calcitonin** | status: open | seq: 53 | release: 2027-01-03 | type: hormone-profile | url: `/hormones/calcitonin/`
+  - title: Calcitonin: What It Does, High vs Low Levels and Testing
+  - kw: calcitonin function; high calcitonin; low calcitonin; calcitonin test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-aldosterone** | status: open | seq: 54 | release: 2027-01-03 | type: hormone-profile | url: `/hormones/aldosterone/`
+  - title: Aldosterone: What It Does, High vs Low Levels and Testing
+  - kw: aldosterone function; high aldosterone; low aldosterone; aldosterone test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-adh-vasopressin** | status: open | seq: 55 | release: 2027-01-04 | type: hormone-profile | url: `/hormones/adh-vasopressin/`
+  - title: ADH (Vasopressin): What It Does, High vs Low Levels and Testing
+  - kw: adh function; high adh; low adh; adh test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-shbg** | status: open | seq: 56 | release: 2027-01-04 | type: hormone-profile | url: `/hormones/shbg/`
+  - title: SHBG (Sex Hormone-Binding Globulin): What It Does, High vs Low Levels and Testing
+  - kw: shbg function; high shbg; low shbg; shbg test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-amh** | status: open | seq: 57 | release: 2027-01-05 | type: hormone-profile | url: `/hormones/amh/`
+  - title: AMH (Anti-Mullerian Hormone): What It Does, High vs Low Levels and Testing
+  - kw: amh function; high amh; low amh; amh test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-hcg** | status: open | seq: 58 | release: 2027-01-05 | type: hormone-profile | url: `/hormones/hcg/`
+  - title: hCG: What It Does, High vs Low Levels and Testing
+  - kw: hcg function; high hcg; low hcg; hcg test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-dht** | status: open | seq: 59 | release: 2027-01-06 | type: hormone-profile | url: `/hormones/dht/`
+  - title: DHT (Dihydrotestosterone): What It Does, High vs Low Levels and Testing
+  - kw: dht function; high dht; low dht; dht test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **H-erythropoietin** | status: open | seq: 60 | release: 2027-01-06 | type: hormone-profile | url: `/hormones/erythropoietin/`
+  - title: Erythropoietin (EPO): What It Does, High vs Low Levels and Testing
+  - kw: erythropoietin function; high erythropoietin; low erythropoietin; erythropoietin test
+  - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
+- **P-07** | status: open | seq: 61 | release: 2027-01-07 | type: cluster | url: `/hormones/hormone-feedback-loops/`
+  - title: Hormone Feedback Loops: How the HPT, HPA and HPG Axes Keep You in Balance
+  - kw: hormone feedback loop; hypothalamic pituitary adrenal axis; negative feedback hormones
+  - link: pillar, cortisol, thyroid-hormones, testosterone, estrogen
+  - note: Uses thyroid-feedback-loop.png plus two new Pillow diagrams (HPA, HPG).
+- **P-08** | status: open | seq: 62 | release: 2027-01-07 | type: cluster | url: `/hormones/normal-hormone-levels-chart/`
+  - title: Normal Hormone Levels by Age and Sex: A Cited Chart (and Why Your Lab's Range Wins)
+  - kw: normal hormone levels chart; hormone levels by age; female hormone levels chart
+  - link: /tools/lab-ranges/, order-your-own-blood-work
+  - note: Only ranges that can be cited (same rule as the lab tool). Link every row to the tool. High-intent, high-risk: needs medical-review option.
+- **P-09** | status: open | seq: 63 | release: 2027-01-08 | type: cluster | url: `/hormones/happy-hormones/`
+  - title: 'Happy Hormones': Dopamine, Serotonin, Oxytocin and Endorphins (Which Are Actually Hormones?)
+  - kw: happy hormones; feel good hormones; dopamine serotonin oxytocin endorphins
+  - link: oxytocin, melatonin, cortisol
+  - note: Healthline ranks for this. Ours must separate neurotransmitter vs hormone honestly and avoid hack-your-hormones overpromising.
+- **P-10** | status: open | seq: 64 | release: 2027-01-08 | type: cluster | url: `/hormones/hormones-and-weight/`
+  - title: Hormones and Weight: Insulin, Leptin, Ghrelin, Cortisol, Thyroid and GLP-1
+  - kw: hormones and weight gain; hormones that cause weight gain; hunger hormones
+  - link: leptin, ghrelin, insulin, cortisol, glp-1, menopause-belly-fat, tirzepatide-vs-semaglutide-surmount-5
+  - note: Bridges our GLP-1 hub to the hormone basics. Strong cross-hub linker.
+- **C-estrogen-vs-progesterone** | status: open | seq: 65 | release: 2027-01-09 | type: comparison | url: `/hormones/estrogen-vs-progesterone/`
+  - title: Estrogen Vs Progesterone: Side-by-Side Comparison Table
+  - kw: estrogen vs progesterone; difference between estrogen and progesterone
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-testosterone-vs-estrogen** | status: open | seq: 66 | release: 2027-01-09 | type: comparison | url: `/hormones/testosterone-vs-estrogen/`
+  - title: Testosterone Vs Estrogen: Side-by-Side Comparison Table
+  - kw: testosterone vs estrogen; difference between testosterone and estrogen
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-cortisol-vs-adrenaline** | status: open | seq: 67 | release: 2027-01-10 | type: comparison | url: `/hormones/cortisol-vs-adrenaline/`
+  - title: Cortisol Vs Adrenaline: Side-by-Side Comparison Table
+  - kw: cortisol vs adrenaline; difference between cortisol and adrenaline
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-t3-vs-t4** | status: open | seq: 68 | release: 2027-01-10 | type: comparison | url: `/hormones/t3-vs-t4/`
+  - title: T3 Vs T4: Side-by-Side Comparison Table
+  - kw: t3 vs t4; difference between t3 and t4
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-insulin-vs-glucagon** | status: open | seq: 69 | release: 2027-01-11 | type: comparison | url: `/hormones/insulin-vs-glucagon/`
+  - title: Insulin Vs Glucagon: Side-by-Side Comparison Table
+  - kw: insulin vs glucagon; difference between insulin and glucagon
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-bioidentical-vs-synthetic-hormones** | status: open | seq: 70 | release: 2027-01-11 | type: comparison | url: `/hormones/bioidentical-vs-synthetic-hormones/`
+  - title: Bioidentical Vs Synthetic Hormones: Side-by-Side Comparison Table
+  - kw: bioidentical vs synthetic hormones; difference between bioidentical and synthetic hormones
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-hypothyroidism-vs-hyperthyroidism** | status: open | seq: 71 | release: 2027-01-12 | type: comparison | url: `/hormones/hypothyroidism-vs-hyperthyroidism/`
+  - title: Hypothyroidism Vs Hyperthyroidism: Side-by-Side Comparison Table
+  - kw: hypothyroidism vs hyperthyroidism; difference between hypothyroidism and hyperthyroidism
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-perimenopause-vs-menopause** | status: open | seq: 72 | release: 2027-01-12 | type: comparison | url: `/hormones/perimenopause-vs-menopause/`
+  - title: Perimenopause Vs Menopause: Side-by-Side Comparison Table
+  - kw: perimenopause vs menopause; difference between perimenopause and menopause
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **G-parathyroids** | status: open | seq: 73 | release: 2027-01-13 | type: gland | url: `/glands/parathyroids/`
+  - title: Parathyroids: Location, Hormones, Function and What Can Go Wrong
+  - kw: parathyroids gland function; parathyroids hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-adipose-tissue** | status: open | seq: 74 | release: 2027-01-13 | type: gland | url: `/glands/adipose-tissue/`
+  - title: Adipose Tissue: Location, Hormones, Function and What Can Go Wrong
+  - kw: adipose tissue gland function; adipose tissue hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-gut-hormones** | status: open | seq: 75 | release: 2027-01-14 | type: gland | url: `/glands/gut-hormones/`
+  - title: Gut Hormones: Location, Hormones, Function and What Can Go Wrong
+  - kw: gut hormones gland function; gut hormones hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **S-cant-lose-weight** | status: open | seq: 76 | release: 2027-01-14 | type: symptom | url: `/symptoms/cant-lose-weight/`
+  - title: Cant Lose Weight: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: cant lose weight hormone imbalance; cant lose weight causes; what hormone causes cant lose weight
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-belly-fat** | status: open | seq: 77 | release: 2027-01-15 | type: symptom | url: `/symptoms/belly-fat/`
+  - title: Belly Fat: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: belly fat hormone imbalance; belly fat causes; what hormone causes belly fat
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-hair-loss** | status: open | seq: 78 | release: 2027-01-15 | type: symptom | url: `/symptoms/hair-loss/`
+  - title: Hair Loss: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: hair loss hormone imbalance; hair loss causes; what hormone causes hair loss
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-night-sweats** | status: open | seq: 79 | release: 2027-01-16 | type: symptom | url: `/symptoms/night-sweats/`
+  - title: Night Sweats: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: night sweats hormone imbalance; night sweats causes; what hormone causes night sweats
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-brain-fog** | status: open | seq: 80 | release: 2027-01-16 | type: symptom | url: `/symptoms/brain-fog/`
+  - title: Brain Fog: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: brain fog hormone imbalance; brain fog causes; what hormone causes brain fog
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-mood-swings** | status: open | seq: 81 | release: 2027-01-17 | type: symptom | url: `/symptoms/mood-swings/`
+  - title: Mood Swings: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: mood swings hormone imbalance; mood swings causes; what hormone causes mood swings
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-insomnia** | status: open | seq: 82 | release: 2027-01-17 | type: symptom | url: `/symptoms/insomnia/`
+  - title: Insomnia: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: insomnia hormone imbalance; insomnia causes; what hormone causes insomnia
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-hormonal-acne** | status: open | seq: 83 | release: 2027-01-18 | type: symptom | url: `/symptoms/hormonal-acne/`
+  - title: Hormonal Acne: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: hormonal acne hormone imbalance; hormonal acne causes; what hormone causes hormonal acne
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-missed-period** | status: open | seq: 84 | release: 2027-01-18 | type: symptom | url: `/symptoms/missed-period/`
+  - title: Missed Period: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: missed period hormone imbalance; missed period causes; what hormone causes missed period
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-muscle-loss** | status: open | seq: 85 | release: 2027-01-19 | type: symptom | url: `/symptoms/muscle-loss/`
+  - title: Muscle Loss: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: muscle loss hormone imbalance; muscle loss causes; what hormone causes muscle loss
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-vaginal-dryness** | status: open | seq: 86 | release: 2027-01-19 | type: symptom | url: `/symptoms/vaginal-dryness/`
+  - title: Vaginal Dryness: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: vaginal dryness hormone imbalance; vaginal dryness causes; what hormone causes vaginal dryness
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-erectile-dysfunction-hormones** | status: open | seq: 87 | release: 2027-01-20 | type: symptom | url: `/symptoms/erectile-dysfunction-hormones/`
+  - title: Erectile Dysfunction Hormones: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: erectile dysfunction hormones hormone imbalance; erectile dysfunction hormones causes; what hormone causes erectile dysfunction hormones
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **L-puberty** | status: open | seq: 88 | release: 2027-01-20 | type: life-stage | url: `/life-stages/puberty/`
+  - title: Puberty: What Changes and What's Normal
+  - kw: puberty; hormones puberty
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-menopause-hormone-changes** | status: open | seq: 89 | release: 2027-01-21 | type: life-stage | url: `/life-stages/menopause-hormone-changes/`
+  - title: Menopause Hormone Changes: What Changes and What's Normal
+  - kw: menopause hormone changes; hormones menopause hormone changes
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-hormones-in-your-40s** | status: open | seq: 90 | release: 2027-01-21 | type: life-stage | url: `/life-stages/hormones-in-your-40s/`
+  - title: Hormones In Your 40S: What Changes and What's Normal
+  - kw: hormones in your 40s; hormones hormones in your 40s
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **X-stress-and-hormones** | status: open | seq: 91 | release: 2027-01-22 | type: lifestyle | url: `/hormones/stress-and-hormones/`
+  - title: Stress And Hormones: What the Research Shows
+  - kw: stress and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-sugar-insulin-and-hormones** | status: open | seq: 92 | release: 2027-01-22 | type: lifestyle | url: `/hormones/sugar-insulin-and-hormones/`
+  - title: Sugar Insulin And Hormones: What the Research Shows
+  - kw: sugar insulin and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-alcohol-and-hormones** | status: open | seq: 93 | release: 2027-01-23 | type: lifestyle | url: `/hormones/alcohol-and-hormones/`
+  - title: Alcohol And Hormones: What the Research Shows
+  - kw: alcohol and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-exercise-and-hormones** | status: open | seq: 94 | release: 2027-01-23 | type: lifestyle | url: `/hormones/exercise-and-hormones/`
+  - title: Exercise And Hormones: What the Research Shows
+  - kw: exercise and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-strength-training-and-hormones** | status: open | seq: 95 | release: 2027-01-24 | type: lifestyle | url: `/hormones/strength-training-and-hormones/`
+  - title: Strength Training And Hormones: What the Research Shows
+  - kw: strength training and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-medications-that-affect-hormones** | status: open | seq: 96 | release: 2027-01-24 | type: lifestyle | url: `/hormones/medications-that-affect-hormones/`
+  - title: Medications That Affect Hormones: What the Research Shows
+  - kw: medications that affect hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-supplements-that-claim-to-balance-hormones** | status: open | seq: 97 | release: 2027-01-25 | type: lifestyle | url: `/hormones/supplements-that-claim-to-balance-hormones/`
+  - title: Supplements That Claim To Balance Hormones: What the Research Shows
+  - kw: supplements that claim to balance hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **T-estradiol-test-women** | status: open | seq: 98 | release: 2027-01-25 | type: test | url: `/labs-testing/estradiol-test-women/`
+  - title: Estradiol Test Women: What It Measures, Prep and How to Read It
+  - kw: estradiol test women
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+  - note: Overlaps queued item: biomarker queue: Estradiol. Write once; do not duplicate.
+- **T-progesterone-test** | status: open | seq: 99 | release: 2027-01-26 | type: test | url: `/labs-testing/progesterone-test/`
+  - title: Progesterone Test: What It Measures, Prep and How to Read It
+  - kw: progesterone test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+  - note: Overlaps queued item: biomarker queue: Progesterone. Write once; do not duplicate.
+- **T-fsh-lh-test** | status: open | seq: 100 | release: 2027-01-26 | type: test | url: `/labs-testing/fsh-lh-test/`
+  - title: Fsh Lh Test: What It Measures, Prep and How to Read It
+  - kw: fsh lh test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-dhea-s-test** | status: open | seq: 101 | release: 2027-01-27 | type: test | url: `/labs-testing/dhea-s-test/`
+  - title: Dhea S Test: What It Measures, Prep and How to Read It
+  - kw: dhea s test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+  - note: Overlaps queued item: biomarker queue. Write once; do not duplicate.
+- **T-saliva-vs-blood-vs-urine-hormone-tests** | status: open | seq: 102 | release: 2027-01-27 | type: test | url: `/labs-testing/saliva-vs-blood-vs-urine-hormone-tests/`
+  - title: Saliva Vs Blood Vs Urine Hormone Tests: What It Measures, Prep and How to Read It
+  - kw: saliva vs blood vs urine hormone tests
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-hormone-panel-men** | status: open | seq: 103 | release: 2027-01-28 | type: test | url: `/labs-testing/hormone-panel-men/`
+  - title: Hormone Panel Men: What It Measures, Prep and How to Read It
+  - kw: hormone panel men
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-hormone-panel-women** | status: open | seq: 104 | release: 2027-01-28 | type: test | url: `/labs-testing/hormone-panel-women/`
+  - title: Hormone Panel Women: What It Measures, Prep and How to Read It
+  - kw: hormone panel women
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **U-thyroid-metabolism** | status: open | seq: 105 | release: 2027-01-29 | type: hub-pillar | url: `/thyroid-metabolism/`
+  - title: Thyroid Health: The Complete Guide (Tests, Hypo vs Hyper, Levothyroxine, Diet Myths)
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **U-glp1-weight-loss** | status: open | seq: 106 | release: 2027-01-29 | type: hub-pillar | url: `/glp1-weight-loss/`
+  - title: GLP-1 Medications: The Complete Guide (Semaglutide, Tirzepatide, Side Effects, Stopping, Muscle)
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub. gap_topic_queue #4-#7, #14, #15
+- **U-peptides** | status: open | seq: 107 | release: 2027-01-30 | type: hub-pillar | url: `/peptides/`
+  - title: Peptides: The Complete Guide (What's FDA-Approved, What Isn't, and the Evidence Bar)
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub. gap_topic_queue #8 and P1-P10
+- **U-labs-testing** | status: open | seq: 108 | release: 2027-01-30 | type: hub-pillar | url: `/labs-testing/`
+  - title: Hormone and Health Testing: The Complete Guide to Blood Tests You Can Order
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+
+## Phase 3: Depth (Jan 31 to Feb 26, 2 pages/day)
+
+- **H-vitamin-d** | status: open | seq: 109 | release: 2027-01-31 | type: hormone-profile | url: `/hormones/vitamin-d/`
+  - title: Vitamin D: What It Does and Why It Matters
+  - kw: vitamin d function; what is vitamin d
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-serotonin** | status: open | seq: 110 | release: 2027-01-31 | type: hormone-profile | url: `/hormones/serotonin/`
+  - title: Serotonin: What It Does and Why It Matters
+  - kw: serotonin function; what is serotonin
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-dopamine** | status: open | seq: 111 | release: 2027-02-01 | type: hormone-profile | url: `/hormones/dopamine/`
+  - title: Dopamine: What It Does and Why It Matters
+  - kw: dopamine function; what is dopamine
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-endorphins** | status: open | seq: 112 | release: 2027-02-01 | type: hormone-profile | url: `/hormones/endorphins/`
+  - title: Endorphins: What It Does and Why It Matters
+  - kw: endorphins function; what is endorphins
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-noradrenaline** | status: open | seq: 113 | release: 2027-02-02 | type: hormone-profile | url: `/hormones/noradrenaline/`
+  - title: Noradrenaline: What It Does and Why It Matters
+  - kw: noradrenaline function; what is noradrenaline
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-acth** | status: open | seq: 114 | release: 2027-02-02 | type: hormone-profile | url: `/hormones/acth/`
+  - title: Acth: What It Does and Why It Matters
+  - kw: acth function; what is acth
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-gnrh** | status: open | seq: 115 | release: 2027-02-03 | type: hormone-profile | url: `/hormones/gnrh/`
+  - title: Gnrh: What It Does and Why It Matters
+  - kw: gnrh function; what is gnrh
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-kisspeptin** | status: open | seq: 116 | release: 2027-02-03 | type: hormone-profile | url: `/hormones/kisspeptin/`
+  - title: Kisspeptin: What It Does and Why It Matters
+  - kw: kisspeptin function; what is kisspeptin
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-adiponectin** | status: open | seq: 117 | release: 2027-02-04 | type: hormone-profile | url: `/hormones/adiponectin/`
+  - title: Adiponectin: What It Does and Why It Matters
+  - kw: adiponectin function; what is adiponectin
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-relaxin** | status: open | seq: 118 | release: 2027-02-04 | type: hormone-profile | url: `/hormones/relaxin/`
+  - title: Relaxin: What It Does and Why It Matters
+  - kw: relaxin function; what is relaxin
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-somatostatin** | status: open | seq: 119 | release: 2027-02-05 | type: hormone-profile | url: `/hormones/somatostatin/`
+  - title: Somatostatin: What It Does and Why It Matters
+  - kw: somatostatin function; what is somatostatin
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-amylin** | status: open | seq: 120 | release: 2027-02-05 | type: hormone-profile | url: `/hormones/amylin/`
+  - title: Amylin: What It Does and Why It Matters
+  - kw: amylin function; what is amylin
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-cck** | status: open | seq: 121 | release: 2027-02-06 | type: hormone-profile | url: `/hormones/cck/`
+  - title: Cck: What It Does and Why It Matters
+  - kw: cck function; what is cck
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **H-pyy** | status: open | seq: 122 | release: 2027-02-06 | type: hormone-profile | url: `/hormones/pyy/`
+  - title: Pyy: What It Does and Why It Matters
+  - kw: pyy function; what is pyy
+  - link: relevant hub; cap at ~1,000-1,300 words unless GSC shows demand
+- **C-endocrine-vs-exocrine** | status: open | seq: 123 | release: 2027-02-07 | type: comparison | url: `/hormones/endocrine-vs-exocrine/`
+  - title: Endocrine Vs Exocrine: Side-by-Side Comparison Table
+  - kw: endocrine vs exocrine; difference between endocrine and exocrine
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-primary-vs-secondary-hypogonadism** | status: open | seq: 124 | release: 2027-02-07 | type: comparison | url: `/hormones/primary-vs-secondary-hypogonadism/`
+  - title: Primary Vs Secondary Hypogonadism: Side-by-Side Comparison Table
+  - kw: primary vs secondary hypogonadism; difference between primary and secondary hypogonadism
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-estradiol-vs-estrogen** | status: open | seq: 125 | release: 2027-02-08 | type: comparison | url: `/hormones/estradiol-vs-estrogen/`
+  - title: Estradiol Vs Estrogen: Side-by-Side Comparison Table
+  - kw: estradiol vs estrogen; difference between estradiol and estrogen
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **C-dht-vs-testosterone** | status: open | seq: 126 | release: 2027-02-08 | type: comparison | url: `/hormones/dht-vs-testosterone/`
+  - title: Dht Vs Testosterone: Side-by-Side Comparison Table
+  - kw: dht vs testosterone; difference between dht and testosterone
+  - link: the two profile pages; pillar
+  - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **G-pineal** | status: open | seq: 127 | release: 2027-02-09 | type: gland | url: `/glands/pineal/`
+  - title: Pineal: Location, Hormones, Function and What Can Go Wrong
+  - kw: pineal gland function; pineal hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-thymus** | status: open | seq: 128 | release: 2027-02-09 | type: gland | url: `/glands/thymus/`
+  - title: Thymus: Location, Hormones, Function and What Can Go Wrong
+  - kw: thymus gland function; thymus hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-placenta** | status: open | seq: 129 | release: 2027-02-10 | type: gland | url: `/glands/placenta/`
+  - title: Placenta: Location, Hormones, Function and What Can Go Wrong
+  - kw: placenta gland function; placenta hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **G-kidneys** | status: open | seq: 130 | release: 2027-02-10 | type: gland | url: `/glands/kidneys/`
+  - title: Kidneys: Location, Hormones, Function and What Can Go Wrong
+  - kw: kidneys gland function; kidneys hormones
+  - link: its hormone profiles; relevant conditions
+  - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
+- **S-anxiety** | status: open | seq: 131 | release: 2027-02-11 | type: symptom | url: `/symptoms/anxiety/`
+  - title: Anxiety: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: anxiety hormone imbalance; anxiety causes; what hormone causes anxiety
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-cold-intolerance** | status: open | seq: 132 | release: 2027-02-11 | type: symptom | url: `/symptoms/cold-intolerance/`
+  - title: Cold Intolerance: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: cold intolerance hormone imbalance; cold intolerance causes; what hormone causes cold intolerance
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-heart-palpitations** | status: open | seq: 133 | release: 2027-02-12 | type: symptom | url: `/symptoms/heart-palpitations/`
+  - title: Heart Palpitations: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: heart palpitations hormone imbalance; heart palpitations causes; what hormone causes heart palpitations
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-dry-skin** | status: open | seq: 134 | release: 2027-02-12 | type: symptom | url: `/symptoms/dry-skin/`
+  - title: Dry Skin: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: dry skin hormone imbalance; dry skin causes; what hormone causes dry skin
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-joint-pain** | status: open | seq: 135 | release: 2027-02-13 | type: symptom | url: `/symptoms/joint-pain/`
+  - title: Joint Pain: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: joint pain hormone imbalance; joint pain causes; what hormone causes joint pain
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-breast-tenderness** | status: open | seq: 136 | release: 2027-02-13 | type: symptom | url: `/symptoms/breast-tenderness/`
+  - title: Breast Tenderness: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: breast tenderness hormone imbalance; breast tenderness causes; what hormone causes breast tenderness
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-excess-facial-hair** | status: open | seq: 137 | release: 2027-02-14 | type: symptom | url: `/symptoms/excess-facial-hair/`
+  - title: Excess Facial Hair: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: excess facial hair hormone imbalance; excess facial hair causes; what hormone causes excess facial hair
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-sugar-cravings** | status: open | seq: 138 | release: 2027-02-14 | type: symptom | url: `/symptoms/sugar-cravings/`
+  - title: Sugar Cravings: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: sugar cravings hormone imbalance; sugar cravings causes; what hormone causes sugar cravings
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **S-excessive-thirst** | status: open | seq: 139 | release: 2027-02-15 | type: symptom | url: `/symptoms/excessive-thirst/`
+  - title: Excessive Thirst: Which Hormones Can Be Behind It (and What Else Could Be)
+  - kw: excessive thirst hormone imbalance; excessive thirst causes; what hormone causes excessive thirst
+  - link: hormone profiles named on the page; lab tests; symptom explorer tool
+  - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
+- **L-pregnancy-hormones** | status: open | seq: 140 | release: 2027-02-15 | type: life-stage | url: `/life-stages/pregnancy-hormones/`
+  - title: Pregnancy Hormones: What Changes and What's Normal
+  - kw: pregnancy hormones; hormones pregnancy hormones
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-postpartum-hormones** | status: open | seq: 141 | release: 2027-02-16 | type: life-stage | url: `/life-stages/postpartum-hormones/`
+  - title: Postpartum Hormones: What Changes and What's Normal
+  - kw: postpartum hormones; hormones postpartum hormones
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-postmenopause** | status: open | seq: 142 | release: 2027-02-16 | type: life-stage | url: `/life-stages/postmenopause/`
+  - title: Postmenopause: What Changes and What's Normal
+  - kw: postmenopause; hormones postmenopause
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-hormones-in-your-30s** | status: open | seq: 143 | release: 2027-02-17 | type: life-stage | url: `/life-stages/hormones-in-your-30s/`
+  - title: Hormones In Your 30S: What Changes and What's Normal
+  - kw: hormones in your 30s; hormones hormones in your 30s
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-hormones-in-your-50s** | status: open | seq: 144 | release: 2027-02-17 | type: life-stage | url: `/life-stages/hormones-in-your-50s/`
+  - title: Hormones In Your 50S: What Changes and What's Normal
+  - kw: hormones in your 50s; hormones hormones in your 50s
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **L-hormones-after-60** | status: open | seq: 145 | release: 2027-02-18 | type: life-stage | url: `/life-stages/hormones-after-60/`
+  - title: Hormones After 60: What Changes and What's Normal
+  - kw: hormones after 60; hormones hormones after 60
+  - link: relevant hub guides, hormone profiles
+  - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
+- **X-diet-and-hormones** | status: open | seq: 146 | release: 2027-02-18 | type: lifestyle | url: `/hormones/diet-and-hormones/`
+  - title: Diet And Hormones: What the Research Shows
+  - kw: diet and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-caffeine-and-hormones** | status: open | seq: 147 | release: 2027-02-19 | type: lifestyle | url: `/hormones/caffeine-and-hormones/`
+  - title: Caffeine And Hormones: What the Research Shows
+  - kw: caffeine and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **X-gut-health-and-hormones** | status: open | seq: 148 | release: 2027-02-19 | type: lifestyle | url: `/hormones/gut-health-and-hormones/`
+  - title: Gut Health And Hormones: What the Research Shows
+  - kw: gut health and hormones
+  - PAA / people-also-search it answers: What can mess your hormones up?
+  - link: pillar, what-messes-up page, relevant news articles
+  - note: Evidence-graded. Distinguish human trials from animal and lab work.
+- **T-prolactin-test** | status: open | seq: 149 | release: 2027-02-20 | type: test | url: `/labs-testing/prolactin-test/`
+  - title: Prolactin Test: What It Measures, Prep and How to Read It
+  - kw: prolactin test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-amh-test** | status: open | seq: 150 | release: 2027-02-20 | type: test | url: `/labs-testing/amh-test/`
+  - title: Amh Test: What It Measures, Prep and How to Read It
+  - kw: amh test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-igf-1-test** | status: open | seq: 151 | release: 2027-02-21 | type: test | url: `/labs-testing/igf-1-test/`
+  - title: Igf 1 Test: What It Measures, Prep and How to Read It
+  - kw: igf 1 test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-pth-test** | status: open | seq: 152 | release: 2027-02-21 | type: test | url: `/labs-testing/pth-test/`
+  - title: Pth Test: What It Measures, Prep and How to Read It
+  - kw: pth test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **T-shbg-test** | status: open | seq: 153 | release: 2027-02-22 | type: test | url: `/labs-testing/shbg-test/`
+  - title: Shbg Test: What It Measures, Prep and How to Read It
+  - kw: shbg test
+  - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
+- **U-longevity** | status: open | seq: 154 | release: 2027-02-22 | type: hub-pillar | url: `/longevity/`
+  - title: Longevity: The Complete Guide to What's Proven, Promising and Hype
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **U-hair-loss** | status: open | seq: 155 | release: 2027-02-23 | type: hub-pillar | url: `/hair-loss/`
+  - title: Hair Loss and Hormones: The Complete Guide
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **U-ed-sexual-health** | status: open | seq: 156 | release: 2027-02-23 | type: hub-pillar | url: `/ed-sexual-health/`
+  - title: ED and Sexual Health: The Complete Guide
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **U-sleep-energy-recovery** | status: open | seq: 157 | release: 2027-02-24 | type: hub-pillar | url: `/sleep-energy-recovery/`
+  - title: Sleep and Hormones: The Complete Guide
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub. overlaps X-sleep-and-hormones; merge
+- **U-strength-nutrition** | status: open | seq: 158 | release: 2027-02-24 | type: hub-pillar | url: `/strength-nutrition/`
+  - title: Strength, Protein and Hormones: The Complete Guide
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **U-vitamins-iv-supplements** | status: open | seq: 159 | release: 2027-02-25 | type: hub-pillar | url: `/vitamins-iv-supplements/`
+  - title: Supplements and Hormones: The Complete Guide
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **U-skin-aesthetics** | status: open | seq: 160 | release: 2027-02-25 | type: hub-pillar | url: `/skin-aesthetics/`
+  - title: Skin, Aging and Hormones: The Complete Guide
+  - kw: (see title)
+  - link: every article in that hub; sister hubs
+  - note: Rendered above the card grid on the existing hub.
+- **R-01** | status: open | seq: 161 | release: 2027-02-26 | type: original-data | url: `/hormones/most-asked-hormone-questions/`
+  - title: The 30 Questions People Ask Us Most About Hormones (From 170+ Local Groups)
+  - kw: hormone questions; common hormone questions
+  - link: every answered topic
+  - note: Original, aggregated and anonymized. Needs Joe's OK on method. No member names or posts quoted.
+
+## Phase 4: Authority (after Phase 3)
+
+- **R-02** | status: open | seq: 162 | release: 2027-02-26 | type: original-data | url: `/hormones/state-of-hormone-health-survey/`
+  - title: State of Hormone Health Survey (Reader Poll From Our Groups)
+  - kw: hormone health survey
+  - link: —
+  - note: Link-earning asset. Poll in groups, publish n and method, no health claims from it.
+
+## Blocked and skipped
+
+- **C-peptide-vs-steroid-hormones** | status: skipped | seq: - | release: - | type: comparison | url: `/hormones/peptide-vs-steroid-hormones/`
+  - title: Peptide Vs Steroid Hormones: Side-by-Side Comparison Table
+  - kw: peptide vs steroid hormones; difference between peptide and steroid hormones
+  - link: the two profile pages; pillar
+  - note: Covered by the staged /hormones/types/ page (P-03). Do not write a second page. Table first (6-10 rows), then 3 short sections. 900-1,300 words.
+- **G-glossary** | status: open | seq: - | release: - | type: glossary | url: `/glossary/`
+  - title: Hormone and Endocrine Glossary (150 Terms)
+  - kw: hormone glossary; endocrine terms; hormone terminology
+  - link: autolink first mention in every article
+  - needs: Glossary engine in tools/build.py (plan section 7, S6). Not built yet. Skip until it exists.
+  - note: Generated from content/glossary.yml; DefinedTermSet schema; 50 highest-demand terms also get /glossary/<term>/ pages in Phase 3-4.
+
+## On hold: condition pages (30)
+
+- **D-hypothyroidism** | status: open | seq: - | release: - | type: condition | url: `/conditions/hypothyroidism/`
+  - title: Hypothyroidism: Symptoms, Causes, Tests and Treatment
+  - kw: hypothyroidism symptoms; hypothyroidism causes; hypothyroidism treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-hyperthyroidism** | status: open | seq: - | release: - | type: condition | url: `/conditions/hyperthyroidism/`
+  - title: Hyperthyroidism: Symptoms, Causes, Tests and Treatment
+  - kw: hyperthyroidism symptoms; hyperthyroidism causes; hyperthyroidism treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-hashimotos-thyroiditis** | status: open | seq: - | release: - | type: condition | url: `/conditions/hashimotos-thyroiditis/`
+  - title: Hashimotos Thyroiditis: Symptoms, Causes, Tests and Treatment
+  - kw: hashimotos thyroiditis symptoms; hashimotos thyroiditis causes; hashimotos thyroiditis treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-graves-disease** | status: open | seq: - | release: - | type: condition | url: `/conditions/graves-disease/`
+  - title: Graves Disease: Symptoms, Causes, Tests and Treatment
+  - kw: graves disease symptoms; graves disease causes; graves disease treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-thyroid-nodules-goiter** | status: open | seq: - | release: - | type: condition | url: `/conditions/thyroid-nodules-goiter/`
+  - title: Thyroid Nodules Goiter: Symptoms, Causes, Tests and Treatment
+  - kw: thyroid nodules goiter symptoms; thyroid nodules goiter causes; thyroid nodules goiter treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-pcos** | status: open | seq: - | release: - | type: condition | url: `/conditions/pcos/`
+  - title: Pcos: Symptoms, Causes, Tests and Treatment
+  - kw: pcos symptoms; pcos causes; pcos treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-insulin-resistance** | status: open | seq: - | release: - | type: condition | url: `/conditions/insulin-resistance/`
+  - title: Insulin Resistance: Symptoms, Causes, Tests and Treatment
+  - kw: insulin resistance symptoms; insulin resistance causes; insulin resistance treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-prediabetes** | status: open | seq: - | release: - | type: condition | url: `/conditions/prediabetes/`
+  - title: Prediabetes: Symptoms, Causes, Tests and Treatment
+  - kw: prediabetes symptoms; prediabetes causes; prediabetes treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-metabolic-syndrome** | status: open | seq: - | release: - | type: condition | url: `/conditions/metabolic-syndrome/`
+  - title: Metabolic Syndrome: Symptoms, Causes, Tests and Treatment
+  - kw: metabolic syndrome symptoms; metabolic syndrome causes; metabolic syndrome treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-cushings-syndrome** | status: open | seq: - | release: - | type: condition | url: `/conditions/cushings-syndrome/`
+  - title: Cushings Syndrome: Symptoms, Causes, Tests and Treatment
+  - kw: cushings syndrome symptoms; cushings syndrome causes; cushings syndrome treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-adrenal-insufficiency-addisons** | status: open | seq: - | release: - | type: condition | url: `/conditions/adrenal-insufficiency-addisons/`
+  - title: Adrenal Insufficiency Addisons: Symptoms, Causes, Tests and Treatment
+  - kw: adrenal insufficiency addisons symptoms; adrenal insufficiency addisons causes; adrenal insufficiency addisons treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-adrenal-fatigue-myth** | status: open | seq: - | release: - | type: condition | url: `/conditions/adrenal-fatigue-myth/`
+  - title: Adrenal Fatigue Myth: Symptoms, Causes, Tests and Treatment
+  - kw: adrenal fatigue myth symptoms; adrenal fatigue myth causes; adrenal fatigue myth treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-low-testosterone-hypogonadism** | status: open | seq: - | release: - | type: condition | url: `/conditions/low-testosterone-hypogonadism/`
+  - title: Low Testosterone Hypogonadism: Symptoms, Causes, Tests and Treatment
+  - kw: low testosterone hypogonadism symptoms; low testosterone hypogonadism causes; low testosterone hypogonadism treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-gynecomastia** | status: open | seq: - | release: - | type: condition | url: `/conditions/gynecomastia/`
+  - title: Gynecomastia: Symptoms, Causes, Tests and Treatment
+  - kw: gynecomastia symptoms; gynecomastia causes; gynecomastia treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-male-infertility-hormones** | status: open | seq: - | release: - | type: condition | url: `/conditions/male-infertility-hormones/`
+  - title: Male Infertility Hormones: Symptoms, Causes, Tests and Treatment
+  - kw: male infertility hormones symptoms; male infertility hormones causes; male infertility hormones treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-female-infertility-hormones** | status: open | seq: - | release: - | type: condition | url: `/conditions/female-infertility-hormones/`
+  - title: Female Infertility Hormones: Symptoms, Causes, Tests and Treatment
+  - kw: female infertility hormones symptoms; female infertility hormones causes; female infertility hormones treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-pms-pmdd** | status: open | seq: - | release: - | type: condition | url: `/conditions/pms-pmdd/`
+  - title: Pms Pmdd: Symptoms, Causes, Tests and Treatment
+  - kw: pms pmdd symptoms; pms pmdd causes; pms pmdd treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-premature-ovarian-insufficiency** | status: open | seq: - | release: - | type: condition | url: `/conditions/premature-ovarian-insufficiency/`
+  - title: Premature Ovarian Insufficiency: Symptoms, Causes, Tests and Treatment
+  - kw: premature ovarian insufficiency symptoms; premature ovarian insufficiency causes; premature ovarian insufficiency treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-perimenopause** | status: open | seq: - | release: - | type: condition | url: `/conditions/perimenopause/`
+  - title: Perimenopause: Symptoms, Causes, Tests and Treatment
+  - kw: perimenopause symptoms; perimenopause causes; perimenopause treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-menopause** | status: open | seq: - | release: - | type: condition | url: `/conditions/menopause/`
+  - title: Menopause: Symptoms, Causes, Tests and Treatment
+  - kw: menopause symptoms; menopause causes; menopause treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-postmenopausal-osteoporosis** | status: open | seq: - | release: - | type: condition | url: `/conditions/postmenopausal-osteoporosis/`
+  - title: Postmenopausal Osteoporosis: Symptoms, Causes, Tests and Treatment
+  - kw: postmenopausal osteoporosis symptoms; postmenopausal osteoporosis causes; postmenopausal osteoporosis treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-hyperprolactinemia** | status: open | seq: - | release: - | type: condition | url: `/conditions/hyperprolactinemia/`
+  - title: Hyperprolactinemia: Symptoms, Causes, Tests and Treatment
+  - kw: hyperprolactinemia symptoms; hyperprolactinemia causes; hyperprolactinemia treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-hyperparathyroidism** | status: open | seq: - | release: - | type: condition | url: `/conditions/hyperparathyroidism/`
+  - title: Hyperparathyroidism: Symptoms, Causes, Tests and Treatment
+  - kw: hyperparathyroidism symptoms; hyperparathyroidism causes; hyperparathyroidism treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-growth-hormone-deficiency** | status: open | seq: - | release: - | type: condition | url: `/conditions/growth-hormone-deficiency/`
+  - title: Growth Hormone Deficiency: Symptoms, Causes, Tests and Treatment
+  - kw: growth hormone deficiency symptoms; growth hormone deficiency causes; growth hormone deficiency treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-acromegaly** | status: open | seq: - | release: - | type: condition | url: `/conditions/acromegaly/`
+  - title: Acromegaly: Symptoms, Causes, Tests and Treatment
+  - kw: acromegaly symptoms; acromegaly causes; acromegaly treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-hirsutism** | status: open | seq: - | release: - | type: condition | url: `/conditions/hirsutism/`
+  - title: Hirsutism: Symptoms, Causes, Tests and Treatment
+  - kw: hirsutism symptoms; hirsutism causes; hirsutism treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-diabetes-insipidus** | status: open | seq: - | release: - | type: condition | url: `/conditions/diabetes-insipidus/`
+  - title: Diabetes Insipidus: Symptoms, Causes, Tests and Treatment
+  - kw: diabetes insipidus symptoms; diabetes insipidus causes; diabetes insipidus treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-hypopituitarism** | status: open | seq: - | release: - | type: condition | url: `/conditions/hypopituitarism/`
+  - title: Hypopituitarism: Symptoms, Causes, Tests and Treatment
+  - kw: hypopituitarism symptoms; hypopituitarism causes; hypopituitarism treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-endometriosis-hormones** | status: open | seq: - | release: - | type: condition | url: `/conditions/endometriosis-hormones/`
+  - title: Endometriosis Hormones: Symptoms, Causes, Tests and Treatment
+  - kw: endometriosis hormones symptoms; endometriosis hormones causes; endometriosis hormones treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.
+- **D-andropause-male-menopause** | status: open | seq: - | release: - | type: condition | url: `/conditions/andropause-male-menopause/`
+  - title: Andropause Male Menopause: Symptoms, Causes, Tests and Treatment
+  - kw: andropause male menopause symptoms; andropause male menopause causes; andropause male menopause treatment
+  - link: related hormone profiles, tests, existing hub guides
+  - hold: Condition pages are medical-advice-adjacent and Joe chose no clinician reviewer for now. Hold until that is revisited; do not schedule.
+  - note: Condition pages are the highest YMYL risk. Keep to guideline-level facts, cite NIDDK/Endocrine Society/MedlinePlus, and strongly recommend the medical-review option before these ship.

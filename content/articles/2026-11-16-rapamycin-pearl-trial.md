@@ -1,6 +1,7 @@
 ---
 title: Rapamycin for Healthy Aging: What the Year-Long PEARL Trial Actually Found
-seo_title: Rapamycin PEARL Trial Results: Low-Dose Rapamycin in Healthy Adults 50-85
+seo_title: Rapamycin PEARL Trial: Low-Dose Results in Healthy Adults
+description: The 48-week PEARL trial of low-dose rapamycin in healthy adults missed its main goal but showed a few interesting signals. Here's what it found.
 slug: rapamycin-pearl-trial
 date: 2026-11-16
 topic: longevity

@@ -1,6 +1,7 @@
 ---
 title: "Testosterone Blood Test: Total vs. Free T, Normal Ranges, and What Moves Your Number"
-seo_title: "Total and Free Testosterone Blood Test: Reference Ranges, Morning Draw, SHBG, TRT, GLP-1 and Training"
+seo_title: Total vs Free Testosterone Test: Ranges & Prep
+description: Total T, free T, "sensitive assay," morning draw. See what this test measures, which ranges have data behind them, what moves your number and how to prep.
 slug: total-free-testosterone-blood-test
 date: 2026-12-06
 topic: labs-testing

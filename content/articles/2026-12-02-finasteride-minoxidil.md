@@ -1,6 +1,7 @@
 ---
 title: Men's Hair Loss 101: Finasteride, Minoxidil and What Actually Works
-seo_title: Finasteride vs Minoxidil for Male Pattern Hair Loss: How They Work, Timelines, Side Effects
+seo_title: Finasteride vs Minoxidil: Male Hair Loss Treatments
+description: Compare finasteride and minoxidil for male pattern hair loss: how each works, how long results take, side effects, and the other options dermatologists use.
 slug: finasteride-minoxidil-mens-hair-loss
 date: 2026-12-02
 topic: hair-loss

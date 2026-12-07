@@ -1,6 +1,7 @@
 ---
 title: Testosterone in Women vs. Men: Same Hormone, Different Playbook
-seo_title: Testosterone in Women vs Men: Levels, Dosing, Evidence & Safety
+seo_title: Testosterone in Women vs Men: Levels, Dosing & Safety
+description: Women make testosterone too. Compare how amounts, the evidence for treatment, dosing and monitoring differ between women and men, in plain English.
 slug: testosterone-women-vs-men
 date: 2026-11-13
 topic: testosterone-trt

@@ -1,6 +1,7 @@
 ---
 title: Sauna 4 to 7 Times a Week Was Linked to Living Longer. Here's the Data
-seo_title: Sauna and Longevity: Finnish Study of 2,315 Men on Sauna Frequency and Mortality
+seo_title: Sauna and Longevity: Finnish Study of 2,315 Men
+description: A Finnish study followed 2,315 men for about 20 years: the more often they used a sauna, the lower their risk of dying from any cause. See what it proves.
 slug: sauna-longevity
 date: 2026-12-03
 topic: longevity

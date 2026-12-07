@@ -1,6 +1,7 @@
 ---
 title: ED Treatment Options: The Full Menu, From Lifestyle to Pills to Devices
-seo_title: Erectile Dysfunction Treatment Options Explained: PDE5 Pills, Testosterone, Injections, Devices
+seo_title: ED Treatment Options: Pills, Injections, Devices & More
+description: ED is common and very treatable. See the full menu, from lifestyle changes and counseling to PDE5 pills, injections, devices and surgery, and what each does.
 slug: ed-treatment-options
 date: 2026-12-02
 topic: ed-sexual-health

@@ -1,6 +1,7 @@
 ---
 title: GHK-Cu, the Copper Peptide All Over Skincare. What Does the Science Actually Say?
-seo_title: GHK-Cu Copper Peptide: Skin Benefits, Evidence and Injectable Hype Explained
+seo_title: GHK-Cu Copper Peptide: Skin Benefits vs Injection Hype
+description: GHK-Cu is a small peptide your body makes, and levels fall with age. Topical skin studies look reasonable, but evidence for injections isn't there yet.
 slug: ghk-cu-copper-peptide
 date: 2026-12-02
 topic: skin-aesthetics

@@ -1,6 +1,7 @@
 ---
 title: The Sit-to-Rise Test: Can You Get Up Off the Floor Without Your Hands?
-seo_title: Sit-to-Rise Test: How to Score It & What It Says About Longevity
+seo_title: Sit-to-Rise Test: How to Score It & What It Predicts
+description: Sit on the floor and stand back up with as little help as you can. In a study of 2,002 adults, the score tracked survival. Learn how to test and score yourself.
 slug: sit-to-rise-test
 date: 2026-11-19
 topic: strength-nutrition

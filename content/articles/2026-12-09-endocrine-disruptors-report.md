@@ -1,6 +1,7 @@
 ---
 title: Hormone Disruptors: A New Global Report Says the Evidence Is Stronger Than Ever
-seo_title: Endocrine-Disrupting Chemicals 2026 UNEP-WHO Report: What It Says About Your Hormones
+seo_title: Endocrine Disruptors 2026 UNEP-WHO Report: Key Findings
+description: The first big UN and WHO update on endocrine-disrupting chemicals since 2012 links them more strongly to fertility, thyroid and metabolism. See what it says.
 slug: endocrine-disrupting-chemicals-report
 date: 2026-12-09
 topic: thyroid-metabolism

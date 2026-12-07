@@ -1,6 +1,7 @@
 ---
 title: The Scary HRT Warning Label Got Rewritten. Here's What Changed and What Stayed
-seo_title: FDA Removes HRT Boxed Warning for Heart Disease, Breast Cancer & Dementia: What Changed
+seo_title: FDA Removes HRT Boxed Warning: What Changed & What Didn't
+description: The FDA asked makers of menopause hormone therapy to remove heart disease, breast cancer and dementia language from the boxed warning. Here's the context.
 slug: hrt-boxed-warning-update
 date: 2026-11-20
 topic: menopause-hrt

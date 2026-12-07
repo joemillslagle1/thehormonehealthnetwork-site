@@ -1,6 +1,7 @@
 ---
 title: That "Testosterone Booster" on the Shelf? Researchers Read the Labels So You Don't Have To
-seo_title: Do Testosterone Boosters Work? What a Study of 50 Supplements Found
+seo_title: Do Testosterone Boosters Work? A 50-Supplement Study
+description: Of 50 popular T-booster supplements, 90% claimed to raise testosterone, but only about a quarter of ingredients had data showing it does. See the review.
 slug: testosterone-boosters-label-check
 date: 2026-11-25
 topic: testosterone-trt

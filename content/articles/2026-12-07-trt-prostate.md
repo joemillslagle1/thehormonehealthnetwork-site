@@ -1,6 +1,7 @@
 ---
 title: Does Testosterone Cause Prostate Cancer? Let's Look at the Actual Data
-seo_title: TRT and Prostate Cancer Risk: What TRAVERSE and Other Trials Show
+seo_title: TRT and Prostate Cancer Risk: What TRAVERSE Shows
+description: In screened men with low T, high-grade prostate cancer was rare and about the same on testosterone and placebo. PSA rose more in year one, so monitor.
 slug: trt-prostate-cancer-risk
 date: 2026-12-07
 topic: testosterone-trt

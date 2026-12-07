@@ -1,6 +1,7 @@
 ---
 title: The Labs You Actually Need Before (and on) TRT
-seo_title: TRT Blood Work Checklist: Labs Before Starting Testosterone and Monitoring Labs on Treatment
+seo_title: TRT Blood Work Checklist: Labs Before and On Treatment
+description: Skip the giant "optimization" panels. Per the Endocrine Society and FDA label, you need two morning T tests, a few safety labs and a plan. Here's the full list.
 slug: labs-before-and-on-trt
 date: 2026-12-04
 topic: labs-testing

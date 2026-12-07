@@ -1,6 +1,7 @@
 ---
 title: Retatrutide Explained: The "Triple Agonist" Weight-Loss Shot Everyone's Talking About
-seo_title: Retatrutide TRIUMPH-1 Results: 28.3% Weight Loss, How It Works & Approval Status
+seo_title: Retatrutide Explained: 28.3% Weight Loss in TRIUMPH-1
+description: Retatrutide hits three hormone receptors at once, and its top dose averaged 28.3% weight loss in Phase 3. See how it works and where approval stands.
 slug: retatrutide-triple-agonist-phase-3
 date: 2026-11-19
 topic: glp1-weight-loss

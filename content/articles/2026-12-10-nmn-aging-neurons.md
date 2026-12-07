@@ -1,6 +1,7 @@
 ---
 title: NMN and Aging Nerve Cells: Cool New Research, but Read the Fine Print
-seo_title: NMN, ATP and Aging Neurons: What the OIST Mouse Study Actually Showed
+seo_title: NMN and Aging Neurons: What the OIST Mouse Study Showed
+description: In nerve cells from older mice, low cellular energy let proteins clump, and NMN restored production of two key proteins. It's very early lab research.
 slug: nmn-aging-neurons
 date: 2026-12-10
 topic: longevity

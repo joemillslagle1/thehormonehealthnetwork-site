@@ -1,6 +1,7 @@
 ---
 title: First Human Data on a "Cell Rewind" Therapy Is In. Here's What ER-100 Showed
-seo_title: ER-100 Partial Epigenetic Reprogramming: First Human Phase 1 Results Explained
+seo_title: ER-100 Epigenetic Reprogramming: First Human Results
+description: ER-100 is the first partial epigenetic reprogramming therapy in human trials. Early results in 3 glaucoma patients look encouraging, but it's very early.
 slug: er-100-epigenetic-reprogramming
 date: 2026-11-16
 topic: longevity

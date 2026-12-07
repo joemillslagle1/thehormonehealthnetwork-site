@@ -1,6 +1,7 @@
 ---
 title: Does TRT Boost Your Sex Life? Yes, and No. What 2 Years of Trial Data Showed
-seo_title: TRT and Sex Drive vs Erections: TRAVERSE Sexual Function Results Explained
+seo_title: TRT and Sex Drive vs Erections: TRAVERSE Results
+description: In a 2-year TRAVERSE sub-study of 1,161 men with low T and low libido, testosterone boosted sexual activity and desire, but didn't improve erections.
 slug: trt-sex-life-traverse
 date: 2026-11-27
 topic: testosterone-trt

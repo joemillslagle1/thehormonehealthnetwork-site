@@ -1,6 +1,7 @@
 ---
 title: Higher BMI Linked to Tougher Perimenopause Symptoms, Especially Hot Flashes
-seo_title: BMI and Perimenopause Symptoms: Hot Flashes, Night Sweats & What Helps
+seo_title: BMI and Perimenopause Symptoms: Hot Flashes & Night Sweats
+description: In nearly 2,000 women in perimenopause, higher BMI tracked with more intense symptoms, especially hot flashes and night sweats. Activity tracked with fewer.
 slug: perimenopause-bmi-symptoms
 date: 2026-11-25
 topic: menopause-hrt

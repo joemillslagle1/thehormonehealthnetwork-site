@@ -1,6 +1,7 @@
 ---
 title: At-Home and Self-Order Hormone Tests: Testosterone, Estradiol, SHBG, LH, FSH and Progesterone (When to Test and What It Costs)
-seo_title: At-Home and Self-Order Hormone Tests: Testosterone, Estradiol, SHBG, LH, FSH, Progesterone, Finger-Prick vs Blood Draw, Timing and Cost
+seo_title: At-Home Hormone Tests: Testosterone, Estradiol, LH & FSH
+description: You can order testosterone, estradiol, SHBG, LH, FSH and progesterone tests without a doctor. See when to test, finger-prick vs draw, and panel costs.
 slug: at-home-hormone-tests
 date: 2026-12-05
 topic: labs-testing
