@@ -43,14 +43,16 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
 
 ## Phase 1: Foundation (Dec 8 to Jan 1, 2 pages/day)
 
-- **P-01** | status: staged | seq: 1 | release: 2026-12-08 | type: pillar | url: `/hormones/`
+- **P-01** | status: used | seq: 1 | release: 2026-12-08 | type: pillar | url: `/hormones/`
+  - used: content/pillars/hormones.md -> https://thehormonehealthnetwork.com/hormones/ (2026-12-08)
   - title: Hormones: The Complete Guide to Types, Functions, the Full List and What Throws Them Off
   - kw: hormone information; what are hormones; types of hormones; hormones and their functions; what is hormones in human body
   - PAA / people-also-search it answers: What are the 7 hormones and their functions? / What can mess your hormones up? / What are 5 hormones in the body? / What are the four types of hormones?
   - link: all Phase 1 profiles, /tools/lab-ranges/, labs-testing hub
   - staged: content/pillars/hormones.md
   - note: Written, source-verified (verify_sources PASS) and second-read. Staged as draft: true. Release with `python3 tools/seo_queue.py release P-01`. Pillar body renders on the /hormones/ hub above the card grid.
-- **P-02** | status: staged | seq: 2 | release: 2026-12-08 | type: pillar | url: `/hormones/list/`
+- **P-02** | status: used | seq: 2 | release: 2026-12-08 | type: pillar | url: `/hormones/list/`
+  - used: content/articles/2026-12-08-hormones-list.md -> https://thehormonehealthnetwork.com/hormones/list/ (2026-12-08)
   - title: List of Hormones in the Human Body and What Each One Does
   - kw: list of hormones in human body; list of hormones in human body and their functions; hormones and their functions
   - PAA / people-also-search it answers: What are the 7 hormones and their functions?

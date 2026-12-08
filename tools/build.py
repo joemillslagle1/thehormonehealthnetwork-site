@@ -51,7 +51,7 @@ CITY_STATE = {
     "WI": ["Milwaukee", "Madison WI"], "MN": ["Minneapolis", "Duluth"],
     "AL": ["Birmingham", "Huntsville"],
     "LA": ["New Orleans", "Baton Rouge"],
-    "KY": ["Louisville"],
+    "KY": ["Louisville", "Lexington KY"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
@@ -272,7 +272,7 @@ def load_groups():
 
 
 def city_label(city):
-    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
+    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO|KY)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
         .replace("St Augustine", "St. Augustine").replace("Port St Lucie", "Port St. Lucie").replace("St Louis", "St. Louis")
 
 

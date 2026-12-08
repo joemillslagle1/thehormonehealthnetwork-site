@@ -5,7 +5,6 @@ slug: hormones
 date: 2026-12-08
 topic: hormones
 kind: Guide
-draft: true
 description: What hormones are, the types, a full list of hormones in the body and what each does, signs of imbalance, how they're tested and what throws them off.
 dek: What hormones are, the four types, the full list of hormones in the human body, what each one does, the signs when something is off, and the everyday things that throw them off.
 keywords: hormone information, types of hormones, list of hormones in human body, hormones and their functions, 4 types of hormones, classification of hormones, 5 functions of hormones, 7 hormones, what can mess up your hormones
