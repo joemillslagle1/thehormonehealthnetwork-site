@@ -21,7 +21,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
 ## Top 10 — both major telehealth libraries cover these; we do not have a dedicated live guide
 
 ### 1. Enclomiphene, Explained: Raising Testosterone Without Shutting Down Fertility
-- status: open
+- status: published (Dec 7, 2026, America/New_York; PR #9) — file: content/articles/2026-12-07-enclomiphene-testosterone-fertility.md — https://thehormonehealthnetwork.com/testosterone-trt/enclomiphene-testosterone-fertility/ (FDA status verified from FDA 2022 PCAC briefing/minutes and 503A list of May 14, 2026; Kim 2016 sperm-count figures left out, not in abstract)
 - topic: testosterone-trt
 - kind: Guide/Explainer
 - graphic: auto

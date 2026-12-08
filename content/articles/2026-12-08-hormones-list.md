@@ -5,7 +5,6 @@ slug: list
 date: 2026-12-08
 topic: hormones
 kind: Reference
-draft: true
 hero: auto
 hero_alt: Title card reading List of hormones in the human body and their functions
 description: A full list of hormones in the body, grouped by the gland or organ that makes them, with each one's chemical type, main job and the labs that measure them.
