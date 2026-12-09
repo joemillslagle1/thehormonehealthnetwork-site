@@ -59,14 +59,16 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - link: every /hormones/<x>/ profile; /glands/
   - staged: content/articles/2026-12-08-hormones-list.md
   - note: Written, source-verified (verify_sources PASS) and second-read. Staged as draft: true. Release with `python3 tools/seo_queue.py release P-02`. Static grouped tables; a sortable Hormone Explorer is a later upgrade.
-- **P-03** | status: staged | seq: 3 | release: 2026-12-09 | type: pillar | url: `/hormones/types/`
+- **P-03** | status: used | seq: 3 | release: 2026-12-09 | type: pillar | url: `/hormones/types/`
+  - used: content/articles/2026-12-09-hormones-types.md -> https://thehormonehealthnetwork.com/hormones/types/ (2026-12-09)
   - title: Types of Hormones: Peptide, Steroid, Amine and Eicosanoid, Explained
   - kw: types of hormones; 4 types of hormones; classification of hormones
   - PAA / people-also-search it answers: What are the four types of hormones?
   - link: /hormones/peptide-vs-steroid-hormones/, insulin, cortisol, adrenaline, thyroid-hormones
   - staged: content/articles/2026-12-09-hormones-types.md
   - note: Written, source-verified (verify_sources PASS) and second-read. Staged as draft: true. Release with `python3 tools/seo_queue.py release P-03`.
-- **P-04** | status: open | seq: 4 | release: 2026-12-09 | type: pillar | url: `/glands/`
+- **P-04** | status: used | seq: 4 | release: 2026-12-09 | type: pillar | url: `/glands/`
+  - used: content/pillars/glands.md -> https://thehormonehealthnetwork.com/glands/ (2026-12-09)
   - title: The Endocrine System: Glands, Hormones and How It Works
   - kw: endocrine system; endocrine glands and their hormones; what is the endocrine system
   - link: every /glands/<x>/ page; pillar

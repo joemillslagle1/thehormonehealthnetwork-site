@@ -5,7 +5,6 @@ slug: types
 date: 2026-12-09
 topic: hormones
 kind: Explainer
-draft: true
 hero: auto
 hero_alt: Title card reading Types of hormones, peptide, steroid, amine and eicosanoid
 description: Hormones are sorted into peptide and protein, steroid, amine and eicosanoid types. See how each is made and works, and why lists say two, three or four.

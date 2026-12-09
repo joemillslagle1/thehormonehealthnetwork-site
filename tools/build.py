@@ -52,13 +52,15 @@ CITY_STATE = {
     "AL": ["Birmingham", "Huntsville"],
     "LA": ["New Orleans", "Baton Rouge"],
     "KY": ["Louisville", "Lexington KY"],
+    "OR": ["Portland OR", "Salem OR"],
+    "OK": ["Oklahoma City", "Tulsa"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
                "MI": "Michigan", "NJ": "New Jersey", "VA": "Virginia", "WA": "Washington", "AZ": "Arizona",
                "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
                "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota", "AL": "Alabama",
-               "LA": "Louisiana", "KY": "Kentucky"}
+               "LA": "Louisiana", "KY": "Kentucky", "OR": "Oregon", "OK": "Oklahoma"}
 
 ICONS = {  # 24x24 stroke icons, drawn by hand
     "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',
@@ -258,7 +260,7 @@ def load_groups():
     groups = []
     with open(GROUPS_MD, encoding="utf-8") as f:
         for line in f:
-            m = re.match(r"\s*-\s*(.+?):\s*(https://www\.facebook\.com/groups/\d+)/?\s*$", line)
+            m = re.match(r"\s*-\s*(.+?):\s*(https://www\.facebook\.com/groups/\d+)/?\s*(?:\[[^\]]*\])?\s*$", line)
             if not m:
                 continue
             name, url = m.group(1).strip(), m.group(2)
@@ -266,13 +268,18 @@ def load_groups():
             city = re.split(r"\s+(?:Hormones\b|HRT\b|Health Optimization\b)", name)[0].strip()
             state = city_state.get(city)
             if not state:
-                raise ValueError(f"No state for city '{city}' (group '{name}'). Add it to CITY_STATE in tools/build.py")
+                m2 = re.search(r"\s([A-Z]{2})$", city)
+                if m2 and m2.group(1) in STATE_NAMES:
+                    state = m2.group(1)
+                else:
+                    print(f"WARNING: no state for city '{city}' (group '{name}'); left off /groups/. Add it to CITY_STATE in tools/build.py")
+                    continue
             groups.append({"name": name, "url": url + "/", "city": city, "state": state})
     return groups
 
 
 def city_label(city):
-    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO|KY)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
+    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO|KY|OR)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
         .replace("St Augustine", "St. Augustine").replace("Port St Lucie", "Port St. Lucie").replace("St Louis", "St. Louis")
 
 
