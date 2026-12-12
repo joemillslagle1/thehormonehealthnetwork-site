@@ -1,7 +1,7 @@
 ---
-title: Testosterone in Women vs. Men: Same Hormone, Different Playbook
+title: Testosterone in Women vs. Men: Levels, Dosing and Safety
 seo_title: Testosterone in Women vs Men: Levels, Dosing & Safety
-description: Women make testosterone too. Compare how amounts, the evidence for treatment, dosing and monitoring differ between women and men, in plain English.
+description: Women make testosterone too, at roughly one-tenth to one-fifteenth of male blood levels. Compare levels, dosing and safety in women vs men.
 slug: testosterone-women-vs-men
 date: 2026-11-13
 topic: testosterone-trt
@@ -27,6 +27,9 @@ sources:
 - Haring et al., JCEM 2012: LC-MS/MS testosterone reference ranges in women | https://pubmed.ncbi.nlm.nih.gov/22162468/
 - Braunstein et al., J Sex Med 2011: testosterone reference ranges in premenopausal women | https://pubmed.ncbi.nlm.nih.gov/21771278/
 ---
+
+**Short answer:** Women make testosterone in the ovaries and adrenal glands, at roughly one-tenth to one-fifteenth of typical male blood levels.
+
 People talk about testosterone like it's strictly a guy thing. It isn't. **Women make testosterone too**, in the ovaries and the adrenal glands, and it plays a role in their health. The real difference between men and women isn't whether testosterone matters. It's the amount, the evidence behind treatment and the playbook for using it safely.
 
 ## The numbers: a big difference in amount
@@ -71,3 +74,9 @@ For years, testosterone products carried an FDA boxed warning about heart attack
 ## The bottom line
 
 Same hormone, very different playbook. Men can be treated for confirmed hypogonadism with FDA-approved products. Women can sometimes benefit for one specific issue, distressing low desire after menopause, using careful off-label dosing in the female range. Either way: labs, follow-up and a licensed provider.
+
+## Related guides
+
+- [Total vs free testosterone test](/labs-testing/total-free-testosterone-blood-test/)
+- [Lab range lookup](/tools/lab-ranges/)
+- [Testosterone & TRT hub](/testosterone-trt/)

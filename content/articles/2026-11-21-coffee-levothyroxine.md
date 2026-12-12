@@ -1,7 +1,7 @@
 ---
-title: Coffee With Your Thyroid Pill? That Combo Might Be Costing You
+title: Coffee and Levothyroxine: Why Your Morning Cup May Cut Absorption by a Third
 seo_title: Coffee and Levothyroxine: Absorption Drops 27-36%
-description: Taking levothyroxine with coffee cut absorption by about 27% to 36% versus water in one study. Waiting an hour before coffee fixed it. Here's how to time it.
+description: Taking levothyroxine with coffee cut absorption by about 27% to 36% versus water in one study. Waiting an hour fixed it. Here's how to time it.
 slug: coffee-levothyroxine-absorption
 date: 2026-11-21
 topic: thyroid-metabolism
@@ -19,6 +19,9 @@ sources:
 - Benvenga et al., Thyroid 2008: Altered intestinal absorption of L-thyroxine caused by coffee | https://pubmed.ncbi.nlm.nih.gov/18341376/
 - NIDDK: Hypothyroidism (underactive thyroid) | https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
 ---
+
+**Short answer:** In a small Italian study of 8 women, taking levothyroxine with coffee or espresso cut absorption by about 27% to 36% compared with water, and waiting 60 minutes before coffee brought absorption back to about the same as water alone.
+
 For a lot of people, the morning routine is automatic: wake up, take the thyroid pill, pour the coffee. Sometimes all at once. But if your thyroid labs keep coming back off and nobody can figure out why, that routine might be part of the story.
 
 ## What researchers found
@@ -64,3 +67,9 @@ Coffee isn't the only factor. If your numbers are puzzling, also bring up:
 ## The bottom line
 
 In a small Italian study, taking levothyroxine with coffee cut absorption by about 27% to 36%, while taking it with water and waiting an hour before coffee worked about as well as water alone. If your thyroid labs look off and nobody knows why, your morning routine is worth a look. Pill with water, give it time, then enjoy your coffee, and check with your provider first.
+
+## Related guides
+
+- [Thyroid blood tests explained](/thyroid-metabolism/thyroid-blood-tests-explained/)
+- [Levothyroxine vs T4+T3 survey](/thyroid-metabolism/levothyroxine-t4-quality-of-life/)
+- [Order your own thyroid panel](/labs-testing/thyroid-panel-self-order/)

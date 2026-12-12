@@ -1,7 +1,7 @@
 ---
 title: ED Treatment Options: The Full Menu, From Lifestyle to Pills to Devices
 seo_title: ED Treatment Options: Pills, Injections, Devices & More
-description: ED is common and very treatable. See the full menu, from lifestyle changes and counseling to PDE5 pills, injections, devices and surgery, and what each does.
+description: ED is common and very treatable. See the full menu from lifestyle changes and counseling to PDE5 pills, injections, devices and surgery.
 slug: ed-treatment-options
 date: 2026-12-02
 topic: ed-sexual-health
@@ -22,6 +22,9 @@ sources:
 - MedlinePlus: Sildenafil | https://medlineplus.gov/druginfo/meds/a699015.html
 - FDA: Cialis (tadalafil) prescribing information | https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021368s20s21lbl.pdf
 ---
+
+**Short answer:** Treatment starts with finding the cause when possible, because ED can be linked to blood vessel, nerve and hormone problems, medications, mental health and lifestyle.
+
 Erectile dysfunction (ED) is one of those things a lot of men don't want to talk about. But it's **common** and **very treatable**, and there are more options than most people realize. Here's the full menu.
 
 ## First: what counts as ED?
@@ -114,3 +117,9 @@ NIDDK specifically warns: **don't order ED medicine online before talking with a
 ## The bottom line
 
 ED is common and treatable. The best approach starts with finding the cause, then picking from lifestyle changes, counseling, PDE5 pills like sildenafil and tadalafil, testosterone if it's low, injections, devices or surgery. Talk to a licensed provider, and don't go the online gray-market route.
+
+## Related guides
+
+- [Low testosterone by age](/testosterone-trt/low-testosterone-by-age/)
+- [ED & sexual health hub](/ed-sexual-health/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)

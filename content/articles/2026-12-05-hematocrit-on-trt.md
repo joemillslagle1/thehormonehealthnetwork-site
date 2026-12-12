@@ -1,9 +1,10 @@
 ---
-title: Hematocrit on TRT: Why It Goes Up, and When It Matters
+title: Hematocrit on TRT: Why It Goes Up, the 54% Line and What to Do About It
 seo_title: Hematocrit on TRT: Why It Rises & the 54% Line
-description: Hematocrit is the lab that climbs most on testosterone. See why TRT raises it, where the Endocrine Society draws its lines, and why shots raise it more.
+description: Testosterone raises hematocrit. Learn why it happens, how injections, gels and pellets differ, the 54% line and what to do about a high result.
 slug: hematocrit-on-trt
 date: 2026-12-05
+updated: 2026-12-11
 topic: labs-testing
 also: testosterone-trt
 kind: Guide
@@ -28,6 +29,9 @@ sources:
 - Ohlander et al. 2018 full text (PMC) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5690890/
 - Lincoff et al., N Engl J Med 2023: Cardiovascular Safety of Testosterone-Replacement Therapy (TRAVERSE) | https://pubmed.ncbi.nlm.nih.gov/37326322/
 ---
+
+**Does testosterone raise hematocrit?** Yes. Testosterone raises hematocrit, the share of your blood made up of red blood cells, and the Endocrine Society calls erythrocytosis (a hematocrit above **54%** on treatment) the most frequent adverse event in testosterone trials. It also lists a hematocrit above 48% before treatment as a reason for caution. The rise depends on dose and delivery method, and it's a reason to monitor, not to panic.
+
 If you're on TRT, there's one number on your blood work your prescriber is going to watch like a hawk: **hematocrit.** It's the lab change that shows up most often on testosterone, it's the one guys post about the most ("my crit is 53, am I in trouble?"), and it's the one with the most myths floating around.
 
 So let's break it down: what hematocrit actually is, why testosterone pushes it up, where the official lines are, why the way you take T matters, and what a high number does and **doesn't** mean. No scare tactics, no bro-science.
@@ -188,3 +192,9 @@ If your hematocrit comes back high, here's a calm, practical way to think about 
 ## Bottom line
 
 A rising hematocrit on TRT is common, expected and **manageable.** It's not a reason to panic, and it's not a reason to ignore it either. Get it checked before you start and on schedule after, know which delivery method you're on, track it in one lab, and work out a plan with a licensed clinician who knows your full history. That's how you keep the benefits of TRT without letting your blood work drift into the red.
+
+## Related guides
+
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [Which TRT option fits me](/tools/trt-options/)
+- [TRT and prostate cancer risk](/testosterone-trt/trt-prostate-cancer-risk/)

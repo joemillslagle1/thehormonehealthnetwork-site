@@ -1,7 +1,7 @@
 ---
-title: On Tirzepatide? Here's Your Sign to Hit the Weights
+title: On Tirzepatide? What a Trial Found When People Also Lifted Weights
 seo_title: Tirzepatide and Strength Training: Lean Mass Trial
-description: In a 40-week trial, people on tirzepatide lost the same weight with or without lifting, but lifters kept more lean mass and got stronger. See the results.
+description: 120 adults took tirzepatide for 40 weeks and half also lifted weights 3 times a week. See what happened to lean mass and fat loss.
 slug: tirzepatide-strength-training
 date: 2026-12-01
 topic: glp1-weight-loss
@@ -20,6 +20,9 @@ takeaways:
 sources:
 - Nature Medicine 2026: Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity, a randomized controlled trial | https://www.nature.com/articles/s41591-026-04752-5
 ---
+
+**Short answer:** In a 40-week trial of 120 adults on tirzepatide, lifters and non-lifters lost about the same weight (around 22 kg), but the lifters lost about 1 kg less lean mass and gained strength, while the non-lifters got weaker.
+
 If you're on tirzepatide (Zepbound or Mounjaro), or thinking about it, here's a new trial worth knowing about. The short version: **the shot handles the scale, and the weights protect your muscle and strength.**
 
 ## Why this question matters
@@ -81,3 +84,9 @@ And if you're comparing medications, see [tirzepatide vs semaglutide head-to-hea
 ## The bottom line
 
 In a 40-week trial, adding resistance training to tirzepatide didn't change how much weight or fat people lost. But it reduced lean mass loss by about 1 kg and turned strength losses into strength gains. The shot handles the scale. The weights protect your muscle and strength.
+
+## Related guides
+
+- [DEXA scan guide](/labs-testing/dexa-body-composition-scan/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
+- [GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/)

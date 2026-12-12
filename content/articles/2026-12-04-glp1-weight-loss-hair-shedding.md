@@ -25,6 +25,9 @@ sources:
 - WEGOVY (semaglutide) prescribing information, DailyMed (label revised 6/2026) | https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b
 - Curekey: Hair loss search trends, October 2026 update (US Google Trends, 12 months to 26 October 2026) | https://www.curekey.com/guides/hair-loss-search-trends
 ---
+
+**Short answer:** Searches naming GLP-1 medications alongside hair loss rose about 2.6 times in the 12 months to late October 2026, from a small starting point (US Google Trends, via Curekey).
+
 Noticing more hair in the shower drain a few months after starting a GLP-1? You're definitely not the only one asking about it. Let's break down what's most likely going on, what the drug label actually says, and when it's worth getting checked.
 
 ## Yes, people are searching this a lot more
@@ -132,3 +135,10 @@ If you're shedding, the move is not to stop your medication cold. **Talk to your
 ## The bottom line
 
 A GLP-1 shed is real, it's on the label, and it's scary when it happens. But for many people it looks like telogen effluvium, a temporary shed triggered by rapid weight loss, not a drug destroying follicles. Give it time, feed your body, check the basics with your provider if it hangs around, and don't make medication changes without your prescriber.
+
+## Related guides
+
+- [Ferritin test](/labs-testing/ferritin-iron-hormone-labs/)
+- [Hair loss hub](/hair-loss/)
+- [Tirzepatide and strength training](/glp1-weight-loss/tirzepatide-strength-training/)
+- [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)

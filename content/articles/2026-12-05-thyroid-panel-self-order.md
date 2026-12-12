@@ -1,7 +1,7 @@
 ---
-title: Ordering Your Own Thyroid Panel: TSH, Free T4, Free T3 and Antibodies (and When TSH Alone Falls Short)
+title: Ordering Your Own Thyroid Panel: TSH, Free T4, Free T3 and Antibodies
 seo_title: Self-Order Thyroid Panel: TSH, Free T4, T3 & Antibodies
-description: You can order a thyroid panel online for $49 to $247. See what the American Thyroid Association says, when TSH alone can mislead, and how to avoid errors.
+description: How to order your own thyroid panel: TSH, free T4, free T3 and antibodies, what each shows and when TSH alone falls short.
 slug: thyroid-panel-self-order
 date: 2026-12-05
 topic: labs-testing
@@ -30,6 +30,9 @@ sources:
 - Quest Health: Comprehensive Thyroid Test Panel | https://www.questhealth.com/product/comprehensive-thyroid-test-panel/18659.html
 - Labcorp OnDemand: home page and test list (Custom Thyroid Test) | https://www.ondemand.labcorp.com/
 ---
+
+**Short answer:** The American Thyroid Association calls TSH the best way to initially test thyroid function, and a normal TSH means the thyroid is working properly in most healthy people.
+
 "Just get a full thyroid panel." You've probably heard it. And it's one of the most common things people order for themselves. But which markers actually add something, and when is a plain TSH enough? The answer is more nuanced than "TSH is useless" or "TSH is all you need."
 
 We already explain what each thyroid test measures in [Thyroid Blood Tests Explained](/thyroid-metabolism/thyroid-blood-tests-explained/). This guide is about the self-order side: what to buy, when to add more, what it costs, and how to avoid a misleading result. Quick note: this is education, not a treatment plan. Diagnosing and treating thyroid problems takes a licensed clinician.
@@ -134,3 +137,9 @@ A sensible approach if you're paying cash:
 ## Bottom line
 
 For most people, TSH, with free T4 added when there's a reason, covers the territory. Antibodies are worth adding if you want to understand a cause, and free T3 and reverse T3 are usually money you don't need to spend. Order smart, avoid the biotin trap, and bring the numbers to someone who can read them alongside your symptoms.
+
+## Related guides
+
+- [Lab range lookup](/tools/lab-ranges/)
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)

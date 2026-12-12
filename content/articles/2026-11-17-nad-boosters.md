@@ -1,7 +1,7 @@
 ---
-title: NMN vs. NR vs. Nicotinamide: Which NAD+ Booster Actually Raised NAD+?
+title: NMN vs NR vs Nicotinamide: Which NAD+ Booster Raised NAD+ the Most?
 seo_title: NMN vs NR vs Nicotinamide: Which Raised NAD+?
-description: A head-to-head human study compared the top NAD+ boosters. Two roughly doubled blood NAD+, one didn't, and the gut played a surprise role. See the results.
+description: A Nature Metabolism study compared NR, NMN and nicotinamide in 65 healthy adults for 2 weeks. See which one raised NAD+ the most.
 slug: nad-boosters-nmn-nr-nicotinamide
 date: 2026-11-17
 topic: longevity
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Nature Metabolism (2025): head-to-head comparison of NAD+ precursors in healthy adults | https://www.nature.com/articles/s42255-025-01421-8
 ---
+
+**Short answer:** In a Nature Metabolism study that compared them head to head in 65 healthy adults for 2 weeks, NR and NMN both roughly doubled blood NAD+, while nicotinamide didn't give a lasting bump and caused a short-term spike in homocysteine.
+
 NAD+ is one of the buzziest molecules in longevity. It's a coenzyme that cells use for energy production and repair, and levels tend to decline with age. That's led to a booming market for "NAD+ boosters," supplements that give your body the raw materials to make more.
 
 The three big names are **NMN** (nicotinamide mononucleotide), **NR** (nicotinamide riboside) and **nicotinamide**, a form of vitamin B3. But which one actually raises NAD+? A study in Nature Metabolism tested them head to head.
@@ -72,3 +75,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In the first head-to-head human test of the three big NAD+ boosters, NR and NMN roughly doubled blood NAD+ in 2 weeks, while nicotinamide didn't stick and briefly raised homocysteine. Your gut bacteria turned out to be a surprise middleman. Interesting science, but a small, short study that measured a number in the blood, not aging itself.
+
+## Related guides
+
+- [Longevity hub](/longevity/)
+- [Rapamycin PEARL trial](/longevity/rapamycin-pearl-trial/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)

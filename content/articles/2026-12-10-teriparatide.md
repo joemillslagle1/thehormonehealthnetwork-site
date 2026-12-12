@@ -1,7 +1,7 @@
 ---
-title: Most Osteoporosis Meds Slow Bone Loss. This Peptide Helps Build Bone
+title: Teriparatide vs Risedronate: What the VERO Trial Found on Fractures
 seo_title: Teriparatide vs Risedronate: VERO Trial Fracture Results
-description: In the VERO trial of 1,360 postmenopausal women with severe osteoporosis, daily teriparatide cut new spine fractures to 5.4% vs 12.0% on risedronate.
+description: Teriparatide is a daily-shot peptide that builds bone. See how it did against risedronate in the VERO fracture trial and who it's for.
 slug: teriparatide-bone-building-peptide
 date: 2026-12-10
 topic: peptides
@@ -20,6 +20,9 @@ sources:
 - MedlinePlus: Teriparatide injection | https://medlineplus.gov/druginfo/meds/a603018.html
 - Kendler et al., Lancet 2018: Effects of teriparatide and risedronate on new fractures in post-menopausal women with severe osteoporosis (VERO) | https://pubmed.ncbi.nlm.nih.gov/29129436/
 ---
+
+**Short answer:** Teriparatide is a parathyroid hormone peptide given as a daily shot; most osteoporosis meds slow bone loss, while teriparatide helps build bone.
+
 When people hear "peptides," they often think of gray-market vials and wellness trends. But some peptides are **prescription medications** with **big, rigorous trials** behind them. **Teriparatide** is a great example.
 
 ## What is teriparatide?
@@ -83,3 +86,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 Teriparatide is a parathyroid hormone peptide that helps build bone. In the VERO trial, it cut new spine fractures to 5.4% vs 12.0% on risedronate in women with severe osteoporosis. It's a serious prescription with big trial data, and a great example of what strong peptide evidence looks like.
+
+## Related guides
+
+- [Peptides hub](/peptides/)
+- [DEXA scan guide](/labs-testing/dexa-body-composition-scan/)
+- [Endocrine Society pushback](/peptides/endocrine-society-peptide-pushback/)

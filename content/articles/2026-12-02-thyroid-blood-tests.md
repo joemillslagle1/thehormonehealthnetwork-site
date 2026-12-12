@@ -1,7 +1,7 @@
 ---
 title: Thyroid Blood Tests Explained: TSH, Free T4, T3, Reverse T3 and Antibodies
 seo_title: Thyroid Blood Tests: TSH, Free T4, T3 & Antibodies
-description: Thyroid labs can feel like alphabet soup. Learn what TSH, free T4, T3, reverse T3 and antibodies measure, which matter most, and how to avoid a false result.
+description: Thyroid blood tests explained: what TSH, free T4, T3, reverse T3 and antibodies measure, which matter most and how to avoid a misleading result.
 slug: thyroid-blood-tests-explained
 date: 2026-12-02
 topic: thyroid-metabolism
@@ -21,6 +21,9 @@ sources:
 - American Thyroid Association: Thyroid function tests | https://www.thyroid.org/thyroid-function-tests/
 - NIDDK: Hypothyroidism (underactive thyroid) | https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
 ---
+
+**Short answer:** TSH is the best first test of thyroid function: high TSH usually means an underactive thyroid, and low TSH usually means an overactive one.
+
 Thyroid labs can feel like alphabet soup: **TSH, T4, free T4, T3, reverse T3, TPO.** If you've ever stared at your results wondering what it all means, this guide is for you. Everything here comes from the **American Thyroid Association (ATA)** and **NIDDK.**
 
 ## First, a quick thyroid primer
@@ -94,3 +97,9 @@ NIDDK says **nearly 5 in 100 Americans** ages 12 and up have hypothyroidism, and
 ## The bottom line
 
 TSH is the best first thyroid test, and free T4 alongside it helps pinpoint the problem. T3 is mostly for overactive thyroid, reverse T3 isn't clinically useful in healthy people, and antibodies help identify causes like Hashimoto's. Pause biotin for 2 days before testing, and work with your provider to interpret results in context.
+
+## Related guides
+
+- [Order your own thyroid panel](/labs-testing/thyroid-panel-self-order/)
+- [Lab range lookup](/tools/lab-ranges/)
+- [Thyroid & metabolism hub](/thyroid-metabolism/)

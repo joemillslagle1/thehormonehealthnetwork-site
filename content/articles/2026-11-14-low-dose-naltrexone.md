@@ -1,7 +1,7 @@
 ---
-title: Low-Dose Naltrexone (LDN): A Familiar Drug Being Studied for a Totally Different Job
+title: Low-Dose Naltrexone (LDN): A Familiar Drug Being Studied for a Different Job
 seo_title: Low-Dose Naltrexone (LDN): What the Research Shows
-description: At about a tenth of its addiction dose, naltrexone is being studied for inflammation and chronic pain. Here's what LDN research shows and what isn't known.
+description: Low-dose naltrexone (LDN) is a familiar drug being studied for a different job. See what the research shows on pain, sleep and more, and what is unproven.
 slug: low-dose-naltrexone-ldn
 date: 2026-11-14
 topic: sleep-energy-recovery
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Younger, Parkitny & McLain, Clinical Rheumatology 2014: The use of low-dose naltrexone (LDN) as a novel anti-inflammatory treatment for chronic pain (PMC) | https://pmc.ncbi.nlm.nih.gov/articles/PMC3962576/
 ---
+
+**Short answer:** Low-dose naltrexone (LDN) is usually about 4.5 mg at night, roughly one-tenth of the usual dose.
+
 Naltrexone has been around for decades. At its standard dose, it's known for treating alcohol and opioid use disorders by blocking opioid receptors. But at a **tiny** dose, researchers have been looking at it for something completely different: **inflammation and chronic pain**.
 
 That version is called **low-dose naltrexone**, or **LDN**, and it's become a common question at wellness and integrative clinics. Here's what the research actually says.
@@ -64,3 +67,10 @@ People living with chronic pain or inflammatory conditions who haven't gotten en
 ## The bottom line
 
 LDN is a familiar drug at an unfamiliar dose, and the idea that it may calm inflammation in the nervous system is genuinely interesting. It's inexpensive and generally well tolerated, but the research is still early and the trials are small. Worth knowing about, and worth asking your provider about, not something to try on your own.
+
+## Related guides
+
+- [Menopause insomnia CBT-I](/menopause-hrt/menopause-insomnia-cbt-i/)
+- [Modafinil vs caffeine](/sleep-energy-recovery/modafinil-vs-caffeine/)
+- [Sleep regularity and longevity](/sleep-energy-recovery/sleep-regularity-longevity/)
+- [Sleep, energy & recovery](/sleep-energy-recovery/)

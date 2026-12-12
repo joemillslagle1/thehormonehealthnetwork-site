@@ -1,7 +1,7 @@
 ---
-title: Think Lifting Only Counts If It's Super Heavy? New Study Says Think Again
+title: Do You Have to Lift Heavy as You Age? A 12-Week Study Says No
 seo_title: Light vs Heavy Weights for Older Adults: 12-Week Study
-description: In adults over 55, lighter and heavier resistance training both built strength and kept muscle and quality of life when total work was matched. See the study.
+description: In adults over 55, lighter and heavier resistance training both built strength and kept muscle when total work was matched. See the study.
 slug: lighter-lifting-older-adults
 date: 2026-12-03
 topic: strength-nutrition
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - EurekAlert!: Older adults can build strength at self-selected lower training intensities (Nov 25, 2026) | https://www.eurekalert.org/news-releases/1153413
 ---
+
+**Short answer:** In a trial of 40 adults over 55 with matched total work, both lighter and heavier training built strength: both groups got stronger on chest press and leg press and kept their muscle, and the high-intensity group gained a bit more leg strength relative to body weight.
+
 There's a common belief that strength training only "counts" if you're lifting really heavy. For a lot of people, especially as we get older, that idea is a barrier. Heavy weights can beat up your joints, feel intimidating, or just aren't fun. A new study offers some encouraging news.
 
 ## The study
@@ -73,3 +76,9 @@ Strength training targets things that drive **frailty, falls and loss of indepen
 ## The bottom line
 
 In a small 12-week pilot, adults over 55 built strength and kept their muscle and quality of life whether they trained lighter or heavier, as long as total work was matched. If heavy lifting isn't for you, lighter lifting still counts. Pick what you'll stick with.
+
+## Related guides
+
+- [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
+- [VO2max and longevity](/longevity/vo2max-longevity/)
+- [Strength, fitness & nutrition hub](/strength-nutrition/)

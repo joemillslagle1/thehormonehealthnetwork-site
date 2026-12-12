@@ -1,7 +1,7 @@
 ---
-title: "Starting TRT: Injections, Gels, Oral Options, Labs and the Fertility Tradeoff"
-seo_title: "Starting TRT: Forms, Labs, Fertility and What to Expect"
-description: Thinking about TRT? How low T is diagnosed, how injections, gels and oral testosterone differ, the fertility tradeoff and what guidelines say to monitor.
+title: Starting TRT: Injections, Gels, Oral Options, Labs and the Fertility Tradeoff
+seo_title: Starting TRT: Forms, Labs, Fertility and What to Expect
+description: Starting TRT: how low T is diagnosed, injections vs gels vs oral options, the labs you need, the fertility tradeoff and what to expect, with sources.
 slug: starting-trt
 date: 2026-12-09
 topic: testosterone-trt
@@ -25,6 +25,9 @@ sources:
 - DailyMed: AndroGel 1.62% (testosterone gel) prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee
 - FDA: Compounding and the FDA, Questions and Answers | https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers
 ---
+
+**Short answer:** The Endocrine Society says to diagnose low T only with symptoms plus consistently low testosterone, confirmed with a repeat fasting morning test.
+
 Most guys thinking about TRT start with the wrong question: "Shots or gel?" The better first question is: "Do I actually have low testosterone, and why?" Get that right and the rest of the decisions get a lot easier.
 
 This guide walks through the whole start-up picture: how low T is diagnosed, what the main prescription forms are, the fertility tradeoff nobody should hear about after the fact, what to monitor, and what to realistically expect. It's educational, not personal medical advice. The actual plan belongs to you and a licensed clinician.
@@ -170,3 +173,9 @@ The serious liver warnings in the labels are about prolonged high doses of the o
 ## The bottom line
 
 Starting TRT should start with a real diagnosis: symptoms plus repeated low fasting morning testosterone, and a search for the cause. Injections, gels and FDA-approved oral capsules all work for men with a true deficiency, and each has its own tradeoffs, from hematocrit to blood pressure to gel transfer. Fertility is the conversation to have first, because outside testosterone can shut sperm production down. Then it's about monitoring: testosterone, hematocrit and prostate risk in year one, and whatever your specific product's label adds.
+
+## Related guides
+
+- [Which TRT option fits me](/tools/trt-options/)
+- [CC vs mL vs units syringe guide](/testosterone-trt/cc-vs-ml-vs-units-syringe-guide/)
+- [Total vs free testosterone test](/labs-testing/total-free-testosterone-blood-test/)

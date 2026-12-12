@@ -1,7 +1,7 @@
 ---
-title: NMN and Aging Nerve Cells: Cool New Research, but Read the Fine Print
+title: NMN and Aging Nerve Cells: What the OIST Mouse Study Showed
 seo_title: NMN and Aging Neurons: What the OIST Mouse Study Showed
-description: In nerve cells from older mice, low cellular energy let proteins clump, and NMN restored production of two key proteins. It's very early lab research.
+description: OIST researchers studied nerve cells from young and older mice to see how NMN may affect aging neurons. It's lab data, not human proof.
 slug: nmn-aging-neurons
 date: 2026-12-10
 topic: longevity
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Okinawa Institute of Science and Technology (OIST): Alleviating aging effects in neurons with ATP (Nov 30, 2026) | https://www.oist.jp/news-center/news/2026/11/30/alleviating-aging-effects-neurons-atp
 ---
+
+**Short answer:** In nerve cells from young and older mice studied in the lab, older nerves had less active mitochondria and less ATP, and with less energy, proteins clumped up and trapped the mRNA instructions the nerve needs to build new proteins. The findings are early and haven't been shown in people.
+
 NMN is one of the most popular longevity supplements out there. So any new NMN headline gets a lot of attention. This one is genuinely interesting science. But it's important to read the fine print first.
 
 ## The study
@@ -73,3 +76,9 @@ As always: **talk to your provider before starting a supplement**, especially if
 ## The bottom line
 
 In nerve cells from older mice, lower energy led to protein clumps that trapped the instructions for making new proteins, and adding NMN restored production of two key proteins. It's fascinating, very early lab research, not proof that an NMN supplement does this in people.
+
+## Related guides
+
+- [Longevity hub](/longevity/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)
+- [Rapamycin PEARL trial](/longevity/rapamycin-pearl-trial/)

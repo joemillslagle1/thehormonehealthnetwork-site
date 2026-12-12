@@ -1,7 +1,7 @@
 ---
 title: Metformin and Longevity: Why Aging Researchers Are Watching an Old Diabetes Drug
 seo_title: Metformin for Longevity: AMPK, TAME Trial & Evidence
-description: Metformin is cheap, generic and a favorite in longevity science. See how it may work, what the TAME trial aims to test, and what is still unproven.
+description: Metformin may switch on AMPK and influence cellular cleanup, gut bacteria and inflammation. See what the TAME trial is testing and the evidence so far.
 slug: metformin-longevity-tame
 date: 2026-11-15
 topic: longevity
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Medical News Today: The TAME trial and whether a common diabetes drug could extend human life span | https://www.medicalnewstoday.com/articles/tame-trial-common-diabetes-drug-extend-human-life-span-aging
 ---
+
+**Short answer:** Metformin can switch on AMPK, the cell's energy sensor, and may influence cellular cleanup, gut bacteria and inflammation.
+
 Metformin is about as unglamorous as medications get. It's one of the most common diabetes drugs in the world, it's cheap, it's generic, and it's been prescribed for decades. So why do longevity researchers keep talking about it?
 
 ## What metformin does
@@ -67,3 +70,9 @@ While the science on longevity drugs plays out, the basics still carry the most 
 ## The bottom line
 
 Metformin is a fascinating longevity candidate. It activates AMPK, may affect cleanup, gut bacteria and inflammation, and has a long safety track record in diabetes. But it isn't proven to extend human life, the TAME trial still needs funding, and experts don't recommend it for healthy people just for longevity. For now, training, sleep and food are still the best-proven tools.
+
+## Related guides
+
+- [Rapamycin PEARL trial](/longevity/rapamycin-pearl-trial/)
+- [A1c, fasting insulin and HOMA-IR](/labs-testing/a1c-fasting-insulin-homa-ir/)
+- [Longevity hub](/longevity/)

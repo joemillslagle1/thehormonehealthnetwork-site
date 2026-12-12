@@ -1,7 +1,7 @@
 ---
-title: Sauna 4 to 7 Times a Week Was Linked to Living Longer. Here's the Data
+title: Sauna 4 to 7 Times a Week and Longevity: What the Finnish Data Show
 seo_title: Sauna and Longevity: Finnish Study of 2,315 Men
-description: A Finnish study followed 2,315 men for about 20 years: the more often they used a sauna, the lower their risk of dying from any cause. See what it proves.
+description: A Finnish study of 2,315 men found sauna use 4 to 7 times a week was linked to living longer. See the data and the caveats.
 slug: sauna-longevity
 date: 2026-12-03
 topic: longevity
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Laukkanen et al., JAMA Internal Medicine 2015: Association between sauna bathing and fatal cardiovascular and all-cause mortality events | https://pubmed.ncbi.nlm.nih.gov/25705824/
 ---
+
+**Short answer:** In a Finnish study that followed 2,315 men ages 42 to 60 for a median of about 20.7 years, about 31% of men who used a sauna 4 to 7 times a week died during follow-up, vs about 49% of once-a-week users, and the link held after adjusting for cardiovascular risk factors. It shows a link, not proof that saunas cause the difference.
+
 Sauna is having a moment in the wellness world. But is there real data behind the hype? One of the most-cited studies comes from Finland, and the numbers are pretty striking.
 
 ## The study
@@ -74,3 +77,9 @@ Sauna fits naturally into a recovery and stress-relief routine. (See [our sleep,
 ## The bottom line
 
 In 2,315 Finnish men followed for about 20 years, more frequent sauna use was linked to lower risk of death from any cause and from heart disease, even after adjusting for other risk factors. It's observational and only included men in Finland, but if you enjoy it and your provider approves, it's a habit with interesting data behind it.
+
+## Related guides
+
+- [Longevity hub](/longevity/)
+- [Sleep regularity and longevity](/sleep-energy-recovery/sleep-regularity-longevity/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)

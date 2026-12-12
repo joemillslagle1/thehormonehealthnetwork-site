@@ -1,7 +1,7 @@
 ---
-title: Your T Is "Normal." So Why Do You Still Feel Off? Free T, SHBG and the Range Problem
-seo_title: SHBG and Free Testosterone: When Normal T Isn't Normal
-description: A normal total testosterone can hide a low free T when SHBG runs high. Here's what SHBG does, what shifts it, and why a lab range isn't a personal target.
+title: Normal Total T but Still Feel Off? Free T, SHBG and the Range Problem
+seo_title: SHBG and Free Testosterone: When Normal T Isn’t Normal
+description: Most testosterone is bound to SHBG, and only 2-4% is free. Learn why a normal total T can still feel off and when free T and SHBG belong on the first draw.
 slug: free-testosterone-shbg-normal-range
 date: 2026-12-07
 topic: labs-testing
@@ -26,6 +26,9 @@ sources:
 - Vermeulen et al., J Clin Endocrinol Metab 1999: A critical evaluation of simple methods for the estimation of free testosterone in serum | https://pubmed.ncbi.nlm.nih.gov/10523012/
 - Rosner et al., J Clin Endocrinol Metab 2007: Position statement, Utility, limitations, and pitfalls in measuring testosterone, an Endocrine Society position statement | https://pubmed.ncbi.nlm.nih.gov/17090633/
 ---
+
+**Short answer:** Most testosterone in your blood is bound to SHBG and albumin, and the Endocrine Society guideline says only 2.0% to 4.0% circulates free.
+
 You got your labs back. Total testosterone: **"within normal limits."** Great news, right? Except you're still dragging, your drive is down, and nothing feels like it used to.
 
 Here's the thing a lot of people never hear: **total T is only part of the story.** How much of that testosterone is actually *free* depends heavily on a protein called **SHBG**, and the "normal range" printed on your report has some real limits.
@@ -174,3 +177,9 @@ There's no guideline-backed "optimal" number. There's a diagnosis, made from sym
 Total testosterone is a starting point, not the final word. SHBG controls how much of your T is free, and it can make a "normal" total T hide a low free T, or make a low total T look scarier than it is. The guideline's playbook is simple: symptoms plus consistent fasting morning labs, a free T by a reliable method when total T is borderline or SHBG is likely off, and no treating to an internet "optimal" number.
 
 If your labs and how you feel don't match, that's worth a real conversation. Bring your results, your symptoms and your medication list to a licensed clinician, and ask whether free T and SHBG belong in your workup.
+
+## Related guides
+
+- [Lab range lookup](/tools/lab-ranges/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [Which TRT option fits me](/tools/trt-options/)

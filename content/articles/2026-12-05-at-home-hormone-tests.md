@@ -1,7 +1,7 @@
 ---
-title: At-Home and Self-Order Hormone Tests: Testosterone, Estradiol, SHBG, LH, FSH and Progesterone (When to Test and What It Costs)
+title: At-Home and Self-Order Hormone Tests: When to Test and What They Cost
 seo_title: At-Home Hormone Tests: Testosterone, Estradiol, LH & FSH
-description: You can order testosterone, estradiol, SHBG, LH, FSH and progesterone tests without a doctor. See when to test, finger-prick vs draw, and panel costs.
+description: At-home and self-order hormone tests: testosterone, estradiol, SHBG, LH, FSH and progesterone. When to test, finger-prick vs blood draw and what it costs.
 slug: at-home-hormone-tests
 date: 2026-12-05
 topic: labs-testing
@@ -35,6 +35,9 @@ sources:
 - Quest Health: Testosterone test | https://www.questhealth.com/product/testosterone-test/15983.html
 - Labcorp OnDemand: home page and test list (comprehensive testosterone, men's and women's health tests) | https://www.ondemand.labcorp.com/
 ---
+
+**Short answer:** Testosterone is highest in the morning; in men aged 30 to 40, levels were 20% to 25% lower at 4 PM than at 8 AM, so for low-T testing draw before noon, fasting.
+
 Hormone testing is one of the most popular things people order for themselves. It's also the easiest place to get a misleading result. A testosterone number at 8 AM and at 4 PM can look like two different people. An estradiol level on day 3 of a cycle and on day 21 means different things. And a finger-prick kit isn't the same as a venous blood draw.
 
 This guide covers what you can order, how to time it, and where the guidelines say testing helps and where it doesn't. Quick note: this is education, not a treatment plan. Starting, adjusting or stopping any hormone should go through a licensed clinician.
@@ -154,3 +157,9 @@ Note that the Labcorp "health tests" are broader wellness panels, not pure hormo
 ## Bottom line
 
 Hormone tests are easy to order and easy to misread. Get the timing right, pick the right sample type, ask what decision each result changes, and treat your numbers as one input alongside your symptoms and a clinician's judgment.
+
+## Related guides
+
+- [Sensitive estradiol test](/labs-testing/estradiol-sensitive-test-men-women/)
+- [Lab range lookup](/tools/lab-ranges/)
+- [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)

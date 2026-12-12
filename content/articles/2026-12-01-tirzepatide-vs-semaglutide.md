@@ -1,7 +1,7 @@
 ---
-title: Zepbound vs Wegovy, Finally Head-to-Head. Here's What SURMOUNT-5 Found
+title: Zepbound vs Wegovy, Head to Head: What the SURMOUNT-5 Trial Found
 seo_title: Zepbound vs Wegovy: SURMOUNT-5 Head-to-Head Results
-description: In a 72-week head-to-head trial of 751 adults, tirzepatide led to about 20.2% weight loss vs 13.7% for semaglutide. Here's the fine print behind the headline.
+description: In a 72-week head-to-head trial of 751 adults, tirzepatide led to about 20.2% weight loss vs 13.7% for semaglutide. Here's the fine print.
 slug: tirzepatide-vs-semaglutide-surmount-5
 date: 2026-12-01
 topic: glp1-weight-loss
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Aronne et al., NEJM 2025: Tirzepatide as compared with semaglutide for the treatment of obesity (SURMOUNT-5) | https://pubmed.ncbi.nlm.nih.gov/40353578/
 ---
+
+**Short answer:** In SURMOUNT-5, which randomized 751 adults with obesity and without type 2 diabetes to the maximum tolerated dose for 72 weeks, average weight loss was about 20.2% with tirzepatide (Zepbound) vs about 13.7% with semaglutide (Wegovy).
+
 For years, people compared Zepbound and Wegovy by lining up results from separate trials. That's never quite apples to apples. **SURMOUNT-5** finally put them **head-to-head** in the same trial.
 
 ## The two drugs
@@ -91,3 +94,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In SURMOUNT-5, tirzepatide (Zepbound) led to about 20.2% weight loss over 72 weeks vs about 13.7% for semaglutide (Wegovy), with bigger waist reductions and similar, mostly GI side effects. The trial was open-label and Lilly-funded, and the best drug for you depends on cost, access, tolerance and your own response. Both are powerful tools.
+
+## Related guides
+
+- [GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/)
+- [GLP-1s & weight loss](/glp1-weight-loss/)
+- [GLP-1 receptor gene variants](/glp1-weight-loss/glp1-receptor-gene-variants/)

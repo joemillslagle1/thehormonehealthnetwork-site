@@ -4,6 +4,7 @@ seo_title: Editorial Policy: How We Research and Check Our Articles
 slug: editorial-policy
 description: How the Hormone Health Network Editorial Team picks topics, chooses sources, checks its work and fixes errors. Education only, not medical advice.
 ---
+
 **The Hormone Health Network is a free education site about hormones, hormone therapy, sexual health, weight-loss medications, peptides, labs and healthy aging.** This page explains how we decide what to publish, where our information comes from, and what we do when we get something wrong. Everything on the site is published under the byline **Hormone Health Network Editorial Team**.
 
 ## What we publish
@@ -43,3 +44,7 @@ If you think something is wrong, [contact us](/contact/) with the page and what 
 ## AI-assisted drafting
 
 We're open about how this site is made: AI-assisted tools help with research and first drafts, and the Editorial Team is responsible for what's published. We don't publish AI-generated medical images or invented case stories.
+
+## Related guides
+
+- [About](/about/)

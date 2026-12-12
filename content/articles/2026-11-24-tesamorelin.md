@@ -1,7 +1,7 @@
 ---
-title: Meet Tesamorelin: The FDA-Approved Peptide That Targets Belly Fat
+title: Tesamorelin: The FDA-Approved Peptide That Targets Belly Fat
 seo_title: Tesamorelin for Belly Fat: How It Works & NEJM Trial
-description: Tesamorelin, an FDA-approved GHRH analog, signals your pituitary to release more growth hormone. In a big NEJM trial it cut visceral fat 15.2% in 26 weeks.
+description: Tesamorelin is an FDA-approved peptide that targets belly fat by signaling your pituitary to make more growth hormone. See the NEJM trial and risks.
 slug: tesamorelin-belly-fat-peptide
 date: 2026-11-24
 topic: peptides
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Falutz et al., New England Journal of Medicine 2007: Metabolic effects of a growth hormone-releasing factor in patients with HIV | https://pubmed.ncbi.nlm.nih.gov/18057338/
 ---
+
+**Short answer:** Tesamorelin is a GHRH analog that signals your pituitary to release more of your own growth hormone rather than supplying growth hormone directly.
+
 The peptide world is full of big promises and thin evidence. Tesamorelin is a refreshing exception: it's an **FDA-approved peptide** with **large trial data** behind it, and it goes after one of the most stubborn kinds of fat there is.
 
 ## What tesamorelin is
@@ -71,3 +74,9 @@ If you're interested in tesamorelin or any growth-hormone-related peptide, bring
 ## The bottom line
 
 Tesamorelin is an FDA-approved GHRH analog that boosts your own growth hormone. In a 412-person NEJM trial in adults with HIV-related belly fat, it cut visceral fat 15.2% in 26 weeks while placebo went up 5%. It's approved for that specific use, not general weight loss, so bring the research to your provider before chasing any peptide.
+
+## Related guides
+
+- [Peptides hub](/peptides/)
+- [HHS compounding of six peptides](/peptides/hhs-compounding-six-peptides/)
+- [Teriparatide for bone](/peptides/teriparatide-bone-building-peptide/)

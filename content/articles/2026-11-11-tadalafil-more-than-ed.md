@@ -1,7 +1,7 @@
 ---
-title: Tadalafil Isn't Just the "Weekend Pill": Its Other FDA-Approved Uses
+title: Tadalafil Uses Beyond ED: BPH, Pulmonary Hypertension and Its Other FDA-Approved Jobs
 seo_title: Tadalafil Uses Beyond ED: BPH & Pulmonary Hypertension
-description: Tadalafil is FDA-approved for more than ED, including enlarged-prostate symptoms and pulmonary hypertension. See what a daily low dose does, with trial data.
+description: Tadalafil is FDA-approved for ED, enlarged-prostate symptoms and pulmonary hypertension. See what a daily low dose does, with trial data.
 slug: tadalafil-more-than-ed
 date: 2026-11-11
 topic: ed-sexual-health
@@ -22,6 +22,9 @@ sources:
 - FDA prescribing information for Cialis (tadalafil) | https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021368s20s21lbl.pdf
 - NIDDK: Treatment for erectile dysfunction | https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/treatment
 ---
+
+**Short answer:** Tadalafil is FDA-approved for erectile dysfunction, enlarged-prostate (BPH) urinary symptoms and pulmonary arterial hypertension.
+
 Ask most people about tadalafil (brand name Cialis) and you'll get a smirk and the nickname "the weekend pill." That reputation comes from how long it lasts compared with other ED medications. But tadalafil is a lot more versatile than its nickname suggests, and it's one of the more interesting medications in men's health.
 
 ## More than one FDA approval
@@ -67,3 +70,9 @@ If you're dealing with urinary symptoms, ED, or both, it's worth bringing up wit
 ## The bottom line
 
 Tadalafil earned its "weekend pill" nickname, but it's also an FDA-approved, well-studied option for enlarged-prostate symptoms. A daily 5 mg dose has solid randomized trial data behind it. Just respect the nitrate rule, share your full medication list and get it from a licensed prescriber.
+
+## Related guides
+
+- [ED treatment options](/ed-sexual-health/ed-treatment-options/)
+- [ED & sexual health hub](/ed-sexual-health/)
+- [Low testosterone by age](/testosterone-trt/low-testosterone-by-age/)

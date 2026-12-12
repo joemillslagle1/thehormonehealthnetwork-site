@@ -1,7 +1,7 @@
 ---
-title: ED Can Be an Early Warning Sign for Your Heart. Here's Why
+title: Erectile Dysfunction and Heart Disease: Why ED Can Be an Early Warning Sign
 seo_title: Erectile Dysfunction and Heart Disease: An Early Warning
-description: Men with ED have a higher risk of heart disease, and ED often shows up years before heart symptoms. See why it's a window to catch problems early.
+description: An umbrella review found men with ED had about 45% higher cardiovascular risk. See why ED can be an early heart warning and what to ask your doctor.
 slug: ed-heart-health-warning-sign
 date: 2026-12-02
 topic: ed-sexual-health
@@ -20,6 +20,9 @@ sources:
 - Erectile dysfunction and cardiovascular disease (Arab Journal of Urology review) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4442980/
 - NIDDK: Symptoms and causes of erectile dysfunction | https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/symptoms-causes
 ---
+
+**Short answer:** An umbrella review of systematic reviews found men with ED had about 45% higher risk of cardiovascular disease and about 50% higher risk of coronary heart disease.
+
 Most men think of erectile dysfunction (ED) as a bedroom problem. But research shows it can also be **a signal about your heart and blood vessels**, sometimes years before any heart symptoms show up.
 
 ## How ED and heart disease are connected
@@ -82,3 +85,9 @@ The review notes that **ED, especially in younger men, is a marker of increased 
 ## The bottom line
 
 Men with ED have a meaningfully higher risk of heart disease, and ED often appears 2 to 3 years before heart symptoms, possibly because smaller penile arteries show problems first. If you have ED, especially if you're younger, treat it as a reason to check your heart health, not just a reason to get a prescription.
+
+## Related guides
+
+- [Coronary calcium score guide](/labs-testing/coronary-calcium-score-guide/)
+- [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)
+- [ED & sexual health hub](/ed-sexual-health/)

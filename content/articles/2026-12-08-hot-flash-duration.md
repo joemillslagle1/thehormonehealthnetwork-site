@@ -1,7 +1,7 @@
 ---
-title: “It’ll Pass in a Year or Two.” For Many Women, Hot Flashes Last Way Longer
+title: How Long Do Hot Flashes Last? For Many Women, Longer Than a Year or Two
 seo_title: How Long Do Hot Flashes Last? SWAN Median Is 7.4 Years
-description: In the SWAN study of 1,449 women with frequent hot flashes, the median total duration was 7.4 years, and 11.8+ years for women whose hot flashes started early.
+description: In the SWAN study of 1,449 women, hot flashes lasted a median 7.4 years, and 11.8+ years when they started early. See what it means for you.
 slug: how-long-hot-flashes-last
 date: 2026-12-08
 topic: menopause-hrt
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Avis et al., JAMA Internal Medicine 2015: Duration of menopausal vasomotor symptoms over the menopause transition | https://pubmed.ncbi.nlm.nih.gov/25686030/
 ---
+
+**Short answer:** In the SWAN study of 1,449 women with frequent hot flashes or night sweats, the median total duration was 7.4 years, and 11.8 or more years for women whose hot flashes started early.
+
 "Hot flashes? They'll pass in a year or two." A lot of women have heard some version of this. But for many, it just isn't true, and the best long-term data back that up.
 
 ## The study
@@ -84,3 +87,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In the SWAN study, frequent hot flashes lasted a median of 7.4 years, and more than 11.8 years for women whose symptoms started early. If yours are dragging on, that's normal, and it's worth bringing up with your provider. You don't have to just tough it out.
+
+## Related guides
+
+- [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)
+- [Estradiol and memory](/menopause-hrt/estradiol-memory-brain/)
+- [Menopause & HRT hub](/menopause-hrt/)

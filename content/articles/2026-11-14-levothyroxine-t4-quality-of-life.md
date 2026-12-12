@@ -1,7 +1,7 @@
 ---
-title: T4 Alone Came Out on Top in a New Thyroid Survey. Should You Change Your Meds?
+title: Levothyroxine vs T4+T3 vs Desiccated Thyroid: What a 907-Person Survey Found
 seo_title: Levothyroxine vs T4+T3 vs Desiccated Thyroid: Survey
-description: In a survey of 907 adults with hypothyroidism, those on levothyroxine alone reported better quality of life than combo or desiccated users. See the fine print.
+description: In a survey of 907 adults with hypothyroidism, those on levothyroxine alone reported better quality of life than combo or desiccated users.
 slug: levothyroxine-t4-quality-of-life
 date: 2026-11-14
 topic: thyroid-metabolism
@@ -20,6 +20,9 @@ sources:
 - NIDDK: Hypothyroidism (underactive thyroid) | https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
 - American Thyroid Association: Thyroid function tests | https://www.thyroid.org/thyroid-function-tests/
 ---
+
+**Short answer:** In a University of Michigan survey of 907 adults with hypothyroidism, people on levothyroxine (T4) alone reported better quality of life than those on T4 plus T3 combinations or desiccated thyroid, but it was a one-time survey, not a head-to-head trial.
+
 If you have hypothyroidism, you've probably heard the debate: is levothyroxine (T4) enough, or do you need T3 too? What about desiccated thyroid? It's one of the most heated conversations in thyroid care, and a new study just added a data point.
 
 ## The quick background
@@ -56,3 +59,9 @@ This is a really common experience. Your TSH looks fine, but you're still tired,
 ## The bottom line
 
 In this survey, people on T4 alone reported the best quality of life, but a survey can't show cause and effect, and the people who switch to combos may simply be the ones who felt worse to start with. Don't change anything on your own. If you're still not feeling right, bring it to your provider.
+
+## Related guides
+
+- [Thyroid blood tests explained](/thyroid-metabolism/thyroid-blood-tests-explained/)
+- [Order your own thyroid panel](/labs-testing/thyroid-panel-self-order/)
+- [Lab range lookup](/tools/lab-ranges/)

@@ -1,0 +1,52 @@
+1. Clin Chim Acta. 2019 Aug;495:198-204. doi: 10.1016/j.cca.2019.04.062. Epub
+2019  Apr 11.
+
+Estradiol reference intervals in women during the menstrual cycle, 
+postmenopausal women and men using an LC-MS/MS method.
+
+Verdonk SJE(1), Vesper HW(2), Martens F(3), Sluss PM(4), Hillebrand JJ(5), 
+Heijboer AC(6).
+
+Author information:
+(1)Amsterdam UMC, Vrije Universiteit Amsterdam, Endocrine Laboratory, Department 
+of Clinical Chemistry, Amsterdam Gastroenterology & Metabolism, Amsterdam, 
+Netherlands.
+(2)Centers of Disease Control and Prevention, 4770 Buford Highway, NE F25, 
+Atlanta 30341-3724, Georgia.
+(3)Amsterdam UMC, Vrije Universiteit Amsterdam, Endocrine Laboratory, Department 
+of Clinical Chemistry, Amsterdam Gastroenterology & Metabolism, Amsterdam, 
+Netherlands; Amsterdam UMC, University of Amsterdam, Endocrine Laboratory, 
+Department of Clinical Chemistry, Amsterdam, Netherlands.
+(4)Clinical Pathology Core Laboratory, Massachusetts General Hospital, Boston, 
+MA, USA.
+(5)Amsterdam UMC, University of Amsterdam, Endocrine Laboratory, Department of 
+Clinical Chemistry, Amsterdam, Netherlands.
+(6)Amsterdam UMC, Vrije Universiteit Amsterdam, Endocrine Laboratory, Department 
+of Clinical Chemistry, Amsterdam Gastroenterology & Metabolism, Amsterdam, 
+Netherlands; Amsterdam UMC, University of Amsterdam, Endocrine Laboratory, 
+Department of Clinical Chemistry, Amsterdam, Netherlands. Electronic address: 
+a.heijboer@amsterdamumc.nl.
+
+BACKGROUND: For optimal medical decision-making, harmonized reference intervals 
+for estradiol for different ages and both sexes are needed. Our aim was to 
+establish reference intervals using a highly accurate and traceable LC-MS/MS 
+method and to compare these with reference intervals in literature.
+METHODS: Estradiol was measured in serum obtained daily during the menstrual 
+cycle of 30 healthy premenopausal women and in serum of 64 men and 33 
+postmenopausal women. The accuracy of our LC-MS/MS method was demonstrated by a 
+method comparison with the CDC reference method.
+RESULTS: Our LC-MS/MS method was traceable to the reference method. Estradiol 
+reference interval during the early follicular phase (days -15 to -6) was 
+31-771 pmol/L; during the late follicular phase (days -5 to -1) 104-1742 pmol/L; 
+during the LH peak (day 0) 275-2864 pmol/L; during the early luteal phase (days 
++1 to +4) 95-1188 pmol/L; during mid luteal phase (days +5 to +9) 
+151-1941 pmol/L; during late luteal phase (days +10 to +14) 39-1769 pmol/L. The 
+reference interval for men was 12-136 pmol/L and for postmenopausal women 
+<26 pmol/L.
+CONCLUSIONS: The established estradiol reference intervals can be used for all 
+traceable LC-MS/MS methods for medical-decision making.
+
+Copyright © 2019 Elsevier B.V. All rights reserved.
+
+DOI: 10.1016/j.cca.2019.04.062
+PMID: 30981845 [Indexed for MEDLINE]

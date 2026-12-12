@@ -1,8 +1,10 @@
 ---
 title: Medical Disclaimer
+seo_title: Medical Disclaimer | Hormone Health Network
 slug: medical-disclaimer
 description: The Hormone Health Network provides general education only. It is not medical advice. Talk to a licensed healthcare provider about your care.
 ---
+
 **Everything on The Hormone Health Network is for general educational and informational purposes only. It is not medical advice, and it is not a substitute for professional diagnosis or treatment.**
 
 ## Talk to a licensed provider
@@ -28,3 +30,9 @@ If you think you may be having a medical emergency, call 911 or your local emerg
 ## Community groups
 
 Our local groups are peer communities. Experiences shared there are personal stories, not medical guidance.
+
+## Related guides
+
+- [About](/about/)
+- [Editorial policy](/editorial-policy/)
+- [Contact](/contact/)

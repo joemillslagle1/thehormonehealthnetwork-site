@@ -1,0 +1,39 @@
+1. Am J Med. 2025 Sep;138(9):1264-1277. doi: 10.1016/j.amjmed.2025.04.034. Epub 
+2025 May 3.
+
+Effects of Collagen Supplements on Skin Aging: A Systematic Review and 
+Meta-Analysis of Randomized Controlled Trials.
+
+Myung SK(1), Park Y(2).
+
+Author information:
+(1)Department of Public Health & AI, National Cancer Center Graduate School of 
+Cancer Science and Policy, Goyang, Gyeonggi-do, Republic of Korea; Cancer 
+Epidemiology Branch, Division of Cancer Data Science, National Cancer Center 
+Research Institute, Goyang, Gyeonggi-do, Republic of Korea; Department of Family 
+Medicine and Center for Cancer Prevention and Detection, Hospital, National 
+Cancer Center, Goyang, Gyeonggi-do, Republic of Korea. Electronic address: 
+msk@ncc.re.kr.
+(2)Department of Medicine, Monash University, Clayton, VIC, Australia.
+
+BACKGROUND: Collagen supplements are promoted to help aging skin. However, no 
+meta-analysis of randomized controlled trials (RCTs) has examined their effects 
+by funding source and study quality, which may influence outcomes.
+METHODS: PubMed, Embase, and Cochrane Library were searched from inception to 
+June 14, 2024.
+RESULTS: A total of 23 RCTs with 1474 participants were analyzed. In a 
+meta-analysis of all 23 RCTs, collagen supplements significantly improved skin 
+hydration, elasticity, and wrinkles. However, in the subgroup meta-analysis by 
+funding source, studies not receiving funding from pharmaceutical companies 
+revealed no effect of collagen supplements for improving skin hydration, 
+elasticity, and wrinkles, while those receiving funding from pharmaceutical 
+companies did show significant effects. Similarly, high-quality studies revealed 
+no significant effect in all categories, while low-quality studies revealed a 
+significant improvement in elasticity.
+CONCLUSIONS: There is currently no clinical evidence to support the use of 
+collagen supplements to prevent or treat skin aging.
+
+Copyright © 2025 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.amjmed.2025.04.034
+PMID: 40324552 [Indexed for MEDLINE]

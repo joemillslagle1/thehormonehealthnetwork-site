@@ -1,0 +1,63 @@
+1. J Clin Endocrinol Metab. 2017 Apr 1;102(4):1161-1173. doi:
+10.1210/jc.2016-2935.
+
+Harmonized Reference Ranges for Circulating Testosterone Levels in Men of Four 
+Cohort Studies in the United States and Europe.
+
+Travison TG(1), Vesper HW(2), Orwoll E(3), Wu F(4), Kaufman JM(5), Wang Y(3), 
+Lapauw B(5), Fiers T(6), Matsumoto AM(7), Bhasin S(8).
+
+Author information:
+(1)Institute for Aging Research, Hebrew Senior Life, and.
+(2)Centers for Disease Control and Prevention, Atlanta, Georgia 30341.
+(3)Oregon Health and Science University, Portland, Oregon 97239.
+(4)Andrology Research Unit, Centre for Endocrinology and Diabetes, Manchester 
+Academic Health Science Centre, University of Manchester, Manchester M13 9WL, 
+United Kingdom.
+(5)Department of Endocrinology and.
+(6)Department of Clinical Chemistry, Ghent University Hospital, Ghent B-9000, 
+Belgium.
+(7)Geriatric Research, Education, and Clinical Center, VA Puget Sound Health 
+Care System, Division of Gerontology and Geriatric Medicine, Department of 
+Medicine, University of Washington School of Medicine, Seattle, Washington 
+98108.
+(8)Research Program in Men's Health, Aging, and Metabolism, Boston Claude D. 
+Pepper Older Americans Independence Center, Brigham and Women's Hospital, 
+Harvard Medical School, Boston, Massachusetts 02115.
+
+Comment in
+    J Clin Endocrinol Metab. 2018 Feb 1;103(2):698. doi: 10.1210/jc.2017-01880.
+
+BACKGROUND: Reference ranges for testosterone are essential for making a 
+diagnosis of hypogonadism in men.
+OBJECTIVE: To establish harmonized reference ranges for total testosterone in 
+men that can be applied across laboratories by cross-calibrating assays to a 
+reference method and standard.
+POPULATION: The 9054 community-dwelling men in cohort studies in the United 
+States and Europe: Framingham Heart Study; European Male Aging Study; 
+Osteoporotic Fractures in Men Study; and Male Sibling Study of Osteoporosis.
+METHODS: Testosterone concentrations in 100 participants in each of the four 
+cohorts were measured using a reference method at Centers for Disease Control 
+and Prevention (CDC). Generalized additive models and Bland-Altman analyses 
+supported the use of normalizing equations for transformation between 
+cohort-specific and CDC values. Normalizing equations, generated using 
+Passing-Bablok regression, were used to generate harmonized values, which were 
+used to derive standardized, age-specific reference ranges.
+RESULTS: Harmonization procedure reduced intercohort variation between 
+testosterone measurements in men of similar ages. In healthy nonobese men, 19 to 
+39 years, harmonized 2.5th, 5th, 50th, 95th, and 97.5th percentile values were 
+264, 303, 531, 852, and 916 ng/dL, respectively. Age-specific harmonized 
+testosterone concentrations in nonobese men were similar across cohorts and 
+greater than in all men.
+CONCLUSION: Harmonized normal range in a healthy nonobese population of European 
+and American men, 19 to 39 years, is 264 to 916 ng/dL. A substantial proportion 
+of intercohort variation in testosterone levels is due to assay differences. 
+These data demonstrate the feasibility of generating harmonized reference ranges 
+for testosterone that can be applied to assays, which have been calibrated to a 
+reference method and calibrator.
+
+Copyright © 2017 by the Endocrine Society
+
+DOI: 10.1210/jc.2016-2935
+PMCID: PMC5460736
+PMID: 28324103 [Indexed for MEDLINE]

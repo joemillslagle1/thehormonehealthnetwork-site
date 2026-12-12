@@ -1,7 +1,7 @@
 ---
-title: Plant Protein vs Animal Protein and Your Testosterone: Should You Change Your Diet?
+title: Plant vs Animal Protein and Your Testosterone: Should You Change Your Diet?
 seo_title: Does Protein Type Affect Testosterone? Finnish Study
-description: A Finnish study of 2,546 men linked plant protein to slightly higher testosterone and dairy protein to slightly lower. The differences were small.
+description: In 2,546 Finnish men, researchers compared plant and animal protein intake with testosterone levels. See what they found and whether to change your diet.
 slug: plant-protein-testosterone
 date: 2026-11-30
 topic: testosterone-trt
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - The Healthy: The type of protein you eat may influence testosterone levels, says new study (Nov 24, 2026) | https://www.thehealthy.com/news/protein-testosterone-finland-study-november-2026/
 ---
+
+**Short answer:** In 2,546 Finnish men ages 42 to 60, more plant protein went with slightly higher total testosterone, while more total protein, more animal protein and especially dairy protein went with slightly lower levels. Meat, fish and eggs on their own showed no clear link.
+
 A new study on protein and testosterone is getting a lot of buzz. Before you ditch your steak and eggs, let's look at what it actually found.
 
 ## The study
@@ -76,3 +79,9 @@ Don't ditch your steak and eggs over this one. **Sleep, training, body weight an
 ## The bottom line
 
 In 2,546 Finnish men, plant protein was linked to slightly higher testosterone and dairy protein to slightly lower levels, with meat, fish and eggs showing no clear link. But the differences were small, the data are old, and the study can't prove cause. Focus on sleep, training, body weight and real labs.
+
+## Related guides
+
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [TRT blood work checklist](/labs-testing/labs-before-and-on-trt/)
+- [Which TRT option fits me](/tools/trt-options/)

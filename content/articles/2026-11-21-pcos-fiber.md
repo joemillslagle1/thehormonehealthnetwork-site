@@ -1,7 +1,7 @@
 ---
-title: Fiber vs. PCOS Hormones? A New Study in Science Says Your Gut Is in on It
+title: Fiber vs PCOS Hormones: What a New Study in Science Found
 seo_title: Fiber Blend and PCOS Androgens: New Science Study
-description: In a 12-week trial, women with PCOS taking a daily three-fiber blend had lower androgens and better ovulation, and a gut bacterium did the work. See how.
+description: In a 12-week trial published in Science, a daily fiber blend changed androgens in women with PCOS. See what it showed and what it didn't.
 slug: pcos-fiber-androgens
 date: 2026-11-21
 topic: thyroid-metabolism
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Science (2026): dietary fiber, gut microbes and androgen metabolism in polycystic ovary syndrome | https://www.science.org/doi/10.1126/science.aed8952
 ---
+
+**Short answer:** In a 12-week trial published in Science, women with PCOS (now being called PMOS) who took a daily blend of inulin, resistant starch and beta-glucan had lower androgen levels, including testosterone, and better ovulation.
+
 Polycystic ovary syndrome, or **PCOS**, is one of the most common hormone conditions in women. It's increasingly being called **PMOS** to better reflect that it's a whole-body metabolic and hormonal condition, not just an ovary issue. Hallmarks often include higher androgen levels (hormones like testosterone), irregular or absent ovulation and metabolic challenges.
 
 A new study in the journal **Science** adds a fascinating piece to the puzzle: your gut bacteria.
@@ -77,3 +80,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In a 12-week trial published in Science, a daily three-fiber blend lowered androgens and improved ovulation in women with PCOS, by boosting a gut bacterium that breaks androgens down. It's early research and a specific blend, not a cure, but it's a cool reminder that your gut may be part of your hormone story.
+
+## Related guides
+
+- [Thyroid & metabolism hub](/thyroid-metabolism/)
+- [Hormones: the complete guide](/hormones/)
+- [Order your own blood work](/labs-testing/order-your-own-blood-work/)

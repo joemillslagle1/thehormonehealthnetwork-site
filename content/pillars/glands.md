@@ -1,11 +1,11 @@
 ---
-title: "The Endocrine System: Glands, Hormones and How It All Works"
-seo_title: "Endocrine System: Glands, Hormones & How It Works"
+title: The Endocrine System: Glands, Hormones and How It All Works
+seo_title: Endocrine System: Glands, Hormones & How It Works
 slug: glands
 date: 2026-12-09
 topic: glands
 kind: Guide
-description: What the endocrine system is, every major gland and the hormones it makes, how the brain controls them with feedback loops, and what happens when one is off.
+description: The endocrine system explained: every major gland and the hormones it makes, how the brain controls them with feedback loops, and what goes wrong.
 dek: Your endocrine system is a network of glands that talk to the rest of your body through hormones. Here's every major gland, what it makes, who it takes orders from, and what happens when it makes too much or too little.
 keywords: endocrine system, endocrine glands and their hormones, what is the endocrine system, endocrine glands list, pituitary gland, hypothalamus, thyroid gland, adrenal glands, pancreas hormones, parathyroid, pineal gland, master gland, negative feedback
 takeaways:
@@ -35,6 +35,9 @@ sources:
 - NIDDK: Prolactinoma | https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma
 - MedlinePlus: Endocrine System | https://medlineplus.gov/endocrinesystem.html
 ---
+
+**Short answer:** The endocrine system is made of ductless glands that release hormones straight into the blood, and only cells with the right receptor respond.
+
 Your thyroid sets your pace. Your adrenals fire you up when something scares you. Your pancreas keeps blood sugar in a tight lane every time you eat. And a pea-sized gland at the base of your brain is quietly telling half of them what to do.
 
 That whole network is your **endocrine system**. This guide is the map: what it is, every major gland and what it makes, who takes orders from whom, and what happens when one of them gets it wrong. Each section links to deeper guides when you want them.
@@ -242,3 +245,9 @@ Primary care clinicians handle many common issues. Endocrinologists specialize i
 - [Starting TRT: forms, labs and the fertility tradeoff](/testosterone-trt/starting-trt/)
 
 Individual gland pages are on the way.
+
+## Related guides
+
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [Lab range lookup](/tools/lab-ranges/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)

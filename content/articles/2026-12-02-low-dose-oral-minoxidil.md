@@ -1,7 +1,7 @@
 ---
 title: Low-Dose Oral Minoxidil for Hair Loss: What the Research Shows
 seo_title: Low-Dose Oral Minoxidil for Hair Loss: Does It Work?
-description: Low-dose oral minoxidil is a popular off-label hair loss treatment. Reviews suggest it can help, with benefits and side effects rising with dose. See the data.
+description: Low-dose oral minoxidil is a popular off-label hair loss treatment. Reviews suggest it can help, with benefits and side effects rising with dose.
 slug: low-dose-oral-minoxidil
 date: 2026-12-02
 topic: hair-loss
@@ -22,6 +22,9 @@ sources:
 - MedlinePlus: Minoxidil (oral) | https://medlineplus.gov/druginfo/meds/a682608.html
 - American Academy of Dermatology: Female pattern hair loss | https://www.aad.org/public/diseases/hair-loss/types/female-pattern
 ---
+
+**Short answer:** Low-dose oral minoxidil (LDOM) is a widely used off-label pill for hair loss, and oral minoxidil is also a blood pressure medication.
+
 If you've looked into hair loss treatment lately, especially through telehealth companies, you've probably seen **low-dose oral minoxidil (LDOM).** It's become one of the most talked-about options. So what does the research actually show?
 
 ## What is low-dose oral minoxidil?
@@ -88,3 +91,9 @@ And as with topical minoxidil, the American Academy of Dermatology advises that 
 ## The bottom line
 
 Low-dose oral minoxidil is a popular off-label hair loss pill. Reviews suggest many people improve, especially at doses above 1 mg, but benefits and side effects both rise with dose. Unwanted body hair is the most common side effect, and fluid retention and heart effects are less common. It's a real option, but one that needs a licensed provider, the right dose and monitoring.
+
+## Related guides
+
+- [Hair loss hub](/hair-loss/)
+- [Ferritin test](/labs-testing/ferritin-iron-hormone-labs/)
+- [Biotin and thyroid labs](/thyroid-metabolism/biotin-thyroid-lab-interference/)

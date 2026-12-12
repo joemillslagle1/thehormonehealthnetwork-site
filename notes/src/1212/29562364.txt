@@ -1,0 +1,72 @@
+1. J Clin Endocrinol Metab. 2018 May 1;103(5):1715-1744. doi: 
+10.1210/jc.2018-00229.
+
+Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical 
+Practice Guideline.
+
+Bhasin S(1), Brito JP(2), Cunningham GR(3), Hayes FJ(4), Hodis HN(5), Matsumoto 
+AM(6), Snyder PJ(7), Swerdloff RS(8), Wu FC(9), Yialamas MA(1).
+
+Author information:
+(1)Brigham and Women's Hospital, Boston, Massachusetts.
+(2)Mayo Clinic, Rochester, Minnesota.
+(3)Baylor College of Medicine, Houston, Texas.
+(4)Massachusetts General Hospital, Boston, Massachusetts.
+(5)Keck School of Medicine, University of Southern California, Los Angeles, 
+California.
+(6)Veterans Affairs Puget Sound Health Care System, Seattle, Washington.
+(7)Perelman School of Medicine, University of Pennsylvania, Philadelphia, 
+Pennsylvania.
+(8)Harbor-UCLA Medical Center, Torrance, California.
+(9)University of Manchester, Manchester, United Kingdom.
+
+Comment in
+    J Urol. 2019 Jan;201(1):13-14. doi: 10.1097/01.ju.0000550117.25576.05.
+
+OBJECTIVE: To update the "Testosterone Therapy in Men With Androgen Deficiency 
+Syndromes" guideline published in 2010.
+PARTICIPANTS: The participants include an Endocrine Society-appointed task force 
+of 10 medical content experts and a clinical practice guideline methodologist.
+EVIDENCE: This evidence-based guideline was developed using the Grading of 
+Recommendations, Assessment, Development, and Evaluation approach to describe 
+the strength of recommendations and the quality of evidence. The task force 
+commissioned two systematic reviews and used the best available evidence from 
+other published systematic reviews and individual studies.
+CONSENSUS PROCESS: One group meeting, several conference calls, and e-mail 
+communications facilitated consensus development. Endocrine Society committees 
+and members and the cosponsoring organization were invited to review and comment 
+on preliminary drafts of the guideline.
+CONCLUSIONS: We recommend making a diagnosis of hypogonadism only in men with 
+symptoms and signs consistent with testosterone (T) deficiency and unequivocally 
+and consistently low serum T concentrations. We recommend measuring fasting 
+morning total T concentrations using an accurate and reliable assay as the 
+initial diagnostic test. We recommend confirming the diagnosis by repeating the 
+measurement of morning fasting total T concentrations. In men whose total T is 
+near the lower limit of normal or who have a condition that alters sex 
+hormone-binding globulin, we recommend obtaining a free T concentration using 
+either equilibrium dialysis or estimating it using an accurate formula. In men 
+determined to have androgen deficiency, we recommend additional diagnostic 
+evaluation to ascertain the cause of androgen deficiency. We recommend T therapy 
+for men with symptomatic T deficiency to induce and maintain secondary sex 
+characteristics and correct symptoms of hypogonadism after discussing the 
+potential benefits and risks of therapy and of monitoring therapy and involving 
+the patient in decision making. We recommend against starting T therapy in 
+patients who are planning fertility in the near term or have any of the 
+following conditions: breast or prostate cancer, a palpable prostate nodule or 
+induration, prostate-specific antigen level > 4 ng/mL, prostate-specific antigen 
+> 3 ng/mL in men at increased risk of prostate cancer (e.g., African Americans 
+and men with a first-degree relative with diagnosed prostate cancer) without 
+further urological evaluation, elevated hematocrit, untreated severe obstructive 
+sleep apnea, severe lower urinary tract symptoms, uncontrolled heart failure, 
+myocardial infarction or stroke within the last 6 months, or thrombophilia. We 
+suggest that when clinicians institute T therapy, they aim at achieving T 
+concentrations in the mid-normal range during treatment with any of the approved 
+formulations, taking into consideration patient preference, pharmacokinetics, 
+formulation-specific adverse effects, treatment burden, and cost. Clinicians 
+should monitor men receiving T therapy using a standardized plan that includes: 
+evaluating symptoms, adverse effects, and compliance; measuring serum T and 
+hematocrit concentrations; and evaluating prostate cancer risk during the first 
+year after initiating T therapy.
+
+DOI: 10.1210/jc.2018-00229
+PMID: 29562364 [Indexed for MEDLINE]

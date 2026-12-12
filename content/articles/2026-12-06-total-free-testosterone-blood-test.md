@@ -1,7 +1,7 @@
 ---
-title: "Testosterone Blood Test: Total vs. Free T, Normal Ranges, and What Moves Your Number"
+title: Testosterone Blood Test: Total vs. Free T, Normal Ranges and What Moves Your Number
 seo_title: Total vs Free Testosterone Test: Ranges & Prep
-description: Total T, free T, "sensitive assay," morning draw. See what this test measures, which ranges have data behind them, what moves your number and how to prep.
+description: Total vs free testosterone: what each test measures, normal ranges, when free T matters and what moves your number, from the Endocrine Society.
 slug: total-free-testosterone-blood-test
 date: 2026-12-06
 topic: labs-testing
@@ -29,6 +29,9 @@ sources:
 - Potter et al., J Strength Cond Res 2021: Effects of Exercise Training on Resting Testosterone Concentrations in Insufficiently Active Men, a systematic review and meta-analysis | https://pubmed.ncbi.nlm.nih.gov/35134000/
 - Pastuszak et al., Sex Med 2015: Comparison of the Effects of Testosterone Gels, Injections, and Pellets on Serum Hormones, Erythrocytosis, Lipids, and Prostate-Specific Antigen | https://pubmed.ncbi.nlm.nih.gov/26468380/
 ---
+
+**Short answer:** Total T is all the testosterone in your blood and free T is the unbound part; the Endocrine Society says to get a free T when total T is near the lower limit of normal or SHBG is likely altered.
+
 Testosterone is probably the most-ordered hormone test in men's health, and one of the most misread. A number comes back, someone says "normal" or "low," and nobody explains what the number actually is, what moved it, or whether this draw even meant anything.
 
 So let's do the single-marker deep dive: **what total and free testosterone are, which range numbers have real data behind them, what pushes your result up or down, how to prep, and how it all looks on TRT, on a GLP-1, and in training.** Quick note: this is education, not medical advice, and there's no dosing here.
@@ -141,3 +144,9 @@ Total T on its own is a starting point. In the workup, it's commonly paired with
 ## Bottom line
 
 A testosterone result is a snapshot that depends on the method, the time of day, your sleep, your weight and what you're taking. The numbers with real data behind them are the harmonized range and the guideline's process: symptoms, repeat fasting morning draws, free T when it's borderline. Skip the "optimal 800+" marketing and bring your actual results and symptoms to a clinician or an endocrinologist who can interpret them in context.
+
+## Related guides
+
+- [SHBG and free testosterone](/labs-testing/free-testosterone-shbg-normal-range/)
+- [Lab range lookup](/tools/lab-ranges/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)

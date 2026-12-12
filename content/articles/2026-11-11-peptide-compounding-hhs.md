@@ -1,7 +1,7 @@
 ---
-title: HHS Opens the Door for Pharmacies to Compound 6 Popular Peptides. Here's What That Does and Doesn't Mean
-seo_title: HHS Peptide Compounding: BPC-157, TB-500 & 4 More
-description: HHS opened a compounding path for six popular peptides, including BPC-157 and TB-500. It isn't FDA approval, and human research is thin. Here's what it means.
+title: HHS and Six Peptides: Is BPC-157 Legal to Compound? What the Policy Does and Doesn't Mean
+seo_title: Is BPC-157 Legal? HHS Peptide Compounding Policy
+description: HHS opened a compounding path for six peptides including BPC-157 and TB-500. It isn't FDA approval and human research is thin. Here's what it means.
 slug: hhs-compounding-six-peptides
 date: 2026-11-11
 topic: peptides
@@ -19,6 +19,9 @@ sources:
 - Forbes: HHS allows compounding pharmacies to sell these 6 peptides (Nov 7, 2026) | https://www.forbes.com/sites/brucelee/2026/11/07/rfk-jrs-hhs-allows-compounding-pharmacies-to-sell-these-6-peptides/
 - Endocrine Society letter on the 503A enforcement discretion policy (Nov 2026) | https://www.endocrine.org/advocacy/society-letters/2026/enforcement-discretion-policy-regarding-503a-compounding
 ---
+
+**Short answer:** HHS said it won't take action against licensed compounding pharmacies that make six peptides (BPC-157, TB-500, KPV, MOTS-c, Semax and Epitalon), which is not FDA approval.
+
 If you've spent any time in wellness circles lately, you've heard of at least one of these: BPC-157, TB-500, KPV, MOTS-c, Semax or Epitalon. They're some of the most talked-about peptides out there, and in early November the U.S. Department of Health and Human Services (HHS) made a move that got the whole peptide world buzzing.
 
 HHS said it won't go after licensed compounding pharmacies that make these six peptides. For a category that has mostly lived in a legal gray zone, that's a real shift. But before anyone celebrates too hard, it's worth being clear about what this policy actually is.
@@ -57,3 +60,9 @@ Curiosity is fair. Peptides are a fascinating area, and some peptides are well-e
 ## The bottom line
 
 This is a genuinely big policy shift for peptides, and it may open the door to safer, regulated access. But "allowed to be compounded" is not the same as "proven to work." Go in curious, go in informed, and go in with a real provider in your corner.
+
+## Related guides
+
+- [Peptides hub](/peptides/)
+- [GHK-Cu copper peptide](/skin-aesthetics/ghk-cu-copper-peptide/)
+- [Teriparatide for bone](/peptides/teriparatide-bone-building-peptide/)

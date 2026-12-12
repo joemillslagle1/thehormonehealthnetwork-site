@@ -7,7 +7,7 @@ topic: hormones
 kind: Explainer
 hero: auto
 hero_alt: Title card reading Types of hormones, peptide, steroid, amine and eicosanoid
-description: Hormones are sorted into peptide and protein, steroid, amine and eicosanoid types. See how each is made and works, and why lists say two, three or four.
+description: Hormones are most often sorted into peptides and proteins, steroids and amines, with eicosanoids as a fourth group. See examples of each type.
 dek: The four types of hormones, how each one is built and how it works, and why some lists say two, three or four.
 keywords: types of hormones, 4 types of hormones, classification of hormones, peptide hormones, steroid hormones, amine hormones, eicosanoids, what are the three types of hormones
 takeaways:
@@ -25,6 +25,7 @@ sources:
 - Cleveland Clinic: Enzymes | https://my.clevelandclinic.org/health/articles/21532-enzymes
 - MedlinePlus: Levothyroxine | https://medlineplus.gov/druginfo/meds/a682461.html
 ---
+
 If you search "types of hormones," you'll find answers that say two, three, four or even five. They aren't fighting about the science. They're sorting the same hormones in different ways. This guide walks through the most common one, sorting by **chemical structure**, and explains why it matters for how hormones act in your body and how hormone medicines are given.
 
 For the big picture, start with our [complete guide to hormones](/hormones/). For every hormone and what it does, see the [list of hormones in the human body](/hormones/list/).
@@ -112,3 +113,9 @@ Same hormones, different bookkeeping. And chemical structure isn't the only way 
 **Are all peptides hormones?** No. A peptide is just a short chain of amino acids. Many hormones are peptides, but plenty of peptides are not hormones.
 
 **Is this medical advice?** No. It's general education. Talk with a licensed provider about your own hormones and medicines. See our [medical disclaimer](/medical-disclaimer/).
+
+## Related guides
+
+- [The endocrine system](/glands/)
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [Lab range lookup](/tools/lab-ranges/)

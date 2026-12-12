@@ -1,7 +1,7 @@
 ---
-title: Rapamycin for Healthy Aging: What the Year-Long PEARL Trial Actually Found
+title: Rapamycin for Healthy Aging: What the Year-Long PEARL Trial Found
 seo_title: Rapamycin PEARL Trial: Low-Dose Results in Healthy Adults
-description: The 48-week PEARL trial of low-dose rapamycin in healthy adults missed its main goal but showed a few interesting signals. Here's what it found.
+description: The PEARL trial gave 114 healthy adults 50 to 85 low-dose rapamycin or placebo for 48 weeks. See what it found on safety and aging markers.
 slug: rapamycin-pearl-trial
 date: 2026-11-16
 topic: longevity
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Aging (Albany NY): the PEARL trial of low-dose intermittent rapamycin in healthy adults | https://www.aging-us.com/article/206235
 ---
+
+**Short answer:** In the PEARL trial of 114 healthy adults ages 50 to 85, low-dose weekly rapamycin missed its main goal of cutting visceral belly fat, while women on 10 mg gained lean mass and reported less pain.
+
 Rapamycin has one of the most interesting backstories in medicine. It's an old drug, best known for helping prevent organ rejection after transplants. But in the longevity world, it's become something close to a celebrity, thanks to years of animal research on aging.
 
 The big question has always been: what happens in healthy people? The **PEARL trial** offers one of the first real looks.
@@ -68,3 +71,9 @@ While drugs like rapamycin and [metformin](/longevity/metformin-longevity-tame/)
 ## The bottom line
 
 In a 48-week trial of 114 healthy adults, low-dose weekly rapamycin didn't cut visceral fat, its main goal. Some secondary signals, like lean mass gains in women on 10 mg and better well-being on 5 mg, are interesting, and side effects looked similar to placebo. Promising, not proven, and a conversation for your doctor.
+
+## Related guides
+
+- [Senolytics and zombie cells](/longevity/senolytics-zombie-cells-liver/)
+- [Longevity hub](/longevity/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)

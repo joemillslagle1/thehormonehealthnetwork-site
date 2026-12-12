@@ -37,9 +37,13 @@ topics = {t["slug"] for t in json.loads((CONTENT / "topics.json").read_text())}
 valid = {"/", "/articles/", "/topics/", "/groups/", "/search/", "/tools/", "/tools/trt-options/", "/tools/lab-ranges/"}
 valid |= {f"/{t}/" for t in topics}
 valid |= {f"/{p.stem}/" for p in (CONTENT / "pages").glob("*.md")}
-arts = list((CONTENT / "articles").glob("*.md")) + list((CONTENT / "pillars").glob("*.md"))
+states = [p for p in (CONTENT / "states").glob("*.md") if not p.name.startswith("_")] if (CONTENT / "states").is_dir() else []
+arts = list((CONTENT / "articles").glob("*.md")) + list((CONTENT / "pillars").glob("*.md")) + states
 for p in arts:
     meta, _ = front(p)
+    if p.parent.name == "states":
+        valid.add(f"/{meta['slug']}/hormone-therapy/")  # state guide (tools/build.py load_states)
+        continue
     if p.parent.name == "pillars":
         continue  # a pillar lives at its topic hub URL, already valid
     valid.add(f"/{meta['topic']}/{meta['slug']}/")

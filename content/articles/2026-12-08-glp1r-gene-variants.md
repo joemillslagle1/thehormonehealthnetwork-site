@@ -1,7 +1,7 @@
 ---
-title: Why Do Some People Barely Lose Weight on Semaglutide? Genes Might Be Part of It
+title: Why Do Some People Barely Lose Weight on Semaglutide? Genes May Play a Part
 seo_title: GLP-1 Receptor Gene Variants and Semaglutide Response
-description: In 13,725 adults on GLP-1s, those with rare receptor gene changes lost about 2.4% on semaglutide vs 8.8% for non-carriers. Tirzepatide worked about as well.
+description: In 13,725 adults on GLP-1s, those with rare receptor gene changes lost about 2.4% on semaglutide vs 8.8% for non-carriers.
 slug: glp1-receptor-gene-variants
 date: 2026-12-08
 topic: glp1-weight-loss
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Nature Metabolism 2026: Rare GLP1R variants attenuate weight loss with semaglutide but not tirzepatide | https://www.nature.com/articles/s42255-026-01656-z
 ---
+
+**Short answer:** Researchers matched DNA data with health records for 13,725 adults treated with GLP-1 drugs; those with rare receptor gene changes lost about 2.4% on semaglutide versus 8.8% for non-carriers.
+
 If you've ever felt like a "non-responder" on a GLP-1 medication, you're not alone. Weight loss on these drugs **varies a lot from person to person.** A new study offers one clue about why: **genes.**
 
 ## Background
@@ -71,3 +74,9 @@ Many other things affect GLP-1 response, including **dose, how long you've been 
 ## The bottom line
 
 In 13,725 adults on GLP-1 drugs, the 33 with rare GLP-1 receptor gene changes lost far less weight on semaglutide but nearly normal weight on tirzepatide. The variants are rare, the groups were tiny, and there's no routine test. But it's a cool clue about why responses vary so much.
+
+## Related guides
+
+- [GLP-1s & weight loss](/glp1-weight-loss/)
+- [Semaglutide and eating behaviors](/glp1-weight-loss/semaglutide-eating-behaviors/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)

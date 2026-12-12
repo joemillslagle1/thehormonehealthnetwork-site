@@ -1,7 +1,7 @@
 ---
 title: Getting Older? Your Muscles Want a Bigger Protein Hit Per Meal
 seo_title: Protein Per Meal for Older Adults: How Much for Muscle?
-description: Older men needed about 0.40 g of protein per kg in a meal to maximize muscle building, versus 0.24 g/kg for young men. See what that looks like on a plate.
+description: Older men's muscles may need a bigger protein hit per meal than younger men's. See how much, based on pooled lab data on men around 71 and 22.
 slug: protein-per-meal-older-adults
 date: 2026-11-22
 topic: strength-nutrition
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Moore et al., J Gerontol A Biol Sci Med Sci 2015: Protein ingestion to stimulate myofibrillar protein synthesis requires greater relative protein intakes in healthy older versus younger men | https://pubmed.ncbi.nlm.nih.gov/25056502/
 ---
+
+**Short answer:** Pooled lab data on healthy men found muscle building maxed out at about 0.24 g of protein per kg of body weight per meal in young men, but older men needed about 0.40 g/kg, which is roughly 30 to 35 g of protein in a meal for a 180-lb man.
+
 If you're putting in work at the gym or just trying to hold onto strength as you age, there's a nutrition detail that often gets overlooked: **how much protein you get in each meal**, not just across the whole day.
 
 ## Why aging muscle is different
@@ -69,3 +72,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In this pooled analysis, older men needed about 0.40 g/kg of protein in a meal to max out muscle building, compared with 0.24 g/kg in young men. For a 180-pound man, that's about 30 to 35 grams per meal. Spread your protein out, pair it with strength training, and check with your provider if you have kidney concerns.
+
+## Related guides
+
+- [Light vs heavy weights for older adults](/strength-nutrition/lighter-lifting-older-adults/)
+- [Grip strength and health](/strength-nutrition/grip-strength-health/)
+- [Sit-to-rise test](/strength-nutrition/sit-to-rise-test/)

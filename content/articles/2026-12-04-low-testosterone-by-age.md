@@ -1,7 +1,7 @@
 ---
-title: How Common Is Low T as Men Age? The Numbers Might Surprise You
+title: How Common Is Low Testosterone as Men Age? The Numbers May Surprise You
 seo_title: Low Testosterone by Age: How Common Is Low T at 60-80?
-description: In the Baltimore Longitudinal Study of Aging, low total testosterone showed up in about 20% of men over 60, 30% over 70 and 50% over 80. See what it means.
+description: In the Baltimore Longitudinal Study of Aging, low testosterone showed up in about 20% of men over 60, 30% over 70 and 50% over 80. See what it means.
 slug: low-testosterone-by-age
 date: 2026-12-04
 topic: testosterone-trt
@@ -21,6 +21,9 @@ sources:
 - Bhasin et al., J Clin Endocrinol Metab 2018: Testosterone therapy in men with hypogonadism, an Endocrine Society clinical practice guideline | https://pubmed.ncbi.nlm.nih.gov/29562364/
 - MedlinePlus: Testosterone levels test | https://medlineplus.gov/lab-tests/testosterone-levels-test/
 ---
+
+**Short answer:** In the Baltimore Longitudinal Study of Aging (890 men), total testosterone dropped steadily with age, and the share of men in the low range climbed to about 20% over 60, 30% over 70 and 50% over 80.
+
 "Low T" gets talked about a lot. But how common is it, really, as men get older? One of the best long-term looks comes from the **Baltimore Longitudinal Study of Aging**, and the numbers might surprise you.
 
 ## The study
@@ -73,3 +76,10 @@ Those symptoms can have many causes, which is exactly why real labs and a real e
 ## The bottom line
 
 In the Baltimore Longitudinal Study of Aging, testosterone fell steadily with age, and low total T showed up in about 20% of men over 60, 30% over 70 and 50% over 80, with even higher numbers using free T. But one low number isn't a diagnosis. Symptoms plus repeat morning labs, and a look at weight, sleep and medications, tell the real story.
+
+## Related guides
+
+- [TRT blood work checklist](/labs-testing/labs-before-and-on-trt/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [Total vs free testosterone test](/labs-testing/total-free-testosterone-blood-test/)
+- [Testosterone & TRT hub](/testosterone-trt/)

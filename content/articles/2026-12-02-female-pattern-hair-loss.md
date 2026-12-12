@@ -1,7 +1,7 @@
 ---
 title: Female Pattern Hair Loss: Signs, Causes and the Treatments That Work
 seo_title: Female Pattern Hair Loss: Signs, Causes & Treatments
-description: A widening part or thinner ponytail can signal female pattern hair loss, the most common type in women. See the causes and the treatments that work best early.
+description: A widening part or thinner ponytail can signal female pattern hair loss, the most common type in women. See the causes and the treatments that work.
 slug: female-pattern-hair-loss
 date: 2026-12-02
 topic: hair-loss
@@ -21,6 +21,9 @@ sources:
 - NIDDK: Hypothyroidism (underactive thyroid) | https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
 - American Academy of Dermatology: Hair loss diagnosis and treatment | https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat
 ---
+
+**Short answer:** Female pattern hair loss (FPHL) is the most common cause of hair loss in women and usually begins in a woman's 40s, 50s or 60s.
+
 "Is my part getting wider?" "Is my ponytail thinner than it used to be?" If you've wondered either of these, you're not alone. You may be noticing **female pattern hair loss (FPHL)**, which affects **millions of women.**
 
 ## What is female pattern hair loss?
@@ -90,3 +93,9 @@ According to AAD:
 ## The bottom line
 
 Female pattern hair loss is the most common cause of hair loss in women, usually starting in midlife, and it's partly hereditary and partly hormonal. Minoxidil is the most-recommended treatment, and spironolactone helps about 40% of women. Start early, give it 6 to 12 months, and see a dermatologist to confirm the cause.
+
+## Related guides
+
+- [Low-dose oral minoxidil](/hair-loss/low-dose-oral-minoxidil/)
+- [Ferritin test](/labs-testing/ferritin-iron-hormone-labs/)
+- [Hair loss hub](/hair-loss/)

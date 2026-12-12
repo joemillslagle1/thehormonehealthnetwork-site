@@ -1,7 +1,7 @@
 ---
-title: The Coronary Calcium Score: What a Quick Heart Scan Tells You (and What It Doesn't)
+title: The Coronary Calcium Score: What a Quick Heart Scan Tells You and What It Doesn't
 seo_title: Coronary Calcium Score (CAC): Cost, Radiation & Meaning
-description: A CAC scan is a quick, no-dye CT that counts calcified plaque. See what 0, 1-99 and 100+ mean, the 2026 guideline, cost, radiation and where it falls short.
+description: A CAC scan is a quick, no-dye CT that counts calcified plaque. See what 0, 1-99 and 100+ mean, the 2026 guideline, cost, radiation and limits.
 slug: coronary-calcium-score-guide
 date: 2026-12-05
 topic: labs-testing
@@ -38,6 +38,9 @@ sources:
 - Budoff et al., JAMA 2017: Testosterone treatment and coronary artery plaque volume in older men with low testosterone | https://pubmed.ncbi.nlm.nih.gov/28241355/
 - Lincoff et al., N Engl J Med 2023: Cardiovascular safety of testosterone-replacement therapy (TRAVERSE) | https://pubmed.ncbi.nlm.nih.gov/37326322/
 ---
+
+**Short answer:** A coronary artery calcium (CAC) scan is a non-contrast CT that measures calcified plaque in the heart's arteries, and the result is a number in Agatston units plus a percentile for your age, sex and race.
+
 If you've heard people say "get a calcium score" and wondered what that even is, here's the short version: it's a quick CT scan that counts the hard, calcified plaque in the arteries that feed your heart. No needles, no dye, no fasting drama. And for the right person, the number can change what you and your doctor decide to do about cholesterol.
 
 It's also one of the few wellness scans you can often **book yourself.** So let's get into what it measures, how to read a 0 versus a 300, what it costs, the radiation, and where it falls short.
@@ -160,3 +163,9 @@ A calcium score tells you about plaque. Blood tests tell you about the things th
 ## Bottom line
 
 A calcium score is one of the more useful things you can buy yourself, because a clear number can change a real decision. Treat it as a decision aid, not a verdict: get the score and the percentile, know its blind spots, and take it to a clinician who knows your family history, labs and goals.
+
+## Related guides
+
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [A1c, fasting insulin and HOMA-IR](/labs-testing/a1c-fasting-insulin-homa-ir/)
+- [Lab range lookup](/tools/lab-ranges/)

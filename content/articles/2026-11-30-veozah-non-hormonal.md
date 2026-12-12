@@ -1,9 +1,10 @@
 ---
-title: Can't Take Hormones? Meet Veozah, the Non-Hormonal Hot Flash Pill
+title: Veozah (Fezolinetant) for Hot Flashes: How It Works, Results and the Liver Warning
 seo_title: Veozah for Hot Flashes: How It Works, Results & Liver Risk
-description: Fezolinetant blocks a brain signal that helps run your internal thermostat. It cut hot flashes within a week in SKYLIGHT 1. See results and the liver warning.
+description: Fezolinetant (Veozah) blocks a brain signal that helps run your thermostat. See the SKYLIGHT 1 results and the liver warning.
 slug: veozah-fezolinetant-non-hormonal
 date: 2026-11-30
+updated: 2026-12-11
 topic: menopause-hrt
 kind: Explainer
 hero: fb_preview/batch_2026-11-28/2026-11-30_veozah_nonhormonal.png
@@ -20,6 +21,9 @@ sources:
 - FDA: Warning about rare occurrence of serious liver injury with Veozah (fezolinetant) | https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due
 - DailyMed: Veozah (fezolinetant) prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c
 ---
+
+**Short answer:** Fezolinetant (Veozah) is a non-hormonal prescription pill for moderate to severe menopause hot flashes, FDA-approved in May 2023.
+
 Hormone therapy is the best-known treatment for menopause hot flashes. But some women **can't take hormones**, and others simply **don't want to.** If that's you, it's worth knowing there's a **non-hormonal prescription option** with solid trial data behind it.
 
 ## What is it?
@@ -74,3 +78,9 @@ In December 2024, the FDA added a **Boxed Warning**, its most prominent warning,
 ## The bottom line
 
 Fezolinetant (Veozah) is a non-hormonal pill that blocks the brain's NK3 signal. In SKYLIGHT 1, it reduced hot flash frequency and severity starting in week 1, with benefits lasting a year. It now carries a Boxed Warning for rare liver injury, so regular liver blood tests are required. Hormones aren't the only tool. There are real options.
+
+## Related guides
+
+- [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
+- [Menopause & HRT hub](/menopause-hrt/)
+- [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)

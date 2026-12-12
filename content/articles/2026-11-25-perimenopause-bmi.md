@@ -1,7 +1,7 @@
 ---
-title: Higher BMI Linked to Tougher Perimenopause Symptoms, Especially Hot Flashes
+title: Higher BMI and Perimenopause: Tougher Symptoms, Especially Hot Flashes
 seo_title: BMI and Perimenopause Symptoms: Hot Flashes & Night Sweats
-description: In nearly 2,000 women in perimenopause, higher BMI tracked with more intense symptoms, especially hot flashes and night sweats. Activity tracked with fewer.
+description: In nearly 2,000 women in perimenopause, higher BMI tracked with more intense symptoms, especially hot flashes and night sweats.
 slug: perimenopause-bmi-symptoms
 date: 2026-11-25
 topic: menopause-hrt
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - The Menopause Society press release: Higher body mass index associated with worse symptoms during perimenopause | https://menopause.org/press-releases/higher-body-mass-index-associated-with-worse-symptoms-during-perimenopause
 ---
+
+**Short answer:** In nearly 2,000 women in perimenopause using the Flo app, a higher BMI was linked to more intense symptoms, especially hot flashes and night sweats.
+
 Perimenopause can look completely different from one woman to the next. Some sail through with a few warm nights. Others feel like their body has been hijacked. New research from The Menopause Society offers some clues about why.
 
 ## What the study looked at
@@ -65,3 +68,10 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In nearly 2,000 women in perimenopause, higher BMI, anxiety, depression, smoking and lower income tracked with worse symptoms, while more activity tracked with fewer. It's a snapshot that shows a link, not proof. But it's a reminder that perimenopause care is about the whole picture: hormones, weight, mood and movement.
+
+## Related guides
+
+- [Menopause belly fat](/menopause-hrt/menopause-belly-fat/)
+- [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
+- [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)
+- [Menopause & HRT hub](/menopause-hrt/)

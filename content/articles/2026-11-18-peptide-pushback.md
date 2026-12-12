@@ -1,7 +1,7 @@
 ---
 title: Hormone Doctors Push Back on the Peptide Compounding Policy: "Not So Fast"
 seo_title: Endocrine Society Pushes Back on Peptide Compounding
-description: The Endocrine Society asked HHS not to move forward with compounding six popular peptides, mainly because there's very little human research. Here's why.
+description: The Endocrine Society, representing about 18,000 hormone doctors, asked HHS not to let pharmacies compound six peptides. See its reasons.
 slug: endocrine-society-peptide-pushback
 date: 2026-11-18
 topic: peptides
@@ -19,6 +19,9 @@ sources:
 - Endocrine Society letter: Enforcement discretion policy regarding 503A compounding (Nov 2026) | https://www.endocrine.org/advocacy/society-letters/2026/enforcement-discretion-policy-regarding-503a-compounding
 - Forbes: HHS allows compounding pharmacies to sell these 6 peptides (Nov 7, 2026) | https://www.forbes.com/sites/brucelee/2026/11/07/rfk-jrs-hhs-allows-compounding-pharmacies-to-sell-these-6-peptides/
 ---
+
+**Short answer:** The Endocrine Society, about 18,000 hormone doctors and scientists, asked HHS not to move forward with letting licensed pharmacies compound six peptides.
+
 Last week we covered a big shift in the peptide world: HHS said it wouldn't take action against licensed compounding pharmacies making six popular peptides, **BPC-157, TB-500, KPV, MOTS-c, Semax and Epitalon**. (Catch up on that in [our first article](/peptides/hhs-compounding-six-peptides/).)
 
 Now the pushback is here, and it's coming from one of the biggest names in hormone medicine.
@@ -63,3 +66,8 @@ Both sides tend to agree on one thing: **the human evidence is thin.**
 ## The bottom line
 
 The Endocrine Society is asking HHS to hit pause on compounding six popular peptides, because the human research is so limited, with only BPC-157 having a single 16-person human study, per their letter. The policy is still interim. Wherever you land, know what's actually been tested before you jump in.
+
+## Related guides
+
+- [Peptides hub](/peptides/)
+- [GHK-Cu copper peptide](/skin-aesthetics/ghk-cu-copper-peptide/)

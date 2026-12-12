@@ -1,7 +1,7 @@
 ---
 title: The Sit-to-Rise Test: Can You Get Up Off the Floor Without Your Hands?
 seo_title: Sit-to-Rise Test: How to Score It & What It Predicts
-description: Sit on the floor and stand back up with as little help as you can. In a study of 2,002 adults, the score tracked survival. Learn how to test and score yourself.
+description: Sit on the floor and stand back up with little help. In a study of 2,002 adults, the score tracked survival. Learn how to test and score yourself.
 slug: sit-to-rise-test
 date: 2026-11-19
 topic: strength-nutrition
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Brito et al., European Journal of Preventive Cardiology 2014: Ability to sit and rise from the floor as a predictor of all-cause mortality (PubMed) | https://pubmed.ncbi.nlm.nih.gov/23242910/
 ---
+
+**Short answer:** In 2,002 adults ages 51 to 80 followed for about 6 years, the lowest scorers on the 10-point sit-to-rise test (0 to 3) had roughly 5 times the death risk of the top scorers (8 to 10), and each extra point was tied to about 21% better survival.
+
 Here's a quick challenge: sit down on the floor, cross-legged, then stand back up without using your hands, knees or anything else for support. Harder than it sounds?
 
 It's called the **sit-to-rise test**, and it turns out to say a surprising amount about health as we age.
@@ -70,3 +73,9 @@ Strength is a recurring theme in longevity research. Check out [grip strength as
 ## The bottom line
 
 In a study of 2,002 adults ages 51 to 80, people with low sit-to-rise scores had about 5 times the death risk of top scorers, and each extra point was tied to about 21% better survival. It's a link, not a cause. But the strength, flexibility and balance it tests are worth training. What's your score?
+
+## Related guides
+
+- [VO2max and longevity](/longevity/vo2max-longevity/)
+- [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
+- [Strength, fitness & nutrition hub](/strength-nutrition/)

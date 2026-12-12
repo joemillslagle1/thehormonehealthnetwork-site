@@ -1,7 +1,7 @@
 ---
-title: Same Diet, Same Workouts, More Belly? It's Not a Willpower Problem
+title: Menopause Belly Fat and Muscle Loss: What the SWAN Study Found
 seo_title: Menopause Belly Fat and Muscle Loss: SWAN Body Study
-description: SWAN tracked body composition through menopause: fat gain rate doubled and lean mass started dropping, even though weight didn't speed up. See what it means.
+description: SWAN tracked body composition through menopause: fat gain rate doubled and lean mass began dropping though weight didn't speed up. See what it means.
 slug: menopause-belly-fat
 date: 2026-12-11
 topic: menopause-hrt
@@ -20,6 +20,9 @@ sources:
 - US Dept. of Health and Human Services: Top 10 things to know about the Physical Activity Guidelines | https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know
 - Greendale et al., JCI Insight 2019: Changes in body composition and weight during the menopause transition | https://pubmed.ncbi.nlm.nih.gov/30843880/
 ---
+
+**Short answer:** In the SWAN study, which tracked women's body composition with DXA scans through the menopause transition, the rate of fat gain doubled and lean mass started declining when the transition started, even though the scale didn't speed up.
+
 "I'm eating the same. I'm working out the same. So why does my body feel totally different?" If you've said this during perimenopause or menopause, you're not alone, and **it's not a willpower problem.**
 
 ## The study
@@ -86,3 +89,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In the SWAN study, the rate of fat gain doubled and lean mass began to drop when the menopause transition started, continuing until about 2 years after the final period, even though weight gain didn't speed up. It's biology, not willpower. Muscle is the part you can fight for, so lift and eat your protein.
+
+## Related guides
+
+- [DEXA scan guide](/labs-testing/dexa-body-composition-scan/)
+- [Menopause & HRT hub](/menopause-hrt/)
+- [FDA boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)

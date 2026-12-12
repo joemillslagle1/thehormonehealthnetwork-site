@@ -1,7 +1,7 @@
 ---
-title: Taking Biotin for Hair, Skin and Nails? Your Thyroid Labs Might Want a Word
+title: Biotin and Thyroid Tests: Can Hair and Nail Supplements Skew Your TSH?
 seo_title: Biotin and Thyroid Tests: False TSH, Free T4 & T3 Results
-description: Biotin can interfere with some TSH and thyroid hormone lab tests, making a problem look real or hiding one that is. Here's how to avoid a misleading result.
+description: Biotin can interfere with some TSH and thyroid hormone tests, making a problem look real or hiding one that is. Here's how to avoid a misleading result.
 slug: biotin-thyroid-lab-interference
 date: 2026-11-28
 topic: thyroid-metabolism
@@ -23,6 +23,9 @@ sources:
 - NIDDK: Hypothyroidism (underactive thyroid) | https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism
 - American Academy of Dermatology: Hair loss diagnosis and treatment | https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat
 ---
+
+**Short answer:** Biotin is common in hair, skin and nail supplements, and it can interfere with some lab tests used to measure TSH and thyroid hormones.
+
 Biotin is everywhere. It's a B vitamin (B7), and it shows up in a huge number of **hair, skin and nail supplements**, often at doses far higher than what's in a standard multivitamin. Most people taking it have no idea it could affect their bloodwork. But it can, and thyroid tests are a well-known example.
 
 ## How biotin interferes with lab tests
@@ -59,3 +62,10 @@ Thyroid problems can also cause dry, thinning hair, so accurate thyroid labs mat
 ## The bottom line
 
 Biotin, common in hair, skin and nail supplements, can interfere with some thyroid lab tests and make results look abnormal when they're not, or hide a real problem. Tell your provider and lab about every supplement, and ask whether to pause biotin before your blood draw.
+
+## Related guides
+
+- [Thyroid blood tests explained](/thyroid-metabolism/thyroid-blood-tests-explained/)
+- [Order your own thyroid panel](/labs-testing/thyroid-panel-self-order/)
+- [Finasteride vs minoxidil](/hair-loss/finasteride-minoxidil-mens-hair-loss/)
+- [Order your own blood work](/labs-testing/order-your-own-blood-work/)

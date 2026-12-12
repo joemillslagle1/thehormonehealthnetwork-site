@@ -1,7 +1,7 @@
 ---
-title: The FDA Added an Eye Warning to GLP-1 Labels. Here's What NAION Is and How Rare It Is
+title: The FDA Added an Eye Warning to GLP-1 Labels: What NAION Is and How Rare It Is
 seo_title: GLP-1 NAION Eye Warning: What the FDA Label Says
-description: The FDA added a NAION warning, a rare cause of sudden vision loss in one eye, to GLP-1 labels. Learn how rare it is and which warning signs to know.
+description: On Nov 9 the FDA required GLP-1 labels to warn about NAION, a rare eye condition that can cause sudden vision loss. See what it is and how rare it is.
 slug: glp1-naion-eye-warning
 date: 2026-11-12
 topic: glp1-weight-loss
@@ -17,6 +17,9 @@ takeaways:
 sources:
 - FDA Drug Safety Communication: FDA requires safety labeling changes for GLP-1 receptor agonists due to potential risk of NAION | https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential
 ---
+
+**Short answer:** On Nov 9, the FDA required all GLP-1 medications to add a label warning about NAION, a rare eye condition that can cause sudden, painless vision loss in one eye.
+
 If you're on a GLP-1 medication, like Ozempic, Wegovy, Mounjaro, Zepbound or another drug in the class, there's a new line on your label worth knowing about. No panic needed. Just good information.
 
 ## What the FDA did
@@ -56,3 +59,9 @@ Every medication has tradeoffs. GLP-1s have strong evidence for weight loss and 
 ## The bottom line
 
 The new label warning is about a rare side effect, roughly 6.4 versus 3.8 cases per 100,000 patient-years in the FDA's trial review. You don't need to panic, but you do need to know the sign. Sudden vision loss in one eye means call your provider, fast.
+
+## Related guides
+
+- [GLP-1s & weight loss](/glp1-weight-loss/)
+- [Zepbound vs Wegovy](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)

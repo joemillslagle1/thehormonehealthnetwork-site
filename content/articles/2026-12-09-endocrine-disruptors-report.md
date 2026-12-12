@@ -1,7 +1,7 @@
 ---
-title: Hormone Disruptors: A New Global Report Says the Evidence Is Stronger Than Ever
+title: Endocrine Disruptors: What the 2026 UNEP-WHO Report Found
 seo_title: Endocrine Disruptors 2026 UNEP-WHO Report: Key Findings
-description: The first big UN and WHO update on endocrine-disrupting chemicals since 2012 links them more strongly to fertility, thyroid and metabolism. See what it says.
+description: The first big UN and WHO update on endocrine-disrupting chemicals since 2012 links them more strongly to fertility, thyroid and metabolism problems.
 slug: endocrine-disrupting-chemicals-report
 date: 2026-12-09
 topic: thyroid-metabolism
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - European Society for Paediatric Endocrinology: ESPE welcomes new UNEP–WHO report on endocrine disrupting chemicals | https://www.eurospe.org/espe-welcomes-new-unep-who-report-on-endocrine-disrupting-chemicals/
 ---
+
+**Short answer:** The UN Environment Programme and the World Health Organization released their first major update on endocrine-disrupting chemicals since 2012.
+
 When we talk about hormones, we usually think about things like **medications, sleep, food and training.** But there's another piece of the puzzle that gets less attention: **your environment.** A big new global report puts that front and center.
 
 ## What are endocrine-disrupting chemicals?
@@ -74,3 +77,9 @@ A few practical thoughts:
 ## The bottom line
 
 The first major UNEP–WHO update on endocrine-disrupting chemicals since 2012 says the evidence linking them to effects on fertility, thyroid, metabolism, brain development, immunity and heart health is stronger than ever, and only a small fraction of the 350,000+ registered chemicals have been checked. Your hormones respond to your environment too.
+
+## Related guides
+
+- [Endocrine system](/glands/)
+- [Thyroid & metabolism hub](/thyroid-metabolism/)
+- [Hormones: the complete guide](/hormones/)

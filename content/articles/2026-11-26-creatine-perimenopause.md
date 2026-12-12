@@ -1,7 +1,7 @@
 ---
-title: Lifting Plus Creatine in Perimenopause? A New 6-Week Study Weighs In
+title: Creatine and Heavy Lifting in Perimenopause: What a 6-Week Study Found
 seo_title: Creatine and Lifting in Perimenopause: UNC 6-Week Study
-description: Women in perimenopause who lifted heavy got stronger in 6 weeks in a small UNC study. Only those adding creatine also showed a measurable muscle size gain.
+description: UNC researchers tested heavy lifting with creatine, with placebo or no training in 51 perimenopausal women over 6 weeks. See what changed.
 slug: creatine-lifting-perimenopause
 date: 2026-11-26
 topic: menopause-hrt
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Nutrients (MDPI) 2026: creatine supplementation and resistance training in perimenopausal women | https://www.mdpi.com/2072-6643/18/23/3923
 ---
+
+**Short answer:** In a 6-week trial of 51 women in perimenopause, heavy lifting made women noticeably stronger with or without creatine, but only the lifting-plus-creatine group also showed a measurable increase in muscle size. Sleep didn't change in either group.
+
 Perimenopause can bring changes in strength, muscle and body composition, often before anything else feels obviously different. Strength training is one of the best tools there is, and creatine is one of the most-studied supplements in sports nutrition. So what happens when you combine them in perimenopause?
 
 ## What the study did
@@ -73,3 +76,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In a 6-week UNC study of 51 women in perimenopause, heavy lifting made women stronger with or without creatine, and only the creatine group showed a measurable gain in muscle size. Small and short, but promising. The lifting does the heavy lifting. Creatine may be a helpful add-on.
+
+## Related guides
+
+- [FDA boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
+- [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)
+- [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)

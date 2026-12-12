@@ -30,6 +30,44 @@ DOMAIN = "thehormonehealthnetwork.com"
 FB_PAGE = "https://www.facebook.com/profile.php?id=61596656152270"
 E = html.escape
 
+# Per-URL SEO overrides for pages that have no front matter of their own (home, hubs, tools, listings).
+# content/seo_overrides.json: {"/path/": {"seo_title", "description", "h1", "answer", "links": [[anchor, url]], "no_suffix": bool}}
+SEO_OV = {}
+REDIRECTS = []  # (old_url, new_url) filled by load_articles for articles with `redirect_to:` front matter
+
+
+MED_AUDIENCE = {"@type": "PeopleAudience", "audienceType": "General public"}
+
+
+def load_seo_overrides():
+    p = os.path.join(CONTENT, "seo_overrides.json")
+    SEO_OV.clear()
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            SEO_OV.update(json.load(f))
+
+
+def answer_html(path, covered_by=None):
+    """The direct-answer sentence for a page. covered_by: text already on the page; skip the sentence when it repeats that."""
+    a = SEO_OV.get(path, {}).get("answer")
+    if a and covered_by:
+        tok = lambda x: set(re.findall(r"[a-z0-9]{3,}", x.lower()))
+        if len(tok(a) & tok(covered_by)) / max(1, len(tok(a))) > 0.6:
+            return ""
+    return f'<p class="answer-line">{E(smart(a))}</p>' if a else ""
+
+
+def popular_html(c, path, heading="Popular guides"):
+    links = [(a_, u) for a_, u in SEO_OV.get(path, {}).get("links", []) if u != path]
+    if not links:
+        return ""
+    chips = "".join(f'<a href="{E(u)}">{E(a_)}</a>' for a_, u in links)
+    return unlink_missing(f'<div class="popular"><h2>{E(heading)}</h2><div class="chips">{chips}</div></div>', c)
+
+
+def h1_text(path, default):
+    return SEO_OV.get(path, {}).get("h1") or default
+
 # Known corrections to group_urls.md (see README)
 GROUP_URL_OVERRIDES = {
     "Seattle HRT": "https://www.facebook.com/groups/30274123732189899",
@@ -54,13 +92,16 @@ CITY_STATE = {
     "KY": ["Louisville", "Lexington KY"],
     "OR": ["Portland OR", "Salem OR"],
     "OK": ["Oklahoma City", "Tulsa"],
+    "CT": ["Hartford", "Bridgeport"], "UT": ["Salt Lake City", "Provo"], "NV": ["Las Vegas", "Reno"],
+    "IA": ["Des Moines", "Davenport"], "AR": ["Little Rock", "Fayetteville AR"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
                "MI": "Michigan", "NJ": "New Jersey", "VA": "Virginia", "WA": "Washington", "AZ": "Arizona",
                "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
                "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota", "AL": "Alabama",
-               "LA": "Louisiana", "KY": "Kentucky", "OR": "Oregon", "OK": "Oklahoma"}
+               "LA": "Louisiana", "KY": "Kentucky", "OR": "Oregon", "OK": "Oklahoma",
+               "CT": "Connecticut", "UT": "Utah", "NV": "Nevada", "IA": "Iowa", "AR": "Arkansas"}
 
 ICONS = {  # 24x24 stroke icons, drawn by hand
     "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',
@@ -143,6 +184,7 @@ def load_topics():
 
 def load_articles(topic_map, include_future, today, drafts=False):
     arts = []
+    REDIRECTS.clear()
     adir = os.path.join(CONTENT, "articles")
     for fn in sorted(os.listdir(adir)):
         if not fn.endswith(".md"):
@@ -162,6 +204,10 @@ def load_articles(topic_map, include_future, today, drafts=False):
             print(f"  [draft, not built] {fn}")
             continue
         if d > today and not include_future and not is_draft:
+            continue
+        if meta.get("redirect_to"):
+            # Consolidated into another page: no card, sitemap or search entry; build.py writes a stub at the old URL.
+            REDIRECTS.append((f"/{meta['topic']}/{meta['slug']}/", meta["redirect_to"]))
             continue
         if not is_draft:
             for fld in ("title", "seo_title", "description", "dek"):
@@ -255,6 +301,72 @@ def load_pages():
     return pages
 
 
+STATES_DIR = os.path.join(CONTENT, "states")
+
+
+def load_states(today, include_future, drafts=False):
+    """content/states/<state>.md = a state hormone therapy guide at /<slug>/hormone-therapy/.
+
+    Files starting with "_" are not pages: _TEMPLATE.md is the copy-me starter and _federal_dea_box.md is the shared,
+    dated federal DEA telemedicine box that every state guide pulls in with the {{federal_dea_box}} line.
+    [[LOCAL_GROUPS]] on its own line becomes the list of that state's Facebook groups (from /groups/ data).
+    """
+    out = []
+    if not os.path.isdir(STATES_DIR):
+        return out
+    shared = {}
+    for fn in sorted(os.listdir(STATES_DIR)):
+        if fn.startswith("_") and fn.endswith(".md") and fn != "_TEMPLATE.md":
+            with open(os.path.join(STATES_DIR, fn), encoding="utf-8") as f:
+                txt = f.read()
+            if txt.startswith("---"):
+                meta_, txt = parse_front_matter(txt, fn)
+                shared[fn[1:-3] + "_sources"] = meta_.get("sources") or []
+            shared[fn[1:-3]] = txt.strip()
+    for fn in sorted(os.listdir(STATES_DIR)):
+        if not fn.endswith(".md") or fn.startswith("_"):
+            continue
+        p = os.path.join(STATES_DIR, fn)
+        with open(p, encoding="utf-8") as f:
+            meta, body = parse_front_matter(f.read(), p)
+        for req in ("title", "seo_title", "description", "slug", "state", "date", "dek"):
+            if not meta.get(req):
+                raise ValueError(f"states/{fn}: missing {req}")
+        if meta["state"] not in STATE_NAMES:
+            raise ValueError(f"states/{fn}: unknown state code {meta['state']} (add it to STATE_NAMES)")
+        is_draft = str(meta.get("draft", "")).lower() == "true"
+        d = dt.date.fromisoformat(meta["date"])
+        if is_draft and not drafts:
+            print(f"  [draft, not built] states/{fn}")
+            continue
+        if d > today and not include_future and not is_draft:
+            continue
+        extra_src = []
+        def inc(m):
+            key = m.group(1)
+            if key not in shared:
+                raise ValueError(f"states/{fn}: no shared block content/states/_{key}.md")
+            extra_src.extend(shared.get(key + "_sources", []))
+            return shared[key]
+        body = re.sub(r"^\{\{(\w+)\}\}[ \t]*$", inc, body, flags=re.M)
+        sources = []
+        for s_ in (meta.get("sources") or []) + extra_src:
+            label, _, url = s_.rpartition("|")
+            if (label.strip(), url.strip()) not in sources:
+                sources.append((label.strip() or url.strip(), url.strip()))
+        if not sources:
+            raise ValueError(f"states/{fn}: no sources")
+        words = len(re.findall(r"\w+", body))
+        out.append({"file": fn, "title": smart(meta["title"]), "seo_title": smart(meta["seo_title"]),
+                    "description": smart(meta["description"]), "dek": smart(meta["dek"]), "state": meta["state"],
+                    "state_name": STATE_NAMES[meta["state"]], "slug": meta["slug"], "date": d,
+                    "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
+                    "kind": meta.get("kind") or "State guide", "takeaways": [smart(x) for x in meta.get("takeaways") or []],
+                    "sources": sources, "body": body, "words": words, "minutes": max(2, math.ceil(words / 220)),
+                    "keywords": meta.get("keywords") or "", "draft": is_draft, "url": f"/{meta['slug']}/hormone-therapy/"})
+    return out
+
+
 def load_groups():
     city_state = {c: s for s, cs in CITY_STATE.items() for c in cs}
     groups = []
@@ -279,7 +391,7 @@ def load_groups():
 
 
 def city_label(city):
-    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO|KY|OR)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
+    return re.sub(r"\s+(SC|OH|GA|NJ|VA|WA|MO|KY|OR|AR)$", "", city).replace("St Pete", "St. Pete").replace("Ft Myers", "Fort Myers") \
         .replace("St Augustine", "St. Augustine").replace("Port St Lucie", "Port St. Lucie").replace("St Louis", "St. Louis")
 
 
@@ -297,11 +409,15 @@ def title_tag(title):
     if title.endswith(SITE_NAME) or title.endswith("Hormone Health Network"):
         return title
     cand = title + TITLE_SUFFIX
-    return cand if len(cand) <= 62 else title
+    return cand if len(cand) <= 60 else title
 
 
 def head(c, title, desc, path, og_image, og_type="website", extra_ld=None, noindex=False):
-    full_title = title_tag(title)
+    ov = SEO_OV.get(path)
+    if ov:
+        title = ov.get("seo_title") or title
+        desc = ov.get("description") or desc
+    full_title = title if (ov and ov.get("no_suffix")) else title_tag(title)
     if not noindex:
         c.seo_rows.append((path, full_title, desc))
     canon = SITE_URL + path
@@ -455,7 +571,7 @@ def write(path, content):
 
 def unlink_missing(htm, c):
     """Turn links to articles that aren't in this build (e.g. still scheduled) into plain text."""
-    built = {a["url"] for a in c.articles}
+    built = {a["url"] for a in c.articles} | {old for old, _ in REDIRECTS}
     def fix(m):
         href = m.group(1)
         parts = href.strip("/").split("/")
@@ -508,6 +624,28 @@ def inline_images(html_):
 
 
 # ---------------------------------------------------------------- pages
+def faq_ld(body):
+    """FAQPage JSON-LD from a body's FAQ section: an H2 containing "FAQ" or "Frequently asked", followed by
+    **Question?** lines (answer on the next lines) or ### Question? subheads. Returns None when there is none."""
+    m = re.search(r"^## [^\n]*(?:FAQ|Frequently asked)[^\n]*\n(.*?)(?=^## |\Z)", body, re.M | re.S | re.I)
+    if not m:
+        return None
+    sec, qa = m.group(1), []
+    parts = re.split(r"^(?:\*\*(.+?\?)\*\*[ \t]*|### (.+?\?)[ \t]*$)", sec, flags=re.M)
+    for i in range(1, len(parts) - 2, 3):
+        q = (parts[i] or parts[i + 1] or "").strip()
+        a = parts[i + 2].strip()
+        a = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", a)
+        a = re.sub(r"[*_`]|^\s*[-|]\s*", "", a, flags=re.M)
+        a = re.sub(r"\s+", " ", a).strip()
+        if q and a:
+            qa.append({"@type": "Question", "name": smart(q),
+                       "acceptedAnswer": {"@type": "Answer", "text": smart(a)}})
+    if len(qa) < 2:
+        return None
+    return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qa}
+
+
 def build_home(c):
     arts = c.articles
     feats = [a for a in arts if a["featured"]] or arts[:1]
@@ -543,8 +681,10 @@ def build_home(c):
  <p class="eyebrow">Evidence-based hormone &amp; wellness education</p>
  <h1>Hormone health, explained <em>without the hype.</em></h1>
  <p class="lede">TRT, HRT, ED, GLP-1s, peptides, lab testing and longevity, broken down in plain English with the sources to back it up.</p>
+ {answer_html("/")}
  <form class="searchbar" action="/search/" method="get" role="search"><label class="skip" for="hero-q">Search articles</label><input id="hero-q" name="q" type="search" placeholder="Search any topic, drug or question" autocomplete="off"><button type="submit">Search</button></form>
  <div class="hero-pills" aria-label="Popular searches">{pills}</div>
+ {popular_html(c, "/")}
  <ul class="trust">
   <li>{UI["check"]}<span><b>Every article cites its sources</b>, linked so you can read them yourself.</span></li>
   <li>{UI["check"]}<span><b>Studies, not slogans.</b> We say when it's mice, a small trial or company data.</span></li>
@@ -634,8 +774,10 @@ def build_topic(c, t):
 <section class="hub-head" style="--t-color:{t['color']};--t-tint:{t['tint']}"><div class="wrap">
  {crumbs_html([("Home", "/"), (t["name"], f"/{t['slug']}/")])}
  {ti(t)}
- <h1>{E(t['name'])}</h1>
+ <h1>{E(h1_text(f"/{t['slug']}/", t['name']))}</h1>
  <p>{E(t['intro'])}</p>
+ {answer_html(f"/{t['slug']}/", t["intro"])}
+ {popular_html(c, f"/{t['slug']}/")}
 </div></section>
 <section class="section"><div class="wrap">
  <div class="section-head"><h2>{len(items)} article{'s' if len(items) != 1 else ''}</h2></div>
@@ -654,12 +796,15 @@ def build_pillar(c, t, pil, items, others):
     tk = "".join(f"<li>{md(x)[3:-4]}</li>" for x in pil["takeaways"])
     srcs = "".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(l)}</a></li>' for l, u in pil["sources"])
     path = f"/{t['slug']}/"
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": pil["title"][:110], "description": pil["description"],
+    ld = [{"@context": "https://schema.org", "@type": ["Article", "MedicalWebPage"], "audience": MED_AUDIENCE, "about": {"@type": "Thing", "name": t["name"]}, "headline": pil["title"][:110], "description": pil["description"],
            "image": [SITE_URL + f"/img/og/{t['slug']}.jpg"], "datePublished": pil["date"].isoformat(),
            "dateModified": pil["updated"].isoformat(), "author": author_ld(), "publisher": org_ld(),
            "mainEntityOfPage": {"@type": "WebPage", "@id": SITE_URL + path}, "articleSection": t["name"],
            "wordCount": pil["words"], "inLanguage": "en-US", "citation": [u for _, u in pil["sources"]]},
           crumbs_ld([("Home", "/"), (t["name"], path)])]
+    fq = faq_ld(pil["body"])
+    if fq:
+        ld.append(fq)
     if items:
         ld.append({"@context": "https://schema.org", "@type": "CollectionPage", "name": t["name"], "url": SITE_URL + path,
                    "isPartOf": {"@id": SITE_URL + "/#website"},
@@ -697,12 +842,13 @@ def build_topics_index(c):
         f'<a class="tile" href="/{t["slug"]}/" style="--t-color:{t["color"]};--t-tint:{t["tint"]}">{ti(t)}'
         f'<strong>{E(t["name"])}</strong><span class="tile-desc">{E(t["short"])}</span>'
         f'<span class="count">{c.counts[t["slug"]]} articles →</span></a>' for t in c.topics)
-    body = f"""{head(c, 'All Topics', 'Browse every topic we cover: testosterone, menopause and HRT, ED, GLP-1s, peptides, longevity, hair loss, thyroid, sleep, skin, supplements, labs and fitness.', '/topics/', '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Topics", "/topics/")])])}
+    body = f"""{head(c, 'Hormone Health Topics: TRT, HRT, GLP-1s, Peptides & More', 'Browse every topic we cover: testosterone, menopause and HRT, ED, GLP-1s, peptides, longevity, hair loss, thyroid, sleep, skin, supplements, labs and fitness.', '/topics/', '/img/og-default.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Topics", "/topics/")])])}
 {header(c)}
 <main id="main"><section class="section"><div class="wrap">
 {crumbs_html([("Home", "/"), ("Topics", "/topics/")])}
-<h1>All topics</h1><p class="muted" style="max-width:60ch">If a wellness clinic offers it, we aim to cover it, with sources you can check.</p>
-<div class="tiles" style="margin-top:22px">{tiles}</div></div></section></main>
+<h1>{E(h1_text("/topics/", "All topics"))}</h1><p class="muted" style="max-width:60ch">If a wellness clinic offers it, we aim to cover it, with sources you can check.</p>
+{answer_html("/topics/")}
+<div class="tiles" style="margin-top:22px">{tiles}</div>{popular_html(c, "/topics/")}</div></section></main>
 {footer(c)}"""
     write("/topics/", body)
 
@@ -712,7 +858,8 @@ def build_latest(c):
 {header(c)}
 <main id="main"><section class="section"><div class="wrap">
 {crumbs_html([("Home", "/"), ("Latest articles", "/articles/")])}
-<h1>Latest articles</h1><p class="muted">{len(c.articles)} articles, newest first.</p>
+<h1>{E(h1_text("/articles/", "Latest articles"))}</h1><p class="muted">{len(c.articles)} articles, newest first.</p>
+{answer_html("/articles/")}{popular_html(c, "/articles/", "Also useful")}
 <div class="grid cols" style="margin-top:20px">{''.join(card(c, a) for a in c.articles)}</div></div></section></main>
 {footer(c)}"""
     write("/articles/", body)
@@ -747,7 +894,7 @@ def build_article(c, a):
     also = "".join(f'<a href="/{s}/">{E(c.topic_map[s]["name"])}</a>' for s in a["also"])
     w, h = c.hero_sizes[a["slug"]]
     url = SITE_URL + a["url"]
-    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"][:110], "description": a["description"],
+    ld = [{"@context": "https://schema.org", "@type": ["Article", "MedicalWebPage"], "audience": MED_AUDIENCE, "about": {"@type": "Thing", "name": t["name"]}, "headline": a["title"][:110], "description": a["description"],
            "image": [SITE_URL + f"/img/articles/{a['slug']}-og.jpg", SITE_URL + f"/img/articles/{a['slug']}.webp"],
            "datePublished": a["date"].isoformat(), "dateModified": a["updated"].isoformat(),
            "author": author_ld(),
@@ -755,6 +902,9 @@ def build_article(c, a):
            "articleSection": t["name"], "wordCount": a["words"], "inLanguage": "en-US",
            "citation": [u for _, u in a["sources"]]},
           crumbs_ld([("Home", "/"), (t["name"], f"/{t['slug']}/"), (a["title"], a["url"])])]
+    fq = faq_ld(a["body"])
+    if fq:
+        ld.append(fq)
     share_txt = E(a["title"])
     desc = a["description"]
     page = f"""{head(c, a['seo_title'], desc, a['url'], f"/img/articles/{a['slug']}-og.jpg", og_type='article', extra_ld=ld)}
@@ -804,15 +954,19 @@ def build_groups(c):
             gl = "".join(f'<li><a href="{E(g["url"])}" rel="noopener" target="_blank">{E(g["name"])}{UI["ext"]}</a></li>' for g in cities[city])
             search = (city_label(city) + " " + city + " " + STATE_NAMES[s] + " " + s + " " + " ".join(g["name"] for g in cities[city])).lower()
             cards.append(f'<div class="city" data-search="{E(re.sub(r"[^a-z0-9 ]", " ", search))}"><h3>{E(city_label(city))}, {s}</h3><ul>{gl}</ul></div>')
-        blocks.append(f'<section class="state-block" data-state="{s}"><h2>{STATE_NAMES[s]} <small>{len(cities)} cit{"ies" if len(cities) != 1 else "y"}</small></h2><div class="cities">{"".join(cards)}</div></section>')
+        guide = next((g for g in c.states if g["state"] == s), None)
+        glink = (f'<p class="state-guide"><a href="{guide["url"]}">{E(guide["state_name"])} hormone therapy guide: cost, telehealth rules and who can prescribe →</a></p>'
+                 if guide else "")
+        blocks.append(f'<section class="state-block" data-state="{s}"><h2>{STATE_NAMES[s]} <small>{len(cities)} cit{"ies" if len(cities) != 1 else "y"}</small></h2>{glink}<div class="cities">{"".join(cards)}</div></section>')
     desc = (f"Find a free local hormone, HRT, weight loss and wellness group near you. {c.city_count} cities across "
             f"{c.state_count} states, from Florida to Washington.")
-    body = f"""{head(c, 'Find Your Local Hormone & HRT Group', desc, '/groups/', '/img/og/groups.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Find your local group", "/groups/")])])}
+    body = f"""{head(c, 'Local Hormone Health Groups: Free HRT Groups by City', desc, '/groups/', '/img/og/groups.jpg', extra_ld=[crumbs_ld([("Home", "/"), ("Find your local group", "/groups/")])])}
 {header(c)}
 <main id="main"><section class="section"><div class="wrap">
 {crumbs_html([("Home", "/"), ("Find your local group", "/groups/")])}
 <p class="eyebrow">Free local communities</p>
-<h1>Find your local group</h1>
+<h1>{E(h1_text("/groups/", "Find your local group"))}</h1>
+{answer_html("/groups/")}
 <p style="max-width:62ch;color:var(--ink-2)">Our free Facebook groups are where people swap questions, share experiences and keep up with new research on hormones, HRT, TRT, weight loss and wellness. Pick your city below. Most cities have two groups: <b>Hormones - Weight Loss - Wellness</b> for everyone, and <b>HRT</b> for hormone therapy talk.</p>
 <div class="groups-tools">
  <div class="searchbar"><label class="skip" for="group-filter">Filter by city or state</label><input id="group-filter" type="search" placeholder="Type your city or state…" autocomplete="off"><span id="group-count" class="muted" style="padding:0 12px;font-size:.85rem;white-space:nowrap"></span></div>
@@ -821,9 +975,74 @@ def build_groups(c):
 {''.join(blocks)}
 <div class="empty no-results"><p><b>No group in that city yet.</b></p><p>New cities are added regularly. Try a nearby city or state.</p></div>
 <p class="muted" style="font-size:.85rem;margin-top:24px">Groups are hosted on Facebook and open in a new tab. Group discussions are peer conversation, not medical advice.</p>
+{popular_html(c, "/groups/", "Read before you join")}
 </div></section></main>
 {footer(c)}"""
     write("/groups/", body)
+
+
+def state_groups_html(c, s):
+    by_city = {}
+    for g in c.groups:
+        if g["state"] == s["state"]:
+            by_city.setdefault(city_label(g["city"]), []).append(g)
+    if not by_city:
+        return (f'<p>We don\'t have a local group in {E(s["state_name"])} yet. '
+                f'<a href="/groups/">See every city we cover</a>.</p>')
+    cards = []
+    for city in sorted(by_city):
+        gl = "".join(f'<li><a href="{E(g["url"])}" rel="noopener" target="_blank">{E(g["name"])}{UI["ext"]}</a></li>' for g in by_city[city])
+        cards.append(f'<div class="city"><h3>{E(city)}</h3><ul>{gl}</ul></div>')
+    n = sum(len(v) for v in by_city.values())
+    return (f'<p>{n} free groups in {len(by_city)} {E(s["state_name"])} cities. They\'re peer conversation, not medical advice, '
+            f'and they open on Facebook in a new tab.</p><div class="cities state-cities">{"".join(cards)}</div>')
+
+
+def build_state(c, s):
+    """State hormone therapy guide (content/states/<state>.md) at /<state-slug>/hormone-therapy/."""
+    body_html = md(s["body"])
+    body_html = re.sub(r"<p>\[\[LOCAL_GROUPS\]\]</p>", lambda m: state_groups_html(c, s), body_html)
+    body_html = unlink_missing(body_html, c)
+    tk = "".join(f"<li>{md(x)[3:-4]}</li>" for x in s["takeaways"])
+    srcs = "".join(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{E(l)}</a></li>' for l, u in s["sources"])
+    path = s["url"]
+    crumbs = [("Home", "/"), ("Local groups", "/groups/"), (f'{s["state_name"]} hormone therapy', path)]
+    og = f"/img/og/state-{s['slug']}.jpg"
+    ld = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "name": s["title"][:110], "headline": s["title"][:110],
+           "description": s["description"], "url": SITE_URL + path, "image": [SITE_URL + og],
+           "datePublished": s["date"].isoformat(), "dateModified": s["updated"].isoformat(),
+           "author": author_ld(), "publisher": org_ld(), "inLanguage": "en-US",
+           "audience": {"@type": "PeopleAudience", "audienceType": "Patient"},
+           "about": [{"@type": "MedicalTherapy", "name": "Hormone replacement therapy"},
+                     {"@type": "MedicalTherapy", "name": "Testosterone replacement therapy"}],
+           "spatialCoverage": {"@type": "State", "name": s["state_name"], "containedInPlace": {"@type": "Country", "name": "United States"}},
+           "citation": [u for _, u in s["sources"]]},
+          crumbs_ld(crumbs)]
+    fq = faq_ld(s["body"])
+    if fq:
+        ld.append(fq)
+    page = f"""{head(c, s['seo_title'], s['description'], path, og, og_type='article', extra_ld=ld)}
+{header(c)}
+<main id="main" style="--t-color:#1d6b67">
+<article>
+<header class="article-head"><div class="wrap">
+ {crumbs_html(crumbs)}
+ <a class="tag" href="/groups/">{E(s['state_name'])} state guide</a>
+ <h1>{E(s['title'])}</h1>
+ <p class="dek">{E(s['dek'])}</p>
+ {byline_html(s)}
+</div></header>
+<div class="article-body">
+ <aside class="takeaways" aria-labelledby="kt"><h2 id="kt">Key takeaways</h2><ul>{tk}</ul></aside>
+ {body_html}
+ <section class="sources" aria-labelledby="src"><h2 id="src">Sources</h2><ol>{srcs}</ol></section>
+ <div class="disclaimer" role="note"><strong>Educational only, not legal or medical advice.</strong>This guide summarizes public laws, rules and published prices as of the date shown. Laws and prices change, and nothing here replaces advice from a licensed provider or an attorney. <a href="/medical-disclaimer/">Full medical disclaimer</a>.</div>
+</div>
+</article>
+<section class="section"><div class="wrap">{cta_box(c, f"Find your people in {s['state_name']}")}</div></section>
+</main>
+{footer(c)}"""
+    write(path, page)
 
 
 def build_search(c):
@@ -850,12 +1069,34 @@ def build_pages(c):
 {header(c)}
 <main id="main"><div class="prose">
 {crumbs_html([("Home", "/"), (p["title"], path)])}
-<h1>{E(p['title'])}</h1>
+<h1>{E(h1_text(path, p['title']))}</h1>
 {bodyhtml}
 </div>
 <section class="section"><div class="wrap">{cta_box(c)}</div></section></main>
 {footer(c)}"""
         write(path, page)
+
+
+def build_redirects(c):
+    """Stub pages for consolidated articles (`redirect_to:` front matter). Static hosting has no server redirects, so the
+    old URL stays a real 200 page with an instant meta refresh, a canonical to the new page, and a plain link.
+    Not in the sitemap, listings, search index or feed."""
+    for old, new in REDIRECTS:
+        dest = new if new.startswith("http") else SITE_URL + new
+        page = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>This page moved | Hormone Health Network</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="{E(dest)}">
+<meta http-equiv="refresh" content="0; url={E(new)}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/assets/site.css?v={c.css_v}">
+</head><body><main id="main"><div class="prose" style="padding-top:60px;text-align:center">
+<h1>This guide moved</h1>
+<p>We merged it into a single, fuller guide. <a href="{E(new)}">Continue to the updated guide →</a></p>
+</div></main></body></html>
+"""
+        write(old, page)
 
 
 def build_404(c):
@@ -876,6 +1117,7 @@ def build_meta_files(c):
     urls += [(a["url"], a["updated"]) for a in c.articles]
     urls += [(f"/{p['slug']}/", c.today) for p in c.pages]
     urls += [(p, c.today) for p in getattr(c, "tool_pages", [])]
+    urls += [(s["url"], s["updated"]) for s in c.states]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, d in urls:
         sm.append(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{d.isoformat()}</lastmod></url>")
@@ -899,6 +1141,10 @@ def build_meta_files(c):
         idx.append({"t": pil["title"], "d": pil["dek"], "u": pil["url"], "c": t["name"], "col": t["color"],
                     "k": re.sub(r"\s+", " ", " ".join(pil["takeaways"]) + " " + pil["keywords"] + " " + re.sub(r"[#*_>\[\]()`|]|https?://\S+", " ", pil["body"]))[:2500],
                     "p": pil["date"].isoformat()})
+    for s in c.states:
+        idx.append({"t": s["title"], "d": s["dek"], "u": s["url"], "c": s["state_name"] + " guide", "col": "#1d6b67",
+                    "k": re.sub(r"\s+", " ", " ".join(s["takeaways"]) + " " + s["keywords"] + " " + re.sub(r"[#*_>\[\]()`|{}]|https?://\S+", " ", s["body"]))[:2500],
+                    "p": s["date"].isoformat()})
     for u, t_, d_ in getattr(c, "tool_search", []):
         idx.append({"t": t_, "d": d_, "u": u, "c": "Tools", "col": "#1d6b67", "k": d_, "p": c.today.isoformat()})
     with open(os.path.join(OUT, "search-index.json"), "w", encoding="utf-8") as f:
@@ -965,6 +1211,10 @@ def build_images(c):
     for i, t in enumerate(c.topics):
         graphics.social_card(os.path.join(ogdir, f"{t['slug']}.jpg"), t["name"], "Topic hub", graphics.hex2rgb(t["color"]),
                              graphics.mix(graphics.hex2rgb(t["color"]), ink, 0.6), seed=i + 11, subtitle=t["short"])
+    for i, s in enumerate(c.states):
+        graphics.social_card(os.path.join(ogdir, f"state-{s['slug']}.jpg"), s["title"], f"{s['state_name']} state guide",
+                             (29, 107, 103), graphics.mix((29, 107, 103), ink, 0.6), seed=i + 41,
+                             subtitle="Cost · Telehealth rules · Who can prescribe")
     c.hero_sizes = {}
     for a in c.articles:
         t = c.topic_map[a["topic"]]
@@ -1000,11 +1250,11 @@ def build_images(c):
 
 def seo_lint(c):
     """Print title / meta-description length problems. Warnings only; the 5:30 routine should fix, not ignore."""
-    long_t = [(p, len(t), t) for p, t, d in c.seo_rows if len(t) > 62]
-    bad_d = [(p, len(d)) for p, t, d in c.seo_rows if not (110 <= len(d) <= 165)]
+    long_t = [(p, len(t), t) for p, t, d in c.seo_rows if len(t) > 60]
+    bad_d = [(p, len(d)) for p, t, d in c.seo_rows if not (110 <= len(d) <= 155)]
     lens = sorted(len(t) for p, t, d in c.seo_rows)
     print(f"SEO lint: {len(lens)} indexable pages; <title> median {lens[len(lens)//2]}, max {lens[-1]}; "
-          f"{len(long_t)} titles over 62 chars; {len(bad_d)} descriptions outside 110-165 chars")
+          f"{len(long_t)} titles over 60 chars; {len(bad_d)} descriptions outside 110-155 chars")
     for p, n, t in long_t[:40]:
         print(f"  TITLE {n}: {p}  {t}")
     for p, n in bad_d[:40]:
@@ -1025,6 +1275,7 @@ def main():
     if args.out:
         OUT = os.path.abspath(args.out)
         GEN = os.path.join(OUT, "_gen")
+    load_seo_overrides()
     c = Ctx()
     c.seo_rows = []
     c.today = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(ZoneInfo("America/New_York")).date()
@@ -1036,6 +1287,7 @@ def main():
     c.topics = [t for t in all_topics if not t.get("hidden_until_content") or t["slug"] in live]
     c.pages = load_pages()
     c.groups = load_groups()
+    c.states = load_states(c.today, args.all, drafts=args.drafts)
     c.city_count = len({g["city"] for g in c.groups})
     c.state_count = len({g["state"] for g in c.groups})
     c.counts = {t["slug"]: sum(1 for a in c.articles if a["topic"] == t["slug"] or t["slug"] in a["also"]) for t in c.topics}
@@ -1059,16 +1311,19 @@ def main():
     for a in c.articles:
         build_article(c, a)
     build_groups(c)
+    for s in c.states:
+        build_state(c, s)
     build_search(c)
     build_pages(c)
     import build_tools  # interactive tools: tools/build_tools.py + tools/tools_data/ + assets/tools*.{css,js}
     c.tool_pages, _ = build_tools.build_tools(c, sys.modules[__name__], OUT, ASSETS)
     c.tool_search = build_tools.TOOL_SEARCH
+    build_redirects(c)
     build_404(c)
     build_meta_files(c)
     seo_lint(c)
 
-    print(f"Built {len(c.articles)} articles, {len(c.topics)} topics, {len(c.pages)} pages, "
+    print(f"Built {len(c.articles)} articles, {len(c.topics)} topics, {len(c.pages)} pages, {len(c.states)} state guides, "
           f"{len(c.groups)} groups in {c.city_count} cities -> {OUT}")
     for t in c.topics:
         prim = sum(1 for a in c.articles if a["topic"] == t["slug"])

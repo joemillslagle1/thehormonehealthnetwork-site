@@ -1,7 +1,7 @@
 ---
-title: Perimenopause May Start 10+ Years Before Your Last Period, Says a Study of 300 Million Lab Tests
+title: Perimenopause May Start 10+ Years Before Your Last Period: A 300-Million-Lab-Test Study
 seo_title: Perimenopause Starts Earlier: AMH, FSH & Estradiol Shifts
-description: A Nature Medicine analysis of 300 million lab tests found key hormones shift more than a decade before the final period. See what changes, and when.
+description: A Nature Medicine study of 300 million lab tests suggests perimenopause can start 10+ years before your last period. See the AMH, FSH and estradiol shifts.
 slug: perimenopause-starts-earlier
 date: 2026-11-18
 topic: menopause-hrt
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Nature Medicine (2026): hormonal and clinical lab trajectories across the menopause transition | https://www.nature.com/articles/s41591-026-04614-0
 ---
+
+**Short answer:** A Nature Medicine study analyzed more than 300 million lab tests from over a million women and found perimenopause may start 10+ years before the last period.
+
 A lot of women are told perimenopause is something that happens in your late 40s, right before your periods stop. A massive new study suggests the hormone changes start much, much earlier, often more than a decade before the final period.
 
 ## A study on a scale you rarely see
@@ -66,3 +69,10 @@ A few important notes:
 ## The bottom line
 
 Based on more than 300 million lab tests, hormone shifts can begin more than a decade before the final period, and several health markers jump right at menopause. These are averages, not a personal forecast, but if you feel off in your late 30s or 40s, it's worth tracking and talking about.
+
+## Related guides
+
+- [Sensitive estradiol test](/labs-testing/estradiol-sensitive-test-men-women/)
+- [BMI and perimenopause symptoms](/menopause-hrt/perimenopause-bmi-symptoms/)
+- [Menopause & HRT hub](/menopause-hrt/)
+- [At-home hormone tests](/labs-testing/at-home-hormone-tests/)

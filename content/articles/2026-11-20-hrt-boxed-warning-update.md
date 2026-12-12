@@ -1,7 +1,7 @@
 ---
-title: The Scary HRT Warning Label Got Rewritten. Here's What Changed and What Stayed
-seo_title: FDA Removes HRT Boxed Warning: What Changed & What Didn't
-description: The FDA asked makers of menopause hormone therapy to remove heart disease, breast cancer and dementia language from the boxed warning. Here's the context.
+title: The HRT Warning Label Was Rewritten: What Changed and What Stayed
+seo_title: FDA Removes HRT Boxed Warning: What Changed & What Didn’t
+description: The FDA rewrote the HRT boxed warning. See what changed, what stayed on the label and what it means for hormone therapy decisions.
 slug: hrt-boxed-warning-update
 date: 2026-11-20
 topic: menopause-hrt
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - FDA: FDA requests labeling changes related to safety information to clarify benefit/risk considerations for menopausal hormone therapy | https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations
 ---
+
+**Short answer:** After the WHI trials in the early 2000s, menopause hormone therapy carried the FDA's strongest warning for heart disease, breast cancer and probable dementia, and that label has now been rewritten.
+
 For more than two decades, menopause hormone therapy (often called HRT or MHT) came with one of the scariest warning labels in medicine. A lot of women skipped treatment because of it, and a lot of providers hesitated to prescribe it. In November 2025, that changed.
 
 ## The backstory
@@ -63,3 +66,9 @@ If hormones aren't right for you, or you'd rather not use them, there are non-ho
 ## The bottom line
 
 The FDA's 2025 label update removed heart disease, breast cancer and dementia language from the HRT boxed warning and dropped the "lowest dose for the shortest time" line, while keeping the endometrial cancer boxed warning for estrogen-alone products. It's less fear and more context. HRT is still a personal call with your provider based on your age, timing and history.
+
+## Related guides
+
+- [Estradiol and memory](/menopause-hrt/estradiol-memory-brain/)
+- [Menopause & HRT hub](/menopause-hrt/)
+- [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
