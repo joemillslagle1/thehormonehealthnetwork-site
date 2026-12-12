@@ -1,8 +1,10 @@
 ---
 title: About The Hormone Health Network
+seo_title: About The Hormone Health Network
 slug: about
-description: The Hormone Health Network is a free education resource on hormones, HRT, TRT, ED, GLP-1s, peptides and healthy aging, with local communities across the US.
+description: The Hormone Health Network is a free education resource on hormones, HRT, TRT, ED, GLP-1s, peptides and healthy aging, with local communities.
 ---
+
 **The Hormone Health Network is a free education resource for people who want straight answers about their hormones and health.** We cover testosterone and TRT, menopause and HRT, erectile dysfunction, GLP-1 weight-loss medications, peptides, hair loss, thyroid, sleep, supplements and longevity. Basically, if it's offered at a wellness clinic, we want to explain it.
 
 The network started as a set of local Facebook communities, and this site turns those conversations into longer, fully sourced articles you can read, search and share.
@@ -26,3 +28,9 @@ We're not your doctor, and nothing here is medical advice. This site doesn't dia
 ## Join the conversation
 
 Want to talk it through with people in your area? [Find your local group](/groups/). You can also reach us through our [contact page](/contact/).
+
+## Related guides
+
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
+- [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)

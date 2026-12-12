@@ -1,9 +1,10 @@
 ---
-title: Whole-Body MRI Scans: What They Check, What They Cost, and Whether They're Worth It
-seo_title: Whole-Body MRI Scans: Cost, What They Find & Limits
+title: Whole-Body MRI Cost: What It Checks, What It Misses and Whether It's Worth It
+seo_title: Whole-Body MRI Cost: Prenuvo & Ezra Prices and Limits
 description: Whole-body MRI is the hottest longevity purchase. See what it covers and misses, what Prenuvo, Ezra and Neko charge, and why radiology groups say skip it.
 slug: whole-body-mri-guide
 date: 2026-12-05
+updated: 2026-12-11
 topic: longevity
 also: labs-testing, testosterone-trt
 kind: Guide
@@ -14,7 +15,7 @@ keywords: whole body MRI full body MRI scan Prenuvo Ezra Function Health Neko He
 takeaways:
 - A whole-body MRI uses a strong magnet and radio waves, not X-rays, so there's no ionizing radiation. Scans run from roughly 20 minutes to about an hour depending on the package.
 - "Whole body" isn't always the whole body. Some popular packages leave out the chest, lungs, heart or colon, and one company says its scan is not designed to find polyps.
-- Published prices in early December 2026 range from $999 to $4,499 for MRI packages, and insurance rarely pays.
+- Published MRI prices we checked on Dec 11, 2026 run from $959 to $3,999. Prenuvo's Whole Body Scan is listed at $1,999 (down from a crossed-out $2,499), and Ezra's Annual MRI is $999. Insurance rarely pays.
 - In pooled studies of people with no medical reason to be scanned, about 1.4% to 1.6% had a confirmed cancer. About 78% had at least one finding, and about 15% had a non-cancer finding that called for follow-up. Whether finding things earlier helps people live longer is unknown.
 - The American College of Radiology, the Canadian Association of Radiologists and the Royal Australian and New Zealand College of Radiologists don't recommend screening people with no symptoms, risk factors or family history. The exceptions doctors do accept include cancer-predisposition syndromes like Li-Fraumeni.
 - A scan doesn't replace colonoscopy, mammograms or low-dose CT for eligible smokers, and Prenuvo's own FAQ says so.
@@ -32,9 +33,9 @@ sources:
 - Richter et al., Eur J Epidemiol 2020: The effects of incidental findings from whole-body MRI on the frequency of biopsies and detected malignancies or benign conditions in a general population cohort study | https://pubmed.ncbi.nlm.nih.gov/32860149/
 - Ballinger et al., JAMA Oncol 2017: Baseline Surveillance in Li-Fraumeni Syndrome Using Whole-Body Magnetic Resonance Imaging, a Meta-analysis | https://pubmed.ncbi.nlm.nih.gov/28772291/
 - FDA: MRI (Magnetic Resonance Imaging), Benefits and Risks | https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks
-- Prenuvo: Scans and pricing (checked December 5, 2026) | https://prenuvo.com/
+- Prenuvo: What we offer, scans and pricing (checked December 11, 2026) | https://prenuvo.com/what-we-offer
 - Prenuvo: Frequently asked questions | https://prenuvo.com/faq
-- Ezra (now operating with Function Health): MRI scan pricing and what's included (checked December 5, 2026) | https://www.ezra.com/pricing/
+- Ezra (now operating with Function Health): MRI scan pricing and what's included (checked December 11, 2026) | https://www.ezra.com/pricing/
 - Function Health: Imaging, member pricing for MRI and CT | https://www.functionhealth.com/imaging
 - Neko Health: U.S. site, the Neko Health Scan at $499 | https://www.nekohealth.com/us/en
 - Neko Health: press release, Neko Health Opens Its Doors in New York (Sept 24, 2026) | https://www.nekohealth.com/us/en/press/neko-health-opens-its-doors-in-new-york
@@ -44,6 +45,9 @@ sources:
 - American Heart Association: What is a CAC test, and should you get one? (Nov 17, 2026) | https://newsroom.heart.org/news/what-is-a-cac-test-and-should-you-get-one
 - American Heart Association: Coronary Artery Calcium Test | https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/cac-test
 ---
+
+**Short answer:** Whole-body MRI packages listed online on December 11, 2026 ran from $959 to $3,999 (Prenuvo's Whole Body Scan was $1,999), insurance rarely pays, and radiology groups say it isn't recommended for people with no symptoms.
+
 You've probably seen the posts: a smiling person in a paper gown, a long white tube, and a promise that one hour inside it can check your **head, neck, chest, abdomen, pelvis and spine** for hundreds of conditions, including tumors and aneurysms. The whole-body MRI (the "machine scan") has gone from rare executive-health perk to one of the most talked-about purchases in the longevity world.
 
 So is it a smart look under the hood, or an expensive way to find out about a bunch of things that were never going to hurt you? Honest answer: **it depends on who you are, and the evidence is a lot thinner than the marketing.** Let's go through how it works, what it actually covers, what it costs, what the research shows, and how to decide. No hype, no scare tactics, and no company getting a plug.
@@ -78,17 +82,19 @@ Translation: a clean whole-body MRI **doesn't** mean "no cancer anywhere." The A
 
 ## 3. Who sells it, and what it costs
 
-Here's what the companies listed publicly as of **December 5, 2026**. Prices change, packages change and there are often promos, so check the current page before you rely on any number.
+**How much does a whole-body MRI cost?** Here's what the companies listed publicly **as of December 11, 2026** (we re-checked each pricing page that day). Prices change, packages change and there are often promos, so check the current page before you rely on any number.
 
-| Option | What it is | Listed price | Time |
+| Option | What it is | Listed price (as of Dec 11, 2026) | Time |
 |---|---|---|---|
-| Prenuvo Focused Scan | MRI, head to mid-thigh | $1,199 | ~25 min |
-| Prenuvo Whole Body Scan | MRI, brain, spine, abdomen, pelvis and more | $2,499 | ~50 min |
-| Prenuvo Whole Body Plus | Whole Body Scan plus advanced brain, advanced heart and body composition | $4,499 | ~65 min |
+| Prenuvo Focused Scan | MRI, head to mid-thigh | **$959** (shown next to a crossed-out $1,199) | ~30 min |
+| Prenuvo Whole Body Scan | MRI, brain, spine, abdomen, pelvis and more | **$1,999** (shown next to a crossed-out $2,499); $2,200 on the Boston listing | ~50 min |
+| Prenuvo Whole Body Plus | Whole Body Scan plus advanced brain, advanced heart and body composition | **$3,599** (shown next to a crossed-out $4,499) | ~90 min |
 | Ezra Annual MRI (Function member price $899) | MRI of head, neck, abdomen and pelvis | $999 | 22 min |
 | Ezra MRI with Spine (member price $1,499) | Adds the spine | $1,699 | 47 min |
-| Ezra MRI with Skeletal and Neurological Assessment | Adds hips, knees, head and neck vessels, brain analysis | $3,999 | not listed |
-| Neko Health Scan (U.S.) | **Not an MRI.** Skin imaging, heart and circulation checks, body composition and 50+ blood markers | $499 | ~60 min visit |
+| Ezra MRI with Skeletal and Neurological Assessment | Adds musculoskeletal assessment, head and neck vessels, brain analysis | $3,999 | 2 sessions, ~60 min each |
+| Neko Health Scan (U.S.) | **Not an MRI.** Skin imaging, heart and circulation checks, body composition and 50+ blood markers | $499 (listed Dec 5, 2026; not re-checked) | ~60 min visit |
+
+Prenuvo's crossed-out prices look like a promotion, and its page shows prices that can vary by location, so the number you're quoted may differ. Ezra's Annual MRI page says it does **not** include the chest, lungs, heart, breasts, arms and legs, spine, esophagus, or small and large intestine (including the colon).
 
 A few notes on that list:
 
@@ -202,6 +208,12 @@ If you're into the longevity side of this, the research-backed basics are still 
 
 ## FAQ
 
+**How much does Prenuvo cost?**
+As of December 11, 2026, Prenuvo's site lists its Whole Body Scan at $1,999 (shown next to a crossed-out $2,499), the Focused Scan at $959 and Whole Body Plus at $3,599. The Boston listing showed $2,200 for the Whole Body Scan. Prices vary by location and promotions change, so check Prenuvo's page for your city.
+
+**What does the American College of Radiology say about full-body MRI?**
+In its April 2023 statement, the ACR said it doesn't believe there's enough evidence to recommend total-body screening for people with no symptoms, risk factors or family history, and that there's no documented evidence it's cost-efficient or helps people live longer.
+
 **Is a whole-body MRI safe?**
 There's no ionizing radiation. The FDA says adverse events are very rare, with most reports involving heating or burns, but the strong magnet is a real hazard for some implants and metal, which is why screening forms matter.
 
@@ -227,7 +239,7 @@ That's a fair motive. Start with the cheaper stuff that has clearer next steps: 
 
 - A whole-body MRI uses magnets and radio waves, no ionizing radiation, but it's loud, long and not for everyone (metal, claustrophobia).
 - Read the fine print on coverage. Some packages skip the chest, lungs, heart or colon.
-- Published prices range from $999 to $4,499 for the MRI options, usually out of pocket.
+- Published MRI prices on Dec 11, 2026 ranged from $959 to $3,999, usually out of pocket. Prenuvo's Whole Body Scan was $1,999.
 - Pooled studies find cancer in about 1.4% to 1.6% of people scanned with no symptoms, and about 78% get at least one finding. About 15% have a non-cancer finding that needs follow-up.
 - Major radiology groups don't recommend it for people with no symptoms, risk factors or family history. The best-supported use is in people with a known cancer-predisposition syndrome.
 - It doesn't replace colonoscopy, mammograms or low-dose CT for eligible smokers.
@@ -236,3 +248,10 @@ That's a fair motive. Start with the cheaper stuff that has clearer next steps: 
 ## Bottom line
 
 A whole-body MRI can be a fascinating peek inside, and for some high-risk people it's a real clinical tool. For everyone else, it's an out-of-pocket test whose biggest unknowns are the ones that matter most: **does finding things earlier help you live longer, and how many people get dragged through follow-ups for nothing?** If you're curious and can afford it, go in informed, ask the questions above, and keep your proven screenings on schedule. And whatever you decide, talk it over with a licensed clinician who knows your full history.
+
+## Related guides
+
+- [Coronary calcium score guide](/labs-testing/coronary-calcium-score-guide/)
+- [DEXA scan guide](/labs-testing/dexa-body-composition-scan/)
+- [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)
+- [Order your own blood work](/labs-testing/order-your-own-blood-work/)

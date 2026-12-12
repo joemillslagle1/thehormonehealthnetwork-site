@@ -1,0 +1,389 @@
+{
+ "/": {
+  "seo_title": "Hormone Health Network: TRT, HRT, GLP-1s & Peptides",
+  "description": "Clear, source-backed hormone information: testosterone and TRT, menopause and HRT, ED, GLP-1s, peptides, thyroid, lab testing and longevity. No hype.",
+  "h1": "Hormone health, explained without the hype.",
+  "answer": "The Hormone Health Network is a free education site that explains testosterone and TRT, menopause and HRT, ED, GLP-1s, peptides, thyroid, lab testing and longevity with linked sources.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/topics/": {
+  "seo_title": "All Hormone Health Topics: TRT, HRT, GLP-1s & More",
+  "description": "Browse every hormone health topic: testosterone and TRT, menopause and HRT, ED, GLP-1s, peptides, thyroid, labs, hair loss, longevity, sleep and more.",
+  "h1": "All hormone health topics",
+  "answer": "The Hormone Health Network covers hormones, testosterone, menopause, ED, GLP-1s, labs, peptides, longevity, hair loss, thyroid, sleep, skin, supplements and fitness, with sources you can check.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ],
+  "no_suffix": true
+ },
+ "/articles/": {
+  "seo_title": "Latest Hormone, HRT, TRT & GLP-1 Research Articles",
+  "description": "Every article from The Hormone Health Network, newest first: hormone, HRT, TRT, GLP-1, peptide and longevity research explained.",
+  "h1": "Latest hormone health articles",
+  "answer": "The Latest Articles page lists every Hormone Health Network article, newest first, covering hormone, HRT, TRT, GLP-1, peptide and longevity research.",
+  "links": [
+   [
+    "Which TRT option fits me",
+    "/tools/trt-options/"
+   ],
+   [
+    "All topics",
+    "/topics/"
+   ],
+   [
+    "Find a local group",
+    "/groups/"
+   ]
+  ]
+ },
+ "/groups/": {
+  "seo_title": "Local Hormone & HRT Groups by City | Hormone Health Network",
+  "description": "Find a free local hormone and HRT group in your city. Ask questions, share experiences and keep up with research on hormones, HRT, TRT and weight loss.",
+  "h1": "Find your local hormone and HRT group",
+  "answer": "The Hormone Health Network runs free Facebook groups by city where people swap questions, share experiences and keep up with new research on hormones, HRT, TRT, weight loss and wellness.",
+  "links": [
+   [
+    "Hormones: the complete guide",
+    "/hormones/"
+   ],
+   [
+    "Menopause & HRT guides",
+    "/menopause-hrt/"
+   ],
+   [
+    "Testosterone & TRT guides",
+    "/testosterone-trt/"
+   ]
+  ]
+ },
+ "/testosterone-trt/": {
+  "seo_title": "Testosterone & TRT: Low T, Labs, Safety & Guides",
+  "description": "Testosterone and TRT explained: how low T is diagnosed, the labs you need, forms of TRT, safety data and the research, with sources you can check.",
+  "h1": "Testosterone & TRT: Low T, Labs, Forms and Safety",
+  "answer": "Low T is diagnosed with symptoms plus consistently low testosterone, confirmed with a repeat fasting morning test, according to the Endocrine Society.",
+  "links": [
+   [
+    "Which TRT option fits me",
+    "/tools/trt-options/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/menopause-hrt/": {
+  "seo_title": "Menopause & HRT: Hormone Therapy, Hot Flashes & Guides",
+  "description": "Menopause and HRT explained: hormone therapy benefits and risks, the updated FDA labeling, hot flash treatments and non-hormonal options, with sources.",
+  "h1": "Menopause & HRT: Hormone Therapy, Hot Flashes and What's New",
+  "answer": "Perimenopause and menopause can change sleep, mood, body composition and memory, often years before the final period, and this hub covers menopause hormone therapy (HRT/MHT), the updated FDA labeling and non-hormonal options.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Which TRT option fits me",
+    "/tools/trt-options/"
+   ]
+  ]
+ },
+ "/ed-sexual-health/": {
+  "seo_title": "ED & Sexual Health: Treatments, Causes & Guides",
+  "description": "Erectile dysfunction explained: treatments like tadalafil, hormone links, what ED can signal about heart health, with sources you can check.",
+  "h1": "ED & Sexual Health: Treatments, Causes and Warning Signs",
+  "answer": "Erectile dysfunction is common and treatable, and it can also be an early signal about blood vessel, hormone or metabolic health.",
+  "links": [
+   [
+    "Low testosterone by age",
+    "/testosterone-trt/low-testosterone-by-age/"
+   ],
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ]
+  ]
+ },
+ "/glp1-weight-loss/": {
+  "seo_title": "GLP-1s & Weight Loss: Semaglutide, Tirzepatide & Pipeline",
+  "description": "GLP-1 weight-loss medications explained: semaglutide, tirzepatide, retatrutide and other pipeline drugs, with trial data, safety updates and sources.",
+  "h1": "GLP-1s & Weight Loss: Semaglutide, Tirzepatide and What's Next",
+  "answer": "GLP-1 medications such as semaglutide (Wegovy, Ozempic) and tirzepatide (Zepbound, Mounjaro) have changed medical weight loss, and this hub tracks the trials, safety updates and new drugs in the pipeline.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ],
+   [
+    "Hormone blood tests",
+    "/labs-testing/at-home-hormone-tests/"
+   ]
+  ]
+ },
+ "/labs-testing/": {
+  "seo_title": "Labs & Testing: Hormone Tests, Blood Work & Scans",
+  "description": "Self-order health tests explained: hormone and blood work panels, calcium score, ApoB, DEXA and VO2 max, with what each costs and what results mean.",
+  "h1": "Labs & Testing: Hormone Tests, Blood Work and Scans",
+  "answer": "You can now order many useful health tests yourself, from blood work to a heart calcium scan, and this hub explains each self-order option.",
+  "links": [
+   [
+    "Lab range lookup",
+    "/tools/lab-ranges/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/longevity/": {
+  "seo_title": "Longevity & Healthy Aging: Research, Guides & News",
+  "description": "Longevity research without the hype: rapamycin, metformin, NAD+ boosters, senolytics, whole-body MRI and fitness, explained with sources.",
+  "h1": "Longevity & Healthy Aging: Research Without the Hype",
+  "answer": "Longevity science moves fast and headlines move faster, so this hub covers the research on aging, from rapamycin and metformin to NAD+ boosters, senolytics and cellular reprogramming.",
+  "links": [
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ],
+   [
+    "Hormone blood tests",
+    "/labs-testing/at-home-hormone-tests/"
+   ]
+  ]
+ },
+ "/hair-loss/": {
+  "seo_title": "Hair Loss: Treatments, Causes & Research | HHN",
+  "description": "Hair loss explained: finasteride, minoxidil, low-dose oral minoxidil, female pattern hair loss and GLP-1 shedding, with the research and sources.",
+  "h1": "Hair Loss: Treatments, Causes and What the Research Shows",
+  "answer": "Hair loss affects men and women, and the right treatment starts with the right cause, with finasteride and minoxidil having the best evidence.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/thyroid-metabolism/": {
+  "seo_title": "Thyroid & Metabolism: Labs, Levothyroxine & Research",
+  "description": "Thyroid and metabolism explained: TSH and thyroid blood tests, levothyroxine timing, supplements that skew labs, PCOS and metabolic health, with sources.",
+  "h1": "Thyroid & Metabolism: Labs, Levothyroxine and Research",
+  "answer": "Your thyroid helps set the pace of your metabolism, energy and temperature, and details like when you take your pill or what supplements you use can change your results.",
+  "links": [
+   [
+    "Lab range lookup",
+    "/tools/lab-ranges/"
+   ],
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ]
+  ]
+ },
+ "/sleep-energy-recovery/": {
+  "seo_title": "Sleep, Energy & Recovery: Research, Guides & News",
+  "description": "Sleep, energy and recovery explained: bedtime timing, sleep regularity, insomnia treatment, wakefulness drugs and low-dose naltrexone, with sources.",
+  "h1": "Sleep, Energy & Recovery: What the Research Says",
+  "answer": "Sleep is a hormone event that touches hunger, stress, blood sugar and recovery, and this hub covers what the research says about bedtime timing, regularity and insomnia treatment.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/skin-aesthetics/": {
+  "seo_title": "Skin & Aesthetics: Evidence for Popular Treatments",
+  "description": "Skin and aesthetics explained: what the evidence says about tretinoin, GHK-Cu copper peptide and other popular anti-aging ingredients.",
+  "h1": "Skin & Aesthetics: What the Evidence Supports",
+  "answer": "Skin is one of the first places hormones and aging show up, and this hub asks whether the evidence supports popular aesthetic ingredients like the copper peptide GHK-Cu.",
+  "links": [
+   [
+    "HHS compounding of six peptides",
+    "/peptides/hhs-compounding-six-peptides/"
+   ],
+   [
+    "Endocrine Society pushback",
+    "/peptides/endocrine-society-peptide-pushback/"
+   ],
+   [
+    "Tesamorelin explained",
+    "/peptides/tesamorelin-belly-fat-peptide/"
+   ]
+  ]
+ },
+ "/vitamins-iv-supplements/": {
+  "seo_title": "Vitamins, IV Therapy & Supplements: What's Worth It",
+  "description": "Vitamins, IV therapy and supplements explained: vitamin D, NAD+ boosters, berberine, creatine, probiotics and testosterone boosters, with sources.",
+  "h1": "Vitamins, IV Therapy and Supplements: What's Worth It",
+  "answer": "Supplements are a huge market with evidence ranging from solid to nonexistent, and this hub covers vitamin D, NAD+ boosters, berberine, creatine, probiotics and testosterone boosters.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/strength-nutrition/": {
+  "seo_title": "Strength, Fitness & Nutrition: Protein, Lifting, VO2max",
+  "description": "Strength, fitness and nutrition for healthy aging: protein targets, lifting at any age and on GLP-1s, VO2max and simple strength tests, with sources.",
+  "h1": "Strength, Fitness and Nutrition: Protein, Lifting and VO2max",
+  "answer": "Muscle is a longevity organ and fitness is one of the strongest health signals researchers measure, so this hub covers protein targets, strength training and cardio fitness.",
+  "links": [
+   [
+    "Whole-body MRI guide",
+    "/longevity/whole-body-mri-guide/"
+   ],
+   [
+    "Retatrutide explained",
+    "/glp1-weight-loss/retatrutide-triple-agonist-phase-3/"
+   ],
+   [
+    "Veozah non-hormonal pill",
+    "/menopause-hrt/veozah-fezolinetant-non-hormonal/"
+   ]
+  ]
+ },
+ "/tools/": {
+  "seo_title": "Free Hormone Tools: TRT Options & Lab Range Lookup",
+  "description": "Two free, private hormone health tools that run in your browser: a TRT options guide and a lookup for 30 common lab ranges. No sign-up, nothing saved.",
+  "h1": "Free Hormone Health Tools",
+  "answer": "The site offers two free, private tools that run entirely in your browser, with no sign-up, no tracking and nothing leaving your phone.",
+  "links": [
+   [
+    "TRT blood work checklist",
+    "/labs-testing/labs-before-and-on-trt/"
+   ],
+   [
+    "Labs & testing",
+    "/labs-testing/"
+   ],
+   [
+    "Order your own blood work",
+    "/labs-testing/order-your-own-blood-work/"
+   ]
+  ]
+ },
+ "/tools/trt-options/": {
+  "seo_title": "Which TRT Option Fits Me? Injections, Gels, Pellets",
+  "description": "Answer seven quick questions for an educational rundown of TRT options (injections, gels, oral, pellets), the labs checked and questions for your doctor.",
+  "h1": "Which TRT Option Fits Me? A Tap-Through Guide",
+  "answer": "Seven quick taps give an educational rundown of injections, gels, capsules, pellets and fertility-friendly alternatives, with the tradeoffs, the labs usually checked and questions for your doctor.",
+  "links": [
+   [
+    "Starting TRT guide",
+    "/testosterone-trt/starting-trt/"
+   ],
+   [
+    "Enclomiphene and fertility",
+    "/testosterone-trt/enclomiphene-testosterone-fertility/"
+   ],
+   [
+    "Total vs free testosterone test",
+    "/labs-testing/total-free-testosterone-blood-test/"
+   ]
+  ]
+ },
+ "/tools/lab-ranges/": {
+  "seo_title": "Lab Range Lookup: 30 Hormone, Thyroid & Health Markers",
+  "description": "Look up 30 common hormone, thyroid and health lab markers: what each measures, reference ranges with sources, what moves the number and how to prep.",
+  "h1": "Lab Range Lookup: 30 Common Hormone, Thyroid and Health Markers",
+  "answer": "The lookup covers 30 common markers, every range has a cited source, and the range printed on your own lab report is the one that counts.",
+  "links": [
+   [
+    "Total vs free testosterone test",
+    "/labs-testing/total-free-testosterone-blood-test/"
+   ],
+   [
+    "Order your own blood work",
+    "/labs-testing/order-your-own-blood-work/"
+   ],
+   [
+    "Coronary calcium score guide",
+    "/labs-testing/coronary-calcium-score-guide/"
+   ]
+  ]
+ },
+ "/contact/": {
+  "no_suffix": true
+ },
+ "/testosterone-trt/cc-vs-ml-vs-units-syringe-guide/": {
+  "description": "A cc and an mL are the same thing, and 100 units on a U-100 insulin syringe is 1 mL. Learn to read syringe markings, vial labels and mg/mL."
+ }
+}

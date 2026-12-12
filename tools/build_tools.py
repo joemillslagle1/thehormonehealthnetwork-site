@@ -94,7 +94,14 @@ META_DESC = {
 
 
 def shell(c, B, title, desc, path, crumbs_title, main_html, css_v, js_v, script=None):
-    meta = META_DESC.get(path, desc)  # hand-written ~150-char meta descriptions (the full text stays in the schema)
+    ov = B.SEO_OV.get(path, {})
+    meta = ov.get("description") or META_DESC.get(path, desc)  # seo_overrides.json wins; B.head() applies the same title/desc override
+    if ov.get("h1"):
+        main_html = re.sub(r"<h1>.*?</h1>", lambda m: f"<h1>{E(ov['h1'])}</h1>", main_html, count=1, flags=re.S)
+    if ov.get("answer"):
+        main_html = re.sub(r"(</h1>)", lambda m: m.group(1) + B.answer_html(path), main_html, count=1)
+    if ov.get("links"):
+        main_html += f'<div class="wrap tool-wrap">{B.popular_html(c, path, "Related guides")}</div>'
     head = B.head(c, title, meta, path, "/img/og-default.jpg", extra_ld=tool_ld(B, crumbs_title, desc, path))
     sub = B.subscribe_section()
     page = f"""{head}

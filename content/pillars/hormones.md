@@ -1,13 +1,14 @@
 ---
-title: Hormones: The Complete Guide to Types, Functions, the Full List and What Throws Them Off
-seo_title: Hormones: Types, List & Functions (Complete Guide)
+title: Hormones: The Complete Guide to What They Do and What Throws Them Off
+seo_title: What Are Hormones? Functions, Glands & Imbalance Signs
 slug: hormones
 date: 2026-12-08
+updated: 2026-12-11
 topic: hormones
 kind: Guide
-description: What hormones are, the types, a full list of hormones in the body and what each does, signs of imbalance, how they're tested and what throws them off.
-dek: What hormones are, the four types, the full list of hormones in the human body, what each one does, the signs when something is off, and the everyday things that throw them off.
-keywords: hormone information, types of hormones, list of hormones in human body, hormones and their functions, 4 types of hormones, classification of hormones, 5 functions of hormones, 7 hormones, what can mess up your hormones
+description: Hormones are chemical messengers made by glands. Learn what they do, signs of imbalance, how they're tested and the everyday things that throw them off.
+dek: What hormones are, how they work, how they are grouped, the major hormones and their jobs, the signs when something is off, and the everyday things that throw them off.
+keywords: hormone information, list of hormones in human body, hormones and their functions, 5 functions of hormones, 7 hormones, what can mess up your hormones
 takeaways:
 - Hormones are chemical messengers made by glands and other tissues. They travel in your blood and tell cells what to do.
 - Scientists have identified more than 50 hormones in humans, and a tiny change in one can ripple through several body systems.
@@ -34,7 +35,8 @@ sources:
 - Gordon 2017: Functional Hypothalamic Amenorrhea (Endocrine Society guideline) | https://pubmed.ncbi.nlm.nih.gov/28368518/
 - NIAAA: Alcohol's Effects on the Body | https://www.niaaa.nih.gov/alcohols-effects-health/alcohols-effects-body
 ---
-You've heard the word a thousand times: "It's your hormones." Hot flashes? Hormones. Can't lose weight? Hormones. Low energy? Hormones. Sometimes that's true, and sometimes it's a catch-all. This guide is the plain-English map. It covers what hormones actually are, how many there are, the full list and what each one does, the signs when something's off, and what can throw them off track.
+
+You've heard the word a thousand times: "It's your hormones." Hot flashes? Hormones. Can't lose weight? Hormones. Low energy? Hormones. Sometimes that's true, and sometimes it's a catch-all. This guide is the plain-English map. It covers what hormones actually are, how many there are, the major ones and what they do (the [full list of hormones](/hormones/list/) has its own page), the signs when something's off, and what can throw them off track.
 
 Bookmark it. Every section links to a deeper guide when you want one.
 
@@ -103,75 +105,30 @@ If you just want five to remember, start here:
 
 Other short lists swap in progesterone, growth hormone, melatonin or adrenaline. There's no official "top five."
 
-## What are the four types of hormones? (classification of hormones)
+## How hormones are grouped (the short version)
 
-You'll see "four types of hormones," "three types" and "two types" in different places. They aren't contradicting each other. They're sorting hormones at different levels. The most common way is by **chemical structure**.
+Hormones are usually sorted by **chemical structure**. **Peptide and protein hormones** (like insulin and growth hormone) are chains of amino acids that act fast through receptors on the cell surface. **Steroid hormones** (cortisol, estradiol, progesterone, testosterone) are made from cholesterol, are fat-soluble and act more slowly and longer. **Amine hormones** (adrenaline and the thyroid hormones T4 and T3) are built from modified amino acids. Some sources add a fourth, mostly local group called eicosanoids, which come from fatty acids.
 
-| Type | Made from | How it works | Examples |
-|---|---|---|---|
-| **Peptide and protein hormones** | Chains of amino acids | Dissolve in blood, bind receptors on the cell surface, act fast | Insulin, glucagon, growth hormone, TSH, FSH, LH, PTH, oxytocin, ADH, GLP-1, leptin |
-| **Steroid hormones** | Cholesterol | Fat-soluble. Travel in blood attached to carrier proteins, enter cells and change gene activity. Slower, longer-lasting | Cortisol, aldosterone, estradiol, progesterone, testosterone, DHEA |
-| **Amine hormones** | A modified amino acid (tyrosine or tryptophan; thyroid hormones use two tyrosines) | Mixed. Adrenaline acts on surface receptors. Thyroid hormones act inside cells | Adrenaline, noradrenaline, thyroid hormones T4 and T3, melatonin |
-| **Eicosanoids** | Fatty acids | Act mostly locally, near where they're made | Prostaglandins, leukotrienes |
-
-Where does "four" come from? Some sources, like the NCBI Bookshelf endocrinology text, name peptides and proteins, steroids and amines as the major classes and add eicosanoids, which come from fatty acids. Anatomy textbooks like OpenStax split hormones into just two big families, those made from amino acids (amines, peptides and proteins) and those made from lipids (steroids). Same hormones, different bookkeeping.
-
-**Other ways hormones get classified:**
-
-- **By solubility:** water-soluble (peptides and most amines) versus fat-soluble (steroids and thyroid hormones).
-- **By where the receptor is:** on the cell surface versus inside the cell.
-- **By distance traveled:** endocrine (through the blood), paracrine (to neighboring cells) and autocrine (back to the cell that made it).
-- **By role:** "tropic" hormones, like TSH and ACTH, tell another gland to release its own hormone.
+You'll also see "two types" and "three types" in different places. Same hormones, different bookkeeping. Our guide to the [types of hormones](/hormones/types/) has examples of each family, how each one works and why the counts differ.
 
 ## What is the list of hormones in the human body?
 
-Here's a longer reference list, organized by where each hormone comes from.
+There's no single official list. Scientists have identified more than 50 hormones in humans (NIGMS), made by classic glands like the pituitary, thyroid and adrenals and by organs you might not expect, like your gut, fat tissue, kidneys and heart. Here are eight of the big ones at a glance:
 
-| Source | Hormone | What it does |
+| Hormone | Made by | Main job |
 |---|---|---|
-| Hypothalamus | TRH | Tells the pituitary to release TSH |
-| Hypothalamus | GnRH | Tells the pituitary to release LH and FSH |
-| Hypothalamus | CRH | Tells the pituitary to release ACTH |
-| Hypothalamus | GHRH | Tells the pituitary to release growth hormone |
-| Hypothalamus | Somatostatin | Slows release of growth hormone and several others |
-| Pituitary | TSH | Tells the thyroid to make T4 and T3 |
-| Pituitary | ACTH | Tells the adrenals to make cortisol |
-| Pituitary | FSH | Egg development in ovaries; sperm production in testes |
-| Pituitary | LH | Triggers ovulation; tells testes to make testosterone |
-| Pituitary | Growth hormone | Growth, body composition, metabolism |
-| Pituitary | Prolactin | Milk production; also affects sex hormones |
-| Pituitary (stored and released) | Oxytocin | Childbirth, breastfeeding, bonding |
-| Pituitary (stored and released) | ADH (vasopressin) | Tells the kidneys to hold water |
-| Pineal | Melatonin | Sleep timing |
-| Thyroid | T4 and T3 | Metabolism, heart rate, temperature |
-| Thyroid | Calcitonin | Lowers blood calcium (minor role in adults) |
-| Parathyroids | PTH | Raises blood calcium |
-| Adrenal cortex | Cortisol | Stress response, blood sugar, inflammation |
-| Adrenal cortex | Aldosterone | Salt, water and blood pressure |
-| Adrenal cortex | DHEA and DHEA-S | Precursors to sex hormones |
-| Adrenal medulla | Adrenaline and noradrenaline | "Fight or flight": heart rate, blood flow |
-| Pancreas | Insulin | Lowers blood sugar |
-| Pancreas | Glucagon | Raises blood sugar |
-| Ovaries | Estradiol | Cycle, bone, tissues |
-| Ovaries | Progesterone | Prepares uterus, supports pregnancy |
-| Ovaries and testes | Inhibin | Helps regulate FSH |
-| Ovaries and testes | AMH | Reproductive development; used as a fertility marker in women |
-| Testes | Testosterone | Muscle, bone, sperm, sex drive |
-| Fat tissue | Leptin | Signals long-term energy stores to the brain |
-| Stomach | Ghrelin | Hunger signal |
-| Gut | GLP-1 | Boosts insulin after meals, slows stomach emptying, lowers appetite |
-| Gut | GIP | Boosts insulin after meals |
-| Gut | CCK, PYY, gastrin, secretin | Digestion and fullness signals |
-| Kidneys | Erythropoietin | Tells bone marrow to make red blood cells |
-| Kidneys | Active vitamin D (calcitriol) | Helps absorb calcium |
-| Liver | IGF-1 | Mediates many effects of growth hormone |
-| Heart | ANP | Helps lower blood pressure |
-| Placenta | hCG | Supports early pregnancy; what pregnancy tests detect |
+| Insulin | Pancreas | Lowers blood sugar |
+| Cortisol | Adrenal cortex | Stress response, blood sugar, inflammation |
+| T4 and T3 | Thyroid | Metabolism, heart rate, temperature |
+| Estradiol | Ovaries | Cycle, bone, tissues |
+| Progesterone | Ovaries | Prepares uterus, supports pregnancy |
+| Testosterone | Testes | Muscle, bone, sperm, sex drive |
+| Growth hormone | Pituitary | Growth, body composition, metabolism |
+| GLP-1 | Gut | Boosts insulin after meals, lowers appetite |
 
-Two pieces of this list are worth calling out because they show up in the news and in your feed:
+Want every hormone, grouped by the gland that makes it, with its chemical type and the labs that measure it? See the [full list of hormones](/hormones/list/).
 
-- **GLP-1 medicines** like semaglutide and tirzepatide copy gut hormones. They're drugs that mimic a hormone your body already makes. See our [GLP-1 and weight loss hub](/glp1-weight-loss/).
-- **Peptides** are short chains of amino acids, which means many hormones are peptides. Some peptide drugs are FDA-approved, and many popular ones are not. See our [peptides hub](/peptides/).
+**GLP-1 medicines** like semaglutide and tirzepatide copy gut hormones (see our [GLP-1 and weight loss hub](/glp1-weight-loss/)), and many hormones are **peptides**, which is why peptide drugs get confusing. See our [peptides hub](/peptides/).
 
 ## What are the 5 functions of hormones?
 
@@ -292,9 +249,16 @@ Not everyone does. Testing makes the most sense when you have symptoms or risk f
 
 ## Keep exploring
 
+- Every hormone, gland by gland: [full list of hormones](/hormones/list/)
 - Labs and testing: [Labs and Testing hub](/labs-testing/)
 - Men's hormone health: [Testosterone and TRT hub](/testosterone-trt/)
 - Women's hormone health: [Menopause and HRT hub](/menopause-hrt/)
 - Metabolism: [Thyroid and Metabolism hub](/thyroid-metabolism/)
 - Medicines in the news: [GLP-1s](/glp1-weight-loss/) and [Peptides](/peptides/)
 - Talk it through with people near you: [Find your local group](/groups/)
+
+## Related guides
+
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
+- [Which TRT option fits me](/tools/trt-options/)

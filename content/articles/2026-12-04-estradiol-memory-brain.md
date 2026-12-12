@@ -1,7 +1,7 @@
 ---
-title: Menopause, Hormones and Your Brain. Does the Type of Hormone Therapy Matter?
+title: HRT and Memory: Does the Type of Menopause Hormone Therapy Matter?
 seo_title: Estradiol Hormone Therapy and Memory: Menopause Study
-description: In about 14,000 women, estradiol-based hormone therapy was tied to better episodic memory than mixed-estrogen products. The data aren't peer reviewed yet.
+description: In about 14,000 women, estradiol-based hormone therapy was tied to better episodic memory than mixed-estrogen products. The data aren’t peer reviewed yet.
 slug: estradiol-memory-brain
 date: 2026-12-04
 topic: menopause-hrt
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Nature news: Menopause can speed up brain ageing, hormone therapy might protect it | https://www.nature.com/articles/d41586-026-03667-y
 ---
+
+**Short answer:** In a Toronto study of about 14,000 women, estradiol-based menopause hormone therapy was tied to better episodic memory than products with a mix of natural and synthetic estrogens, and in women carrying the APOE4 gene, estradiol users showed thicker cortex and less white-matter damage on brain scans. It shows a link, not cause and effect.
+
 Brain fog and memory changes are some of the most frustrating parts of perimenopause and menopause for many women. New research presented at a big neuroscience meeting looked at whether **the type of hormone therapy** might matter for the brain.
 
 ## Why researchers are looking at this
@@ -64,3 +67,9 @@ More on the current hormone therapy picture: [the HRT boxed warning update](/men
 ## The bottom line
 
 In about 14,000 women, estradiol-based hormone therapy was tied to better memory than mixed-estrogen products, and estradiol users with an Alzheimer's risk gene had healthier-looking brain scans. But the data aren't peer reviewed, are observational, and showed no change in dementia risk. The type of hormone therapy may matter, and that's worth a conversation with a menopause-savvy provider.
+
+## Related guides
+
+- [Menopause & HRT hub](/menopause-hrt/)
+- [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)
+- [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)

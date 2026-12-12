@@ -1,7 +1,7 @@
 ---
-title: The Estrogen Patch Shortage Is Spreading. Here's What to Do if Your Pharmacy Is Out
+title: The Estrogen Patch Shortage Is Spreading: What to Do if Your Pharmacy Is Out
 seo_title: Estrogen Patch Shortage 2026: What to Do If Yours Is Out
-description: A months-long estrogen patch shortage is spreading to other hormone therapy forms. Here's a practical game plan if your pharmacy is out, so you don't just quit.
+description: A months-long estrogen patch shortage is spreading to other HRT forms. Here's a practical game plan if your pharmacy is out, so you don't just quit.
 slug: estrogen-patch-shortage
 date: 2026-11-13
 topic: menopause-hrt
@@ -19,6 +19,9 @@ sources:
 - The Washington Post: Menopause relief takes big hit amid estrogen patch shortage (Nov 11, 2026) | https://www.washingtonpost.com/health/2026/11/11/menopause-relief-takes-big-hit-amid-estrogen-patch-shortage-heres-what-know/
 - JAMA analysis of rising menopause hormone therapy prescriptions, via Science News | https://www.sciencenews.org/article/menopause-hormone-therapy-demand-up
 ---
+
+**Short answer:** The Washington Post reports a months-long, nationwide shortage of estrogen patches for menopause relief, now spreading to other forms of hormone therapy.
+
 If you've had trouble filling your estrogen patch lately, you're not imagining it, and you're definitely not alone.
 
 The Washington Post reports a **months-long, nationwide shortage of estrogen patches** used for menopause relief. And it's not staying in its lane: the shortage is now **spreading to other forms of hormone therapy, too**.
@@ -57,3 +60,9 @@ Patches are a **transdermal** form of estrogen, meaning the hormone is absorbed 
 ## The bottom line
 
 The estrogen patch shortage is real and widespread, and it's being driven by more women seeking care. If your pharmacy is out, call around, lean on your pharmacist, and work with your provider on a safe alternative. Your symptoms are worth managing, not toughing out.
+
+## Related guides
+
+- [FDA boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
+- [Menopause & HRT hub](/menopause-hrt/)
+- [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)

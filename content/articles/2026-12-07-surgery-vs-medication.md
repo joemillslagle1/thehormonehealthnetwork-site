@@ -1,7 +1,7 @@
 ---
-title: Weight-Loss Surgery vs Medication: What a 14-Year Look Found
+title: Weight-Loss Surgery vs Medication: What a 14-Year Study Found
 seo_title: Bariatric Surgery vs Medication: 14-Year ARMMS-T2D Results
-description: After 14 years, 57% who had bariatric surgery were out of the obesity range without weight-loss meds, vs 13% on medical care. Most never had today's GLP-1s.
+description: After 14 years, 57% who had bariatric surgery were out of the obesity range without weight-loss meds vs 13% on medical care. Most never had GLP-1s.
 slug: bariatric-surgery-vs-medication-14-years
 date: 2026-12-07
 topic: glp1-weight-loss
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Healio: For obesity remission, surgery may be best option (ObesityWeek 2026) | https://www.healio.com/news/endocrinology/20261125/for-obesity-remission-surgery-may-be-best-option
 ---
+
+**Short answer:** In a 14-year analysis of 256 adults with type 2 diabetes and obesity, 57% of the surgery group reached obesity remission without weight-loss medication, vs 13% of the medical group, though most of the medical group never had today's GLP-1 drugs.
+
 With GLP-1 medications getting all the headlines, it's easy to forget that **bariatric (weight-loss) surgery** is still a powerful option. A new long-term analysis compared the two approaches over **14 years.**
 
 ## The study
@@ -80,3 +83,9 @@ Today's medications are much stronger than what most of this study's medical gro
 ## The bottom line
 
 After 14 years, 57% of people with diabetes and obesity who had bariatric surgery reached obesity remission without weight-loss meds, vs 13% with medical and lifestyle care. But most of the medical group never had today's GLP-1s, so a head-to-head with newer drugs is needed. Both are tools. The right one depends on you.
+
+## Related guides
+
+- [GLP-1s & weight loss](/glp1-weight-loss/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
+- [GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/)

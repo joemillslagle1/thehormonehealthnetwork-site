@@ -1,9 +1,10 @@
 ---
-title: Same Time, Every Night? Why Sleep Regularity May Matter More Than Hours
+title: Same Time Every Night? Why Sleep Regularity May Matter More Than Hours
 seo_title: Sleep Regularity vs Duration: UK Biobank Mortality Study
-description: In nearly 61,000 adults, the most regular sleepers had a 20% to 48% lower risk of death, and regularity beat total sleep hours as a predictor. See the data.
+description: In nearly 61,000 adults, the most regular sleepers had a 20% to 48% lower risk of death, and regularity beat total hours as a predictor.
 slug: sleep-regularity-longevity
 date: 2026-11-26
+updated: 2026-12-11
 topic: sleep-energy-recovery
 also: longevity
 kind: Explainer
@@ -19,6 +20,9 @@ takeaways:
 sources:
 - Windred et al., SLEEP 2024: Sleep regularity is a stronger predictor of mortality risk than sleep duration, a prospective cohort study | https://pubmed.ncbi.nlm.nih.gov/37738616/
 ---
+
+**Short answer:** In a UK Biobank study of nearly 61,000 adults, people with more regular sleep had a **20% to 48% lower risk of death** than the least regular sleepers, and sleep regularity predicted death risk better than total hours of sleep did. It's an observational study, so it shows a link, not proof of cause and effect.
+
 When people talk about sleep, the question is usually "how many hours are you getting?" But a large study suggests another question might be just as important, or more: **are you going to bed and waking up at about the same time every day?**
 
 ## What the study did
@@ -29,7 +33,7 @@ They then followed participants for **about 6 years**.
 
 ## What they found
 
-- The **most regular sleepers**, people who went to bed and woke up at similar times day to day, had a **20% to 48% lower risk of death** than the **least regular group**.
+- People who went to bed and woke up at similar times day to day had a **20% to 48% lower risk of death** than the **least regular fifth of sleepers**. (The range spans the four more-regular groups, each compared with the least regular group.)
 - **Regularity predicted that risk better than total hours of sleep** did.
 
 In other words, a consistent rhythm seemed to matter at least as much as the amount.
@@ -60,6 +64,22 @@ If irregular sleep comes from shift work, insomnia or a sleep disorder, talk to 
 
 Timing matters too. A separate study found that an [earlier bedtime was linked to more weight loss](/sleep-energy-recovery/earlier-bedtime-weight-loss/) in adults with prediabetes.
 
+If you lean on caffeine or a wakefulness drug to push through a ragged sleep schedule, see how [modafinil compares with caffeine](/sleep-energy-recovery/modafinil-vs-caffeine/) first: neither fixes an irregular schedule.
+
+## Frequently asked questions
+
+**Is sleep regularity more important than sleep duration?**
+In this study, yes for the outcome it measured. Sleep regularity was a stronger predictor of death from any cause than total sleep duration, in a cohort of nearly 61,000 UK Biobank adults followed for about 6 years. It's an observational study, so it can't show that making your sleep more regular will lower your risk.
+
+**How was sleep regularity measured?**
+Researchers used wrist-worn trackers (accelerometers) instead of self-reports, and calculated a Sleep Regularity Index, a score for how consistent a person's sleep and wake times are from one day to the next.
+
 ## The bottom line
 
 In nearly 61,000 adults tracked with wrist devices, the most regular sleepers had a 20% to 48% lower risk of death, and regularity beat total hours as a predictor. It's a link, not proof, but keeping a steady sleep and wake time is one of the easiest health habits there is. How different is your weekend bedtime from your weekday one?
+
+## Related guides
+
+- [Modafinil vs caffeine](/sleep-energy-recovery/modafinil-vs-caffeine/)
+- [Low-dose naltrexone](/sleep-energy-recovery/low-dose-naltrexone-ldn/)
+- [Sleep, energy & recovery hub](/sleep-energy-recovery/)

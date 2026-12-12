@@ -1,7 +1,7 @@
 ---
-title: Ordering Your Own Blood Work: Quest, Labcorp, State Rules, Prices and a Solid Baseline Panel
+title: Ordering Your Own Blood Work: Quest, Labcorp, State Rules, Prices and a Baseline Panel
 seo_title: Order Your Own Blood Tests: Quest vs Labcorp & Prices
-description: You can buy blood tests online and show up at a lab. See how Quest and Labcorp work, state rules, prices, and what a solid baseline panel includes.
+description: Order your own blood tests from Quest or Labcorp: how it works, state rules, prices and a solid baseline panel, with what each test is for.
 slug: order-your-own-blood-work
 date: 2026-12-05
 topic: labs-testing
@@ -34,6 +34,9 @@ sources:
 - American Thyroid Association: Thyroid function tests (biotin and thyroid labs) | https://www.thyroid.org/thyroid-function-tests/
 - Bhasin et al., J Clin Endocrinol Metab 2018: Testosterone Therapy in Men With Hypogonadism, an Endocrine Society Clinical Practice Guideline | https://pubmed.ncbi.nlm.nih.gov/29562364/
 ---
+
+**Short answer:** Quest and Labcorp both sell lab tests directly to consumers: you pay online, an independent clinician signs the order, you visit a lab for the draw, and results land in your online account.
+
 Maybe you want a baseline before you start TRT or HRT. Maybe you're on a GLP-1 and curious how your numbers are moving. Maybe you just don't want to wait three weeks for a primary care slot to find out your cholesterol. The good news: in most of the country you can **buy your own blood work online, walk into a lab, and have results in your phone in a few days.**
 
 The less-good news: it's easy to overspend, easy to order the wrong thing, and the rules vary by state. So here's the practical guide: how it works, what the state restrictions look like, what stuff costs, and what a **solid, no-fluff baseline panel** includes.
@@ -153,3 +156,9 @@ Direct ordering isn't right for every situation. Skip it, or at least pair it wi
 ## Bottom line
 
 Ordering your own labs is a handy way to get data faster and sometimes cheaper, and it puts you in the driver's seat. Just keep the list short, check your state's rules, and treat the results as the start of a conversation, not the end of one.
+
+## Related guides
+
+- [Lab range lookup](/tools/lab-ranges/)
+- [Coronary calcium score guide](/labs-testing/coronary-calcium-score-guide/)
+- [Labs & testing hub](/labs-testing/)

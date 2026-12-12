@@ -1,7 +1,7 @@
 ---
-title: "Ferritin: The Iron Lab That Shows Up in Fatigue, Hair Loss and Hormone Workups"
-seo_title: "Ferritin Test: Iron Stores, Fatigue, Hair Loss and Low T"
-description: Ferritin shows how much iron you have stored. See what low and high results mean, why inflammation skews it, and what the hair-loss and low-T research really says.
+title: Ferritin Test: What the Iron Lab Shows in Fatigue, Hair Loss and Hormone Workups
+seo_title: Ferritin Test: Iron Stores, Fatigue, Hair Loss and Low T
+description: Ferritin shows how much iron you have stored. See what low and high results mean, why inflammation skews it, and what hair-loss and low-T research says.
 slug: ferritin-iron-hormone-labs
 date: 2026-12-08
 topic: labs-testing
@@ -29,6 +29,9 @@ sources:
 - American Academy of Dermatology: Hair loss diagnosis and treatment | https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat
 - NHLBI: Iron-Deficiency Anemia | https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
 ---
+
+**Short answer:** Ferritin is the protein that stores iron, so a ferritin blood test shows how much iron you have in reserve; it is an iron lab, not a hormone.
+
 Ferritin is one of those labs that sneaks onto a lot of panels. It shows up when someone is exhausted all the time. It shows up when a woman notices her part getting wider. And it shows up in men's hormone workups, usually as an add-on nobody explained.
 
 Here's the short version: **ferritin is an iron-storage lab, not a hormone lab.** But it's connected to all three of those stories, and the research behind the popular "your ferritin should be over 70" charts is messier than social media makes it sound.
@@ -187,3 +190,9 @@ So for a man or a postmenopausal woman, a low ferritin isn't just a "take iron" 
 ## Bottom line
 
 Ferritin is a useful, sometimes confusing lab. It shows how much iron you've got stored, it rises with inflammation, and it has a real but specific role in hormone workups when a man's pituitary signals are low. For hair loss, the evidence is mixed, and the "get to 70" charts go beyond what the reviews support. If your ferritin is low or high, or you're exhausted or shedding and want to know if iron is part of it, talk to your doctor or a dermatologist. Ask what the number means for you, whether other iron or inflammation tests would help, and, if it's low, what might be causing it.
+
+## Related guides
+
+- [Order your own blood work](/labs-testing/order-your-own-blood-work/)
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)

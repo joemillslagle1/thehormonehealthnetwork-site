@@ -7,7 +7,7 @@ topic: hormones
 kind: Reference
 hero: auto
 hero_alt: Title card reading List of hormones in the human body and their functions
-description: A full list of hormones in the body, grouped by the gland or organ that makes them, with each one's chemical type, main job and the labs that measure them.
+description: A full list of hormones in the body, grouped by the gland or organ that makes them, with each one's type, main job and the labs that measure them.
 dek: Every major hormone, grouped by where it's made, with its chemical type, what it does and which blood tests can measure it.
 keywords: list of hormones in human body, list of hormones in human body and their functions, hormones and their functions, endocrine hormones list, major hormones, what hormones does the body make
 takeaways:
@@ -31,6 +31,9 @@ sources:
 - OpenStax Anatomy and Physiology 2e: 17.10 Organs with Secondary Endocrine Functions | https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions
 - MedlinePlus: Anti-Müllerian Hormone Test | https://medlineplus.gov/lab-tests/anti-mullerian-hormone-test/
 ---
+
+**Short answer:** Scientists have identified more than 50 hormones in humans, made by glands in the brain and body and by organs like the gut, kidneys, heart and fat tissue.
+
 Ask five sources for a list of hormones and you'll get five different lists. Some stop at ten, some run past fifty. That's because there's no single official count, and because hormones come from a lot more places than the glands everyone learns about in school.
 
 This is the reference version. It's grouped by **where each hormone is made**, so you can see how the system fits together, and it ends with the hormones you can actually get tested. For the big-picture explainer, start with our [complete guide to hormones](/hormones/). For how hormones are sorted by chemistry, see [types of hormones](/hormones/types/).
@@ -162,3 +165,9 @@ Both can act as hormones and as neurotransmitters, depending on where they're re
 **What's the difference between a hormone and a peptide?** A peptide is a type of molecule, a short chain of amino acids. Many hormones are peptides, but not all peptides are hormones, and not all hormones are peptides. Steroid hormones, for example, are made from cholesterol.
 
 **Is this list medical advice?** No. It's reference information. Symptoms and lab results need a licensed provider who knows your history. See our [medical disclaimer](/medical-disclaimer/).
+
+## Related guides
+
+- [The endocrine system and glands](/glands/)
+- [Sensitive estradiol test](/labs-testing/estradiol-sensitive-test-men-women/)
+- [Testosterone in women vs men](/testosterone-trt/testosterone-women-vs-men/)

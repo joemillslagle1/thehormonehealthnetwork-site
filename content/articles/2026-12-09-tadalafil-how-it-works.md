@@ -1,7 +1,7 @@
 ---
-title: Tadalafil Part 2: How It Actually Works (and Why It's Called Long-Acting)
+title: How Tadalafil (Cialis) Works: PDE5, Half-Life and Nitrates
 seo_title: How Tadalafil (Cialis) Works: PDE5, Half-Life & Nitrates
-description: Tadalafil blocks PDE5 so a vessel-relaxing messenger sticks around. Its half-life is about 17.5 hours, so it's long-acting and can't be mixed with nitrates.
+description: Tadalafil blocks PDE5 so a vessel-relaxing messenger lasts longer. Its half-life is about 17.5 hours, so it's long-acting, and it can't mix with nitrates.
 slug: tadalafil-how-it-works
 date: 2026-12-09
 topic: ed-sexual-health
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - FDA: Cialis (tadalafil) prescribing information | https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/021368s20s21lbl.pdf
 ---
+
+**Short answer:** Your body releases nitric oxide, which makes cGMP, and cGMP relaxes the smooth muscle in blood vessels so blood flows more freely; tadalafil blocks PDE5 so that messenger lasts longer.
+
 In [Part 1](/ed-sexual-health/tadalafil-more-than-ed/), we covered why tadalafil is more than a "weekend pill." Now for the **how.** Everything here comes from the **FDA prescribing information** for Cialis (tadalafil).
 
 ## Step 1: Nitric oxide and cGMP
@@ -85,3 +88,9 @@ More on ED: [ED treatment options](/ed-sexual-health/ed-treatment-options/) and 
 ## The bottom line
 
 Tadalafil blocks PDE5, which lets cGMP stick around and keeps blood vessels relaxed, but it still needs sexual stimulation to work. Its 17.5-hour half-life makes it long-acting, which is also why it must never be combined with nitrates and needs care with blood pressure meds. Get it prescribed.
+
+## Related guides
+
+- [ED & sexual health hub](/ed-sexual-health/)
+- [Low testosterone by age](/testosterone-trt/low-testosterone-by-age/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)

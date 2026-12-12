@@ -1,7 +1,7 @@
 ---
-title: Low Testosterone Linked to Higher Cancer Death Risk in 26,000+ Men. Here's the Fine Print
+title: Low Testosterone and Cancer Death Risk in 26,000+ Men: The Fine Print
 seo_title: Low Testosterone and Cancer Death Risk: 26,000-Man Study
-description: Men in the lowest fifth for testosterone had an 18% higher risk of dying from cancer, but natural T wasn't tied to prostate cancer. Read the fine print.
+description: A pooled analysis of 26,000+ men found the lowest fifth for testosterone had an 18% higher risk of cancer death. See the fine print.
 slug: low-testosterone-cancer-death-risk
 date: 2026-11-20
 topic: testosterone-trt
@@ -20,6 +20,9 @@ sources:
 - ScienceDaily: Low testosterone and cancer mortality in men (Nov 2026) | https://www.sciencedaily.com/releases/2026/11/261104012301.htm
 - Bhasin et al., J Clin Endocrinol Metab 2018: Endocrine Society guideline on testosterone therapy in men with hypogonadism | https://pubmed.ncbi.nlm.nih.gov/29562364/
 ---
+
+**Short answer:** A pooled analysis of 26,000+ men from 11 long-running studies found the lowest fifth for testosterone had an 18% higher risk of cancer death than the highest fifth.
+
 Testosterone gets talked about mostly in terms of energy, drive and muscle. A big new analysis suggests your T number may also be a window into broader health, including cancer risk. But there's important fine print before anyone draws conclusions.
 
 ## What the study did
@@ -62,3 +65,9 @@ If you have symptoms like low energy, low sex drive or loss of muscle, testing i
 ## The bottom line
 
 In a pooled analysis of 26,000+ men, those with the lowest testosterone had an 18% higher risk of cancer death, with risk rising below about 250 ng/dL. Natural T wasn't tied to prostate cancer, though low SHBG and LH were. It's a link, not proof, and there's no evidence TRT lowers cancer risk. Low labs mean a full checkup, not just a quick fix.
+
+## Related guides
+
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [TRT blood work checklist](/labs-testing/labs-before-and-on-trt/)
+- [Which TRT option fits me](/tools/trt-options/)

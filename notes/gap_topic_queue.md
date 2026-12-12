@@ -48,7 +48,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `trt-sex-life-traverse`
 
 ### 2. Starting TRT: Injections, Gels, Oral Options, Labs, and the Fertility Tradeoff
-- status: open
+- status: published (Dec 9, 2026, America/New_York; PR #11) — file: content/articles/2026-12-09-starting-trt.md — https://thehormonehealthnetwork.com/testosterone-trt/starting-trt/ (Nackeeran 2022 numbers verified from the PubMed abstract; DailyMed labels used: Depo-Testosterone, Jatenzo, AndroGel 1.62%; FDA compounding Q&A for the neutral compounded-vs-approved note)
 - topic: testosterone-trt
 - kind: Guide/Explainer
 - graphic: auto

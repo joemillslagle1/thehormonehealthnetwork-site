@@ -1,7 +1,7 @@
 ---
-title: VO2 Max Testing: Lab Test vs Smartwatch, What It Costs and Why Fitness Predicts Longevity
+title: VO2 Max Testing: Lab Test vs Smartwatch, What It Costs and Why It Matters
 seo_title: VO2 Max Test Guide: Lab vs Smartwatch, Cost & Norms
-description: VO2 max is the best-studied fitness number for living longer. See how a lab test works, how far off your watch can be, what it costs and how to read it.
+description: VO2 max testing explained: lab test vs smartwatch, what it costs and why fitness predicts how long you live, with sources.
 slug: vo2-max-testing
 date: 2026-12-05
 topic: labs-testing
@@ -30,6 +30,9 @@ sources:
 - Fitnescity: DEXA scan, Colorado Springs, including DEXA plus VO2 max package prices | https://www.fitnescity.com/dexa-scan-in-colorado-springs-co-corporate-drive
 - Fitnescity: DEXA scan, West Village NYC, including DEXA plus VO2 max package prices | https://www.fitnescity.com/dexa-scan-nyc-seventh-ave-south
 ---
+
+**Short answer:** VO2 max is the most oxygen your body can use during hard exercise, and in a Cleveland Clinic cohort of 122,007 adults the lowest-fitness group had about 5 times the risk of death of the elite group.
+
 Of all the numbers you can measure about your health, VO2 max has one of the strongest links to how long people live. And unlike a lot of wellness testing, you can do something about it, because fitness responds to training at almost any age. It's also one of the numbers most distorted by hype, partly because the number on your watch isn't the same thing as a lab measurement.
 
 This guide covers what VO2 max is, what the longevity data actually show, how lab tests and wearables compare, what it costs, and how to prep. Quick note: this is education, not a treatment plan. A maximal exercise test is hard effort, so talk with your doctor if you have health conditions or you're new to exercise.
@@ -123,3 +126,9 @@ Training. Endurance work and intervals are the standard answers, and our VO2max 
 ## Bottom line
 
 VO2 max is a useful fitness benchmark with a strong longevity link, and a lab test is the best way to get a true measurement. Use your watch for trends, use a lab for a baseline, and remember that training, not testing, is what actually moves the number.
+
+## Related guides
+
+- [Order your own blood work](/labs-testing/order-your-own-blood-work/)
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [A1c, fasting insulin and HOMA-IR](/labs-testing/a1c-fasting-insulin-homa-ir/)

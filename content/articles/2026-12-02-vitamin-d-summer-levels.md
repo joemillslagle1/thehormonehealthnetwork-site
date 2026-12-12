@@ -1,7 +1,7 @@
 ---
-title: Getting Your Vitamin D Checked This Winter? Timing Might Matter More Than You Think
+title: Getting Your Vitamin D Checked This Winter? Timing May Matter More Than You Think
 seo_title: Vitamin D Test Timing: Summer vs Winter Levels (Uppsala)
-description: In 12,000+ older adults followed about 10 years, low summer vitamin D was linked to more fractures and deaths, but low winter levels weren't. Timing matters.
+description: In 12,000+ older adults followed about 10 years, low summer vitamin D was linked to more fractures and deaths, but low winter levels weren't.
 slug: vitamin-d-summer-levels
 date: 2026-12-02
 topic: vitamins-iv-supplements
@@ -20,6 +20,9 @@ sources:
 - Uppsala University press release: Low vitamin D levels in the summer may be a warning sign (Nov 25, 2026) | https://www.uu.se/en/press/press-releases/2026/2026-11-25-low-vitamin-d-levels-in-the-summer-may-be-a-warning-sign
 - PLOS Medicine: the published study | https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005080
 ---
+
+**Short answer:** In just over 12,000 older adults in Sweden followed for about 10 years, low vitamin D in the summer was linked to a higher risk of fractures and death, even after accounting for age, sex and body size, while low levels measured in winter didn't show the same risk.
+
 If you're planning to get your vitamin D checked this winter, here's something to know first: **the season you test in might change what your number means.**
 
 ## A quick vitamin D refresher
@@ -80,3 +83,9 @@ More on lab timing and interpretation: [thyroid blood tests explained](/thyroid-
 ## The bottom line
 
 In a 10-year Swedish study of more than 12,000 older adults, low vitamin D in summer was linked to higher fracture and death risk, while low winter levels weren't. It's a link, not proof, but it suggests the season you test in matters when reading your result.
+
+## Related guides
+
+- [Order your own blood work](/labs-testing/order-your-own-blood-work/)
+- [Supplements hub](/vitamins-iv-supplements/)
+- [Lab range lookup](/tools/lab-ranges/)

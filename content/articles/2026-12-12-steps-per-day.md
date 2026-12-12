@@ -1,7 +1,7 @@
 ---
-title: How Many Steps a Day Do You Really Need? A 15-Study Analysis Has an Answer
+title: How Many Steps a Day Do You Need? What a 15-Study Analysis Found
 seo_title: Steps Per Day and Longevity: What 15 Studies Found
-description: A meta-analysis of 15 studies and about 47,000 adults found more daily steps meant lower death risk, leveling off around 6,000-8,000 steps for adults 60+.
+description: A 15-study analysis of 47,471 adults links more daily steps to lower risk of death, up to about 6,000-8,000 steps for adults 60+ and 8,000-10,000 under 60.
 slug: steps-per-day
 date: 2026-12-11
 topic: longevity
@@ -21,6 +21,9 @@ takeaways:
 sources:
 - Paluch et al., Lancet Public Health 2022: Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts | https://pubmed.ncbi.nlm.nih.gov/35247352/
 ---
+
+**Short answer:** A pooled analysis of 15 studies with 47,471 adults found more daily steps were linked to a progressively lower risk of death, up to about 6,000 to 8,000 steps a day for adults 60 and older and about 8,000 to 10,000 for adults under 60.
+
 **10,000 steps a day** is one of the most repeated fitness goals out there. But where does that number come from? A large meta-analysis in **Lancet Public Health** set out to find how daily steps relate to the risk of dying, and the answer depends on your age.
 
 ## Why question 10,000 steps?
@@ -83,3 +86,9 @@ Related reading: [grip strength and health](/strength-nutrition/grip-strength-he
 ## The bottom line
 
 In a meta-analysis of 15 studies with about 47,000 adults, taking more steps per day was linked to a progressively lower risk of death, leveling off around 6,000-8,000 steps a day for adults 60 and older and around 8,000-10,000 for younger adults. It's observational, but it's encouraging news if 10,000 steps feels like a lot.
+
+## Related guides
+
+- [Longevity hub](/longevity/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)
+- [Rapamycin PEARL trial](/longevity/rapamycin-pearl-trial/)

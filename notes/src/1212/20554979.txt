@@ -1,0 +1,62 @@
+1. N Engl J Med. 2010 Jul 8;363(2):123-35. doi: 10.1056/NEJMoa0911101. Epub 2010 
+Jun 16.
+
+Identification of late-onset hypogonadism in middle-aged and elderly men.
+
+Wu FC(1), Tajar A, Beynon JM, Pye SR, Silman AJ, Finn JD, O'Neill TW, Bartfai G, 
+Casanueva FF, Forti G, Giwercman A, Han TS, Kula K, Lean ME, Pendleton N, Punab 
+M, Boonen S, Vanderschueren D, Labrie F, Huhtaniemi IT; EMAS Group.
+
+Collaborators: Forti G, Petrone L, Corona G, Vanderschueren D, Boonen S, Borghs 
+H, Kula K, Slowikowska-Hilczer J, Walczak-Jedrzejowska R, Huhtaniemi I, 
+Giwercman A, Wu F, Silman A, O'Neill T, Finn J, Steer P, Tajar A, Lee D, Pye S, 
+Casanueva F, Ocampo M, Lage M, Bartfai G, Földesi I, Fejes I, Punab M, Korrovitz 
+P, Jiang M.
+
+Author information:
+(1)Andrology Research Unit, Developmental and Regenerative Biomedicine Research 
+Group, University of Manchester, Manchester Academic Health Science Centre, 
+Manchester, United Kingdom. frederick.wu@manchester.ac.uk
+
+Comment in
+    N Engl J Med. 2010 Jul 8;363(2):189-91. doi: 10.1056/NEJMe1006197.
+    N Engl J Med. 2010 Nov 4;363(19):1868; author reply 1868-9. doi: 
+10.1056/NEJMc1009328.
+    N Engl J Med. 2010 Nov 4;363(19):1867-8; author reply 1868-9. doi: 
+10.1056/NEJMc1009328.
+    Eur Urol. 2011 Jan;59(1):168. doi: 10.1016/j.eururo.2010.10.011.
+
+BACKGROUND: The association between aging-related testosterone deficiency and 
+late-onset hypogonadism in men remains a controversial concept. We sought 
+evidence-based criteria for identifying late-onset hypogonadism in the general 
+population on the basis of an association between symptoms and a low 
+testosterone level.
+METHODS: We surveyed a random population sample of 3369 men between the ages of 
+40 and 79 years at eight European centers. Using questionnaires, we collected 
+data with regard to the subjects' general, sexual, physical, and psychological 
+health. Levels of total testosterone were measured in morning blood samples by 
+mass spectrometry, and free testosterone levels were calculated with the use of 
+Vermeulen's formula. Data were randomly split into separate training and 
+validation sets for confirmatory analyses.
+RESULTS: In the training set, symptoms of poor morning erection, low sexual 
+desire, erectile dysfunction, inability to perform vigorous activity, 
+depression, and fatigue were significantly related to the testosterone level. 
+Increased probabilities of the three sexual symptoms and limited physical vigor 
+were discernible with decreased testosterone levels (ranges, 8.0 to 13.0 nmol 
+per liter [2.3 to 3.7 ng per milliliter] for total testosterone and 160 to 280 
+pmol per liter [46 to 81 pg per milliliter] for free testosterone). However, 
+only the three sexual symptoms had a syndromic association with decreased 
+testosterone levels. An inverse relationship between an increasing number of 
+sexual symptoms and a decreasing testosterone level was observed. These 
+relationships were independently confirmed in the validation set, in which the 
+strengths of the association between symptoms and low testosterone levels 
+determined the minimum criteria necessary to identify late-onset hypogonadism.
+CONCLUSIONS: Late-onset hypogonadism can be defined by the presence of at least 
+three sexual symptoms associated with a total testosterone level of less than 11 
+nmol per liter (3.2 ng per milliliter) and a free testosterone level of less 
+than 220 pmol per liter (64 pg per milliliter).
+
+2010 Massachusetts Medical Society
+
+DOI: 10.1056/NEJMoa0911101
+PMID: 20554979 [Indexed for MEDLINE]

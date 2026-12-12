@@ -1,7 +1,7 @@
 ---
-title: That "Testosterone Booster" on the Shelf? Researchers Read the Labels So You Don't Have To
+title: Do Testosterone Boosters Work? Researchers Read the Labels on 50 Supplements
 seo_title: Do Testosterone Boosters Work? A 50-Supplement Study
-description: Of 50 popular T-booster supplements, 90% claimed to raise testosterone, but only about a quarter of ingredients had data showing it does. See the review.
+description: Researchers checked every ingredient in 50 popular testosterone boosters against published research. See what held up and what didn't.
 slug: testosterone-boosters-label-check
 date: 2026-11-25
 topic: testosterone-trt
@@ -20,6 +20,9 @@ sources:
 - Clemesha et al., World Journal of Men's Health 2020: "Testosterone boosting" supplements composition and claims are not supported by the academic literature | https://pubmed.ncbi.nlm.nih.gov/31385468/
 - Bhasin et al., J Clin Endocrinol Metab 2018: Endocrine Society guideline on testosterone therapy in men with hypogonadism | https://pubmed.ncbi.nlm.nih.gov/29562364/
 ---
+
+**Short answer:** A review of 50 popular testosterone-booster supplements found that 90% claimed to boost T, but only 24.8% of ingredients had data showing T goes up, 61.5% had no T data at all and 10.1% had data pointing to lower T.
+
 Walk down any supplement aisle or scroll any men's health feed and you'll see them: bottles promising more testosterone, more energy, more drive, more muscle. The labels are bold. But what does the research say about what's inside?
 
 ## What the researchers did
@@ -71,3 +74,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In a review of 50 popular T boosters, 90% claimed to raise testosterone, but only about a quarter of their ingredients had evidence of doing so, and 13 products exceeded safe limits for zinc, niacin or magnesium. A bold label isn't proof. Get real bloodwork and talk with a licensed provider before spending money on hype.
+
+## Related guides
+
+- [Low testosterone by age](/testosterone-trt/low-testosterone-by-age/)
+- [TRT blood work checklist](/labs-testing/labs-before-and-on-trt/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)

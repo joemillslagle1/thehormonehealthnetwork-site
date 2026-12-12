@@ -1,7 +1,7 @@
 ---
 title: Enclomiphene, Explained: Raising Testosterone Without Shutting Down Fertility
 seo_title: Enclomiphene for Low T: Fertility, Evidence, FDA Status
-description: Enclomiphene nudges your own body to make more testosterone instead of replacing it. Here's what the trials found on sperm counts, and where FDA status stands.
+description: Enclomiphene nudges your own body to make more testosterone instead of replacing it. What trials found on sperm counts, and where FDA status stands.
 slug: enclomiphene-testosterone-fertility
 date: 2026-12-07
 topic: testosterone-trt
@@ -30,6 +30,9 @@ sources:
 - FDA: Compounding and the FDA, Questions and Answers | https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers
 - Clomiphene citrate tablets prescribing information, DailyMed | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ca373c1-4dba-4126-8616-5c533d606fe5
 ---
+
+**Short answer:** Enclomiphene is a SERM, not testosterone; FDA describes it as blocking estrogen's brake on the brain-pituitary-testes axis so the pituitary releases more LH and FSH and the testes make more testosterone.
+
 Here's a question a lot of guys ask, usually a little quietly: **"Can I raise my testosterone and still have kids later?"**
 
 It's a fair question, because standard testosterone therapy can work against fertility. That's where **enclomiphene** comes in. It's all over men's health conversations right now, so let's do the honest version: what it is, what the key trials actually showed, why FDA hasn't approved it, and what nobody knows yet.
@@ -167,3 +170,9 @@ That's why monitoring matters with anything that raises testosterone. The core l
 Enclomiphene is a different idea from TRT: instead of replacing testosterone, it nudges your own system to make more. In trials, it raised testosterone about as well as a gel while keeping sperm concentration in the normal range, which is exactly why men who want kids are interested. But it's **not FDA-approved**, FDA said the trials didn't show meaningful symptom improvement, and long-term and pregnancy data are missing.
 
 If you're weighing testosterone options and fertility matters to you, talk to a licensed clinician, ideally one experienced in male reproductive health, about your labs, your goals and the evidence for each option.
+
+## Related guides
+
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [Which TRT option fits me](/tools/trt-options/)
+- [Hematocrit on TRT](/labs-testing/hematocrit-on-trt/)

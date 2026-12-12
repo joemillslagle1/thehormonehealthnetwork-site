@@ -1,7 +1,7 @@
 ---
-title: Earlier Bedtime, More Weight Lost? What a New NYU Study Found
+title: Earlier Bedtime, More Weight Lost? What an NYU Study of Adults With Prediabetes Found
 seo_title: Earlier Bedtime and Weight Loss in Prediabetes (NYU)
-description: In adults with prediabetes who slept under 6.5 hours, falling asleep earlier was tied to more weight loss, even with the same total sleep. See the NYU findings.
+description: In adults with prediabetes who slept under 6.5 hours, falling asleep earlier was tied to more weight loss with the same total sleep. See the NYU study.
 slug: earlier-bedtime-weight-loss
 date: 2026-11-15
 topic: sleep-energy-recovery
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - NYU Rory Meyers College of Nursing press release: Earlier bedtime linked to weight loss in prediabetes | https://nursing.nyu.edu/w/news/press-release/earlier-bedtime-linked-weight-loss-prediabetes
 ---
+
+**Short answer:** In 196 adults with prediabetes who usually slept under 6.5 hours, falling asleep earlier was linked to greater weight loss during an 8-week lifestyle program, about 1.3 pounds more for each hour earlier, independent of total sleep time.
+
 We usually talk about sleep in terms of hours: are you getting seven, eight, five? A new study from NYU suggests the clock time you fall asleep might matter too, at least when it comes to weight.
 
 ## What the study looked at
@@ -66,3 +69,11 @@ Whether you're working on weight with lifestyle changes alone or with medication
 ## The bottom line
 
 In this NYU study, people with prediabetes who fell asleep earlier lost more weight, about 1.3 pounds per hour earlier over 8 weeks, even with the same total sleep. It's one study and blood sugar didn't budge, but an earlier bedtime is simple, free and worth a try.
+
+If you're tempted to cover a late, irregular schedule with stimulants, our [modafinil vs caffeine](/sleep-energy-recovery/modafinil-vs-caffeine/) guide covers what each one does and doesn't fix.
+
+## Related guides
+
+- [A1c, fasting insulin and HOMA-IR](/labs-testing/a1c-fasting-insulin-homa-ir/)
+- [Modafinil vs caffeine](/sleep-energy-recovery/modafinil-vs-caffeine/)
+- [Low-dose naltrexone](/sleep-energy-recovery/low-dose-naltrexone-ldn/)

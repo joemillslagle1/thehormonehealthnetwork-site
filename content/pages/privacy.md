@@ -1,8 +1,12 @@
 ---
 title: Privacy Policy
+seo_title: Privacy Policy | Hormone Health Network
 slug: privacy
-description: How The Hormone Health Network handles your information when you visit this site. We don't run accounts, forms or ads, and we collect only basic visit counts.
+description: How The Hormone Health Network handles your information: no accounts, forms or ads, and only basic visit counts collected.
 ---
+
+**Short answer:** The Hormone Health Network respects your privacy and collects only basic visit counts; it does not run accounts, forms or ads.
+
 *Last updated: December 6, 2026*
 
 The Hormone Health Network respects your privacy. This page explains what happens when you visit this site.
@@ -42,3 +46,8 @@ If we add features that change how information is handled, such as a newsletter,
 ## Questions
 
 See our [contact page](/contact/) for ways to reach us.
+
+## Related guides
+
+- [About](/about/)
+- [Medical disclaimer](/medical-disclaimer/)

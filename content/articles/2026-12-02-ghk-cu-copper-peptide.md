@@ -1,7 +1,7 @@
 ---
-title: GHK-Cu, the Copper Peptide All Over Skincare. What Does the Science Actually Say?
+title: GHK-Cu, the Copper Peptide in Skincare: What Does the Science Say?
 seo_title: GHK-Cu Copper Peptide: Skin Benefits vs Injection Hype
-description: GHK-Cu is a small peptide your body makes, and levels fall with age. Topical skin studies look reasonable, but evidence for injections isn't there yet.
+description: GHK-Cu is a copper peptide common in skincare. See what the evidence says about skin benefits and why injection claims are ahead of the science.
 slug: ghk-cu-copper-peptide
 date: 2026-12-02
 topic: skin-aesthetics
@@ -20,6 +20,9 @@ sources:
 - Pickart & Margolina, Int J Mol Sci 2018: Regenerative and protective actions of the GHK-Cu peptide in the light of the new gene data | https://pubmed.ncbi.nlm.nih.gov/29986520/
 - Full text (PMC) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6073405/
 ---
+
+**Short answer:** GHK is a small peptide your body makes naturally, and it binds copper, which is the "Cu" in GHK-Cu.
+
 **GHK-Cu**, the "copper peptide," is everywhere right now: serums, creams, social media and even injection protocols. So what does the science actually say? Here's the honest version.
 
 ## What is GHK-Cu?
@@ -72,3 +75,9 @@ GHK-Cu is part of a much bigger wave of interest in peptides. If you're curious 
 ## The bottom line
 
 GHK-Cu is a natural copper-binding peptide whose levels fall with age. Lab research is promising, and small topical studies in women showed improvements in skin thickness and fine lines. Injectable use isn't well studied, and many online claims rest on lab work. A serum is a reasonable experiment. Injections are a different story.
+
+## Related guides
+
+- [Tretinoin and collagen](/skin-aesthetics/tretinoin-retinoids-collagen/)
+- [Tesamorelin explained](/peptides/tesamorelin-belly-fat-peptide/)
+- [Skin & aesthetics hub](/skin-aesthetics/)

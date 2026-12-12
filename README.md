@@ -49,7 +49,7 @@ notes/                 sourcing notes, fetched source text, hero mapping
 ---
 title: Headline in Title Case
 seo_title: Short <title> for Google, 60 characters or fewer, main keyword first (defaults to title; the build appends " | Hormone Health Network" only if it still fits)
-description: Meta description, about 150 characters (110-165). Required; the build prints a warning when it is missing or off length
+description: Meta description, about 150 characters (110-155). Required; the build prints a warning when it is missing or off length
 slug: url-slug
 date: 2026-12-14
 topic: testosterone-trt            # primary hub slug from topics.json
@@ -79,9 +79,15 @@ Content rules: every claim needs a source in `sources:`. Don't invent studies, n
 
 Every article and pillar shows the brand byline "Hormone Health Network Editorial Team" (links to /editorial-policy/), the Published date and, when `updated:` is set, an Updated date. Article schema uses the same Organization author. Don't put a personal name in a byline. Set `updated: YYYY-MM-DD` only for meaningful changes.
 
-`python3 tools/build.py` ends with an "SEO lint" block: pages whose `<title>` is over 62 characters or whose meta description is outside 110-165 characters. Fix those before publishing.
+`python3 tools/build.py` ends with an "SEO lint" block: pages whose `<title>` is over 60 characters or whose meta description is outside 110-155 characters. Fix those before publishing.
 
 Preview staged work without touching `docs/`: `cp -r docs /tmp/p && python3 tools/build.py --drafts --date YYYY-MM-DD --out /tmp/p && python3 tools/check_links.py --site /tmp/p`.
+
+### SEO overrides, direct answers and consolidated pages
+
+* **`content/seo_overrides.json`** holds SEO fields for pages with no front matter of their own (home, `/topics/`, `/articles/`, `/groups/`, topic hubs without a pillar, `/tools/*`). Keys are URL paths; fields are `seo_title`, `description`, `h1`, `answer` (direct-answer sentence shown under the H1, skipped on a hub when its intro already says it), `links` (`[anchor, url]` pairs, shown as a "Popular guides" chip row) and `no_suffix` (drop the " | Hormone Health Network" suffix). `build.py` applies `seo_title`/`description` to any path through `head()`.
+* **Direct answers in articles and pillars** are a first paragraph that starts with `**Short answer:**` (the finding, not the study design). Keep the FAQ as an H2 containing "FAQ" or "Frequently asked" with `**Question?**` lines or `###` questions: the build turns it into FAQPage schema. Articles and pillars also emit `MedicalWebPage` schema (a second type next to `Article`).
+* **Merging two pages:** put the unique content into the stronger page, then add `redirect_to: /topic/slug/` to the weaker article's front matter. The build writes a stub at the old URL (HTTP 200, meta refresh, canonical to the new page, `noindex`) and leaves it out of the sitemap, listings, search index and feed. Update internal links to the new URL; `check_links.py` fails on links to a stub's target only if the target is missing.
 
 ## Check links and take screenshots
 
@@ -99,6 +105,20 @@ Local preview only: `cd docs && python3 -m http.server 8000`, then open http://l
 `/groups/` is built from `../fb_covers/group_urls.md` (the parent directory of this repo). Groups are grouped by state and city using the `CITY_STATE` map in `tools/build.py`. Add a city there if a new one shows up.
 
 `GROUP_URL_OVERRIDES` in `build.py` fixes bad URLs in that file. Right now it overrides **Seattle HRT**, because the source file has `3027412373218989` and the override uses `30274123732189899`. **Confirm which one is right** before publishing.
+
+## State hormone therapy guides (`/<state>/hormone-therapy/`)
+
+One page per US state, starting with Florida (`content/states/florida.md` -> `/florida/hormone-therapy/`). To add a state:
+
+1. Copy `content/states/_TEMPLATE.md` to `content/states/<state-slug>.md` and fill it from the Research bot's pack in `/workspace/seo-aeo-briefs/thehormonehealthnetwork/data-packs/states/<state>.md`. `state:` must be a code in `STATE_NAMES` in `tools/build.py`.
+2. Keep the line `{{federal_dea_box}}`: it pulls in `content/states/_federal_dea_box.md`, the shared, dated federal DEA telemedicine status box (and its sources). Update that one file when the federal rule changes (re-check after Jan 1, 2027, by Jun 15, 2027 and before Aug 15, 2027) and every state page picks it up.
+3. Keep the line `[[LOCAL_GROUPS]]`: the build replaces it with that state's Facebook groups from the `/groups/` data. `/groups/` also links each state block to its guide automatically.
+4. Clinic prices are dated published examples, never averages, and go in a plain-text source line (no links to clinics). Leave out anything the pack marks UNVERIFIED.
+5. The page gets MedicalWebPage + FAQPage + BreadcrumbList schema, a sitemap entry and a search entry. Run `python3 tools/verify_sources.py content/states/<file>.md`.
+
+In-body charts for guides are built in code by `tools/page_graphics.py` (writes PNGs to `content/img/`).
+
+FAQ schema: any article, pillar or state guide with an H2 containing "FAQ" or "Frequently asked" followed by `**Question?**` lines gets FAQPage JSON-LD automatically.
 
 ## Weekly batch -> articles pipeline
 

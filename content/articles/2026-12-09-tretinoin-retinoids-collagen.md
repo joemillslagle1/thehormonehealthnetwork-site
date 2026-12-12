@@ -1,7 +1,7 @@
 ---
-title: Tretinoin Is the Anti-Aging Ingredient With Receipts. Here's What the Studies Actually Show
+title: Tretinoin for Aging Skin: What the Studies Show on Collagen and Wrinkles
 seo_title: Tretinoin for Aging Skin: Collagen, Wrinkles & Real Results
-description: Tretinoin is one of the few skin ingredients shown in human biopsies to restore collagen in sun-damaged skin. What trials found, how long it takes, the tradeoffs.
+description: Tretinoin is one of few skin ingredients shown in human biopsies to restore collagen in sun-damaged skin. What trials found and how long it takes.
 slug: tretinoin-retinoids-collagen
 date: 2026-12-09
 topic: skin-aesthetics
@@ -23,6 +23,9 @@ sources:
 - Hughes MC, Williams GM, Baker P, Green AC, Ann Intern Med 2013: Sunscreen and prevention of skin aging, a randomized trial | https://pubmed.ncbi.nlm.nih.gov/23732711/
 - DailyMed: Renova (tretinoin cream) 0.02% prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f0a0e8d-1051-48a4-80c5-1bd260dd9c36
 ---
+
+**Short answer:** In a 16-week double-blind trial, all 30 people who finished saw their tretinoin-treated forearm improve, and 14 of 15 tretinoin-treated faces improved versus none of the 15 vehicle-treated faces.
+
 Walk down any skincare aisle and half the labels say "collagen." Collagen serum. Collagen boost. Collagen-building peptides. Most of that is marketing. But there is one ingredient that has actually been tested in human skin, under a microscope, and shown to turn new collagen production back on in sun-damaged skin.
 
 It's **tretinoin**, the prescription form of vitamin A acid (retinoic acid). It's been around for decades, and the research behind it is old school in the best way: randomized, double-blind, vehicle-controlled, with biopsies. Here's what it actually showed, what it didn't, and what it costs you in irritation.
@@ -169,3 +172,9 @@ Nothing here is personal medical advice. Your prescriber knows your skin and his
 ## The bottom line
 
 The "collagen" claim on most skincare is marketing. Tretinoin is the exception with receipts: in a 16-week double-blind trial, 14 of 15 treated faces improved versus none on plain cream, and in a year-long biopsy study, collagen I formation rose 80% while it fell 14% on the dummy cream. It's slow, it can irritate, it makes you burn easier, and the label is clear that it won't make you look 25 again. Pair it with daily sunscreen and a prescriber who knows your skin, and it's about as evidence-backed as anti-aging skincare gets.
+
+## Related guides
+
+- [Skin & aesthetics hub](/skin-aesthetics/)
+- [Menopause & HRT hub](/menopause-hrt/)
+- [Peptides hub](/peptides/)

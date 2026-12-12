@@ -1,0 +1,25 @@
+1. J Am Chem Soc. 2005 Feb 23;127(7):2060-1. doi: 10.1021/ja042854f.
+
+A new approach to highly electrooptically active materials using cross-linkable, 
+hyperbranched chromophore-containing oligomers as a macromolecular dopant.
+
+Bai Y(1), Song N, Gao JP, Sun X, Wang X, Yu G, Wang ZY.
+
+Author information:
+(1)Department of Chemistry, Carleton University, 1125 Colonel By Drive, Ottawa, 
+Ontario, K1S 5B6, Canada.
+
+A new, practical approach to a variety of highly electrooptically active 
+polymers for device development is described. It involves the use of a new 
+thermally cross-linkable, hyperbranched oligomer containing nonlinear optical 
+(NLO) chromophores as a macromolecular dopant in a common host polymer. A series 
+of NLO polymeric blends were readily formulated and showed large and stable 
+electrooptic (EO) coefficients (up to 65 pm/V). In comparison with previously 
+studied linear NLO polyimides and guest-host polymers doped with molecular 
+chromophores and even linear NLO analogous oligomers, this new approach offers 
+clear advantages for device development in terms of improved poling efficiency, 
+larger EO coefficients, good temporal stability, and versatile material 
+formulation.
+
+DOI: 10.1021/ja042854f
+PMID: 15713080

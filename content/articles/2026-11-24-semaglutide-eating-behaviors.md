@@ -1,7 +1,7 @@
 ---
-title: Weight-Loss Meds and Your Relationship With Food: What a New Semaglutide Study Found
+title: Semaglutide and Your Relationship With Food: What a Penn Medicine Study Found
 seo_title: Semaglutide and Eating Behaviors: Penn Medicine Study
-description: A 60-week Penn trial looked past the scale: semaglutide users had bigger drops in loss-of-control eating, eating disorder symptoms and body image worries.
+description: In a Penn Medicine study, 120 adults took semaglutide 2.4 mg or placebo for 60 weeks. See how it changed eating behaviors, not just weight.
 slug: semaglutide-eating-behaviors
 date: 2026-11-24
 topic: glp1-weight-loss
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Penn Medicine News: Semaglutide may improve disordered eating behaviors | https://www.pennmedicine.org/news/semaglutide-may-improve-disordered-eating-behaviors
 ---
+
+**Short answer:** In a 60-week trial of 120 adults with obesity, semaglutide 2.4 mg led to about 15% weight loss vs about 3% on placebo, along with bigger drops in loss-of-control eating, eating disorder symptoms and worries about weight and shape.
+
 Most weight-loss research focuses on one number: the scale. But anyone who's struggled with weight knows there's a lot more going on, like cravings, feeling out of control around food, and how you feel about your body. A new study from Penn Medicine looked at exactly that.
 
 ## What the study did
@@ -76,3 +79,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In a 60-week Penn Medicine trial, semaglutide led to about 15% weight loss versus 3% on placebo, along with bigger drops in loss-of-control eating, eating disorder symptoms and weight and shape worries. It's one study, and it's not an eating disorder treatment, but it's a reminder that these medications can change more than the scale.
+
+## Related guides
+
+- [Zepbound vs Wegovy](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/)
+- [GLP-1 receptor gene variants](/glp1-weight-loss/glp1-receptor-gene-variants/)
+- [GLP-1s & weight loss](/glp1-weight-loss/)

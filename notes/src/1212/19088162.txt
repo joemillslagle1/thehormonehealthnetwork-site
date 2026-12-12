@@ -1,0 +1,39 @@
+1. J Clin Endocrinol Metab. 2009 Mar;94(3):907-13. doi: 10.1210/jc.2008-1902.
+Epub  2008 Dec 16.
+
+The effect of diurnal variation on clinical measurement of serum testosterone 
+and other sex hormone levels in men.
+
+Brambilla DJ(1), Matsumoto AM, Araujo AB, McKinlay JB.
+
+Author information:
+(1)Research Triangle Institute, Rockville, Maryland 20852, USA.
+
+CONTEXT: Although diurnal variation of testosterone and other hormones in men 
+has been well documented, the effect of this variation on sampling during 
+typical clinic hours has not been examined.
+OBJECTIVE: Our objective was to examine temporal variation in serum testosterone 
+and five other hormones in men over normal clinic hours.
+DESIGN: Blood samples were collected at six separate visits, three morning 
+visits 1-3 d apart and three afternoon visits 1-3 d apart.
+SETTING AND PARTICIPANTS: In Boston, MA, 66 men participated, 30-80 yr of age, 
+randomly selected from the Boston Area Community Health Survey who completed at 
+least five visits.
+MAIN OUTCOME MEASURES: The age-specific ratio of hormone level at times ranging 
+from 0801-1600 h to hormone level at 0800 h was calculated. Ratios were 
+calculated from parameter estimates obtained from cosinor models.
+RESULTS: In men 30-40 yr old, testosterone levels were 20-25% lower at 1600 h 
+than at 0800 h. The difference declined with age, with a 10% difference at 70 
+yr. 17 men with at least one of three measurements less than 300 ng/dl (10.4 
+nmol/liter) after 1200 h had normal testosterone levels at all three visits 
+before 1200 h (five of eight men 30-47 yr old, four of nine men 66-80 yr old). 
+Much lower levels of diurnal variation were found for dihydrotestosterone, SHBG, 
+LH, FSH, and estradiol at all ages.
+CONCLUSIONS: Our results support the recommendation of restricting testosterone 
+measurements to morning hours in both young and older men. Limited diurnal 
+variation in other hormones indicates that sampling through the day is 
+appropriate.
+
+DOI: 10.1210/jc.2008-1902
+PMCID: PMC2681273
+PMID: 19088162 [Indexed for MEDLINE]

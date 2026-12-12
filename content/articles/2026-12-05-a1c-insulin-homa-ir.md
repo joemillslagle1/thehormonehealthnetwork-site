@@ -1,7 +1,7 @@
 ---
-title: A1c, Fasting Insulin and HOMA-IR: How to Check Your Blood Sugar Health Before It's a Problem
+title: A1c, Fasting Insulin and HOMA-IR: How to Check Blood Sugar Health Early
 seo_title: A1c, Fasting Insulin & HOMA-IR: Tests, Cost & Ranges
-description: A1c shows average blood sugar; fasting insulin and HOMA-IR aim to catch insulin resistance earlier. See what each measures, how to order, cost and cutoffs.
+description: A1c, fasting insulin and HOMA-IR explained: what each test measures, ADA ranges, what they cost and how to check blood sugar health early.
 slug: a1c-fasting-insulin-homa-ir
 date: 2026-12-05
 topic: labs-testing
@@ -33,6 +33,9 @@ sources:
 - Labcorp OnDemand: Fasting Glucose Test | https://www.ondemand.labcorp.com/lab-tests/fasting-glucose-test
 - Labcorp OnDemand: Insulin Resistance (LP-IR) Test | https://www.ondemand.labcorp.com/lab-tests/insulin-resistance-test
 ---
+
+**Short answer:** A1c reflects your average blood sugar over roughly 2 to 3 months, and the ADA's 2026 Standards call 5.7% to 6.4% prediabetes and 6.5% or higher diabetes (confirmed on repeat testing).
+
 Blood sugar problems tend to be quiet for a long time. You can feel fine while your body is quietly working harder and harder to keep glucose in range. That's why a few simple blood tests (A1c, fasting glucose and, for some people, fasting insulin) are some of the most useful numbers you can check on your own.
 
 Here's what each one tells you, how to order them yourself, how to figure out HOMA-IR on a napkin, and why the "optimal" cutoffs you see online are fuzzier than they look. We'll tie it in to GLP-1s too, since that's why a lot of people are looking at these numbers right now.
@@ -156,3 +159,9 @@ Notes on what you're buying:
 ## Bottom line
 
 A1c and fasting glucose are cheap, standard and worth knowing. Fasting insulin and HOMA-IR can add detail, but they're less standardized, so use them for trends and context, not for a verdict. And if you're on a GLP-1 or thinking about one, a before-and-during set of numbers makes your next doctor's visit a lot more productive.
+
+## Related guides
+
+- [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)
+- [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
+- [Coronary calcium score guide](/labs-testing/coronary-calcium-score-guide/)

@@ -1,7 +1,7 @@
 ---
-title: Berberine Gets Called "Nature's Ozempic." Let's Check the Receipts
-seo_title: Berberine for Weight Loss: Is It Nature's Ozempic?
-description: A review of 12 randomized trials found berberine led to about 2 kg more weight loss than comparison groups. That's real but small, and it isn't a GLP-1 drug.
+title: Berberine for Weight Loss: Is It Really Nature's Ozempic?
+seo_title: Berberine for Weight Loss: Is It Nature’s Ozempic?
+description: A review of 12 randomized trials found berberine led to about 2 kg more weight loss than comparison groups. Real but small, and not a GLP-1 drug.
 slug: berberine-natures-ozempic
 date: 2026-12-06
 topic: vitamins-iv-supplements
@@ -20,6 +20,9 @@ sources:
 - Asbaghi et al., Clinical Nutrition ESPEN 2020: The effect of berberine supplementation on obesity parameters, inflammation and liver function enzymes, a systematic review and meta-analysis of RCTs | https://pubmed.ncbi.nlm.nih.gov/32690176/
 - NIH National Center for Complementary and Integrative Health: Berberine and weight loss, what you need to know | https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know
 ---
+
+**Short answer:** A meta-analysis pooled 12 randomized controlled trials of berberine supplements and found about 2 kg more weight loss than comparison groups, which is real but small.
+
 Scroll social media long enough and you'll see **berberine** called **"nature's Ozempic."** It's a bold claim. So let's check the receipts.
 
 ## What is berberine?
@@ -74,3 +77,9 @@ If weight is your goal, it's worth talking with a licensed provider about the fu
 ## The bottom line
 
 In 12 randomized trials, berberine led to about 2 kg more weight loss than comparison groups, plus small drops in BMI, waist size and inflammation. That's real, but small, and it's nowhere near a prescription GLP-1. If you're thinking about trying it, run it by your provider first, like any supplement.
+
+## Related guides
+
+- [Supplements hub](/vitamins-iv-supplements/)
+- [NMN vs NR vs nicotinamide](/longevity/nad-boosters-nmn-nr-nicotinamide/)
+- [Testosterone boosters label check](/testosterone-trt/testosterone-boosters-label-check/)

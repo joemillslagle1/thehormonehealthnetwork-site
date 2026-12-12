@@ -1,7 +1,7 @@
 ---
 title: Retatrutide and Knee Pain: Two Phase 3 Trials Show Big Relief for Knee Osteoarthritis
 seo_title: Retatrutide for Knee Osteoarthritis: Phase 3 NEJM Trials
-description: In two phase 3 trials with 1,000+ people, top-dose retatrutide led to about a quarter of body weight lost and cut knee pain in half for about two-thirds.
+description: Two phase 3 NEJM trials tested retatrutide in over 1,000 people with knee osteoarthritis and obesity. See the pain and weight results and the side effects.
 slug: retatrutide-knee-osteoarthritis
 date: 2026-11-29
 topic: glp1-weight-loss
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Northwestern Medicine: Experimental weight-loss drug eases painful knee osteoarthritis in two clinical trials (Nov 24, 2026) | https://news.feinberg.northwestern.edu/2026/11/24/experimental-weight-loss-drug-eases-painful-knee-osteoarthritis-in-two-clinical-trials/
 ---
+
+**Short answer:** In two phase 3 trials in the New England Journal of Medicine, more than 1,000 people with painful knee osteoarthritis and overweight or obesity lost about a quarter of their body weight on the highest dose of retatrutide, and in a pooled analysis about two-thirds had at least a 50% cut in knee pain, vs 38% on placebo.
+
 Retatrutide is back in the news, and this time it's about **knees.**
 
 ## Quick refresher: what is retatrutide?
@@ -63,3 +66,9 @@ If you're on any weight-loss medication, protect that muscle. (See [why lifting 
 ## The bottom line
 
 In two phase 3 trials, retatrutide led to major weight loss and, for about two-thirds of people, cut knee pain by half or more. It's not approved yet, and big questions remain about long-term joint effects. For now: less load on the knee means less pain, and diet, exercise and strength work are still the foundation.
+
+## Related guides
+
+- [GLP-1s & weight loss](/glp1-weight-loss/)
+- [Zepbound vs Wegovy](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/)
+- [Tirzepatide weight maintenance](/glp1-weight-loss/tirzepatide-weight-maintenance/)

@@ -1,7 +1,7 @@
 ---
-title: “Zombie Cells” and Aging: New Research Ties Them to Age-Related Liver Cancer
+title: Zombie Cells and Aging: New Research Ties Them to Age-Related Liver Cancer
 seo_title: Senolytics & Zombie Cells: Age-Related Liver Cancer Study
-description: A University of Minnesota study tied "zombie" cells to age-related liver cancer, and a senolytic combo cut tumors in preclinical models. Not human data yet.
+description: A University of Minnesota study tied zombie cells to age-related liver cancer, and a senolytic combo cut tumors in preclinical models. Not human data yet.
 slug: senolytics-zombie-cells-liver
 date: 2026-12-06
 topic: longevity
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - University of Minnesota Medical School: New research uncovers potentially promising strategy to reduce age-related liver cancer risk (Nov 30, 2026) | https://med.umn.edu/news/new-university-minnesota-research-uncovers-potentially-promising-strategy-reduce-age-related-liver-cancer-risk
 ---
+
+**Short answer:** Senescent cells, often called zombie cells, stop dividing but don't die off, and as we age they can pile up and create a chronically inflamed environment.
+
 "Zombie cells" sounds like something out of a horror movie. But it's a real nickname scientists use for a type of aging cell, and new research ties them to **age-related liver cancer.**
 
 ## What are zombie cells?
@@ -73,3 +76,9 @@ Meanwhile, the longevity tools with the strongest evidence today are still the b
 ## The bottom line
 
 A University of Minnesota study found senescent "zombie" cells help drive age-related liver cancer, and the senolytic combo dasatinib plus quercetin cleared them and cut liver tumors in preclinical models. It's early lab and animal work, dasatinib is a prescription leukemia drug, and large human trials are needed first. Fascinating science, not a DIY protocol.
+
+## Related guides
+
+- [Longevity hub](/longevity/)
+- [Metformin and longevity](/longevity/metformin-longevity-tame/)
+- [Whole-body MRI guide](/longevity/whole-body-mri-guide/)

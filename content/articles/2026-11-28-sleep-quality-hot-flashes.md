@@ -1,7 +1,7 @@
 ---
-title: Rough Nights and More Hot Flashes? New Research Says They Travel Together
+title: Poor Sleep and Hot Flashes: Why Rough Nights and More Hot Flashes Go Together
 seo_title: Poor Sleep and Hot Flashes: What the Menopause Study Found
-description: Of diet, exercise and sleep, sleep quality had the strongest link to how often hot flashes hit and how disruptive they were in an Australian study.
+description: Australian National University researchers found poor sleep and more hot flashes travel together in perimenopause and menopause. See what the study found.
 slug: sleep-quality-hot-flashes
 date: 2026-11-28
 topic: menopause-hrt
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Australian National University: Poor sleep quality strongest factor with hot flash frequency and disruption to daily life (Nov 25, 2026) | https://science.anu.edu.au/news-events/news/poor-sleep-quality-strongest-factor-hot-flash-frequency-and-disruption-daily-life
 ---
+
+**Short answer:** In a study of women in perimenopause and menopause (average age about 56), sleep quality had the strongest link to both how often hot flashes happened and how much they interfered with daily life, but the study can't show which comes first.
+
 If your nights have gotten rougher right along with your hot flashes, you're not imagining the connection. New research says the two really do travel together.
 
 ## The study
@@ -73,3 +76,9 @@ Probably a bit of both. Either way, it points to the same practical conclusion.
 ## The bottom line
 
 In an Australian study of women in perimenopause and menopause, sleep quality had a stronger link to hot flash frequency and disruption than diet or exercise did. The study can't show cause and effect, but it's a strong signal that sleep belongs at the center of menopause care. If both your nights and your hot flashes are rough, bring up both with your provider.
+
+## Related guides
+
+- [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
+- [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)
+- [Estradiol and memory](/menopause-hrt/estradiol-memory-brain/)

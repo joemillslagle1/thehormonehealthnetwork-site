@@ -1,7 +1,7 @@
 ---
-title: Does TRT Boost Your Sex Life? Yes, and No. What 2 Years of Trial Data Showed
+title: Does TRT Boost Your Sex Life? What 2 Years of Trial Data Showed
 seo_title: TRT and Sex Drive vs Erections: TRAVERSE Results
-description: In a 2-year TRAVERSE sub-study of 1,161 men with low T and low libido, testosterone boosted sexual activity and desire, but didn't improve erections.
+description: A 2-year TRAVERSE trial gave 1,161 men with low T and low sex drive testosterone gel or placebo. See what changed in sex drive and erections.
 slug: trt-sex-life-traverse
 date: 2026-11-27
 topic: testosterone-trt
@@ -22,6 +22,9 @@ sources:
 - Lincoff et al., NEJM 2023: Cardiovascular safety of testosterone-replacement therapy (TRAVERSE main results) | https://pubmed.ncbi.nlm.nih.gov/37326322/
 - NIDDK: Treatment for erectile dysfunction | https://www.niddk.nih.gov/health-information/urologic-diseases/erectile-dysfunction/treatment
 ---
+
+**Short answer:** In a 2-year trial that was part of TRAVERSE, testosterone gel gave 1,161 men with low T and low sex drive more sexual activity, stronger sex drive and fewer low-T symptoms than placebo gel, but erections didn't improve.
+
 It's one of the most common questions men ask about testosterone replacement therapy (TRT): will it fix my sex life? A big, long trial gives a surprisingly clear answer: **yes for some things, no for others.**
 
 ## The trial
@@ -89,3 +92,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In a 2-year TRAVERSE sub-study of 1,161 men with low T and low libido, testosterone gel increased sexual activity and desire and reduced low-T symptoms, with lasting results. It didn't improve erections. Testosterone helped the wanting, not the mechanics. If erections are the issue, get that checked on its own.
+
+## Related guides
+
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [TRT and prostate cancer risk](/testosterone-trt/trt-prostate-cancer-risk/)
+- [Testosterone & TRT hub](/testosterone-trt/)

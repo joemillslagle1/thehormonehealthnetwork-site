@@ -1,7 +1,7 @@
 ---
 title: Does Testosterone Cause Prostate Cancer? Let's Look at the Actual Data
 seo_title: TRT and Prostate Cancer Risk: What TRAVERSE Shows
-description: In screened men with low T, high-grade prostate cancer was rare and about the same on testosterone and placebo. PSA rose more in year one, so monitor.
+description: Does testosterone cause prostate cancer? A review of the big trials led by TRAVERSE found high-grade cancer was rare and similar to placebo.
 slug: trt-prostate-cancer-risk
 date: 2026-12-07
 topic: testosterone-trt
@@ -20,6 +20,9 @@ sources:
 - Bhasin & Thompson, J Clin Endocrinol Metab 2024: Prostate risk and monitoring during testosterone replacement therapy | https://pubmed.ncbi.nlm.nih.gov/38753865/
 - Lincoff et al., NEJM 2023: Cardiovascular safety of testosterone-replacement therapy (TRAVERSE main results) | https://pubmed.ncbi.nlm.nih.gov/37326322/
 ---
+
+**Short answer:** A 2024 review of the big testosterone trials, led by TRAVERSE, found that in men with low T screened to rule out high prostate cancer risk, high-grade prostate cancer was rare and about the same on testosterone as on placebo.
+
 "Testosterone causes prostate cancer." A lot of men have heard this, and it scares plenty of them away from even asking about TRT. So what do the actual trials show?
 
 ## The review
@@ -92,3 +95,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In the big testosterone trials, led by TRAVERSE, men with low T who were screened for prostate cancer risk had low and similar rates of prostate cancer and urinary problems on testosterone vs placebo. PSA did rise more in the first year, so a baseline check and a monitoring plan are a must. The old fear doesn't match the newer data, but screening and follow-up still matter.
+
+## Related guides
+
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [TRT blood work checklist](/labs-testing/labs-before-and-on-trt/)
+- [Hematocrit on TRT](/labs-testing/hematocrit-on-trt/)

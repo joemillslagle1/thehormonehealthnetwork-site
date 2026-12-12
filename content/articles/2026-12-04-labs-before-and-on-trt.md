@@ -1,7 +1,7 @@
 ---
-title: The Labs You Actually Need Before (and on) TRT
-seo_title: TRT Blood Work Checklist: Labs Before and On Treatment
-description: Skip the giant "optimization" panels. Per the Endocrine Society and FDA label, you need two morning T tests, a few safety labs and a plan. Here's the full list.
+title: TRT Blood Work: The Labs You Need Before and On Testosterone Therapy
+seo_title: TRT Blood Work: Labs Before and On Testosterone Therapy
+description: TRT blood work checklist: two morning testosterone tests, hematocrit, PSA and what to monitor on treatment, per the Endocrine Society and FDA label.
 slug: labs-before-and-on-trt
 date: 2026-12-04
 topic: labs-testing
@@ -27,6 +27,9 @@ sources:
 - Lincoff et al., N Engl J Med 2023: Cardiovascular Safety of Testosterone-Replacement Therapy (TRAVERSE) | https://pubmed.ncbi.nlm.nih.gov/37326322/
 - Mulhall et al., J Urol 2018: Evaluation and Management of Testosterone Deficiency, AUA Guideline | https://pubmed.ncbi.nlm.nih.gov/29601923/
 ---
+
+**Short answer:** Low T is diagnosed with symptoms plus consistently low testosterone, confirmed with a repeat fasting morning total testosterone test (Endocrine Society).
+
 Thinking about TRT, or already on it and wondering if your blood work is complete? Here's the thing: a lot of clinics sell giant "optimization" panels with 20, 30, 40 markers. Some of that can be useful in the right situation. But the official playbook is a lot shorter, and a lot more focused.
 
 This guide walks through what the **Endocrine Society's 2018 testosterone guideline** and the **FDA label** for a common testosterone gel actually call for: before you start, while you're getting diagnosed, and once you're on treatment. No hype, no shopping list.
@@ -97,6 +100,7 @@ Testosterone can raise your red blood cell count. That's why:
 
 - The Endocrine Society lists **elevated hematocrit** among the conditions where it recommends **against starting** testosterone.
 - The AndroGel label says **"Check hematocrit prior to initiating treatment."**
+- Wondering whether testosterone raises hematocrit and where the line is? See [Hematocrit on TRT: why it rises and the 54% line](/labs-testing/hematocrit-on-trt/).
 
 ### PSA and prostate risk
 
@@ -182,3 +186,10 @@ The American Urological Association has its own testosterone guideline, too. Its
 ## The bottom line
 
 The labs that actually anchor a TRT decision are pretty simple: confirmed low morning testosterone with symptoms, free T when it's borderline, LH and FSH to find the cause, and safety checks like hematocrit and PSA, followed by a real monitoring plan once you start. Anything beyond that should have a reason. Bring these questions to a licensed provider and build the plan together.
+
+## Related guides
+
+- [Hematocrit on TRT](/labs-testing/hematocrit-on-trt/)
+- [SHBG and free testosterone](/labs-testing/free-testosterone-shbg-normal-range/)
+- [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [Which TRT option fits me](/tools/trt-options/)

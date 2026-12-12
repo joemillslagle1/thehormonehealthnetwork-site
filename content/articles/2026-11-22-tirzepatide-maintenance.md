@@ -1,7 +1,7 @@
 ---
-title: Lose More Early, Keep More Later? New Tirzepatide Maintenance Data
+title: Keeping the Weight Off After Tirzepatide: What SURMOUNT-MAINTAIN Showed
 seo_title: Tirzepatide Weight Maintenance: SURMOUNT-MAINTAIN Data
-description: People who lost more weight early on tirzepatide in SURMOUNT-MAINTAIN had better odds of keeping it off. Here's what the follow-up data mean for you.
+description: Adults took tirzepatide for 60 weeks, then stayed on dose, stepped down to 5 mg or stopped. See how much weight they kept off in SURMOUNT-MAINTAIN.
 slug: tirzepatide-weight-maintenance
 date: 2026-11-22
 topic: glp1-weight-loss
@@ -18,6 +18,9 @@ takeaways:
 sources:
 - Healio: Early weight loss with tirzepatide may raise odds for long-term maintenance (Nov 19, 2026) | https://www.healio.com/news/endocrinology/20261119/early-weight-loss-with-tirzepatide-may-raise-odds-for-longterm-maintenance
 ---
+
+**Short answer:** In SURMOUNT-MAINTAIN, adults who took tirzepatide for 60 weeks and then stayed on their dose mostly kept the weight off (117 of 138 kept at least 75% of it), vs 77 of 142 who stepped down to 5 mg, and the more weight people lost early, the better their odds of keeping it off.
+
 Ask anyone who's lost a lot of weight, and they'll tell you the second half of the job is the hardest: keeping it off. That's one of the biggest open questions with GLP-1 medications, and new data on tirzepatide (Zepbound) add an interesting clue.
 
 ## The trial behind it
@@ -68,3 +71,9 @@ If you're on tirzepatide or another GLP-1, a few practical points:
 ## The bottom line
 
 In this SURMOUNT-MAINTAIN analysis, bigger early weight loss on tirzepatide went with better odds of keeping it off, about 12% to 15% better odds for each extra 1% lost early, and staying on the higher dose beat stepping down to 5 mg. It's an after-the-fact pattern, not a rule. Your maintenance plan is a conversation with your provider.
+
+## Related guides
+
+- [Zepbound vs Wegovy](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/)
+- [Bariatric surgery vs medication](/glp1-weight-loss/bariatric-surgery-vs-medication-14-years/)
+- [GLP-1s & weight loss](/glp1-weight-loss/)

@@ -1,7 +1,7 @@
 ---
-title: Men's Hair Loss 101: Finasteride, Minoxidil and What Actually Works
+title: Finasteride vs Minoxidil for Male Hair Loss: What Works and How Long It Takes
 seo_title: Finasteride vs Minoxidil: Male Hair Loss Treatments
-description: Compare finasteride and minoxidil for male pattern hair loss: how each works, how long results take, side effects, and the other options dermatologists use.
+description: Compare finasteride and minoxidil for male pattern hair loss: how each works, how long results take, side effects and other options dermatologists use.
 slug: finasteride-minoxidil-mens-hair-loss
 date: 2026-12-02
 topic: hair-loss
@@ -21,6 +21,9 @@ sources:
 - MedlinePlus: Finasteride | https://medlineplus.gov/druginfo/meds/a698016.html
 - MedlinePlus: Minoxidil topical | https://medlineplus.gov/druginfo/meds/a689003.html
 ---
+
+**Short answer:** Finasteride is an FDA-approved daily pill for male pattern hair loss that blocks a male hormone in the scalp and usually takes about 4 months to show improvement.
+
 Hair loss is one of the most common services men look for at wellness clinics and telehealth companies, and for good reason. It's common, it can hit confidence hard, and there are **real, proven treatments.** Here's what you need to know.
 
 ## Start with the cause
@@ -80,3 +83,9 @@ AAD says you should **only take biotin, iron or zinc if a blood test shows a def
 ## The bottom line
 
 For male pattern hair loss, finasteride (a daily pill, about 4 months to see improvement) and minoxidil (applied to the scalp, about 6 to 12 months) are the best-known proven treatments, and both only work while you use them. Finasteride can cause sexual side effects in some men. PRP, lasers, microneedling and transplants are other options. Start with a dermatologist to confirm the cause.
+
+## Related guides
+
+- [Ferritin test](/labs-testing/ferritin-iron-hormone-labs/)
+- [Hair loss hub](/hair-loss/)
+- [Female pattern hair loss](/hair-loss/female-pattern-hair-loss/)

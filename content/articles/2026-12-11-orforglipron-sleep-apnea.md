@@ -1,7 +1,7 @@
 ---
-title: The GLP-1 Pill Just Showed Results for Sleep Apnea
+title: Orforglipron for Sleep Apnea: What the ATTAIN-OSA Trials Showed
 seo_title: Orforglipron for Sleep Apnea: ATTAIN-OSA Phase 3 Results
-description: In two year-long trials, people with moderate to severe sleep apnea on orforglipron had about 44% fewer breathing interruptions; 1 in 3 hit remission or mild.
+description: In two year-long ATTAIN-OSA trials, people with moderate to severe sleep apnea on orforglipron had about 44% fewer breathing interruptions.
 slug: orforglipron-sleep-apnea
 date: 2026-12-11
 topic: glp1-weight-loss
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - Eli Lilly press release: Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity (Nov 9, 2026) | https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive
 ---
+
+**Short answer:** In the ATTAIN-OSA trial, adults with moderate to severe sleep apnea and obesity or overweight who took orforglipron (Foundayo), a once-daily GLP-1 pill, for 52 weeks and weren't using CPAP had about 44% fewer breathing interruptions on average, and they lost about 11.5% of their body weight.
+
 **Obstructive sleep apnea (OSA)** is incredibly common and often goes undiagnosed. Now the **once-daily GLP-1 pill**, orforglipron, has shown results for it in two year-long trials.
 
 ## Quick background on sleep apnea
@@ -74,3 +77,9 @@ More on GLP-1s and sleep: [tirzepatide vs semaglutide](/glp1-weight-loss/tirzepa
 ## The bottom line
 
 In two year-long trials, orforglipron, the once-daily GLP-1 pill, cut breathing interruptions about 44% in people with sleep apnea who weren't using CPAP, with about 1 in 3 reaching remission or mild disease, plus about 11.5% weight loss. It's drugmaker data and not yet approved for sleep apnea, but it's a promising option to watch.
+
+## Related guides
+
+- [GLP-1s & weight loss](/glp1-weight-loss/)
+- [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
+- [Tirzepatide weight maintenance](/glp1-weight-loss/tirzepatide-weight-maintenance/)

@@ -1,7 +1,7 @@
 ---
-title: People Who Live to 100 Have Busier Gut Bugs. Here's What Researchers Found
+title: People Who Live to 100 Have Busier Gut Bugs: What the UCSD Study Found
 seo_title: Centenarian Gut Microbiome & Bile Acids: UCSD Study
-description: UC San Diego scientists found that people who reach 100 have gut bacteria busy modifying bile acids, and boosting that helped older mice's metabolism.
+description: UC San Diego researchers found people who live past 100 have gut bacteria especially active at modifying bile acids. See what that could mean.
 slug: centenarian-gut-bile-acids
 date: 2026-11-17
 topic: longevity
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - UC San Diego Today: Gut microbiome activity linked to exceptional longevity may support healthier aging | https://today.ucsd.edu/story/gut-microbiome-activity-linked-to-exceptional-longevity-may-support-healthier-aging
 ---
+
+**Short answer:** UC San Diego researchers found that people who live past 100 have gut bacteria that are especially active at modifying bile acids, and boosting that activity in older mice with engineered bacteria improved insulin sensitivity and later led to less fat and more lean mass.
+
 What do people who make it to 100 have in common? Researchers have looked at genes, diet, activity and social life. A new study from UC San Diego points to something you can't see: what's happening in their gut.
 
 ## What the researchers found
@@ -76,3 +79,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 Centenarians have gut bacteria that are especially active at modifying bile acids, and boosting that activity improved insulin sensitivity and body composition in older mice. It's early, mostly animal research, and it doesn't prove gut bugs extend life. But it's a promising sign that your gut could be one lever for aging well.
+
+## Related guides
+
+- [Longevity hub](/longevity/)
+- [Metformin and longevity](/longevity/metformin-longevity-tame/)
+- [Rapamycin PEARL trial](/longevity/rapamycin-pearl-trial/)

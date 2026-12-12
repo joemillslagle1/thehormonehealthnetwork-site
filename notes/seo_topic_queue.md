@@ -73,19 +73,23 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: endocrine system; endocrine glands and their hormones; what is the endocrine system
   - link: every /glands/<x>/ page; pillar
   - note: Uses endocrine-system-map.png. Compare Cleveland Clinic 21201-endocrine-system.
-- **H-cortisol** | status: open | seq: 5 | release: 2026-12-10 | type: hormone-profile | url: `/hormones/cortisol/`
+- **H-cortisol** | status: used | seq: 5 | release: 2026-12-10 | type: hormone-profile | url: `/hormones/cortisol/`
+  - used: content/articles/2026-12-12-cortisol.md -> https://thehormonehealthnetwork.com/hormones/cortisol/ (2026-12-12)
   - title: Cortisol: The Stress Hormone, Explained (High, Low, Testing and Myths)
   - kw: cortisol function; high cortisol symptoms; low cortisol symptoms; cortisol levels
   - link: sleep-regularity-longevity, earlier-bedtime-weight-loss
-- **H-insulin** | status: open | seq: 6 | release: 2026-12-10 | type: hormone-profile | url: `/hormones/insulin/`
+- **H-insulin** | status: used | seq: 6 | release: 2026-12-10 | type: hormone-profile | url: `/hormones/insulin/`
+  - used: content/articles/2026-12-12-insulin.md -> https://thehormonehealthnetwork.com/hormones/insulin/ (2026-12-12)
   - title: Insulin: What It Does, High vs Low Levels, and Insulin Resistance
   - kw: insulin function; what does insulin do; insulin resistance symptoms
   - link: a1c-fasting-insulin-homa-ir, berberine-natures-ozempic, tirzepatide-vs-semaglutide-surmount-5
-- **H-testosterone** | status: open | seq: 7 | release: 2026-12-11 | type: hormone-profile | url: `/hormones/testosterone/`
+- **H-testosterone** | status: used | seq: 7 | release: 2026-12-11 | type: hormone-profile | url: `/hormones/testosterone/`
+  - used: content/articles/2026-12-12-testosterone.md -> https://thehormonehealthnetwork.com/hormones/testosterone/ (2026-12-12)
   - title: Testosterone: What It Does in Men and Women, Low T Signs and Normal Levels
   - kw: testosterone function; low testosterone symptoms; testosterone levels by age
   - link: total-free-testosterone-blood-test, low-testosterone-by-age, testosterone-women-vs-men, labs-before-and-on-trt
-- **H-estrogen** | status: open | seq: 8 | release: 2026-12-11 | type: hormone-profile | url: `/hormones/estrogen/`
+- **H-estrogen** | status: used | seq: 8 | release: 2026-12-11 | type: hormone-profile | url: `/hormones/estrogen/`
+  - used: content/articles/2026-12-12-estrogen.md -> https://thehormonehealthnetwork.com/hormones/estrogen/ (2026-12-12)
   - title: Estrogen: Types, Functions, High vs Low Signs (and Why Men Need It Too)
   - kw: estrogen function; low estrogen symptoms; high estrogen symptoms; types of estrogen
   - link: estradiol-mens-labs, estradiol-memory-brain, perimenopause-starts-earlier

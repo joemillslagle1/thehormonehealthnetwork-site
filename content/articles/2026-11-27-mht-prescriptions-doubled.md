@@ -1,7 +1,7 @@
 ---
-title: Menopause Hormone Therapy Prescriptions Have More Than Doubled. Here's What's Driving It
+title: Menopause Hormone Therapy Prescriptions Have More Than Doubled: What's Driving It
 seo_title: Menopause Hormone Therapy Prescriptions Doubled: JAMA
-description: Monthly U.S. menopause hormone therapy prescriptions rose from about 2 million in 2023 to 4.9 million. See what's driving the jump, from patches to gels.
+description: A JAMA study found monthly menopause hormone therapy prescriptions more than doubled from 2023 to 4.9 million. See what's driving the jump.
 slug: menopause-hormone-therapy-prescriptions-doubled
 date: 2026-11-27
 topic: menopause-hrt
@@ -19,6 +19,9 @@ sources:
 - Science News: Menopause hormone therapy demand is up (covering the JAMA study) | https://www.sciencenews.org/article/menopause-hormone-therapy-demand-up
 - FDA: Labeling changes to clarify benefit/risk considerations for menopausal hormone therapy | https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations
 ---
+
+**Short answer:** A JAMA study of U.S. pharmacy data found monthly menopause hormone therapy prescriptions for women 40 to 74 rose from about 2 million in 2023 to 4.9 million.
+
 Menopause hormone therapy is having a moment, and now there's hard data to show it.
 
 ## What the study found
@@ -78,3 +81,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 U.S. monthly prescriptions for menopause hormone therapy more than doubled, from about 2 million in 2023 to 4.9 million, with patches, gels, vaginal estrogen and progesterone leading the growth. A lot more women are getting their symptoms taken seriously. Whether it's right for you is still a personal conversation with your provider.
+
+## Related guides
+
+- [Menopause & HRT hub](/menopause-hrt/)
+- [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
+- [CBT-I for menopause insomnia](/menopause-hrt/menopause-insomnia-cbt-i/)

@@ -1,7 +1,7 @@
 ---
-title: Menopause Wrecking Your Sleep? The Best-Tested Fix Isn't a Pill
+title: Menopause Wrecking Your Sleep? Why CBT-I Is the Best-Tested Fix
 seo_title: CBT-I for Menopause Insomnia: Trial Results & How to Start
-description: In 106 women with insomnia and hot flashes, phone-based CBT-I got 70% out of the insomnia range at 8 weeks vs 24% with education calls. See how it works.
+description: CBT-I helped 106 women with menopause insomnia and daily hot flashes. See the trial results and how to start CBT-I.
 slug: menopause-insomnia-cbt-i
 date: 2026-11-23
 topic: menopause-hrt
@@ -19,6 +19,9 @@ takeaways:
 sources:
 - McCurry et al., JAMA Internal Medicine 2016: Telephone-based CBT for insomnia in perimenopausal and postmenopausal women with vasomotor symptoms (MsFLASH trial) | https://pubmed.ncbi.nlm.nih.gov/27213646/
 ---
+
+**Short answer:** In a trial of 106 women in perimenopause or postmenopause with insomnia and daily hot flashes, 70% of those who did CBT-I by phone (6 sessions over 8 weeks) were out of the insomnia range at 8 weeks vs 24% of those who got menopause education calls, and the gains held at 6 months.
+
 Sleep is one of the first things to go sideways for a lot of women in their 40s and 50s. Night sweats, hot flashes, waking at 3 AM with a racing mind. It adds up fast. And while there are medications that can help, one of the best-tested fixes for insomnia doesn't come in a bottle.
 
 ## What is CBT-I?
@@ -67,3 +70,9 @@ Sleep and hot flashes are closely tied, and research suggests sleep quality is s
 ## The bottom line
 
 In this trial, phone-based CBT-I helped 70% of perimenopausal and postmenopausal women with insomnia and hot flashes get out of the insomnia range at 8 weeks, versus 24% with education, and the benefits lasted. It's drug-free, it works by phone and it holds up. If your sleep has gone sideways in your 40s or 50s, ask your provider about it.
+
+## Related guides
+
+- [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)
+- [Sleep regularity and longevity](/sleep-energy-recovery/sleep-regularity-longevity/)
+- [Menopause & HRT hub](/menopause-hrt/)

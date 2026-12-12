@@ -1,5 +1,5 @@
 ---
-title: Your Grip Might Say More About Your Health Than You Think
+title: Grip Strength and Mortality: What the 140,000-Person PURE Study Found
 seo_title: Grip Strength and Mortality: 140,000-Person PURE Study
 description: In nearly 140,000 adults across 17 countries, every 5 kg drop in grip strength was tied to a 16% higher risk of dying, beating systolic blood pressure.
 slug: grip-strength-health
@@ -20,6 +20,9 @@ sources:
 - US Dept. of Health and Human Services: Top 10 things to know about the Physical Activity Guidelines | https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines/top-10-things-know
 - Leong et al., Lancet 2015: Prognostic value of grip strength, findings from the Prospective Urban Rural Epidemiology (PURE) study | https://pubmed.ncbi.nlm.nih.gov/25982160/
 ---
+
+**Short answer:** In the PURE study of almost 140,000 adults ages 35 to 70, every 5 kg (about 11 lb) drop in grip strength was tied to a 16% higher risk of dying from any cause, and grip strength predicted death better than systolic blood pressure.
+
 How hard you can squeeze something might sound like a party trick. But research suggests your **grip strength** says a lot about your overall health.
 
 ## The study
@@ -90,3 +93,9 @@ Writing them down before your appointment makes it easier to cover everything.
 ## The bottom line
 
 In nearly 140,000 adults across 17 countries, every 5 kg drop in grip strength was tied to a 16% higher risk of death, and grip predicted death better than systolic blood pressure. It's a signal, not a lever, but it's a cheap, quick check on overall strength, and strength is something you can build.
+
+## Related guides
+
+- [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
+- [Strength, fitness & nutrition hub](/strength-nutrition/)
+- [Steps per day and longevity](/longevity/steps-per-day/)

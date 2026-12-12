@@ -1,0 +1,41 @@
+1. Diabetologia. 2015 Jul;58(7):1409-21. doi: 10.1007/s00125-015-3599-3. Epub
+2015  May 21.
+
+The effect of anaemia and abnormalities of erythrocyte indices on HbA1c 
+analysis: a systematic review.
+
+English E(1), Idris I, Smith G, Dhatariya K, Kilpatrick ES, John WG.
+
+Author information:
+(1)School of Medicine, University of Nottingham, Derby, DE22 3DT, UK, 
+emma.english@nottingham.ac.uk.
+
+Comment in
+    BMJ. 2015 May 14;350:h2583. doi: 10.1136/bmj.h2583.
+
+AIMS/HYPOTHESIS: The use of HbA1c for the diagnosis of diabetes is now widely 
+advocated despite caveats to its use. Anaemia is cited as a major confounder to 
+this use; however, the effect of erythrocyte indices and to what degree anaemia 
+influences HbA1c levels is not known.
+METHODS: A systematic electronic database search of MEDLINE, EMBASE, the 
+Cumulative Index to Nursing & Allied Health Literature (CINAHL) and the Cochrane 
+Library was conducted for relevant articles published between January 1990 and 
+May 2014. Included studies had at least one measurement of HbA1c and glucose, 
+and a least one index of haematinic deficiency, involving non-pregnant adults, 
+not known to have diabetes.
+RESULTS: A total of 12 articles from 544 were included. The majority of studies 
+focused on iron deficiency anaemia (IDA) and, in general, demonstrated that the 
+presence of iron deficiency with or without anaemia led to an increase in HbA1c 
+values compared with controls, with no concomitant rise in glucose indices. Data 
+on the effects of other indices of erythrocyte abnormalities on HbA1c are 
+limited but show a possible decrease in HbA1c values with non-iron deficiency 
+forms of anaemia.
+CONCLUSIONS/INTERPRETATION: HbA1c is likely to be affected by iron deficiency 
+and IDA with a spurious increase in HbA1c values; conversely, non-IDA may lead 
+to a decreased HbA1c value. This may lead to confusion when diagnosing diabetes 
+using HbA1c. This review clearly identifies the need for more evidence, 
+especially in identifying the types and degrees of anaemia likely to have 
+significant impact on the reliability of HbA1c.
+
+DOI: 10.1007/s00125-015-3599-3
+PMID: 25994072 [Indexed for MEDLINE]
