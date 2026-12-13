@@ -1,7 +1,7 @@
 ---
 title: Is Men's Testosterone Really Crashing? New NHANES Data Says Not Lately
 seo_title: Men's Testosterone Levels Over Time: NHANES 2021-2023 Data
-description: An NHANES analysis of 4,419 US men found average total testosterone was about 33 ng/dL higher in 2021-2023 than in 2011-2016, while low-T rates stayed similar.
+description: An NHANES analysis of 4,419 US men found average testosterone about 33 ng/dL higher in 2021-2023 than 2011-2016, while low-T rates stayed similar.
 slug: testosterone-trend
 date: 2026-12-13
 topic: testosterone-trt

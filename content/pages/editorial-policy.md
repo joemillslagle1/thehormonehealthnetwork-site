@@ -19,9 +19,26 @@ We write explainers, research summaries, lab-testing guides and reference pages.
 - **We name the type of evidence.** A large randomized trial, an observational study, a survey, a mouse study and a press release are not the same thing, and we say which one we're describing.
 - **We don't invent numbers or quotes.** A figure only appears if it comes from a linked source.
 
-## How we check our work
+## How we write and fact-check
 
-We use software tools, including AI-assisted tools, to help find sources and draft articles. Every article then goes through checks before it's published: source links must load, journal citations are matched against the PubMed record (first author and year), and we check the numbers in the text against the linked source as we draft. These checks reduce errors, but they don't make an article perfect.
+Every guide follows the same template, so you always know where to look:
+
+1. **A short answer up top**, so you get the main point in a few sentences.
+2. **A status line** that says when we last checked the sources, for anything that changes fast (rules, prices, drug labels).
+3. **Plain-English sections** with tables where a comparison helps, plus the honest caveats: study type, size, who funded it and what it doesn't prove.
+4. **Practical takeaways and a bottom line**, ending with a reminder to talk with a licensed clinician.
+5. **A numbered Sources list at the end of the page**, linking the study, label, rule or government page behind the claims.
+
+How we check it before it goes live:
+
+- **Rules and regulations** are read in the primary text, such as the Federal Register, FDA warning letters or CMS and Medicare.gov pages, not from summaries.
+- **Drug details** come from the FDA-approved label (DailyMed or the FDA approval package).
+- **Prices** come from the seller's or manufacturer's own price page, carry an "as of" date, and are re-checked when we review the page. We don't link to sellers unless we've said so on the page.
+- **Studies** are matched against the PubMed record (title, first author, journal and year), and every number in the text has to appear in a linked source.
+- **Anything we can't confirm gets cut** or the page waits as a draft.
+- **Links** are checked automatically: every source link must load and every internal link must resolve.
+
+We use software tools, including AI-assisted tools, to help find sources and draft articles. These checks reduce errors, but they don't make an article perfect.
 
 **Our articles are not individually reviewed by a physician.** That's why we stick to what published sources say, label uncertainty, and send you back to a licensed provider for decisions about your own care.
 
@@ -38,6 +55,8 @@ We stay out of politics. When a health policy story matters to readers, such as 
 ## Dates, updates and corrections
 
 Each article shows the date it was **published**. When we make a meaningful change, such as new research, a changed label or a corrected fact, we add an **updated** date. Small edits, like fixing a typo, don't change the date.
+
+Our longer guides, hub pages and state guides also show a **Last reviewed** date. That's the last time the Editorial Team re-checked the page against its sources using the steps above. It isn't a medical review.
 
 If you think something is wrong, [contact us](/contact/) with the page and what the source says. We'll review it, and if you're right, we'll fix it and update the date.
 

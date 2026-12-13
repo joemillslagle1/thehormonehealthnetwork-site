@@ -262,3 +262,5 @@ Not everyone does. Testing makes the most sense when you have symptoms or risk f
 - [Whole-body MRI guide](/longevity/whole-body-mri-guide/)
 - [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
 - [Which TRT option fits me](/tools/trt-options/)
+
+**Looking for something specific?** For every major hormone with its gland and job, see the [list of hormones](/hormones/list/). For how hormones are grouped (peptide, steroid and amine), see [types of hormones](/hormones/types/).

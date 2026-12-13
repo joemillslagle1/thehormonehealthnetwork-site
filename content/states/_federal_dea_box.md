@@ -8,7 +8,7 @@ sources:
 ---
 <div class="status-box" markdown="1">
 
-**Federal telemedicine rule status, as of December 11, 2026**
+**Federal telemedicine rule status, as of December 12, 2026**
 
 Testosterone is a federal Schedule III controlled substance, so federal DEA telemedicine rules apply on top of your state's law. Here's the timeline straight from the Federal Register:
 
@@ -24,6 +24,10 @@ Testosterone is a federal Schedule III controlled substance, so federal DEA tele
 
 **Already seen your prescriber in person?** DEA says practitioners who only prescribe to patients they have already examined in person don't need the special registration, because that isn't the "practice of telemedicine" under the rule.
 
-**What we haven't confirmed yet:** registration fees and every state-registration detail in the final rule. We'll update this box when we've read those parts of the rule.
+**A registration for each patient's state.** Special registrants also need a **State Telemedicine Registration**, issued by DEA (not the state), for every state where they treat patients by telemedicine, unless an exemption applies. Applicants who file by Aug 15, 2027 can keep prescribing while pending only to patients in the states listed on their application.
+
+**Fees and checks.** DEA set the State Telemedicine Registration fee at $55 per three years, and the special registration fees at the standard practitioner rate (currently $888 per three years). Instead of the proposed nationwide database check, special registrants must check the prescription monitoring (PDMP) databases of the patient's state, the prescriber's state, states with sharing agreements with either, and any other state where the patient could fill the prescription. DEA also dropped the proposed telemedicine platform registration.
+
+Full explainer: [TRT by telehealth in 2027](/testosterone-trt/trt-telehealth-dea-rule-2027/).
 
 </div>

@@ -3,6 +3,7 @@ title: Obesity Linked to More Severe Perimenopause Symptoms in a Study of Nearly
 seo_title: Obesity and Perimenopause Symptoms: What the Study Found
 description: In 1,988 women in perimenopause from 97 countries, obesity was linked to more severe symptoms, especially physical ones. Anxiety and depression mattered more.
 slug: bmi-perimenopause
+redirect_to: /menopause-hrt/perimenopause-bmi-symptoms/
 date: 2026-12-13
 topic: menopause-hrt
 kind: News

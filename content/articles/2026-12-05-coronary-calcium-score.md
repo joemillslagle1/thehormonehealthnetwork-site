@@ -1,6 +1,6 @@
 ---
 title: The Coronary Calcium Score: What a Quick Heart Scan Tells You and What It Doesn't
-seo_title: Coronary Calcium Score (CAC): Cost, Radiation & Meaning
+seo_title: Calcium Score by Age: What CAC Means, Cost & Radiation
 description: A CAC scan is a quick, no-dye CT that counts calcified plaque. See what 0, 1-99 and 100+ mean, the 2026 guideline, cost, radiation and limits.
 slug: coronary-calcium-score-guide
 date: 2026-12-05
@@ -84,7 +84,7 @@ The 2026 ACC/AHA multisociety dyslipidemia guideline (published in March 2026) m
 Two big asterisks:
 
 1. **A zero doesn't always mean "skip the statin."** The University of Illinois Chicago summary lists the higher-risk conditions where deferring doesn't apply: familial hypercholesterolemia, severe hypercholesterolemia, diabetes in people over 40, current smoking, and a strong family history of early heart disease.
-2. **Percentiles matter, especially when you're young.** The same number means different things at different ages, which is why the guideline uses the 75th percentile as a trigger even when the raw score is under 100. The free NHLBI MESA calculator in the sources shows where your score lands.
+2. **Calcium score by age: percentiles matter, especially when you're young.** The same number means different things at different ages, which is why the guideline uses the 75th percentile as a trigger even when the raw score is under 100. The free NHLBI MESA calculator in the sources shows where your score lands.
 
 For a sense of how treatment benefit scales: in an observational analysis cited by the Cleveland Clinic review, the estimated 10-year number needed to treat to prevent a major cardiovascular event was about **100** for scores of 1 to 100 and about **12** for scores above 100. That's observational data, not a randomized trial, but it shows why the scale of the number matters.
 

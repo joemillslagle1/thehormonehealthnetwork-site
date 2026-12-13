@@ -1,6 +1,6 @@
 ---
 title: NMN vs NR vs Nicotinamide: Which NAD+ Booster Raised NAD+ the Most?
-seo_title: NMN vs NR vs Nicotinamide: Which Raised NAD+?
+seo_title: NAD Booster Test: NMN vs NR vs Nicotinamide Compared
 description: A Nature Metabolism study compared NR, NMN and nicotinamide in 65 healthy adults for 2 weeks. See which one raised NAD+ the most.
 slug: nad-boosters-nmn-nr-nicotinamide
 date: 2026-11-17
