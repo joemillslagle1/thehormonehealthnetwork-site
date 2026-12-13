@@ -1,7 +1,7 @@
 ---
 title: Achy Joints in Midlife? There's a Name for It: Musculoskeletal Syndrome of Menopause
 seo_title: Musculoskeletal Syndrome of Menopause: Joints, Muscle, Bone
-description: A 2024 Climacteric review named the musculoskeletal syndrome of menopause: joint pain, muscle loss, bone loss and worsening osteoarthritis as estrogen declines.
+description: A 2024 Climacteric review named the musculoskeletal syndrome of menopause: joint pain, muscle and bone loss and worsening osteoarthritis as estrogen falls.
 slug: menopause-joints
 date: 2026-12-14
 topic: menopause-hrt

@@ -101,13 +101,15 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: Thyroid Hormones (T4 and T3): What They Do and How Doctors Measure Them
   - kw: thyroid hormones function; T3 vs T4; thyroid hormone levels
   - link: thyroid-blood-tests-explained, thyroid-panel-self-order, levothyroxine-t4-quality-of-life, coffee-levothyroxine-absorption
-- **P-05** | status: open | seq: 11 | release: 2026-12-13 | type: cluster | url: `/hormones/hormone-imbalance/`
+- **P-05** | status: used | seq: 11 | release: 2026-12-13 | type: cluster | url: `/hormones/hormone-imbalance/`
+  - used: content/articles/2026-12-13-hormone-imbalance.md -> https://thehormonehealthnetwork.com/hormones/hormone-imbalance/ (2026-12-13)
   - title: Hormone Imbalance: Symptoms, Causes, Tests and What Actually Helps (Men and Women)
   - kw: hormone imbalance symptoms; signs of hormonal imbalance; what causes hormone imbalance
   - PAA / people-also-search it answers: What can mess your hormones up?
   - link: pillar, symptoms hub, lab-ranges tool, order-your-own-blood-work
   - note: High-volume head term. Healthline and CC own it with short thin pages. Beat them with a symptom-by-hormone table, men vs women split, test timing, and a clear 'imbalance is not a diagnosis' framing.
-- **P-06** | status: open | seq: 12 | release: 2026-12-13 | type: cluster | url: `/hormones/what-messes-up-your-hormones/`
+- **P-06** | status: used | seq: 12 | release: 2026-12-13 | type: cluster | url: `/hormones/what-messes-up-your-hormones/`
+  - used: content/articles/2026-12-13-what-messes-up-your-hormones.md -> https://thehormonehealthnetwork.com/hormones/what-messes-up-your-hormones/ (2026-12-13)
   - title: What Can Mess Up Your Hormones? 12 Everyday Causes, Ranked by How Strong the Evidence Is
   - kw: what can mess your hormones up; what disrupts hormones; things that throw off hormones
   - PAA / people-also-search it answers: What can mess your hormones up?

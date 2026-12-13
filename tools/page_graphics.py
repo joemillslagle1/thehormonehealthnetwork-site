@@ -2,7 +2,7 @@
 """In-body graphics for guide pages, built in code with Pillow (never AI). Writes PNGs into content/img/.
 
     python3 tools/page_graphics.py            # rebuild all
-    python3 tools/page_graphics.py fl         # one of: fl, reta, peptides
+    python3 tools/page_graphics.py fl         # one of: fl, reta, peptides, glp1prices
 
 Every number drawn here must also appear, with its source, in the page that uses the graphic.
 """
@@ -143,8 +143,54 @@ def peptides_matrix(path):
     im.save(path, optimize=True)
 
 
+def glp1_prices(path):
+    """GLP-1 self-pay guide: manufacturer self-pay monthly price ranges, checked Dec 12, 2026 (range bars)."""
+    w, h = 1600, 900
+    im = Image.new("RGB", (w, h), (247, 242, 250))
+    d = ImageDraw.Draw(im)
+    plum, ink, muted = (92, 46, 110), g.INK, (110, 104, 120)
+    D = "\x24"
+    d.rectangle([0, 0, w, 160], fill=plum)
+    d.text((70, 34), "GLP-1 SELF-PAY PRICES, AS OF DEC 12, 2026", font=F("Inter-Bold.ttf", 28), fill=(255, 255, 255))
+    d.text((70, 78), "Manufacturer cash price per month, lowest to highest dose", font=F("Fraunces-SemiBold.ttf", 44), fill=(250, 244, 252))
+    rows = [("Wegovy pill (semaglutide)", 149, 299, None, (120, 170, 230)),
+            ("Foundayo (orforglipron)", 149, 299, 349, (110, 200, 170)),
+            ("Wegovy injection (semaglutide)", 349, 399, None, (90, 140, 215)),
+            ("Zepbound KwikPen (tirzepatide)", 299, 449, 699, (235, 150, 95))]
+    x0, x1, lo, hi = 560, w - 250, 100, 750
+    sx = lambda v: x0 + (v - lo) * (x1 - x0) / (hi - lo)
+    for t in range(100, 751, 100):
+        xx = sx(t)
+        d.line([xx, 210, xx, 760], fill=(222, 214, 230), width=2)
+        f = F("Inter-Medium.ttf", 22)
+        s = D + str(t)
+        d.text((xx - d.textlength(s, font=f) / 2, 768), s, font=f, fill=muted)
+    y = 240
+    for name, a, b, reg, col in rows:
+        d.text((70, y + 18), name, font=F("Inter-Bold.ttf", 27), fill=ink)
+        if reg:
+            d.rounded_rectangle([sx(b), y + 22, sx(reg), y + 58], radius=12, outline=col, width=3)
+            fr = F("Inter-Medium.ttf", 20)
+            d.text((sx(reg) + 12, y + 28), "up to " + D + str(reg) + " if not", font=fr, fill=muted)
+            d.text((sx(reg) + 12, y + 52), "refilled in 45 days", font=fr, fill=muted)
+        d.rounded_rectangle([sx(a), y + 10, max(sx(b), sx(a) + 24), y + 70], radius=16, fill=col)
+        fl = F("Fraunces-SemiBold.ttf", 30)
+        lab = D + str(a) if a == b else D + str(a) + "-" + D + str(b)
+        if d.textlength(lab, font=fl) + 28 <= sx(b) - sx(a):
+            d.text((sx(a) + 14, y + 22), lab, font=fl, fill=(255, 255, 255))
+        else:
+            d.text((sx(b) + 16, y + 22), lab, font=fl, fill=ink)
+        y += 130
+    d.text((70, 820), "Self-pay only, from Lilly (LillyDirect) and Novo Nordisk (NovoCare) price pages checked Dec 12, 2026. Some lower prices",
+           font=F("Inter-Medium.ttf", 20), fill=muted)
+    d.text((70, 850), "are temporary or for new patients. Medicare GLP-1 Bridge: " + D + "50/month if eligible. Doses are set by your prescriber.",
+           font=F("Inter-Medium.ttf", 20), fill=muted)
+    im.save(path, optimize=True)
+
+
 JOBS = {"fl": ("fl-telehealth-timeline.png", fl_timeline), "reta": ("retatrutide-head-to-head.png", reta_chart),
-        "peptides": ("peptides-fda-status.png", peptides_matrix)}
+        "peptides": ("peptides-fda-status.png", peptides_matrix),
+        "glp1prices": ("glp1-self-pay-prices.png", glp1_prices)}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

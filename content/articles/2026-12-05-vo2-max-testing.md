@@ -1,6 +1,6 @@
 ---
 title: VO2 Max Testing: Lab Test vs Smartwatch, What It Costs and Why It Matters
-seo_title: VO2 Max Test Guide: Lab vs Smartwatch, Cost & Norms
+seo_title: VO2 Max Test Cost, Lab vs Smartwatch Accuracy & Norms
 description: VO2 max testing explained: lab test vs smartwatch, what it costs and why fitness predicts how long you live, with sources.
 slug: vo2-max-testing
 date: 2026-12-05

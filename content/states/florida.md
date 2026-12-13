@@ -5,6 +5,7 @@ description: How HRT and TRT work in Florida: published clinic price examples, w
 slug: florida
 state: FL
 date: 2026-12-11
+updated: 2026-12-13
 kind: State guide
 dek: What hormone therapy costs in Florida, what Florida law says about getting testosterone or menopause HRT by telehealth, how the new federal DEA rule changes things in 2027, who can prescribe, and the questions to ask before you sign up anywhere.
 keywords: hormone replacement therapy florida, hrt florida cost, trt florida telehealth, online trt florida legal, testosterone controlled substance florida, schedule iii florida, menopause hormone therapy florida, nurse practitioner prescribe testosterone florida, florida telehealth law 456.47, DEA telemedicine rule 2027
@@ -33,7 +34,7 @@ sources:
 
 That's the 30-second version. Below is everything else Floridians ask us about: what it costs, what the law actually says (quoted, with links), the new federal rule, who's allowed to prescribe, insurance, and how to pick a provider without getting upsold.
 
-*Status as of December 11, 2026. Laws and prices change, so every section shows its date and source. This is education, not legal or medical advice.*
+*Status as of December 11, 2026; the federal DEA section was re-checked against the full final rule on December 12, 2026. Laws and prices change, so every section shows its date and source. This is education, not legal or medical advice.*
 
 ![Timeline graphic: Florida law treats testosterone as Schedule III and doesn't bar Schedule III telehealth prescribing; federal DEA dates are Dec 2, 2026 final rule, Dec 31, 2026 end of the fourth extension, Jan 1, 2027 effective date and bridge, June 15, 2027 expected portal, Aug 15, 2027 bridge ends](fl-telehealth-timeline.png "Two layers of rules: Florida statute plus the federal DEA telemedicine rule. Built by The Hormone Health Network from flsenate.gov and the Federal Register, Dec 11, 2026.")
 
@@ -104,6 +105,8 @@ For months, posts warned that telehealth testosterone would hit a wall on Decemb
 {{federal_dea_box}}
 
 **What this means for a Florida TRT patient right now:** if you're seeing a Florida-licensed, DEA-registered prescriber by live video, nothing changes on January 1, 2027. The bigger change comes after August 15, 2027, when prescribers who've never seen you in person will need the new special registration (or a pending application filed by that date). If your prescriber has examined you in person, DEA says the special registration doesn't apply to that prescribing.
+
+**Prescriber outside Florida?** Under the final rule, a prescriber working under a special registration needs a DEA-issued **State Telemedicine Registration** for Florida to treat you here by telemedicine. Florida's own telehealth rules still apply on top. Our [TRT by telehealth in 2027](/testosterone-trt/trt-telehealth-dea-rule-2027/) explainer walks through the whole rule.
 
 ## Who can prescribe hormone therapy in Florida
 

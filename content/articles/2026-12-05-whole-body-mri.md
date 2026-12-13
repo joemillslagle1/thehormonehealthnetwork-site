@@ -80,7 +80,7 @@ Companies are fairly open about this if you read their fine print:
 
 Translation: a clean whole-body MRI **doesn't** mean "no cancer anywhere." The ACS warns about exactly that: a normal scan can create a false sense of security, can miss things, and doesn't mean cancer won't develop later.
 
-## 3. Who sells it, and what it costs
+## 3. Full-body scan cost: who sells it and what it costs
 
 **How much does a whole-body MRI cost?** Here's what the companies listed publicly **as of December 11, 2026** (we re-checked each pricing page that day). Prices change, packages change and there are often promos, so check the current page before you rely on any number.
 

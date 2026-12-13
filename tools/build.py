@@ -228,7 +228,7 @@ def load_articles(topic_map, include_future, today, drafts=False):
             "file": fn, "title": smart(meta["title"]), "seo_title": smart(meta.get("seo_title") or meta["title"]),
             "description": smart(meta.get("description") or ""), "draft": is_draft,
             "_dek": smart(meta["dek"]),
-            "slug": meta["slug"], "date": d, "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
+            "slug": meta["slug"], "date": d, "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d, "reviewed": dt.date.fromisoformat(meta["reviewed"]) if meta.get("reviewed") else None,
             "topic": meta["topic"], "also": also, "dek": smart(meta["dek"]), "kind": meta.get("kind") or "Explainer",
             "hero": meta.get("hero") or "auto", "hero_alt": meta["hero_alt"], "featured": meta.get("featured") == "true",
             "takeaways": [smart(x) for x in meta.get("takeaways") or []], "sources": sources, "body": body, "words": words,
@@ -282,7 +282,7 @@ def load_pillars(topic_map, today, include_future, drafts=False):
         words = len(re.findall(r"\w+", body))
         out[topic] = {"file": fn, "title": smart(meta["title"]), "seo_title": smart(meta.get("seo_title") or meta["title"]),
                       "description": smart(meta["description"]), "dek": smart(meta["dek"]), "date": d,
-                      "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
+                      "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d, "reviewed": dt.date.fromisoformat(meta["reviewed"]) if meta.get("reviewed") else None,
                       "kind": meta.get("kind") or "Guide", "takeaways": [smart(x) for x in meta.get("takeaways") or []],
                       "sources": sources, "body": body, "words": words, "minutes": max(2, math.ceil(words / 220)),
                       "draft": is_draft, "url": f"/{topic}/", "keywords": meta.get("keywords") or ""}
@@ -360,7 +360,7 @@ def load_states(today, include_future, drafts=False):
         out.append({"file": fn, "title": smart(meta["title"]), "seo_title": smart(meta["seo_title"]),
                     "description": smart(meta["description"]), "dek": smart(meta["dek"]), "state": meta["state"],
                     "state_name": STATE_NAMES[meta["state"]], "slug": meta["slug"], "date": d,
-                    "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d,
+                    "updated": dt.date.fromisoformat(meta["updated"]) if meta.get("updated") else d, "reviewed": dt.date.fromisoformat(meta["reviewed"]) if meta.get("reviewed") else None,
                     "kind": meta.get("kind") or "State guide", "takeaways": [smart(x) for x in meta.get("takeaways") or []],
                     "sources": sources, "body": body, "words": words, "minutes": max(2, math.ceil(words / 220)),
                     "keywords": meta.get("keywords") or "", "draft": is_draft, "url": f"/{meta['slug']}/hormone-therapy/"})
@@ -872,10 +872,19 @@ def related_for(c, a, n=3):
     return (same + near + rest)[:n]
 
 
+REVIEWED_KINDS = {"Guide", "State guide"}
+
+
 def byline_html(item, extra=""):
     pub = f'<span>Published <time datetime="{item["date"].isoformat()}">{fmt_date(item["date"])}</time></span>'
-    upd = (f'<span class="dot">•</span><span>Updated <time datetime="{item["updated"].isoformat()}">{fmt_date(item["updated"])}</time></span>'
-           if item["updated"] > item["date"] else "")
+    if item.get("kind") in REVIEWED_KINDS:
+        # Guides, pillars and state guides: one visible "Last reviewed" date (the later of reviewed: and updated:).
+        rv = max(item["updated"], item.get("reviewed") or item["updated"])
+        upd = (f'<span class="dot">•</span><span>Last reviewed <a href="/editorial-policy/#how-we-write-and-fact-check">'
+               f'<time datetime="{rv.isoformat()}">{fmt_date(rv)}</time></a></span>')
+    else:
+        upd = (f'<span class="dot">•</span><span>Updated <time datetime="{item["updated"].isoformat()}">{fmt_date(item["updated"])}</time></span>'
+               if item["updated"] > item["date"] else "")
     return (f'<div class="byline"><span>By <a href="/editorial-policy/" rel="author">{BYLINE}</a></span><span class="dot">•</span>{pub}{upd}'
             f'<span class="dot">•</span><span>{item["minutes"]} min read</span><span class="dot">•</span><span class="kind">{E(item["kind"])}</span>{extra}</div>')
 

@@ -8,14 +8,17 @@ topic: menopause-hrt
 kind: News
 hero: fb_preview/2026-11-25_perimenopause_bmi_news.png
 hero_alt: Graphic reading "Weight and your perimenopause symptoms," listing higher BMI, anxiety and depression, smoking and lower income linked to more symptoms, and physical activity linked to fewer
+updated: 2026-12-13
 dek: In nearly 2,000 women in perimenopause, higher BMI tracked with more intense symptoms, especially hot flashes and night sweats. More physical activity tracked with fewer.
 keywords: perimenopause BMI weight hot flashes night sweats anxiety depression physical activity Menopause Society Flo app
 takeaways:
 - In nearly 2,000 women in perimenopause using the Flo app, a higher BMI was linked to more intense symptoms, especially hot flashes and night sweats.
 - Anxiety, depression, smoking and lower income tracked with worse symptoms. More physical activity tracked with fewer.
+- In the detailed results, all three obesity classes were tied to more severe overall and physical symptoms, but BMI wasn't tied to urogenital or psychological symptom scores.
 - It's a snapshot study, so it shows a link, not cause and effect.
 - Perimenopause isn't only about hormones. Weight, mood, movement and lifestyle all look like part of the picture.
 sources:
+- Healthline: Obesity Linked to Increased Perimenopause Symptoms, Like Night Sweats, Hot Flashes (Dec 3, 2026), on the study published in Menopause | https://www.healthline.com/health-news/obesity-linked-increase-perimenopause-symptoms
 - The Menopause Society press release: Higher body mass index associated with worse symptoms during perimenopause | https://menopause.org/press-releases/higher-body-mass-index-associated-with-worse-symptoms-during-perimenopause
 ---
 
@@ -32,6 +35,38 @@ Researchers analyzed data from **nearly 2,000 women in perimenopause**, using in
 - **A higher BMI was linked to more intense symptoms**, especially **hot flashes and night sweats**.
 - **Anxiety, depression, smoking and lower income** also **tracked with worse symptoms**.
 - **More physical activity tracked with fewer symptoms.**
+
+## The details: who was in it and how it was measured
+
+Healthline's report on the study, published in **Menopause**, the journal of The Menopause Society, adds the specifics:
+
+- It was a **cross-sectional** survey of **1,988 women ages 35 and older** from **97 countries** who said they were in perimenopause.
+- Data came from the **Flo app** between **December 2024 and May 2025**.
+- Symptoms were scored with the **Menopause Rating Scale (MRS)**, which covers physical, psychological and urogenital symptoms.
+
+Women were grouped by BMI:
+
+| Group | BMI |
+|---|---|
+| Underweight | under 18.5 |
+| Normal weight | 18.5-24.9 |
+| Overweight | 25-29.9 |
+| Obesity class I | 30-34.9 |
+| Obesity class II | 35-39.9 |
+| Obesity class III | 40 or greater |
+
+## What the detailed results showed
+
+After adjusting for age, income, physical activity, smoking and existing health conditions, per Healthline:
+
+- **All three obesity classes** were linked to **more severe overall and physical symptoms** than the normal-weight group.
+- The **overweight** group had **more severe physical symptoms**, but its overall scores weren't significantly higher.
+- BMI was **not** significantly linked to **urogenital symptoms** (like vaginal dryness, sexual difficulties and bladder problems) or **psychological symptoms** (like mood changes).
+- Physical symptoms included **hot flashes and night sweats, heart discomfort, sleep problems, and muscle and joint pain.**
+
+**Weight wasn't the strongest factor.** The Menopause Society says comorbid **anxiety and depression** were the strongest independent predictors of symptom burden regardless of BMI, followed by insufficient income, lower education and smoking. Healthline adds that **alcohol** wasn't significantly linked to symptom severity, and women who were **physically active five or more times a week** reported less severe symptoms overall.
+
+**Why might weight matter?** An OB/GYN not involved in the study told Healthline that fat tissue can act as insulation and add inflammation, and that obesity is linked to sleep apnea, which disrupts sleep. Those are possible explanations, not findings of the study.
 
 ## Quick caveat
 

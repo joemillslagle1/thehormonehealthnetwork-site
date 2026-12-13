@@ -1,6 +1,6 @@
 ---
 title: At-Home and Self-Order Hormone Tests: When to Test and What They Cost
-seo_title: At-Home Hormone Tests: Testosterone, Estradiol, LH & FSH
+seo_title: At-Home Hormone Testing: Types, Accuracy & Cost
 description: At-home and self-order hormone tests: testosterone, estradiol, SHBG, LH, FSH and progesterone. When to test, finger-prick vs blood draw and what it costs.
 slug: at-home-hormone-tests
 date: 2026-12-05

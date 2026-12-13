@@ -1,8 +1,9 @@
 ---
 title: Peptides: What's FDA-Approved, What's Compounded and What's Unproven
-seo_title: Peptides: FDA-Approved vs Compounded vs Hype
+seo_title: Hormone Peptides: FDA-Approved vs Compounded vs Hype
 slug: peptides
 date: 2026-12-11
+updated: 2026-12-13
 topic: peptides
 kind: Guide
 description: Which peptides are FDA-approved, which are compounded and which are unproven. Plain-English guides with the HHS 503A policy, trials and sources.
@@ -29,14 +30,16 @@ sources:
 
 *Status as of December 11, 2026. We re-read FDA's Category 2 page that day. Policies here are moving fast, so check the dates.*
 
-## Two meanings of "peptide" (and why searches get confused)
+## Hormone peptides vs peptide drugs: two meanings of "peptide"
 
 A peptide is just a short chain of amino acids. That word covers two very different things:
 
 - **Peptide hormones your body makes.** Insulin, glucagon, GLP-1, growth hormone, oxytocin and many others are peptides or proteins. When people search "hormone peptides" or "peptides for hormone balance," they often mean these. Our [hormones guide](/hormones/) explains how they work.
 - **Peptide drugs.** These are manufactured peptides used as medicine. Some went through FDA review and are approved. Others are sold as compounded products or "research chemicals" with little or no human safety data.
 
-Keeping those two apart is most of the battle.
+Keeping those two apart is most of the battle. There's no FDA-approved peptide "for hormone balance" as a general goal. Approved peptide drugs are approved for specific conditions on their labels.
+
+Shopping for compounded GLP-1s or peptides online? Read [what FDA's warning letters say about "FDA-registered" claims](/glp1-weight-loss/fda-warning-letters-compounded-glp1-2026/) first.
 
 ## Where popular peptides stand right now
 

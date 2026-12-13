@@ -179,6 +179,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
 
 ### 7. The GLP-1 Pill: How Oral Semaglutide and Orforglipron Differ From the Shots
 - status: open
+- note (Dec 12, 2026): prices for the Wegovy pill and Foundayo now live in /glp1-weight-loss/glp1-self-pay-prices-2026/ (ships Dec 13). When this article is written, link there for cost instead of repeating prices.
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto
@@ -359,7 +360,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `glp1-weight-loss-hair-shedding`
 
 ### 14. Compounded vs Brand-Name GLP-1s: What Changed When the Shortage Ended
-- status: open
+- status: merged (Dec 12, 2026, H.I.E Bot) into content/articles/2026-12-13-fda-warning-letters-compounded-glp1-2026.md -> https://thehormonehealthnetwork.com/glp1-weight-loss/fda-warning-letters-compounded-glp1-2026/ (section "Compounded vs brand: what changed when the shortages ended", FDA shortage-resolution dates and 503A essentially-a-copy policy verified on fda.gov Dec 12). Do not write a separate article; link to that one.
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto

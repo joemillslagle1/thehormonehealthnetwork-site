@@ -4,7 +4,7 @@ seo_title: Veozah for Hot Flashes: How It Works, Results & Liver Risk
 description: Fezolinetant (Veozah) blocks a brain signal that helps run your thermostat. See the SKYLIGHT 1 results and the liver warning.
 slug: veozah-fezolinetant-non-hormonal
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-13
 topic: menopause-hrt
 kind: Explainer
 hero: fb_preview/batch_2026-11-28/2026-11-30_veozah_nonhormonal.png
@@ -16,10 +16,12 @@ takeaways:
 - Instead of replacing estrogen, it blocks a brain signal (the NK3 receptor) involved in the body's thermostat.
 - In SKYLIGHT 1, 527 women with 7 or more moderate to severe hot flashes a day were randomized to fezolinetant or placebo. Both doses reduced frequency and severity, starting in week 1 and lasting through a year.
 - The FDA later added a Boxed Warning for rare but serious liver injury, so liver bloodwork before and during treatment is required.
+- It's no longer the only non-hormonal pill built for hot flashes: Lynkuet (elinzanetant) was approved in October 2025.
 sources:
 - Lederman et al., Lancet 2023: Fezolinetant for moderate-to-severe vasomotor symptoms (SKYLIGHT 1) | https://pubmed.ncbi.nlm.nih.gov/36924778/
 - FDA: Warning about rare occurrence of serious liver injury with Veozah (fezolinetant) | https://www.fda.gov/drugs/drug-safety-communications/fda-adds-warning-about-rare-occurrence-serious-liver-injury-use-veozah-fezolinetant-hot-flashes-due
 - DailyMed: Veozah (fezolinetant) prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c
+- DailyMed: LYNKUET (elinzanetant) prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f42884ff-7dff-419c-8a0c-affe2ed73818
 ---
 
 **Short answer:** Fezolinetant (Veozah) is a non-hormonal prescription pill for moderate to severe menopause hot flashes, FDA-approved in May 2023.
@@ -68,6 +70,20 @@ In December 2024, the FDA added a **Boxed Warning**, its most prominent warning,
 - **Stop the medicine and contact your prescriber right away** if you notice signs of liver problems, such as unusual tiredness, nausea, vomiting, itching, yellow skin or eyes, light-colored stools, dark urine, or pain in the upper right belly.
 
 **Liver bloodwork is part of the deal.** Talk to a licensed provider about whether it fits you.
+
+## When to take it
+
+Per the label, Veozah is taken **once a day, with or without food, at about the same time each day**. The label doesn't name a best time of day, so pick a time you'll remember and ask your pharmacist about anything else you take.
+
+## Veozah vs Lynkuet
+
+Veozah now has company. **Lynkuet (elinzanetant)**, FDA-approved on October 24, 2025, is another hormone-free pill for moderate to severe menopause hot flashes. Quick differences from the two labels:
+
+- **Lynkuet blocks NK1 and NK3**; Veozah blocks NK3 only.
+- **Lynkuet has no Boxed Warning** and needs liver tests before starting and at 3 months. Veozah's liver-test schedule runs through month 9.
+- **Lynkuet is taken at bedtime** and carries a warning for sleepiness and daytime impairment. It can't be used in pregnancy.
+
+No trial has compared them head to head. Full side-by-side: [Lynkuet vs Veozah](/menopause-hrt/lynkuet-elinzanetant-vs-veozah/).
 
 ## How it fits with other options
 
