@@ -93,11 +93,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: Estrogen: Types, Functions, High vs Low Signs (and Why Men Need It Too)
   - kw: estrogen function; low estrogen symptoms; high estrogen symptoms; types of estrogen
   - link: estradiol-mens-labs, estradiol-memory-brain, perimenopause-starts-earlier
-- **H-progesterone** | status: open | seq: 9 | release: 2026-12-12 | type: hormone-profile | url: `/hormones/progesterone/`
+- **H-progesterone** | status: used | seq: 9 | release: 2026-12-12 | type: hormone-profile | url: `/hormones/progesterone/`
+  - used: content/articles/2026-12-14-progesterone.md -> https://thehormonehealthnetwork.com/hormones/progesterone/ (2026-12-14)
   - title: Progesterone: What It Does, Low Progesterone Signs and Testing
   - kw: progesterone function; low progesterone symptoms; progesterone levels
   - link: hrt-boxed-warning-update, menopause-insomnia-cbt-i
-- **H-thyroid-hormones** | status: open | seq: 10 | release: 2026-12-12 | type: hormone-profile | url: `/hormones/thyroid-hormones/`
+- **H-thyroid-hormones** | status: used | seq: 10 | release: 2026-12-12 | type: hormone-profile | url: `/hormones/thyroid-hormones/`
+  - used: content/articles/2026-12-14-thyroid-hormones.md -> https://thehormonehealthnetwork.com/hormones/thyroid-hormones/ (2026-12-14)
   - title: Thyroid Hormones (T4 and T3): What They Do and How Doctors Measure Them
   - kw: thyroid hormones function; T3 vs T4; thyroid hormone levels
   - link: thyroid-blood-tests-explained, thyroid-panel-self-order, levothyroxine-t4-quality-of-life, coffee-levothyroxine-absorption
@@ -115,11 +117,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - PAA / people-also-search it answers: What can mess your hormones up?
   - link: sleep-regularity-longevity, endocrine-disrupting-chemicals-report, biotin-thyroid-lab-interference, pcos-fiber-androgens
   - note: Our edge: grade each cause by evidence type (human RCT, cohort, animal, lab). Original 'evidence strength' table.
-- **H-tsh** | status: open | seq: 13 | release: 2026-12-14 | type: hormone-profile | url: `/hormones/tsh/`
+- **H-tsh** | status: used | seq: 13 | release: 2026-12-14 | type: hormone-profile | url: `/hormones/tsh/`
+  - used: content/articles/2026-12-14-tsh.md -> https://thehormonehealthnetwork.com/hormones/tsh/ (2026-12-14)
   - title: TSH (Thyroid-Stimulating Hormone): What It Is and What a High or Low TSH Means
   - kw: what is TSH; high TSH meaning; low TSH meaning; normal TSH range
   - link: thyroid-blood-tests-explained, biotin-thyroid-lab-interference
-- **H-growth-hormone** | status: open | seq: 14 | release: 2026-12-14 | type: hormone-profile | url: `/hormones/growth-hormone/`
+- **H-growth-hormone** | status: used | seq: 14 | release: 2026-12-14 | type: hormone-profile | url: `/hormones/growth-hormone/`
+  - used: content/articles/2026-12-14-growth-hormone.md -> https://thehormonehealthnetwork.com/hormones/growth-hormone/ (2026-12-14)
   - title: Growth Hormone: What It Does in Adults, Low GH Signs, and the Anti-Aging Claims
   - kw: growth hormone function adults; low growth hormone symptoms; HGH
   - link: tesamorelin-belly-fat-peptide, teriparatide-bone-building-peptide
