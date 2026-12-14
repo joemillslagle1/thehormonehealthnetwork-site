@@ -42,12 +42,18 @@ def pubmed(pmid):
     return None
 
 
-def status(url):
+BROWSER_UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/120"}
+
+
+def status(url, headers=UA):
     try:
-        req = urllib.request.Request(url, headers=UA, method="GET")
+        req = urllib.request.Request(url, headers=headers, method="GET")
         with urllib.request.urlopen(req, timeout=25) as r:
             return r.status
     except urllib.error.HTTPError as e:
+        # some sites (e.g. nia.nih.gov) answer 405/403 to the tool UA but 200 to a browser UA: retry once
+        if e.code in (403, 405) and headers is UA:
+            return status(url, BROWSER_UA)
         return e.code
     except Exception as e:
         return str(e)[:60]

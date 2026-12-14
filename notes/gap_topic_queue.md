@@ -77,7 +77,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `low-testosterone-by-age`
 
 ### 3. Premature Ejaculation Is Common. Here's What the Evidence Actually Says Helps
-- status: open
+- status: published (Dec 13, 2026, America/New_York; PR #13) — file: content/articles/2026-12-13-premature-ejaculation-what-helps.md — https://thehormonehealthnetwork.com/ed-sexual-health/premature-ejaculation-what-helps/ (ISSM 2014 guideline full text via PMC, AUA/SMSNA 2022 abstract via PubMed only, 2025 umbrella review, tramadol and PDE5 meta-analyses; no doses; no FDA-approved PE drug stated per AUA/SMSNA)
 - topic: ed-sexual-health
 - kind: Guide/Explainer
 - graphic: auto
