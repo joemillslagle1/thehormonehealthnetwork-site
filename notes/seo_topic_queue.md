@@ -112,7 +112,7 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - note: High-volume head term. Healthline and CC own it with short thin pages. Beat them with a symptom-by-hormone table, men vs women split, test timing, and a clear 'imbalance is not a diagnosis' framing.
 - **P-06** | status: used | seq: 12 | release: 2026-12-13 | type: cluster | url: `/hormones/what-messes-up-your-hormones/`
   - used: content/articles/2026-12-13-what-messes-up-your-hormones.md -> https://thehormonehealthnetwork.com/hormones/what-messes-up-your-hormones/ (2026-12-13)
-  - title: What Can Mess Up Your Hormones? 12 Everyday Causes, Ranked by How Strong the Evidence Is
+  - title: What Can Mess Up Your Hormones? 13 Everyday Causes, Ranked by How Strong the Evidence Is
   - kw: what can mess your hormones up; what disrupts hormones; things that throw off hormones
   - PAA / people-also-search it answers: What can mess your hormones up?
   - link: sleep-regularity-longevity, endocrine-disrupting-chemicals-report, biotin-thyroid-lab-interference, pcos-fiber-androgens
@@ -127,11 +127,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: Growth Hormone: What It Does in Adults, Low GH Signs, and the Anti-Aging Claims
   - kw: growth hormone function adults; low growth hormone symptoms; HGH
   - link: tesamorelin-belly-fat-peptide, teriparatide-bone-building-peptide
-- **H-melatonin** | status: open | seq: 15 | release: 2026-12-15 | type: hormone-profile | url: `/hormones/melatonin/`
+- **H-melatonin** | status: used | seq: 15 | release: 2026-12-15 | type: hormone-profile | url: `/hormones/melatonin/`
+  - used: content/articles/2026-12-15-melatonin.md -> https://thehormonehealthnetwork.com/hormones/melatonin/ (2026-12-15)
   - title: Melatonin: Hormone, Not a Sleeping Pill. What It Really Does and When Timing Matters
   - kw: what is melatonin; melatonin hormone function; how much melatonin
   - link: sleep-regularity-longevity, earlier-bedtime-weight-loss
-- **H-oxytocin** | status: open | seq: 16 | release: 2026-12-15 | type: hormone-profile | url: `/hormones/oxytocin/`
+- **H-oxytocin** | status: used | seq: 16 | release: 2026-12-15 | type: hormone-profile | url: `/hormones/oxytocin/`
+  - used: content/articles/2026-12-15-oxytocin.md -> https://thehormonehealthnetwork.com/hormones/oxytocin/ (2026-12-15)
   - title: Oxytocin: The 'Love Hormone' Explained (Childbirth, Bonding and What's Hype)
   - kw: oxytocin function; what is oxytocin; how to increase oxytocin
   - link: —
@@ -168,12 +170,14 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: pancreas gland function; pancreas hormones
   - link: its hormone profiles; relevant conditions
   - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
-- **U-testosterone-trt** | status: open | seq: 24 | release: 2026-12-19 | type: hub-pillar | url: `/testosterone-trt/`
+- **U-testosterone-trt** | status: used | seq: 24 | release: 2026-12-19 | type: hub-pillar | url: `/testosterone-trt/`
+  - used: content/pillars/testosterone-trt.md -> https://thehormonehealthnetwork.com/testosterone-trt/ (2026-12-14)
   - title: Testosterone and TRT: The Complete Guide (Low T, Labs, Forms, Risks)
   - kw: (see title)
   - link: every article in that hub; sister hubs
   - note: Rendered above the card grid on the existing hub. gap_topic_queue #2 covers 'Starting TRT'; this is the umbrella
-- **U-menopause-hrt** | status: open | seq: 25 | release: 2026-12-20 | type: hub-pillar | url: `/menopause-hrt/`
+- **U-menopause-hrt** | status: used | seq: 25 | release: 2026-12-20 | type: hub-pillar | url: `/menopause-hrt/`
+  - used: content/pillars/menopause-hrt.md -> https://thehormonehealthnetwork.com/menopause-hrt/ (2026-12-14)
   - title: Menopause and Hormone Therapy: The Complete Guide (Symptoms, MHT Forms, Risks, Non-Hormonal Options)
   - kw: (see title)
   - link: every article in that hub; sister hubs

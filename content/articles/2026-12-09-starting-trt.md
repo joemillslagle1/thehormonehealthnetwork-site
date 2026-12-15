@@ -179,3 +179,4 @@ Starting TRT should start with a real diagnosis: symptoms plus repeated low fast
 - [Which TRT option fits me](/tools/trt-options/)
 - [CC vs mL vs units syringe guide](/testosterone-trt/cc-vs-ml-vs-units-syringe-guide/)
 - [Total vs free testosterone test](/labs-testing/total-free-testosterone-blood-test/)
+- [FDA testosterone label changes, explained](/testosterone-trt/fda-testosterone-label-changes/)

@@ -94,6 +94,8 @@ CITY_STATE = {
     "OK": ["Oklahoma City", "Tulsa"],
     "CT": ["Hartford", "Bridgeport"], "UT": ["Salt Lake City", "Provo"], "NV": ["Las Vegas", "Reno"],
     "IA": ["Des Moines", "Davenport"], "AR": ["Little Rock", "Fayetteville AR"],
+    "KS": ["Kansas City KS", "Wichita"], "MS": ["Jackson MS", "Gulfport"], "NM": ["Albuquerque", "Las Cruces"],
+    "ID": ["Boise", "Coeur d'Alene"], "NE": ["Omaha", "Lincoln"],
 }
 STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX": "Texas", "NY": "New York",
                "PA": "Pennsylvania", "IL": "Illinois", "OH": "Ohio", "GA": "Georgia", "NC": "North Carolina",
@@ -101,7 +103,8 @@ STATE_NAMES = {"FL": "Florida", "SC": "South Carolina", "CA": "California", "TX"
                "TN": "Tennessee", "MA": "Massachusetts", "IN": "Indiana", "MO": "Missouri", "MD": "Maryland",
                "CO": "Colorado", "WI": "Wisconsin", "MN": "Minnesota", "AL": "Alabama",
                "LA": "Louisiana", "KY": "Kentucky", "OR": "Oregon", "OK": "Oklahoma",
-               "CT": "Connecticut", "UT": "Utah", "NV": "Nevada", "IA": "Iowa", "AR": "Arkansas"}
+               "CT": "Connecticut", "UT": "Utah", "NV": "Nevada", "IA": "Iowa", "AR": "Arkansas",
+               "KS": "Kansas", "MS": "Mississippi", "NM": "New Mexico", "ID": "Idaho", "NE": "Nebraska"}
 
 ICONS = {  # 24x24 stroke icons, drawn by hand
     "mars": '<circle cx="10" cy="14" r="5.5"/><path d="M14 10l6-6M15 4h5v5"/>',

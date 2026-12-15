@@ -182,3 +182,4 @@ Progesterone is the second-half-of-the-cycle hormone that prepares the uterus, s
 - [How to prep for hormone labs](/labs-testing/how-to-prep-for-hormone-labs/)
 - [Perimenopause starts earlier than you think](/menopause-hrt/perimenopause-starts-earlier/)
 - [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
+- [Oxytocin: the "love hormone" explained](/hormones/oxytocin/)

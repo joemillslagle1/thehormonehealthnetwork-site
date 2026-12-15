@@ -101,3 +101,4 @@ In the big testosterone trials, led by TRAVERSE, men with low T who were screene
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
 - [TRT blood work checklist](/labs-testing/labs-before-and-on-trt/)
 - [Hematocrit on TRT](/labs-testing/hematocrit-on-trt/)
+- [FDA testosterone label changes: the 2026 prostate and BPH wording](/testosterone-trt/fda-testosterone-label-changes/)

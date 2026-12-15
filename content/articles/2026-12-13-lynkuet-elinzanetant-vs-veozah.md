@@ -4,12 +4,14 @@ seo_title: "Lynkuet vs Veozah: Non-Hormonal Hot Flash Pills Compared"
 description: Lynkuet (elinzanetant) and Veozah (fezolinetant) treat menopause hot flashes without hormones. How they differ on liver checks, sleepiness and trials.
 slug: lynkuet-elinzanetant-vs-veozah
 date: 2026-12-13
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: menopause-hrt
 kind: Guide
 hero: auto
 hero_alt: Title card comparing Lynkuet (elinzanetant) and Veozah (fezolinetant), two non-hormonal pills for menopause hot flashes
 dek: There are now two FDA-approved, hormone-free pills that work on the brain's thermostat signals. Here's how Lynkuet and Veozah differ, straight from their FDA labels, and where hormone therapy fits.
-keywords: Lynkuet elinzanetant, Lynkuet vs Veozah, elinzanetant vs fezolinetant, non-hormonal hot flash medication, NK1 NK3 receptor antagonist menopause, medication for hot flashes without hormones, OASIS trials
+keywords: Lynkuet elinzanetant, Lynkuet vs Veozah, elinzanetant vs fezolinetant, Lynkuet side effects, Lynkuet liver tests, NK1 NK3 receptor antagonist menopause, OASIS trials
 takeaways:
 - Lynkuet (elinzanetant) was FDA-approved on Oct 24, 2025 for moderate to severe menopause hot flashes. It blocks two brain signals, NK1 and NK3. Veozah (fezolinetant), approved in 2023, blocks NK3 only.
 - Veozah carries a Boxed Warning for liver injury, with liver blood tests before starting, monthly for 3 months, then at 6 and 9 months. Lynkuet's label calls for liver tests before starting and again at 3 months, with no boxed warning.
@@ -26,7 +28,7 @@ sources:
 
 **Short answer:** Lynkuet (elinzanetant) and Veozah (fezolinetant) are both FDA-approved, hormone-free pills for moderate to severe menopause hot flashes. Lynkuet blocks two brain signals (NK1 and NK3) and is taken at bedtime; Veozah blocks one (NK3). The biggest practical differences are in the labels: Veozah has a **Boxed Warning for liver injury** with more frequent liver blood tests, while Lynkuet's main warning is **sleepiness and daytime impairment**, and it can't be used in pregnancy.
 
-Hot flashes are one of the most common reasons women look for menopause treatment. Hormone therapy is the best-known option, but some women **can't** take hormones and others **don't want to**. For years the non-hormonal prescription menu was short. Now there are two pills built specifically for it.
+Hot flashes are one of the most common reasons women look for menopause treatment. Hormone therapy is the best-known option, but some women **can't** take hormones and others **don't want to**. For years the non-hormonal prescription menu was short. Now there are two pills built specifically for it. (Comparing every option, including hormone therapy and Brisdelle? See [hot flash medications compared](/menopause-hrt/hot-flash-medication/).)
 
 *Every label detail below was read from the FDA-approved prescribing information on December 12, 2026. Labels change, so check the current version with your pharmacist.*
 
@@ -69,7 +71,7 @@ Dosing and dose changes for drug interactions are set by your prescriber from th
 
 This is where the two labels split the most.
 
-- **Veozah:** after approval, FDA reviewed a case of serious liver injury and in December 2024 added a **Boxed Warning**, its most prominent warning. Liver labs are required before starting and then on a set schedule through month 9.
+- **Veozah:** after approval, FDA reviewed a case of serious liver injury and on December 16, 2024 added a **Boxed Warning**, its most prominent warning. Liver labs are required before starting and then on a set schedule through month 9.
 - **Lynkuet:** in its trials, liver enzyme jumps to 3x the upper limit of normal or more happened in **0.6%** on Lynkuet and **0.4%** on placebo over 12 weeks. The label still requires liver tests before starting and at 3 months.
 
 With either drug, the label says to **stop and get checked right away** with signs of liver trouble: new fatigue, low appetite, nausea, vomiting, itching, yellow skin or eyes, pale stools, dark urine or belly pain.
@@ -80,7 +82,7 @@ Lynkuet's label warns about **central nervous system effects**: sleepiness, fati
 
 ## Where hormone therapy fits
 
-Hormone therapy is still a widely used, effective option for hot flashes for many women, and its labeling changed recently (see [the HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)). The non-hormonal pills matter most for women who **can't take estrogen**, **don't want to**, or want to talk through a different route. Which one fits depends on your liver, kidneys, other medications, pregnancy potential and how sleepiness would affect your day. That's a conversation for your clinician and pharmacist.
+Hormone therapy is still a widely used, effective option for hot flashes for many women, and its boxed warning is being revised product by product (see [the HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)). The non-hormonal pills matter most for women who **can't take estrogen**, **don't want to**, or want to talk through a different route. Which one fits depends on your liver, kidneys, other medications, pregnancy potential and how sleepiness would affect your day. That's a conversation for your clinician and pharmacist.
 
 ## Practical takeaways
 

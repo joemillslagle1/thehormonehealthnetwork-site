@@ -4,7 +4,8 @@ seo_title: Veozah for Hot Flashes: How It Works, Results & Liver Risk
 description: Fezolinetant (Veozah) blocks a brain signal that helps run your thermostat. See the SKYLIGHT 1 results and the liver warning.
 slug: veozah-fezolinetant-non-hormonal
 date: 2026-11-30
-updated: 2026-12-13
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: menopause-hrt
 kind: Explainer
 hero: fb_preview/batch_2026-11-28/2026-11-30_veozah_nonhormonal.png
@@ -15,7 +16,7 @@ takeaways:
 - Fezolinetant (Veozah) is a non-hormonal prescription pill for moderate to severe menopause hot flashes, FDA-approved in May 2023.
 - Instead of replacing estrogen, it blocks a brain signal (the NK3 receptor) involved in the body's thermostat.
 - In SKYLIGHT 1, 527 women with 7 or more moderate to severe hot flashes a day were randomized to fezolinetant or placebo. Both doses reduced frequency and severity, starting in week 1 and lasting through a year.
-- The FDA later added a Boxed Warning for rare but serious liver injury, so liver bloodwork before and during treatment is required.
+- On Dec 16, 2024, the FDA added a Boxed Warning for rare but serious liver injury, so liver bloodwork before and during treatment is required.
 - It's no longer the only non-hormonal pill built for hot flashes: Lynkuet (elinzanetant) was approved in October 2025.
 sources:
 - Lederman et al., Lancet 2023: Fezolinetant for moderate-to-severe vasomotor symptoms (SKYLIGHT 1) | https://pubmed.ncbi.nlm.nih.gov/36924778/
@@ -64,7 +65,7 @@ The trial was funded by Astellas, the company that makes Veozah.
 
 After approval, the FDA reviewed a real-world case of **serious liver injury** in a patient who developed symptoms within about 40 days of starting the drug. The symptoms went away after stopping it.
 
-In December 2024, the FDA added a **Boxed Warning**, its most prominent warning, for this **rare but serious liver injury.** According to the FDA and the prescribing information:
+On **December 16, 2024**, the label gained a **Boxed Warning** ("Risks of Hepatotoxicity"), the FDA's most prominent warning, for this **rare but serious liver injury.** According to the FDA and the prescribing information:
 
 - **Liver blood tests are done before starting**, then **monthly for the first 3 months**, then at **6 and 9 months.**
 - **Stop the medicine and contact your prescriber right away** if you notice signs of liver problems, such as unusual tiredness, nausea, vomiting, itching, yellow skin or eyes, light-colored stools, dark urine, or pain in the upper right belly.
@@ -83,7 +84,7 @@ Veozah now has company. **Lynkuet (elinzanetant)**, FDA-approved on October 24, 
 - **Lynkuet has no Boxed Warning** and needs liver tests before starting and at 3 months. Veozah's liver-test schedule runs through month 9.
 - **Lynkuet is taken at bedtime** and carries a warning for sleepiness and daytime impairment. It can't be used in pregnancy.
 
-No trial has compared them head to head. Full side-by-side: [Lynkuet vs Veozah](/menopause-hrt/lynkuet-elinzanetant-vs-veozah/).
+No trial has compared them head to head. Full side-by-side: [Lynkuet vs Veozah](/menopause-hrt/lynkuet-elinzanetant-vs-veozah/). Want every prescription option in one table, including hormone therapy and Brisdelle? See [hot flash medications compared](/menopause-hrt/hot-flash-medication/).
 
 ## How it fits with other options
 
@@ -97,6 +98,7 @@ Fezolinetant (Veozah) is a non-hormonal pill that blocks the brain's NK3 signal.
 
 ## Related guides
 
+- [Hot flash medications compared](/menopause-hrt/hot-flash-medication/)
 - [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
-- [Menopause & HRT hub](/menopause-hrt/)
+- [Menopause hormone therapy guide](/menopause-hrt/)
 - [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)

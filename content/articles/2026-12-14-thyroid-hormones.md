@@ -3,6 +3,8 @@ title: "Thyroid Hormones (T4 and T3): What They Do and How Doctors Measure Them"
 seo_title: "Thyroid Hormones: T4 vs T3, Functions and Lab Ranges"
 slug: thyroid-hormones
 date: 2026-12-14
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: hormones
 also: thyroid-metabolism, labs-testing
 kind: Explainer
@@ -26,6 +28,10 @@ sources:
 - MedlinePlus: Thyroid function tests | https://medlineplus.gov/ency/article/003444.htm
 - MedlinePlus: TSH Test | https://medlineplus.gov/ency/article/003684.htm
 - MedlinePlus: TSH (Thyroid-stimulating hormone) Test | https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/
+- Van Uytfanghe et al., Thyroid 2023: Thyroid stimulating hormone and thyroid hormones (triiodothyronine and thyroxine), an American Thyroid Association-commissioned review of current clinical and laboratory status | https://www.thyroid.org/wp-content/uploads/2026/01/thyroid-stimulating-hormone-and-thyroid-hormones-triiodothyronine-and-thyroxine-an-american-thyroid-association.pdf
+- Jonklaas et al., Thyroid 2014: Guidelines for the treatment of hypothyroidism, American Thyroid Association task force on thyroid hormone replacement | https://pubmed.ncbi.nlm.nih.gov/25266247/
+- NIDDK: Thyroid Tests | https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid
+- FDA: UPDATE: The FDA warns that biotin may interfere with lab tests (safety communication, Nov 5, 2019) | https://downloads.regulations.gov/FDA-2019-D-1876-0015/content.pdf
 ---
 
 **Short answer:** Thyroid hormones are chemical messengers made by your thyroid gland that set how your body uses energy. T4 (thyroxine) is the main one the gland releases. T3 (triiodothyronine) is the active form your body makes from T4. Together they influence your heart rate, digestion, weight and mood. Doctors usually check them with TSH, free T4 and sometimes T3.
@@ -41,7 +47,13 @@ There are two to know:
 - **T4 (thyroxine).** MedlinePlus calls it the main hormone your thyroid makes.
 - **T3 (triiodothyronine).** The active form. MedlinePlus's thyroid function tests page describes T4 as a precursor for T3, and says T4 is converted to T3.
 
-Think of T4 as the stored, "delivery" form and T3 as the one that does the work in your cells. If you want to see how thyroid hormones fit among other hormone families, see [types of hormones](/hormones/types/).
+Think of T4 as the stored, "delivery" form and T3 as the one that does the work in your cells.
+
+A 2023 review commissioned by the American Thyroid Association adds a few numbers that explain a lot of lab confusion:
+
+- **Most T3 isn't made in the thyroid.** About **80% of T3** is generated in tissues outside the thyroid, from T4.
+- **Almost all of it is bound.** Free T4 is only about **0.03%** of total T4, and T3 is about **99.7%** bound to proteins. The review still recommends measuring free T4 in preference to total T4.
+- **T3 moves first in an overactive thyroid.** In hyperthyroidism, circulating T3 rises before T4. And a low T3 is the hallmark of "nonthyroidal illness," meaning someone who's sick for other reasons, not necessarily thyroid disease. If you want to see how thyroid hormones fit among other hormone families, see [types of hormones](/hormones/types/).
 
 ## How your body controls thyroid hormone
 
@@ -50,7 +62,7 @@ Your thyroid doesn't decide on its own how much to make. Your **pituitary gland*
 - If thyroid hormone levels are too low, the pituitary makes more TSH to tell the thyroid to work harder.
 - If thyroid hormone levels are too high, the pituitary makes little or no TSH.
 
-That feedback loop is why TSH is usually the first test. A high TSH usually points to an underactive thyroid, and a low TSH usually points to an overactive one. We cover TSH in detail in our [TSH guide](/hormones/tsh/).
+That feedback loop is why TSH is usually the first test. NIDDK says health care professionals usually check the amount of TSH in your blood first. A high TSH usually points to an underactive thyroid, and a low TSH usually points to an overactive one. We cover TSH in detail in our [TSH guide](/hormones/tsh/).
 
 ## Free vs total: why labs report two versions
 
@@ -87,7 +99,7 @@ Common symptoms, per NIDDK: fatigue, weight gain, trouble tolerating cold, joint
 
 The **most common cause is Hashimoto's disease**, an autoimmune disorder where the immune system attacks the thyroid. Other causes include thyroiditis, surgery to remove part or all of the thyroid, radiation or radioactive iodine treatment, and some medicines.
 
-Treatment, per NIDDK, replaces the missing hormone with levothyroxine, which is identical to the hormone a healthy thyroid makes. A blood test usually follows about 6 to 8 weeks after starting, then after any dose change, then about every 6 months and then yearly once things are stable. Taking too much can cause serious problems like atrial fibrillation or osteoporosis. For the everyday side of it, see [coffee and levothyroxine absorption](/thyroid-metabolism/coffee-levothyroxine-absorption/) and [levothyroxine and quality of life](/thyroid-metabolism/levothyroxine-t4-quality-of-life/).
+Treatment, per NIDDK, replaces the missing hormone with levothyroxine, which is identical to the hormone a healthy thyroid makes. The American Thyroid Association's treatment guideline says levothyroxine "should remain the standard of care," and found no consistently strong evidence that alternatives, such as levothyroxine-liothyronine (T4 plus T3) combinations or thyroid extract, work better. A blood test usually follows about 6 to 8 weeks after starting, then after any dose change, then about every 6 months and then yearly once things are stable. Taking too much can cause serious problems like atrial fibrillation or osteoporosis. For the everyday side of it, see [coffee and levothyroxine absorption](/thyroid-metabolism/coffee-levothyroxine-absorption/) and [levothyroxine and quality of life](/thyroid-metabolism/levothyroxine-t4-quality-of-life/).
 
 ## Too much thyroid hormone (hyperthyroidism)
 
@@ -112,7 +124,7 @@ MedlinePlus lists the causes of a high free T4 as Graves' disease, taking too mu
 
 ## What can skew thyroid results?
 
-- **Biotin (vitamin B7).** MedlinePlus says biotin can affect many thyroid hormone tests, so tell your provider if you take it. We explain why in [biotin and thyroid lab interference](/thyroid-metabolism/biotin-thyroid-lab-interference/).
+- **Biotin (vitamin B7).** MedlinePlus says biotin can affect many thyroid hormone tests, so tell your provider if you take it. FDA warns biotin can cause "falsely high or falsely low" results on hormone tests. The daily recommended amount is 0.03 mg, but FDA says it's aware of supplements with 20 mg and some with up to 100 mg per pill, and that it doesn't have enough information to say how long stopping biotin before a test prevents wrong results. We explain why in [biotin and thyroid lab interference](/thyroid-metabolism/biotin-thyroid-lab-interference/).
 - **Pregnancy and estrogen.** MedlinePlus says pregnancy, estrogen levels, liver problems, severe illness and inherited changes in a T4-binding protein can affect free T4 results. High T3 can occur in pregnancy or with birth control pills or estrogen.
 - **Serious illness, fasting and starvation.** They can lower T4 and T3 levels, according to MedlinePlus.
 - **Iodine.** Too much or too little iodine can matter. NIDDK says large amounts, like kelp or seaweed or iodine supplements, may cause or worsen hypothyroidism in people with Hashimoto's or similar disorders, and iodine deficiency is extremely rare in the US.
