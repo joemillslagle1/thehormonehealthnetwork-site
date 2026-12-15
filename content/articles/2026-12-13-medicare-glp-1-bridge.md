@@ -98,3 +98,8 @@ Thinking about what happens to your weight when a GLP-1 stops? See [tirzepatide 
 ## Bottom line
 
 The Medicare GLP-1 Bridge gives eligible Part D enrollees Wegovy, Foundayo or the Zepbound KwikPen for $50 a month through December 31, 2027, if they meet the BMI and condition rules and don't have type 2 diabetes, sleep apnea or fatty liver disease. It's temporary and it runs outside your regular plan. If you think you qualify, talk with your provider, and check Medicare.gov or call 1-800-MEDICARE to confirm.
+
+## Related guides
+
+- [State Medicaid GLP-1 coverage in 2026: CA, NC, PA, SC and WI](/glp1-weight-loss/state-medicaid-glp1-coverage-2026/)
+- [GLP-1 prices without insurance](/glp1-weight-loss/glp1-self-pay-prices-2026/)

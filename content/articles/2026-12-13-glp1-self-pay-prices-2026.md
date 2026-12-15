@@ -105,3 +105,8 @@ Compounded semaglutide and tirzepatide are **not FDA-approved**, and FDA has bee
 ## Bottom line
 
 Brand GLP-1 cash prices in December 2026 start at $149 a month for the lowest pill doses and run to $449 for higher Zepbound doses on a timely-refill program, with the Wegovy injection at $349 to $399. The fine print (refill windows, temporary offers, insurance rules) can move your bill by hundreds of dollars. Check the manufacturer's current price, ask about coverage, and pick the drug with your prescriber, not the price tag.
+
+## Related guides
+
+- [State Medicaid GLP-1 coverage in 2026: CA, NC, PA, SC and WI](/glp1-weight-loss/state-medicaid-glp1-coverage-2026/)
+- [Medicare GLP-1 Bridge: who qualifies](/glp1-weight-loss/medicare-glp-1-bridge/)

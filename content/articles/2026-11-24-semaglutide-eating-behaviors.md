@@ -85,3 +85,4 @@ In a 60-week Penn Medicine trial, semaglutide led to about 15% weight loss versu
 - [Zepbound vs Wegovy](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/)
 - [GLP-1 receptor gene variants](/glp1-weight-loss/glp1-receptor-gene-variants/)
 - [GLP-1s & weight loss](/glp1-weight-loss/)
+- ["Food noise" on GLP-1s: what research measures](/glp1-weight-loss/glp1-food-noise/)

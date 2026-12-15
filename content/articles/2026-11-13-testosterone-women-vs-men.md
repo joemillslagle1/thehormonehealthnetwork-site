@@ -4,6 +4,8 @@ seo_title: Testosterone in Women vs Men: Levels, Dosing & Safety
 description: Women make testosterone too, at roughly one-tenth to one-fifteenth of male blood levels. Compare levels, dosing and safety in women vs men.
 slug: testosterone-women-vs-men
 date: 2026-11-13
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: testosterone-trt
 also: menopause-hrt, labs-testing
 kind: Explainer
@@ -15,7 +17,7 @@ takeaways:
 - Women make testosterone in the ovaries and adrenal glands, at roughly one-tenth to one-fifteenth of typical male blood levels.
 - In men, FDA-approved testosterone is for hypogonadism: consistently low morning levels plus symptoms, confirmed with a repeat test.
 - In women, there's no FDA-approved testosterone product in the U.S. The best evidence is for distressing low sexual desire after menopause, and it's used off-label.
-- Either way, testosterone needs labs and follow-up. In 2025 the FDA removed the boxed heart warning on testosterone after the TRAVERSE trial and added a blood pressure warning.
+- Either way, testosterone needs labs and follow-up. In 2025 the FDA had heart-risk language removed from testosterone's boxed warning after the TRAVERSE trial and added a blood pressure warning to every product. Some labels still carry a boxed warning, like AndroGel's warning about children being exposed to the gel.
 sources:
 - Endocrine Society 2018 clinical practice guideline: testosterone therapy in men with hypogonadism | https://pubmed.ncbi.nlm.nih.gov/29562364/
 - American Urological Association testosterone deficiency guideline | https://www.auanet.org/guidelines-and-quality/guidelines/testosterone-deficiency-guideline
@@ -24,6 +26,11 @@ sources:
 - Islam et al., Lancet Diabetes & Endocrinology 2019: testosterone in women, meta-analysis of randomized trials | https://pubmed.ncbi.nlm.nih.gov/31353194/
 - Lincoff et al., NEJM 2023: Cardiovascular safety of testosterone-replacement therapy (TRAVERSE main results) | https://pubmed.ncbi.nlm.nih.gov/37326322/
 - FDA: class-wide labeling changes for testosterone products (Feb 28, 2025) | https://www.fda.gov/drugs/drug-alerts-and-statements/fda-issues-class-wide-labeling-changes-testosterone-products
+- DailyMed: ANDROGEL 1.62% (testosterone gel) prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4e8d29b-8707-4d47-e053-2a95a90aecee
+- DailyMed: JATENZO (testosterone undecanoate) capsules prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed7b5d41-7475-4c10-99b9-b62b3434ae60
+- DailyMed: XYOSTED (testosterone enanthate) injection prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a3d204c-be26-49e0-8599-0ac12a272e81
+- DailyMed: KYZATREX (testosterone undecanoate) capsules prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f7167a7-2a25-47e2-acf5-33f499fce971
+- DailyMed: TLANDO (testosterone undecanoate) capsules prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b0b92e9-6d3c-a0e5-e1c7-342999f72580
 - Haring et al., JCEM 2012: LC-MS/MS testosterone reference ranges in women | https://pubmed.ncbi.nlm.nih.gov/22162468/
 - Braunstein et al., J Sex Med 2011: testosterone reference ranges in premenopausal women | https://pubmed.ncbi.nlm.nih.gov/21771278/
 ---
@@ -63,7 +70,7 @@ Just as important is what the data **don't** support. The evidence doesn't back 
 
 ## The heart question and a label change
 
-For years, testosterone products carried an FDA boxed warning about heart attack and stroke. After the large **TRAVERSE trial**, which studied cardiovascular safety in men, the FDA in **February 2025 removed that boxed warning** and **added a warning that testosterone can raise blood pressure**. That's a good example of why blood pressure checks are part of monitoring.
+For years, testosterone labels carried boxed-warning language about cardiovascular risk. After the large **TRAVERSE trial**, which studied cardiovascular safety in men, the FDA in **February 2025 called for removing that cardiovascular language from the boxed warning** on all testosterone products and **adding a warning that testosterone can raise blood pressure** to products that didn't already have one. That doesn't mean every boxed warning is gone: the blood pressure boxed warnings came off Jatenzo and Xyosted in March 2025 and Kyzatrex and Tlando in July 2025, a regular blood pressure warning remains, and **AndroGel 1.62% still has a boxed warning** because children have been virilized after secondary exposure to the gel. That's a good example of why blood pressure checks are part of monitoring. The full label timeline is in our [TRT guide](/testosterone-trt/).
 
 ## What this means for you
 

@@ -3,6 +3,8 @@ title: "Hormone Imbalance: Symptoms, Causes, Tests and What Actually Helps (Men 
 seo_title: "Hormone Imbalance Symptoms, Causes and Tests (Men, Women)"
 slug: hormone-imbalance
 date: 2026-12-13
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: hormones
 also: labs-testing, testosterone-trt, menopause-hrt, thyroid-metabolism
 kind: Guide
@@ -29,6 +31,11 @@ sources:
 - Endocrine Society: Adrenal Fatigue | https://www.endocrine.org/patient-engagement/endocrine-library/adrenal-fatigue
 - Bhasin et al., J Clin Endocrinol Metab 2018: Testosterone Therapy in Men With Hypogonadism, an Endocrine Society Clinical Practice Guideline | https://pubmed.ncbi.nlm.nih.gov/29562364/
 - Brambilla et al., J Clin Endocrinol Metab 2009: The effect of diurnal variation on clinical measurement of serum testosterone and other sex hormone levels in men | https://pubmed.ncbi.nlm.nih.gov/19088162/
+- Wilding, Eur J Endocrinol 2020: Endocrine testing in obesity | https://pubmed.ncbi.nlm.nih.gov/32061161/
+- Teede et al., J Clin Endocrinol Metab 2023: Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome | https://pubmed.ncbi.nlm.nih.gov/37580314/
+- AUA: Evaluation and Management of Testosterone Deficiency guideline | https://www.auanet.org/Documents/Guidelines/PDF/Testosterone%20Website%20Final(0).pdf
+- MedlinePlus: TSH test | https://medlineplus.gov/ency/article/003684.htm
+- FDA: UPDATE: The FDA warns that biotin may interfere with lab tests (safety communication, Nov 5, 2019) | https://downloads.regulations.gov/FDA-2019-D-1876-0015/content.pdf
 ---
 
 **Short answer:** "Hormone imbalance" isn't a diagnosis. It's a catch-all phrase for specific, testable problems like an underactive thyroid, low testosterone, PCOS or the menopause transition. Each has its own symptoms and its own tests. Fatigue and weight changes show up in all of them, which is why a symptom list alone can't tell you which one, if any, you have.
@@ -64,8 +71,8 @@ Two things jump out. First, **fatigue appears in almost every row.** Second, the
 
 The same hormone can mean different things depending on who's asking. MedlinePlus says the testosterone test in males who've been through puberty is mostly used for symptoms of low T, while in females it's mostly used for symptoms of high T.
 
-- **Men** are commonly tested for low testosterone when they have low sex drive, ED, infertility or loss of muscle mass. The Endocrine Society recommends diagnosing low T only when there are symptoms and signs plus unequivocally and consistently low testosterone. For the full workup, see [The labs you actually need before (and on) TRT](/labs-testing/labs-before-and-on-trt/) and our [testosterone profile](/hormones/testosterone/).
-- **Women** are more often evaluated for thyroid problems, PCOS and the menopause transition, depending on age and symptoms. See our [estrogen profile](/hormones/estrogen/) and [PCOS and fiber](/thyroid-metabolism/pcos-fiber-androgens/).
+- **Men** are commonly tested for low testosterone when they have low sex drive, ED, infertility or loss of muscle mass. The Endocrine Society recommends diagnosing low T only when there are symptoms and signs plus unequivocally and consistently low testosterone. The AUA uses a total testosterone below 300 ng/dL, measured on two separate early mornings, as a reasonable cut-off. For the full workup, see [The labs you actually need before (and on) TRT](/labs-testing/labs-before-and-on-trt/), our [testosterone profile](/hormones/testosterone/) and the [TRT guide](/testosterone-trt/).
+- **Women** are more often evaluated for thyroid problems, PCOS and the menopause transition, depending on age and symptoms. The 2023 international PCOS guideline allows an AMH blood test as an alternative to ultrasound in adults, and keeps its emphasis on healthy lifestyle. See our [estrogen profile](/hormones/estrogen/), the [menopause hormone therapy guide](/menopause-hrt/) and [PCOS and fiber](/thyroid-metabolism/pcos-fiber-androgens/).
 - **Both** can have thyroid, cortisol and blood sugar problems. See [Cortisol](/hormones/cortisol/) and [Insulin](/hormones/insulin/).
 
 ## What causes hormone problems?
@@ -82,9 +89,11 @@ For everyday contributors, such as sleep, body weight, alcohol and chemicals, an
 
 ## How hormone imbalance is tested
 
-Testing depends on the suspected problem. For thyroid, see [Thyroid blood tests explained](/thyroid-metabolism/thyroid-blood-tests-explained/). For testosterone, the Endocrine Society recommends fasting morning total testosterone first, repeated to confirm, with free testosterone when total T is borderline.
+Testing depends on the suspected problem. MedlinePlus says lab tests can measure hormone levels in your blood, urine or saliva, but more tests aren't automatically better. A 2020 review of endocrine testing in obesity, in the European Journal of Endocrinology, puts it bluntly: "With the exception of screening for hypothyroidism, most endocrine testing is not recommended in the absence of clinical features of endocrine syndromes." Targeted beats shotgun.
 
-Timing matters more than most people expect. In one study of 66 men, testosterone was 20-25% lower at 4 p.m. than at 8 a.m. in men 30-40, and some men who looked "low" in the afternoon were normal in the morning (Brambilla 2009). We cover the full prep list in [How to prep for hormone labs](/labs-testing/how-to-prep-for-hormone-labs/). If you're thinking about self-ordering, read [How to order your own blood work](/labs-testing/order-your-own-blood-work/) first, and use our [lab ranges tool](/tools/lab-ranges/) to see what a number is measured against.
+For thyroid, MedlinePlus says TSH is best checked early in the morning; see [Thyroid blood tests explained](/thyroid-metabolism/thyroid-blood-tests-explained/). For testosterone, the Endocrine Society recommends fasting morning total testosterone first, repeated to confirm, with free testosterone when total T is borderline.
+
+Timing matters more than most people expect. In one study of 66 men, testosterone was 20-25% lower at 4 p.m. than at 8 a.m. in men 30-40, and some men who looked "low" in the afternoon were normal in the morning (Brambilla 2009). Supplements matter too: FDA warns biotin can cause "falsely high or falsely low" results on hormone tests. We cover the full prep list in [How to prep for hormone labs](/labs-testing/how-to-prep-for-hormone-labs/). If you're thinking about self-ordering, read [How to order your own blood work](/labs-testing/order-your-own-blood-work/) first, and use our [lab ranges tool](/tools/lab-ranges/) to see what a number is measured against.
 
 ## What about "adrenal fatigue"?
 

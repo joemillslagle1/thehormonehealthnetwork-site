@@ -1,28 +1,36 @@
 ---
 title: The HRT Warning Label Was Rewritten: What Changed and What Stayed
-seo_title: FDA Removes HRT Boxed Warning: What Changed & What Didn’t
-description: The FDA rewrote the HRT boxed warning. See what changed, what stayed on the label and what it means for hormone therapy decisions.
+seo_title: "HRT Boxed Warning Update: Which Labels Changed So Far"
+description: FDA is removing parts of the HRT boxed warning product by product. See which 9 labels changed, which still carry it and what it means for you.
 slug: hrt-boxed-warning-update
 date: 2026-11-20
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: menopause-hrt
 kind: Explainer
 featured: true
 hero: fb_preview/2026-11-20_hrt_label_update_edu_slide1.png
 hero_alt: Graphic reading "The scary HRT warning got rewritten. One year later: what changed, what stayed and why it matters," with an illustrated warning label
-dek: In November 2025, the FDA asked makers of menopause hormone therapy to pull heart disease, breast cancer and dementia language from the boxed warning. Here's the context.
+dek: In November 2025, the FDA asked makers of menopause hormone therapy to pull heart disease, breast cancer and dementia language from the boxed warning. A year later, the change is rolling out label by label. Here's where it stands.
 keywords: HRT boxed warning FDA label change menopause hormone therapy WHI estrogen breast cancer heart disease dementia endometrial cancer timing hypothesis
 takeaways:
 - After the WHI trials in the early 2000s, menopause hormone therapy carried the FDA's strongest warning for heart disease, breast cancer and probable dementia.
 - But women in those trials averaged 63, while most women start HRT for hot flashes between 45 and 55.
 - In November 2025, the FDA asked makers to remove the heart disease, breast cancer and dementia language from the boxed warning, along with the "lowest dose for the shortest time" line.
 - The endometrial cancer boxed warning stays for systemic estrogen-alone products, and heart and breast cancer information is still in the label.
+- It's happening product by product. FDA's list (current as of Oct 30, 2026) shows 9 products with the new labeling: Prometrium, Divigel, Cenestin, Enjuvia, Minivelle, Vivelle, Vivelle-Dot, Estring and Bijuva. Prempro, Premarin vaginal cream and Climara Pro still carry the full boxed warning.
 sources:
 - FDA: FDA requests labeling changes related to safety information to clarify benefit/risk considerations for menopausal hormone therapy | https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations
+- FDA: FDA approves labeling changes for menopausal hormone therapy products (Feb 12, 2026) | https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products
+- FDA: Menopausal Hormone Therapies with Updated Prescribing Information (current as of Oct 30, 2026) | https://www.fda.gov/drugs/drug-safety-and-availability/menopausal-hormone-therapies-updated-prescribing-information
+- DailyMed: PREMPRO/PREMPHASE prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd0c0836-5d23-2183-da81-9dc7f4287052
+- DailyMed: PREMARIN (conjugated estrogens) vaginal cream prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=96609623-528e-4aba-cabe-7254aed816d5
+- DailyMed: CLIMARA PRO (estradiol/levonorgestrel) transdermal system prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184d3092-7fc6-4375-816b-1ab06bb99cfd
 ---
 
-**Short answer:** After the WHI trials in the early 2000s, menopause hormone therapy carried the FDA's strongest warning for heart disease, breast cancer and probable dementia, and that label has now been rewritten.
+**Short answer:** After the WHI trials in the early 2000s, menopause hormone therapy carried the FDA's strongest warning for heart disease, breast cancer and probable dementia. In November 2025 the FDA asked makers to take that language out of the boxed warning, and labels are being rewritten **product by product**. As of FDA's list updated Oct 30, 2026, 9 products have the new labeling, while others, including Prempro, Premarin vaginal cream and Climara Pro, still carry the full boxed warning.
 
-For more than two decades, menopause hormone therapy (often called HRT or MHT) came with one of the scariest warning labels in medicine. A lot of women skipped treatment because of it, and a lot of providers hesitated to prescribe it. In November 2025, that changed.
+For more than two decades, menopause hormone therapy (often called HRT or MHT) came with one of the scariest warning labels in medicine. A lot of women skipped treatment because of it, and a lot of providers hesitated to prescribe it. In November 2025, that started to change.
 
 ## The backstory
 
@@ -38,6 +46,16 @@ In **November 2025**, the FDA asked makers of menopause hormone therapy to:
 - **Remove the old "lowest dose for the shortest time" line.**
 - **Add guidance** that hormone therapy can be considered for **moderate to severe hot flashes when started before age 60 or within 10 years of menopause**.
 
+## Where the label change stands now (updated Dec 14, 2026)
+
+The FDA's November 2025 action was a **request** to drug makers. Each product's label has to be updated and approved one at a time.
+
+- **Feb 12, 2026:** FDA announced it had approved labeling changes for the first six products and said 29 companies had submitted proposed changes.
+- **Oct 30, 2026:** FDA's list of menopausal hormone therapies with updated prescribing information shows **9 products**: Prometrium (progestogen alone); Divigel, Cenestin, Enjuvia, Minivelle, Vivelle and Vivelle-Dot (systemic estrogen alone); Estring (vaginal estrogen); and Bijuva (estrogen plus progestogen).
+- **Still boxed:** when we checked the current labels on Dec 14, 2026, **Prempro/Premphase, Premarin vaginal cream and Climara Pro** still carried the full boxed warning for cardiovascular disorders, breast cancer, endometrial cancer and probable dementia.
+
+So if you read that "the FDA removed the HRT black box," that's ahead of reality. It's being removed product by product, and your product's label may or may not have changed yet. Your pharmacist can tell you which version you have. We track the full status table in our [menopause and HRT guide](/menopause-hrt/).
+
 ## What stayed the same
 
 This wasn't a blanket "it's totally risk-free" announcement. Some important pieces remain:
@@ -47,7 +65,7 @@ This wasn't a blanket "it's totally risk-free" announcement. Some important piec
 
 ## Why it matters
 
-**Less fear, more context.** For years, the boxed warning shaped conversations before they even started. Some women never asked about hormone therapy, and some were told it was too dangerous without a real look at their own situation. The updated labels give providers and patients a more balanced starting point.
+**Less fear, more context.** For years, the boxed warning shaped conversations before they even started. Some women never asked about hormone therapy, and some were told it was too dangerous without a real look at their own situation. The updated labels, as they roll out, give providers and patients a more balanced starting point.
 
 There's also been a big rise in women seeking hormone therapy. (See [menopause hormone therapy prescriptions have more than doubled](/menopause-hrt/menopause-hormone-therapy-prescriptions-doubled/).)
 
@@ -61,14 +79,15 @@ That's still a personal decision you make with your provider, based on:
 - **Whether you have a uterus**
 - **The type and form of hormone therapy**, like patches, gels or pills
 
-If hormones aren't right for you, or you'd rather not use them, there are non-hormonal options too. (See [a non-hormonal hot flash pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/).)
+If hormones aren't right for you, or you'd rather not use them, there are non-hormonal options too. (See [every hot flash medication compared](/menopause-hrt/hot-flash-medication/) and [a non-hormonal hot flash pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/).)
 
 ## The bottom line
 
-The FDA's 2025 label update removed heart disease, breast cancer and dementia language from the HRT boxed warning and dropped the "lowest dose for the shortest time" line, while keeping the endometrial cancer boxed warning for estrogen-alone products. It's less fear and more context. HRT is still a personal call with your provider based on your age, timing and history.
+In 2025 the FDA asked makers to remove heart disease, breast cancer and dementia language from the HRT boxed warning and drop the "lowest dose for the shortest time" line, while keeping the endometrial cancer boxed warning for estrogen-alone products. As of Oct 30, 2026, 9 products have the new labeling and others, like Prempro, still carry the old box. It's less fear and more context, one label at a time. HRT is still a personal call with your provider based on your age, timing and history.
 
 ## Related guides
 
+- [Menopause hormone therapy: the full guide](/menopause-hrt/)
+- [Hot flash medications compared](/menopause-hrt/hot-flash-medication/)
 - [Estradiol and memory](/menopause-hrt/estradiol-memory-brain/)
-- [Menopause & HRT hub](/menopause-hrt/)
 - [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)

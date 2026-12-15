@@ -1,7 +1,7 @@
 ---
 title: "Tadalafil Part 3: What It Does to Your Blood Pressure"
 seo_title: "Tadalafil and Blood Pressure: Nitrates, BP Meds, Alcohol"
-description: On the FDA label, tadalafil 20 mg lowered blood pressure only slightly on its own, but adds to blood pressure meds and alcohol, and never mixes with nitrates.
+description: On its FDA label, tadalafil 20 mg lowered blood pressure only slightly alone, but adds to blood pressure meds and alcohol, and never mixes with nitrates.
 slug: tadalafil-blood-pressure
 date: 2026-12-16
 topic: ed-sexual-health

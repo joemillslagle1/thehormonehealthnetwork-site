@@ -2,7 +2,7 @@
 """In-body graphics for guide pages, built in code with Pillow (never AI). Writes PNGs into content/img/.
 
     python3 tools/page_graphics.py            # rebuild all
-    python3 tools/page_graphics.py fl         # one of: fl, reta, peptides, glp1prices
+    python3 tools/page_graphics.py fl         # one of: fl, reta, peptides, glp1prices, hotflash, trtlabels, mhtlabels
 
 Every number drawn here must also appear, with its source, in the page that uses the graphic.
 """
@@ -188,9 +188,145 @@ def glp1_prices(path):
     im.save(path, optimize=True)
 
 
+def _hdr(d, w, color, kicker, title, h=160):
+    d.rectangle([0, 0, w, h], fill=color)
+    d.text((70, 34), kicker, font=F("Inter-Bold.ttf", 28), fill=(255, 255, 255))
+    d.text((70, 78), title, font=F("Fraunces-SemiBold.ttf", 44), fill=(252, 248, 244))
+
+
+def hotflash_liver(path):
+    """Hot flash medication guide: liver blood-test schedules and boxed-warning status from the FDA labels."""
+    w, h = 1600, 900
+    im = Image.new("RGB", (w, h), (250, 243, 246))
+    d = ImageDraw.Draw(im)
+    rose, ink, muted = (150, 52, 94), g.INK, (112, 100, 108)
+    _hdr(d, w, rose, "HOT FLASH MEDICINES: LIVER CHECKS ON THE FDA LABELS", "When the labels schedule liver blood tests")
+    x0, x1 = 520, w - 110
+    sx = lambda m: x0 + m * (x1 - x0) / 9
+    for m in range(0, 10):
+        xx = sx(m)
+        d.line([xx, 205, xx, 560], fill=(232, 218, 226), width=2)
+        f = F("Inter-Medium.ttf", 22)
+        s = "Start" if m == 0 else "Mo " + str(m)
+        d.text((xx - d.textlength(s, font=f) / 2, 570), s, font=f, fill=muted)
+    rows = [("Veozah (fezolinetant)", "Boxed warning: liver injury (Dec 2024)", [0, 1, 2, 3, 6, 9], (200, 70, 90), None),
+            ("Lynkuet (elinzanetant)", "No boxed warning", [0, 3], (60, 120, 160), None),
+            ("Brisdelle (paroxetine 7.5 mg)", "Boxed warning: SSRI suicidality", [], (130, 110, 170), "No routine liver tests on the label"),
+            ("Hormone therapy (estrogen)", "Not used with liver disease", [], (170, 120, 60), "Liver disease is a contraindication, not a test schedule")]
+    y = 215
+    for name, sub, pts, col, note in rows:
+        d.text((70, y + 6), name, font=F("Inter-Bold.ttf", 27), fill=ink)
+        d.text((70, y + 44), sub, font=F("Inter-Medium.ttf", 21), fill=col)
+        d.line([x0, y + 38, x1, y + 38], fill=(220, 205, 214), width=4)
+        for m in pts:
+            cx = sx(m)
+            d.ellipse([cx - 19, y + 19, cx + 19, y + 57], fill=col)
+        if note:
+            f = F("Inter-Medium.ttf", 24)
+            tw = d.textlength(note, font=f)
+            d.rounded_rectangle([x0 + 10, y + 18, x0 + 40 + tw, y + 60], radius=14, fill=(255, 255, 255), outline=col, width=2)
+            d.text((x0 + 25, y + 25), note, font=f, fill=ink)
+        y += 88
+    d.rounded_rectangle([70, 630, w - 70, 790], radius=22, fill=(255, 255, 255), outline=(226, 206, 216), width=2)
+    d.text((100, 650), "Both nonhormonal NK pills: don't start if liver enzymes or bilirubin are 2x the upper limit of normal or higher.",
+           font=F("Inter-Medium.ttf", 25), fill=ink)
+    d.text((100, 692), "Veozah: liver injury was reported within about 40 days of starting in a postmarketing case.",
+           font=F("Inter-Medium.ttf", 25), fill=ink)
+    d.text((100, 734), "No head-to-head trial compares these medicines. Which fits is a call for you and your prescriber.",
+           font=F("Inter-Bold.ttf", 25), fill=rose)
+    d.text((70, 830), "Sources: DailyMed prescribing information for Veozah, Lynkuet and Brisdelle; Prempro and Climara Pro labels (contraindications).",
+           font=F("Inter-Medium.ttf", 20), fill=muted)
+    d.text((70, 858), "Education only, not dosing or medical advice.", font=F("Inter-Medium.ttf", 20), fill=muted)
+    im.save(path, optimize=True)
+
+
+def trt_labels(path):
+    """TRT hub: 2025 testosterone label changes and the AUA hematocrit lines."""
+    w, h = 1600, 900
+    im = Image.new("RGB", (w, h), (238, 243, 249))
+    d = ImageDraw.Draw(im)
+    navy, coral, ink, muted = (37, 74, 112), (196, 84, 60), g.INK, (98, 108, 122)
+    _hdr(d, w, navy, "TESTOSTERONE LABELS IN 2025, PLUS THE HEMATOCRIT LINES", "What changed, and what didn't")
+    y = 300
+    x0, x1 = 150, w - 150
+    d.line([x0, y, x1, y], fill=ink, width=6)
+    pts = [(x0 + 60, "Feb 28, 2025", "FDA class-wide change:", "CV boxed language out,", "BP warning added to all"),
+           ((x0 + x1) / 2, "March 2025", "Jatenzo and Xyosted:", "BP boxed warnings", "removed from labels"),
+           (x1 - 60, "July 2025", "Kyzatrex and Tlando:", "BP boxed warnings", "removed from labels")]
+    for x, a, b, c, e in pts:
+        d.ellipse([x - 18, y - 18, x + 18, y + 18], fill=coral)
+        fb = F("Inter-Bold.ttf", 26)
+        d.text((x - d.textlength(a, font=fb) / 2, y - 70), a, font=fb, fill=navy)
+        for i, line in enumerate((b, c, e)):
+            f = F("Inter-Bold.ttf" if i == 0 else "Inter-Medium.ttf", 23)
+            d.text((x - d.textlength(line, font=f) / 2, y + 32 + i * 32), line, font=f, fill=ink)
+    d.rounded_rectangle([70, 455, w - 70, 545], radius=18, fill=(255, 255, 255), outline=(200, 212, 226), width=2)
+    d.text((100, 470), "Still on the labels: testosterone can raise blood pressure (a regular warning, not boxed).", font=F("Inter-Medium.ttf", 25), fill=ink)
+    d.text((100, 505), "AndroGel 1.62% keeps its boxed warning: children exposed to the gel have been virilized.", font=F("Inter-Bold.ttf", 25), fill=coral)
+    # hematocrit bar
+    d.text((70, 580), "AUA HEMATOCRIT LINES", font=F("Inter-Bold.ttf", 26), fill=navy)
+    bx0, bx1, by = 150, w - 150, 680
+    lo, hi = 40, 60
+    sx = lambda v: bx0 + (v - lo) * (bx1 - bx0) / (hi - lo)
+    d.rounded_rectangle([bx0, by - 22, sx(50), by + 22], radius=12, fill=(150, 190, 175))
+    d.rectangle([sx(50), by - 22, sx(54), by + 22], fill=(236, 190, 110))
+    d.rounded_rectangle([sx(54), by - 22, bx1, by + 22], radius=12, fill=(214, 110, 90))
+    for v in (40, 45, 50, 54, 60):
+        f = F("Inter-Bold.ttf" if v in (50, 54) else "Inter-Medium.ttf", 24)
+        s = str(v) + "%"
+        d.text((sx(v) - d.textlength(s, font=f) / 2, by + 32), s, font=f, fill=ink)
+    f = F("Inter-Medium.ttf", 22)
+    d.text((sx(50) - 330, by - 66), "Over 50% before starting: consider holding off", font=f, fill=ink)
+    d.text((sx(54) + 10, by + 70), "54% or higher on TRT: warrants action", font=f, fill=ink)
+    d.text((70, 830), "Sources: FDA class-wide labeling statement (Feb 28, 2025); DailyMed labels for Jatenzo, Xyosted, Kyzatrex, Tlando, AndroGel 1.62%;",
+           font=F("Inter-Medium.ttf", 20), fill=muted)
+    d.text((70, 858), "AUA Testosterone Deficiency guideline. Education only: your prescriber sets the plan.", font=F("Inter-Medium.ttf", 20), fill=muted)
+    im.save(path, optimize=True)
+
+
+def mht_labels(path):
+    """Menopause/HRT hub: which hormone therapy labels carry the new labeling vs the old boxed warning."""
+    w, h = 1600, 900
+    im = Image.new("RGB", (w, h), (247, 244, 238))
+    d = ImageDraw.Draw(im)
+    plum, green, red, ink, muted = (120, 52, 86), (44, 120, 96), (178, 64, 60), g.INK, (110, 104, 100)
+    _hdr(d, w, plum, "HRT BOXED WARNING: PRODUCT BY PRODUCT", "The label rewrite is still rolling out")
+    cw = (w - 70 * 2 - 40) // 2
+    lx, rx, top = 70, 70 + cw + 40, 200
+    d.rounded_rectangle([lx, top, lx + cw, 790], radius=24, fill=(255, 255, 255), outline=green, width=3)
+    d.rounded_rectangle([rx, top, rx + cw, 790], radius=24, fill=(255, 255, 255), outline=red, width=3)
+    d.text((lx + 30, top + 24), "NEW LABELING (9 PRODUCTS)", font=F("Inter-Bold.ttf", 28), fill=green)
+    d.text((lx + 30, top + 66), "FDA list, content current as of Oct 30, 2026", font=F("Inter-Medium.ttf", 22), fill=muted)
+    groups = [("Progestogen alone", "Prometrium"), ("Systemic estrogen alone", "Divigel, Cenestin, Enjuvia,"), ("", "Minivelle, Vivelle, Vivelle-Dot"),
+              ("Vaginal estrogen", "Estring"), ("Estrogen + progestogen", "Bijuva")]
+    yy = top + 120
+    for a, b in groups:
+        if a:
+            d.text((lx + 30, yy), a, font=F("Inter-Bold.ttf", 23), fill=ink)
+            yy += 34
+        d.text((lx + 50, yy), b, font=F("Fraunces-SemiBold.ttf", 32), fill=ink)
+        yy += 54
+    d.text((rx + 30, top + 24), "STILL BOXED (CHECKED DEC 14, 2026)", font=F("Inter-Bold.ttf", 28), fill=red)
+    d.text((rx + 30, top + 66), "Current DailyMed labels still show the full warning", font=F("Inter-Medium.ttf", 22), fill=muted)
+    yy = top + 130
+    for b in ("Prempro / Premphase", "Premarin vaginal cream", "Climara Pro"):
+        d.text((rx + 50, yy), b, font=F("Fraunces-SemiBold.ttf", 36), fill=ink)
+        yy += 70
+    fq = F("Inter-Medium.ttf", 22)
+    for i, line in enumerate(("Prempro's boxed warning covers cardiovascular", "disorders, breast cancer, endometrial cancer", "and probable dementia.")):
+        d.text((rx + 30, yy + 20 + i * 32), line, font=fq, fill=ink)
+    d.text((70, 820), "Other products weren't checked. Ask your pharmacist which label your exact product carries. Sources: FDA, Menopausal Hormone Therapies",
+           font=F("Inter-Medium.ttf", 20), fill=muted)
+    d.text((70, 848), "with Updated Prescribing Information; DailyMed labels for Prempro/Premphase, Premarin vaginal cream and Climara Pro.",
+           font=F("Inter-Medium.ttf", 20), fill=muted)
+    im.save(path, optimize=True)
+
+
 JOBS = {"fl": ("fl-telehealth-timeline.png", fl_timeline), "reta": ("retatrutide-head-to-head.png", reta_chart),
         "peptides": ("peptides-fda-status.png", peptides_matrix),
-        "glp1prices": ("glp1-self-pay-prices.png", glp1_prices)}
+        "glp1prices": ("glp1-self-pay-prices.png", glp1_prices),
+        "hotflash": ("hot-flash-liver-tests.png", hotflash_liver), "trtlabels": ("trt-label-changes-2025.png", trt_labels),
+        "mhtlabels": ("mht-boxed-warning-status.png", mht_labels)}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

@@ -1,7 +1,7 @@
 ---
 title: Not Every Mutation That Shows Up With Age Is Bad News: The Telomere "Rescue" Mutation Study
 seo_title: Telomere Rescue Mutations and Leukemia Risk: Hopkins Study
-description: Johns Hopkins found telomere 'rescue' mutations in blood stem cells. In people with short telomere disorders, carriers were 82% less likely to develop leukemia.
+description: Johns Hopkins found telomere 'rescue' mutations in blood stem cells. In short telomere disorders, carriers were 82% less likely to develop leukemia.
 slug: telomere-rescue
 date: 2026-12-16
 topic: longevity

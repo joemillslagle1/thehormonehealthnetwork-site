@@ -4,6 +4,8 @@ seo_title: Menopause Hormone Therapy Prescriptions Doubled: JAMA
 description: A JAMA study found monthly menopause hormone therapy prescriptions more than doubled from 2023 to 4.9 million. See what's driving the jump.
 slug: menopause-hormone-therapy-prescriptions-doubled
 date: 2026-11-27
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: menopause-hrt
 kind: News
 hero: fb_preview/2026-11-27_mht_demand_news.png
@@ -18,6 +20,8 @@ takeaways:
 sources:
 - Science News: Menopause hormone therapy demand is up (covering the JAMA study) | https://www.sciencenews.org/article/menopause-hormone-therapy-demand-up
 - FDA: Labeling changes to clarify benefit/risk considerations for menopausal hormone therapy | https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations
+- FDA: Menopausal Hormone Therapies with Updated Prescribing Information (current as of Oct 30, 2026) | https://www.fda.gov/drugs/drug-safety-and-availability/menopausal-hormone-therapies-updated-prescribing-information
+- DailyMed: PREMPRO/PREMPHASE prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd0c0836-5d23-2183-da81-9dc7f4287052
 ---
 
 **Short answer:** A JAMA study of U.S. pharmacy data found monthly menopause hormone therapy prescriptions for women 40 to 74 rose from about 2 million in 2023 to 4.9 million.
@@ -45,7 +49,7 @@ That's an interesting shift. Patches and gels are transdermal forms, absorbed th
 
 The study **only counted prescriptions**, so it **can't say why** this is happening. But it's hard to ignore the context:
 
-- **The FDA updated hormone therapy labels** in November 2025, removing heart disease, breast cancer and dementia language from the boxed warning. (See [the HRT label rewrite](/menopause-hrt/hrt-boxed-warning-update/).)
+- **The FDA asked makers to update hormone therapy labels** in November 2025, removing heart disease, breast cancer and dementia language from the boxed warning. The change is rolling out product by product: as of FDA's Oct 30, 2026 list, 9 products have the new labeling, and others, like Prempro, still carry the full boxed warning. (See [the HRT label rewrite](/menopause-hrt/hrt-boxed-warning-update/).)
 - **There's more public conversation about menopause** than ever before.
 - **More women may be asking about options** instead of being told to tough it out.
 

@@ -3,6 +3,8 @@ title: "Growth Hormone: What It Does in Adults, Low GH Signs and the Anti-Aging 
 seo_title: "Growth Hormone in Adults: Function, Low GH and Claims"
 slug: growth-hormone
 date: 2026-12-14
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: hormones
 also: peptides, longevity
 kind: Explainer
@@ -17,8 +19,13 @@ takeaways:
 - A single GH blood test usually isn't helpful because levels swing through the day. Doctors use stimulation tests and IGF-1, which is more stable.
 - The Endocrine Society says GH therapy offers benefits in body composition, exercise capacity, bone and quality of life, mostly for people with more severe GH deficiency. It's not approved for anti-aging or bodybuilding.
 - In a 26-week randomized trial of healthy adults aged 65 to 88, GH increased lean mass and cut fat, but side effects were common, including diabetes or glucose intolerance, and the authors said GH use in the elderly should be confined to controlled studies.
+- A systematic review of GH in healthy older adults concluded that "GH cannot be recommended as an antiaging therapy." Federal law (21 U.S.C. 333(e)) makes distributing HGH for unauthorized uses a crime punishable by up to 5 years in prison, or 10 if a minor is involved.
 sources:
 - MedlinePlus: Growth Hormone Tests | https://medlineplus.gov/lab-tests/growth-hormone-tests/
+- 21 U.S.C. 333(e): Prohibited distribution of human growth hormone (Cornell LII) | https://www.law.cornell.edu/uscode/text/21/333
+- FDA Import Alert 66-71: Detention without physical examination of unapproved human growth hormone (revised Apr 7, 2026) | https://www.accessdata.fda.gov/CMS_IA/importalert_204.html
+- Liu et al., Ann Intern Med 2007: Systematic review, the safety and efficacy of growth hormone in the healthy elderly | https://pubmed.ncbi.nlm.nih.gov/17227934/
+- Rudman et al., N Engl J Med 1990: Effects of human growth hormone in men over 60 years old | https://pubmed.ncbi.nlm.nih.gov/2355952/
 - Mayo Clinic: Human growth hormone (HGH): Does it slow aging? | https://www.mayoclinic.org/healthy-lifestyle/healthy-aging/in-depth/growth-hormone/art-20045735
 - Molitch et al., J Clin Endocrinol Metab 2011: Evaluation and treatment of adult growth hormone deficiency, an Endocrine Society clinical practice guideline | https://pubmed.ncbi.nlm.nih.gov/21602453/
 - Blackman et al., JAMA 2002: Growth hormone and sex steroid administration in healthy aged women and men, a randomized controlled trial | https://pubmed.ncbi.nlm.nih.gov/12425705/
@@ -37,7 +44,7 @@ According to MedlinePlus, GH (also called human growth hormone or somatotropin) 
 - **In children,** GH plays a major role in bone growth, muscle mass development and height.
 - **In adults,** MedlinePlus says GH affects bone and muscle health.
 
-The Mayo Clinic adds a point that matters for the anti-aging pitch: after puberty, the pituitary gradually makes less GH over time. That slowdown is what triggered interest in lab-made HGH as an anti-aging treatment.
+The Mayo Clinic adds a point that matters for the anti-aging pitch: after puberty, the pituitary gradually makes less GH over time. That slowdown is what triggered interest in lab-made HGH as an anti-aging treatment, helped along by a small 1990 study we cover below.
 
 ## How GH works: the IGF-1 link
 
@@ -49,12 +56,12 @@ That's why a plain GH blood test usually isn't useful. MedlinePlus says a standa
 
 ## Adult growth hormone deficiency
 
-Mayo Clinic says that in some adults the pituitary doesn't make enough GH, and that this is different from the expected decline with age. The causes it lists:
+In some adults the pituitary doesn't make enough GH. That's a medical condition, different from the expected decline with age. The Genotropin label describes adult GH deficiency as coming from:
 
-- A noncancerous tumor on the pituitary (pituitary adenoma)
-- Pituitary surgery
-- Radiation therapy to the brain or pituitary
-- Brain damage from an accident or sports injury
+- Pituitary or hypothalamic disease, such as a tumor
+- Surgery
+- Radiation therapy
+- Trauma, such as a head injury
 - Childhood GH deficiency that persists into adulthood
 
 The Endocrine Society's guideline says the same: GH deficiency can persist from childhood or be newly acquired.
@@ -77,11 +84,11 @@ The opposite problem is rare. In adults, too much GH causes **acromegaly**, whic
 | **Test used** | GH stimulation test (plus IGF-1) | GH suppression test (glucose drink) plus IGF-1 |
 | **Treatment** | GH replacement for people who qualify | Tumor treatment: surgery, radiation or medicine |
 
-*Sources: MedlinePlus Growth Hormone Tests; Mayo Clinic; Endocrine Society guideline.*
+*Sources: MedlinePlus Growth Hormone Tests; Genotropin prescribing information; Endocrine Society guideline.*
 
 ## What GH therapy is approved for
 
-The FDA label for Genotropin (a somatropin) is a good example. It lists pediatric uses (growth failure from GH deficiency and several other conditions) and, for adults, replacement of endogenous GH in people with adult-onset GH deficiency from pituitary or hypothalamic disease, surgery, radiation or trauma, or childhood-onset deficiency. The label says confirming adult GH deficiency generally involves a provocative test, with two exceptions (multiple pituitary hormone deficiencies from organic disease, and congenital or genetic GH deficiency). Mayo Clinic adds that HGH is also approved for adults with serious weight loss and muscle wasting due to HIV or AIDS.
+The FDA label for Genotropin (a somatropin) is a good example. It lists pediatric uses (growth failure from GH deficiency and several other conditions) and, for adults, replacement of endogenous GH in people with adult-onset GH deficiency from pituitary or hypothalamic disease, surgery, radiation or trauma, or childhood-onset deficiency. The label says confirming adult GH deficiency generally involves a provocative test, with two exceptions (multiple pituitary hormone deficiencies from organic disease, and congenital or genetic GH deficiency). FDA's Import Alert 66-71 (revised Apr 7, 2026) sums up the approved adult uses of HGH as adult-onset or childhood-onset GH deficiency, and short bowel syndrome in patients receiving specialized nutritional support.
 
 For adults with GH deficiency, the Endocrine Society says GH therapy offers benefits in body composition, exercise capacity, skeletal integrity and quality of life, is most likely to help those with more severe deficiency, and carries low risks when dosing is individualized. The decision to treat requires "thoughtful clinical judgment." This is the one group where GH has a solid medical role.
 
@@ -89,7 +96,9 @@ For adults with GH deficiency, the Endocrine Society says GH therapy offers bene
 
 Here's where the marketing runs ahead of the science.
 
-**Mayo Clinic's summary:** there's little research to suggest HGH helps otherwise healthy adults regain youth and energy, and HGH may raise the risk of other conditions. Experts recommend against it for aging. In healthy older adults, it appears to increase muscle mass and lower body fat, but the muscle gain doesn't lead to strength gains. Mayo adds that in the United States it's illegal to use HGH for a condition the FDA hasn't approved, including muscle building and anti-aging.
+**Where the hype started.** In 1990, a small NEJM study gave GH to men over 60 for 6 months. Lean body mass rose 8.8% and fat tissue fell 14.4%, with a 1.6% rise in lumbar spine bone density. The skin-thickness change (7.1%) wasn't statistically significant, and hip and forearm bone density didn't change. Small and short, but it launched decades of anti-aging marketing.
+
+**The systematic review.** Liu and colleagues (Annals of Internal Medicine, 2007) pooled 18 study populations with 220 GH-treated healthy older adults (average age 69, about 27 weeks of treatment). GH cut fat mass by 2.1 kg and added 2.1 kg of lean mass, but body weight and bone density didn't change. GH users were significantly more likely to get **soft tissue swelling, joint pain, carpal tunnel syndrome and breast enlargement in men**, and somewhat more likely to develop diabetes or impaired fasting glucose. The authors' conclusion: **"GH cannot be recommended as an antiaging therapy."**
 
 **The key trial.** In a 26-week randomized, double-blind, placebo-controlled trial published in JAMA, 131 healthy adults aged 65 to 88 (57 women, 74 men) got GH, sex steroids, both or placebo.
 
@@ -101,7 +110,13 @@ Here's where the marketing runs ahead of the science.
 
 **For athletes.** A systematic review of 27 study samples in young, fit people (303 received GH) found lean body mass increased by 2.1 kg, but strength and exercise capacity didn't seem to improve, and GH recipients more often had soft-tissue swelling and fatigue. The authors concluded that claims GH enhances physical performance aren't supported by the scientific literature.
 
-Mayo lists the possible side effects in healthy adults: carpal tunnel syndrome, high blood sugar, type 2 diabetes, swelling, joint and muscle pain, enlarged breasts in men and a possibly higher risk of certain cancers. It also notes that studies in healthy older adults have been small and short, so long-term effects are unknown.
+On long-term safety, FDA's Import Alert 66-71 says that "among the possible long-term side effects of HGH is an increased risk of cancer," and that nerve pain and elevated cholesterol and glucose levels have also been reported. Most studies in healthy older adults have been small and short, so long-term effects in that group aren't well measured.
+
+## Is HGH legal for anti-aging?
+
+Not in the way clinics sometimes imply. Federal law, **21 U.S.C. 333(e)**, makes it a crime to knowingly distribute HGH, or possess it with intent to distribute, for any use in humans other than treating a disease or recognized medical condition where that use has been authorized by the Secretary of Health and Human Services, and on a physician's order. The penalty is **up to 5 years in prison, or up to 10 years if the offense involves someone under 18.** The law defines HGH as somatrem, somatropin or an analogue of either.
+
+FDA's Import Alert 66-71 spells out what isn't authorized: "The Secretary of HHS has not authorized, for example, any HGH use for anti-aging, bodybuilding, or athletic enhancement." It also notes that some pharmacies promote compounded HGH for anti-aging, and it lets FDA detain shipments of unapproved HGH at the border. This is general information, not legal advice.
 
 ## What about GH peptides and "boosters"?
 
@@ -119,9 +134,9 @@ We don't have a trial in our sources showing a specific lifestyle habit raises G
 
 **How is growth hormone tested?** Usually with a stimulation test (and IGF-1), not a single GH blood draw, because GH levels swing through the day.
 
-**Does HGH slow aging?** There's little evidence it does. Mayo Clinic says experts recommend against using it to treat aging, and a randomized trial in healthy adults 65 to 88 found frequent side effects, including diabetes or glucose intolerance.
+**Does HGH slow aging?** There's little evidence it does. A systematic review of healthy older adults concluded that "GH cannot be recommended as an antiaging therapy," and a randomized trial in healthy adults 65 to 88 found frequent side effects, including diabetes or glucose intolerance.
 
-**Is HGH legal for anti-aging?** Mayo Clinic says that in the United States it's illegal to use HGH for a condition the FDA hasn't approved, which includes muscle building and anti-aging.
+**Is HGH legal for anti-aging?** No. Under 21 U.S.C. 333(e), distributing HGH for uses HHS hasn't authorized is a federal crime punishable by up to 5 years (10 if a minor is involved), and FDA says HHS has not authorized any HGH use for anti-aging, bodybuilding or athletic enhancement.
 
 **Does HGH build muscle?** In studies it increases lean body mass, but not clearly strength or exercise capacity.
 

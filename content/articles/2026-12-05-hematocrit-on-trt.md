@@ -4,7 +4,8 @@ seo_title: Hematocrit on TRT: Why It Rises & the 54% Line
 description: Testosterone raises hematocrit. Learn why it happens, how injections, gels and pellets differ, the 54% line and what to do about a high result.
 slug: hematocrit-on-trt
 date: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-14
+reviewed: 2026-12-14
 topic: labs-testing
 also: testosterone-trt
 kind: Guide
@@ -28,6 +29,9 @@ sources:
 - Ohlander, Varghese & Pastuszak, Sex Med Rev 2018: Erythrocytosis Following Testosterone Therapy | https://pubmed.ncbi.nlm.nih.gov/28526632/
 - Ohlander et al. 2018 full text (PMC) | https://pmc.ncbi.nlm.nih.gov/articles/PMC5690890/
 - Lincoff et al., N Engl J Med 2023: Cardiovascular Safety of Testosterone-Replacement Therapy (TRAVERSE) | https://pubmed.ncbi.nlm.nih.gov/37326322/
+- AUA: Evaluation and Management of Testosterone Deficiency guideline | https://www.auanet.org/Documents/Guidelines/PDF/Testosterone%20Website%20Final(0).pdf
+- DailyMed: XYOSTED (testosterone enanthate) injection prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a3d204c-be26-49e0-8599-0ac12a272e81
+- DailyMed: JATENZO (testosterone undecanoate) capsules prescribing information | https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed7b5d41-7475-4c10-99b9-b62b3434ae60
 ---
 
 **Does testosterone raise hematocrit?** Yes. Testosterone raises hematocrit, the share of your blood made up of red blood cells, and the Endocrine Society calls erythrocytosis (a hematocrit above **54%** on treatment) the most frequent adverse event in testosterone trials. It also lists a hematocrit above 48% before treatment as a reason for caution. The rise depends on dose and delivery method, and it's a reason to monitor, not to panic.
@@ -88,6 +92,15 @@ The AndroGel 1.62% label lines up: **"Check hematocrit prior to initiating treat
 - The guideline defines erythrocytosis on testosterone as a **hematocrit above 54%.**
 - Its monitoring plan includes **measuring serum testosterone and hematocrit.**
 - The AndroGel label adds timing: it would be appropriate to **re-check hematocrit 3 to 6 months after starting, then annually**, and **"If hematocrit becomes elevated, stop therapy until hematocrit decreases to an acceptable concentration."**
+
+### The AUA's lines: 50% and 54%
+
+The American Urological Association's testosterone deficiency guideline draws its own two lines:
+
+- **Before starting:** "If the Hct exceeds 50%, clinicians should consider withholding testosterone therapy."
+- **On treatment:** "a Hct ≥54% warrants intervention."
+
+The AUA also recommends measuring hemoglobin and hematocrit before starting therapy. Several product labels add their own timing: Xyosted and Jatenzo say to check hematocrit about every 3 months. More on the labels and the 2025 label changes in our [TRT guide](/testosterone-trt/).
 
 ### Why your clinic's number might differ
 
@@ -184,6 +197,7 @@ If your hematocrit comes back high, here's a calm, practical way to think about 
 - Hematocrit is the share of your blood that's red cells. Testosterone raises it, and it's the most common adverse event in testosterone trials.
 - The rise tracks **dose and blood levels**, and it's **bigger in older men.**
 - **Endocrine Society lines:** caution before starting above **48%** (50% at high altitude); erythrocytosis on treatment means **above 54%.** Other groups use 52% to 55%.
+- **AUA lines:** consider holding off on starting above **50%**; **54% or higher** on treatment warrants intervention.
 - **Injections tend to raise it more** than gels or pellets. Even gels raised the odds versus placebo in trials.
 - The guideline plan is **evaluate, hold, restart lower**, with therapeutic phlebotomy also listed as effective.
 - Nobody knows the exact hematocrit where clot or heart risk jumps, which is exactly why it's monitored.
