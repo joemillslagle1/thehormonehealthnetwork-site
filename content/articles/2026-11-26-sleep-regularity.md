@@ -84,3 +84,4 @@ In nearly 61,000 adults tracked with wrist devices, the most regular sleepers ha
 - [Low-dose naltrexone](/sleep-energy-recovery/low-dose-naltrexone-ldn/)
 - [Sleep, energy & recovery hub](/sleep-energy-recovery/)
 - [Melatonin: what the hormone does and when timing matters](/hormones/melatonin/)
+- [Magnesium for sleep: what the trials show](/vitamins-iv-supplements/magnesium-for-sleep/)

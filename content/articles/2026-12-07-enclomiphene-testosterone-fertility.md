@@ -176,3 +176,4 @@ If you're weighing testosterone options and fertility matters to you, talk to a 
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
 - [Which TRT option fits me](/tools/trt-options/)
 - [Hematocrit on TRT](/labs-testing/hematocrit-on-trt/)
+- [FDA proposes leaving enclomiphene off the 503A bulks list (Dec 2026)](/peptides/fda-503a-bulks-list-proposed-rule/)
