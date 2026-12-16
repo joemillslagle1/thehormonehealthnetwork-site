@@ -66,3 +66,4 @@ This is a genuinely big policy shift for peptides, and it may open the door to s
 - [Peptides hub](/peptides/)
 - [GHK-Cu copper peptide](/skin-aesthetics/ghk-cu-copper-peptide/)
 - [Teriparatide for bone](/peptides/teriparatide-bone-building-peptide/)
+- [FDA's Dec 2026 503A bulks list proposal: which peptides were left off](/peptides/fda-503a-bulks-list-proposed-rule/)

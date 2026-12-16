@@ -1,0 +1,50 @@
+1. Alzheimers Dement. 2026 Dec;22(12):e72067. doi: 10.1002/alz.72067.
+
+Menopausal hormone therapy at age 45 to 60 years old, future dementia or 
+cognitive decline: Systematic review and meta-analysis.
+
+Law SYR(1), Mukadam N(1)(2), Pourhadi N(3)(4), Chaudry A(5), Shiakalli A(6), Rai 
+U(6), Livingston G(1)(2).
+
+Author information:
+(1)Division of Psychiatry, University College London, London, UK.
+(2)North London NHS Foundation Trust, London, UK.
+(3)Danish Dementia Research Centre, Department of Neurology, Copenhagen 
+University Hospital, Rigshospitalet, Copenhagen, Denmark.
+(4)Department of Neurology, Bispebjerg Hospital, Copenhagen, Denmark.
+(5)Queen Square Institute of Neurology, University College London, London, UK.
+(6)Division of Psychiatry, University College London Hospital, London, UK.
+
+The effect of menopausal hormone therapy (MHT) initiated around menopause on 
+future dementia or cognitive decline risk is unclear. We aimed to examine and 
+synthesize this evidence. We searched electronic databases from inception to 
+08/09/2026. Included studies measured dementia or cognitive decline at follow-up 
+in women initiating systemic MHT between ages 45 and 60 or within 5 years of 
+menopause, versus placebo or no MHT. We assessed bias using Risk of Bias 2 
+(RoB-2) and Risk Of Bias In Non-randomized Studies-of Interventions, Version 2 
+(ROBINS I-V2) and measured certainty of results using GRADE. 13/6,539 papers 
+fulfilled inclusion criteria, totaling 353,711 participants (298,611 in women 
+with a uterus). Women with a uterus initiating MHT around the age of menopause 
+versus placebo or no MHT had a pooled hazard ratio (HR) = 1.04 (95% confidence 
+interval [CI] 0.87, 1.23; N = 187,396; I2 = 95.7%) for all-cause dementia, and 
+1.08 (0.97, 1.21; N = 250,870; I2 = 84.5%) for Alzheimer's disease (AD). Results 
+were similar when including women without a uterus. Results for cognitive 
+decline were variable. Studies of cognitive decline followed up in person, 
+rather than using health records, had lower follow-up rates, possibly 
+attenuating MHT and control groups differences, particularly when rates varied 
+between groups. Moderate-certainty evidence suggests no clear association 
+between initiating MHT around menopause and dementia or AD risk. We had greater 
+analytic power than other studies as authors sent unpublished data from six 
+studies retrieved in our search. There is no evidence that MHT initiated around 
+menopause prevents dementia and it should not be prescribed for this. There are 
+few high-quality studies, so further research would inform recommendations.
+
+© 2026 The Author(s). Alzheimer's & Dementia published by Wiley Periodicals LLC 
+on behalf of Alzheimer's Association.
+
+DOI: 10.1002/alz.72067
+PMCID: PMC13845717
+PMID: 43150906 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflicts of 
+interest. Author disclosures are available in the Supporting Information.

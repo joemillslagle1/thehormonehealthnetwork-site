@@ -104,7 +104,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `trt-sex-life-traverse`
 
 ### 4. "Food Noise" on GLP-1s: What People Mean, and What Researchers Are Measuring
-- status: open
+- status: published (Dec 15, 2026, America/New_York; PR #15) — file: content/articles/2026-12-15-glp1-food-noise.md — https://thehormonehealthnetwork.com/glp1-weight-loss/glp1-food-noise/ (Jovanovic 2026, PMID 42926667, is still a Research Square preprint, so it was not cited; peer-reviewed sources used instead, including Dhurandhar 2025, Diktas 2025 FNQ, Hayashi & Masterson 2026 and Arnaut 2026)
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto

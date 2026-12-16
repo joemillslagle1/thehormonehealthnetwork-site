@@ -137,11 +137,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: Oxytocin: The 'Love Hormone' Explained (Childbirth, Bonding and What's Hype)
   - kw: oxytocin function; what is oxytocin; how to increase oxytocin
   - link: —
-- **H-adrenaline** | status: open | seq: 17 | release: 2026-12-16 | type: hormone-profile | url: `/hormones/adrenaline/`
+- **H-adrenaline** | status: used | seq: 17 | release: 2026-12-16 | type: hormone-profile | url: `/hormones/adrenaline/`
+  - used: content/articles/2026-12-16-adrenaline.md -> https://thehormonehealthnetwork.com/hormones/adrenaline/ (2026-12-16)
   - title: Adrenaline (Epinephrine): The Fight-or-Flight Hormone and How It Differs From Cortisol
   - kw: adrenaline function; what does adrenaline do; adrenaline vs cortisol
   - link: —
-- **H-dhea** | status: open | seq: 18 | release: 2026-12-16 | type: hormone-profile | url: `/hormones/dhea/`
+- **H-dhea** | status: used | seq: 18 | release: 2026-12-16 | type: hormone-profile | url: `/hormones/dhea/`
+  - used: content/articles/2026-12-16-dhea.md -> https://thehormonehealthnetwork.com/hormones/dhea/ (2026-12-16)
   - title: DHEA and DHEA-S: What They Are, Testing, and the Supplement Question
   - kw: what is DHEA; DHEA-S levels; DHEA supplement
   - link: biomarker_series_queue item DHEA-sulfate

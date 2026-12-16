@@ -92,3 +92,4 @@ In a meta-analysis of 15 studies with about 47,000 adults, taking more steps per
 - [Longevity hub](/longevity/)
 - [Whole-body MRI guide](/longevity/whole-body-mri-guide/)
 - [Rapamycin PEARL trial](/longevity/rapamycin-pearl-trial/)
+- [Walking and hiking for hormones and healthy aging](/longevity/walking-hiking-hormones-healthy-aging/)

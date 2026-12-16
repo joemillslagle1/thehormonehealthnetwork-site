@@ -1,0 +1,50 @@
+1. J Affect Disord. 2024 Jul 15;357:126-133. doi: 10.1016/j.jad.2024.04.041. Epub
+ 2024 Apr 18.
+
+The risk of depression in the menopausal stages: A systematic review and 
+meta-analysis.
+
+Badawy Y(1), Spector A(2), Li Z(1), Desai R(1).
+
+Author information:
+(1)Department of Clinical Health Psychology, University College London, 1-19 
+Torrington Place, London WC1E 7HB, United Kingdom of Great Britain and Northern 
+Ireland.
+(2)Department of Clinical Health Psychology, University College London, 1-19 
+Torrington Place, London WC1E 7HB, United Kingdom of Great Britain and Northern 
+Ireland. Electronic address: a.spector@ucl.ac.uk.
+
+INTRODUCTION: For many women, menopause transition can be a period of emotional 
+and physical changes, with different menopausal stages associated with varied 
+risk for depressive symptoms and diagnosis. This review aimed to conduct a 
+systematic review and meta-analyses to provide an estimate for the risk of 
+developing a) clinical depression and b) depressive symptoms at different 
+menopausal stages.
+METHODS: We searched Medline, PsycInfo, Embase and Web of Science from inception 
+to July 2023. Seventeen prospective cohort studies with a total of 16061 women 
+were included in the review, and risk of bias was assessed using the Quality in 
+Prognosis Studies tool (QUIPS). Seven papers with a total of 9141 participants 
+were included in meta-analyses, using random effects models and pooled odds 
+ratios (OR) calculated for depressive symptoms and diagnoses.
+RESULTS: Perimenopausal women were found to be at a significantly higher risk 
+for depressive symptoms and diagnoses, compared to premenopausal women 
+(OR = 1.40; 95 % CI: 1.21; 1.61, p < .001). We did not find a significantly 
+increased risk for depressive symptoms or diagnoses in post-menopausal, compared 
+to pre-menopausal women.
+LIMITATIONS: Studies used different criteria to classify the menopausal stages 
+and different measures for depression, which may have contributed to the 
+heterogeneity seen in some models. We were unable to include a model that 
+compared peri to post-menopause, due to a lack of longitudinal studies comparing 
+the two stages.
+CONCLUSIONS: The risk of depression in perimenopause, shown in an ethnically 
+diverse sample; highlights the clinical need for screening and support in this 
+potentially vulnerable group.
+
+Copyright © 2024 University College London (UCL). Published by Elsevier B.V. All 
+rights reserved.
+
+DOI: 10.1016/j.jad.2024.04.041
+PMID: 38642901 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest Nothing to 
+declare.

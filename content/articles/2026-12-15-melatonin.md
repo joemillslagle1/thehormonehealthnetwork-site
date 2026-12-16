@@ -167,3 +167,4 @@ Melatonin is your body's "it's night" signal, and it's a fascinating hormone. As
 - [Sleep regularity may matter more than sleep length](/sleep-energy-recovery/sleep-regularity-longevity/)
 - [Earlier bedtime and weight loss](/sleep-energy-recovery/earlier-bedtime-weight-loss/)
 - [Menopause insomnia and CBT-I](/menopause-hrt/menopause-insomnia-cbt-i/)
+- [Magnesium for sleep: what the trials show](/vitamins-iv-supplements/magnesium-for-sleep/)
