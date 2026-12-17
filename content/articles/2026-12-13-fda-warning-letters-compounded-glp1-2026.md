@@ -104,3 +104,7 @@ Compounded peptides have their own rules; see our [HHS peptide compounding expla
 ## Bottom line
 
 FDA's message to telehealth GLP-1 sellers is consistent: don't imply FDA approval, registration or proof that doesn't exist, and don't hide who actually compounds the drug. For you, that means reading GLP-1 marketing with a skeptical eye and talking with a licensed clinician about what's right for you, whether that's a brand product, a compounded one or neither.
+
+## Related guides
+
+- [GLP-1 microdosing: what the evidence says](/glp1-weight-loss/glp1-microdosing/)

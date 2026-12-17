@@ -76,7 +76,16 @@ This is the part most of our readers care about. Here's FDA's reasoning, summari
 
 ## Enclomiphene, L-theanine, choline chloride and ATTM
 
-**Enclomiphene citrate** is the one TRT-curious guys will notice. FDA wrote that while studies may show it raises testosterone along with LH and FSH, "it is unclear whether increasing testosterone concentrations alone in men with secondary hypogonadism equates to clinical effectiveness," and that trials "did not demonstrate that enclomiphene citrate provides clinically meaningful improvement in symptoms or signs of hypogonadism." We cover the fertility angle in our [enclomiphene guide](/testosterone-trt/enclomiphene-testosterone-fertility/).
+> **Enclomiphene status as of Dec 16, 2026**
+>
+> - Enclomiphene is **not FDA-approved** for any use.
+> - On Dec 15, 2026, FDA proposed **not** to add enclomiphene citrate to the 503A bulks list. It's a proposal, not a ban or a final rule.
+> - For now, enclomiphene citrate is still in **Category 1** (under evaluation) on FDA's nominated 503A list updated May 14, 2026.
+> - Comments are open until **Feb 16, 2027**. A final rule would take effect 30 days after it's published.
+>
+> Full details: [Enclomiphene FDA status](/testosterone-trt/enclomiphene-fda-status/).
+
+**Enclomiphene citrate** is the one TRT-curious guys will notice. FDA wrote that while studies may show it raises testosterone along with LH and FSH, "it is unclear whether increasing testosterone concentrations alone in men with secondary hypogonadism equates to clinical effectiveness," and that trials "did not demonstrate that enclomiphene citrate provides clinically meaningful improvement in symptoms or signs of hypogonadism." We cover the fertility angle in our [enclomiphene guide](/testosterone-trt/enclomiphene-testosterone-fertility/), and the approval history, compounding status and timeline in [Enclomiphene FDA status](/testosterone-trt/enclomiphene-fda-status/).
 
 **L-theanine:** FDA said oral use appears generally well tolerated, but there were no studies for the topical or injectable routes that were nominated, and it found a lack of evidence of effectiveness. **Choline chloride:** FDA noted it's most often used in compounded injectables for weight loss, based on advertising, and couldn't find clinical evidence it works for fatty liver not caused by choline deficiency. **ATTM:** FDA cited liver toxicity and bone marrow suppression concerns and approved alternatives for Wilson's disease.
 

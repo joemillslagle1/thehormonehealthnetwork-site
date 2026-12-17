@@ -86,3 +86,4 @@ In a 12-week trial published in Science, a daily three-fiber blend lowered andro
 - [Thyroid & metabolism hub](/thyroid-metabolism/)
 - [Hormones: the complete guide](/hormones/)
 - [Order your own blood work](/labs-testing/order-your-own-blood-work/)
+- [PCOS is now PMOS: what the new name means](/thyroid-metabolism/pcos-renamed-pmos/)

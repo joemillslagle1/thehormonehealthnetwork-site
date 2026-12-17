@@ -73,4 +73,5 @@ LDN is a familiar drug at an unfamiliar dose, and the idea that it may calm infl
 - [Menopause insomnia CBT-I](/menopause-hrt/menopause-insomnia-cbt-i/)
 - [Modafinil vs caffeine](/sleep-energy-recovery/modafinil-vs-caffeine/)
 - [Sleep regularity and longevity](/sleep-energy-recovery/sleep-regularity-longevity/)
+- [LDN for weight loss, depression, fibromyalgia and long COVID](/sleep-energy-recovery/ldn-weight-loss-depression/)
 - [Sleep, energy & recovery](/sleep-energy-recovery/)

@@ -138,3 +138,7 @@ Don't wait on a quiz result if you notice any of these:
 ## Bottom line
 
 "Hormone imbalance" is a starting question, not an answer. The useful next step is figuring out which hormone, if any, is involved, with the right test at the right time, and then treating that specific problem with a clinician. Fatigue alone won't tell you. Your symptom pattern, your history and a properly timed lab will.
+
+## Related guides
+
+- [PCOS is now PMOS: what the new name means](/thyroid-metabolism/pcos-renamed-pmos/)
