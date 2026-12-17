@@ -90,3 +90,4 @@ In a 40-week trial, adding resistance training to tirzepatide didn't change how 
 - [DEXA scan guide](/labs-testing/dexa-body-composition-scan/)
 - [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
 - [GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/)
+- [Losing fat or muscle on a GLP-1?](/glp1-weight-loss/glp1-fat-vs-muscle-loss/)

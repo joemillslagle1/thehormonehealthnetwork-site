@@ -144,4 +144,5 @@ Retatrutide is the most-watched drug in weight loss for a reason: three receptor
 ## Related guides
 
 - [GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/)
+- [GLP-1 vs "GLP-3": what the names mean](/glp1-weight-loss/glp-3-vs-glp-1/)
 - [GLP-1s & weight loss](/glp1-weight-loss/)

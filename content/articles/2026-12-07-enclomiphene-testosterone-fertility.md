@@ -6,6 +6,7 @@ slug: enclomiphene-testosterone-fertility
 date: 2026-12-07
 topic: testosterone-trt
 also: ed-sexual-health
+updated: 2026-12-16
 kind: Guide
 hero: hhn-site-graphics/2026-12-07_enclomiphene-testosterone-fertility.png
 hero_alt: Graphic comparing testosterone gel and enclomiphene on testosterone, LH and FSH, and sperm counts, titled Enclomiphene Explained
@@ -124,7 +125,7 @@ Because there's no FDA-approved enclomiphene product, **FDA's compounding rules*
 * At a **June 8, 2022** advisory committee meeting, **FDA proposed that enclomiphene citrate NOT be included.** The committee voted **4 yes, 8 no**, with several "no" voters citing a **lack of clinical efficacy evidence.** A committee vote is advice, not a final rule.
 * On FDA's list **updated May 14, 2026**, enclomiphene citrate sits in **Category 1, "Bulk Drug Substances Under Evaluation."** FDA says it **"does not intend to take action against a compounder"** using Category 1 substances, **"provided that the conditions described in the guidance document are met."**
 
-So: **Category 1 is enforcement discretion while FDA evaluates, not approval.** That status can change. We're not pointing you to any seller or pharmacy, branded or compounded. That's a conversation for you and a licensed prescriber.
+So: **Category 1 is enforcement discretion while FDA evaluates, not approval.** That status can change. On Dec 15, 2026, FDA proposed not to add enclomiphene citrate to the 503A bulks list; see [Enclomiphene FDA status](/testosterone-trt/enclomiphene-fda-status/). We're not pointing you to any seller or pharmacy, branded or compounded. That's a conversation for you and a licensed prescriber.
 
 ## 6. How it's different from TRT and from "T boosters"
 
@@ -176,4 +177,5 @@ If you're weighing testosterone options and fertility matters to you, talk to a 
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
 - [Which TRT option fits me](/tools/trt-options/)
 - [Hematocrit on TRT](/labs-testing/hematocrit-on-trt/)
+- [Enclomiphene FDA status (Dec 2026)](/testosterone-trt/enclomiphene-fda-status/)
 - [FDA proposes leaving enclomiphene off the 503A bulks list (Dec 2026)](/peptides/fda-503a-bulks-list-proposed-rule/)

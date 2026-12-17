@@ -147,12 +147,14 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: DHEA and DHEA-S: What They Are, Testing, and the Supplement Question
   - kw: what is DHEA; DHEA-S levels; DHEA supplement
   - link: biomarker_series_queue item DHEA-sulfate
-- **G-hypothalamus** | status: open | seq: 19 | release: 2026-12-17 | type: gland | url: `/glands/hypothalamus/`
+- **G-hypothalamus** | status: used | seq: 19 | release: 2026-12-17 | type: gland | url: `/glands/hypothalamus/`
+  - used: content/articles/2026-12-17-hypothalamus.md -> https://thehormonehealthnetwork.com/glands/hypothalamus/ (2026-12-17)
   - title: Hypothalamus: Location, Hormones, Function and What Can Go Wrong
   - kw: hypothalamus gland function; hypothalamus hormones
   - link: its hormone profiles; relevant conditions
   - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
-- **G-pituitary** | status: open | seq: 20 | release: 2026-12-17 | type: gland | url: `/glands/pituitary/`
+- **G-pituitary** | status: used | seq: 20 | release: 2026-12-17 | type: gland | url: `/glands/pituitary/`
+  - used: content/articles/2026-12-17-pituitary.md -> https://thehormonehealthnetwork.com/glands/pituitary/ (2026-12-17)
   - title: Pituitary: Location, Hormones, Function and What Can Go Wrong
   - kw: pituitary gland function; pituitary hormones
   - link: its hormone profiles; relevant conditions

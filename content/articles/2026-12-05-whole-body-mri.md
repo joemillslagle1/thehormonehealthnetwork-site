@@ -255,3 +255,4 @@ A whole-body MRI can be a fascinating peek inside, and for some high-risk people
 - [DEXA scan guide](/labs-testing/dexa-body-composition-scan/)
 - [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)
 - [Order your own blood work](/labs-testing/order-your-own-blood-work/)
+- [Longevity scan costs](/longevity/longevity-scan-costs/)
