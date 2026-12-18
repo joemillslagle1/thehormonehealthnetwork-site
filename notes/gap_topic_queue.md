@@ -128,7 +128,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `tirzepatide-weight-maintenance`
 
 ### 5. Are You Losing Fat or Muscle on a GLP-1? The Numbers, and What Helps
-- status: open
+- status: published (Dec 17, 2026, America/New_York; PR #17) — file: content/articles/2026-12-17-glp1-fat-vs-muscle-loss.md — https://thehormonehealthnetwork.com/glp1-weight-loss/glp1-fat-vs-muscle-loss/ (Karakasis 2025, Look 2025 [Lilly-funded, disclosed], Lundgren 2021, Mozaffarian 2025, Nature Medicine 2026 tirzepatide lifting trial)
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto
