@@ -159,12 +159,14 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: pituitary gland function; pituitary hormones
   - link: its hormone profiles; relevant conditions
   - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
-- **G-thyroid** | status: open | seq: 21 | release: 2026-12-18 | type: gland | url: `/glands/thyroid/`
+- **G-thyroid** | status: used | seq: 21 | release: 2026-12-18 | type: gland | url: `/glands/thyroid/`
+  - used: content/articles/2026-12-18-thyroid.md -> https://thehormonehealthnetwork.com/glands/thyroid/ (2026-12-18)
   - title: Thyroid: Location, Hormones, Function and What Can Go Wrong
   - kw: thyroid gland function; thyroid hormones
   - link: its hormone profiles; relevant conditions
   - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
-- **G-adrenals** | status: open | seq: 22 | release: 2026-12-18 | type: gland | url: `/glands/adrenals/`
+- **G-adrenals** | status: used | seq: 22 | release: 2026-12-18 | type: gland | url: `/glands/adrenals/`
+  - used: content/articles/2026-12-18-adrenals.md -> https://thehormonehealthnetwork.com/glands/adrenals/ (2026-12-18)
   - title: Adrenals: Location, Hormones, Function and What Can Go Wrong
   - kw: adrenals gland function; adrenals hormones
   - link: its hormone profiles; relevant conditions
