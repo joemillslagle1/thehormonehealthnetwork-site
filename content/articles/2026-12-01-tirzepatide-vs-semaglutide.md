@@ -100,3 +100,4 @@ In SURMOUNT-5, tirzepatide (Zepbound) led to about 20.2% weight loss over 72 wee
 - [GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/)
 - [GLP-1s & weight loss](/glp1-weight-loss/)
 - [GLP-1 receptor gene variants](/glp1-weight-loss/glp1-receptor-gene-variants/)
+- [GLP-1s, birth control and pregnancy](/glp1-weight-loss/glp1-birth-control-pregnancy/)

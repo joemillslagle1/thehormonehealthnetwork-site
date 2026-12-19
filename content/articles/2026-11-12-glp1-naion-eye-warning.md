@@ -65,3 +65,4 @@ The new label warning is about a rare side effect, roughly 6.4 versus 3.8 cases 
 - [GLP-1s & weight loss](/glp1-weight-loss/)
 - [Zepbound vs Wegovy](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/)
 - [Retatrutide explained](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
+- [GLP-1s, birth control and pregnancy](/glp1-weight-loss/glp1-birth-control-pregnancy/)

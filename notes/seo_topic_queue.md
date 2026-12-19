@@ -171,7 +171,8 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: adrenals gland function; adrenals hormones
   - link: its hormone profiles; relevant conditions
   - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
-- **G-pancreas** | status: open | seq: 23 | release: 2026-12-19 | type: gland | url: `/glands/pancreas/`
+- **G-pancreas** | status: used | seq: 23 | release: 2026-12-19 | type: gland | url: `/glands/pancreas/`
+  - used: content/articles/2026-12-19-pancreas.md -> https://thehormonehealthnetwork.com/glands/pancreas/ (2026-12-19)
   - title: Pancreas: Location, Hormones, Function and What Can Go Wrong
   - kw: pancreas gland function; pancreas hormones
   - link: its hormone profiles; relevant conditions
