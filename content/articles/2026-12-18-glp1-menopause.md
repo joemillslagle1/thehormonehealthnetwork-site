@@ -82,7 +82,7 @@ Novo's release notes that hormonal changes during the menopause transition, espe
 - Whatever approach you use, it's worth protecting muscle along the way. See [protecting muscle on tirzepatide](/glp1-weight-loss/tirzepatide-strength-training/).
 - Talk with a licensed provider about whether a GLP-1 fits your health and stage of life.
 
-Related reading: [menopause and belly fat](/menopause-hrt/menopause-belly-fat/), [Zepbound vs Wegovy in SURMOUNT-5](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/), and [BMI and perimenopause symptoms](/menopause-hrt/perimenopause-bmi-symptoms/).
+Related reading: [menopause and belly fat](/menopause-hrt/menopause-belly-fat/), [Zepbound vs Wegovy in SURMOUNT-5](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/), [BMI and perimenopause symptoms](/menopause-hrt/perimenopause-bmi-symptoms/), and [GLP-1s, birth control and pregnancy](/glp1-weight-loss/glp1-birth-control-pregnancy/).
 
 ## The bottom line
 

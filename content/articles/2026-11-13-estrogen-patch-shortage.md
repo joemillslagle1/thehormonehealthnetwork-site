@@ -66,3 +66,4 @@ The estrogen patch shortage is real and widespread, and it's being driven by mor
 - [FDA boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
 - [Menopause & HRT hub](/menopause-hrt/)
 - [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)
+- [Estrogen patch vs pill: blood clot risk](/menopause-hrt/transdermal-vs-oral-estrogen-clot-risk/)

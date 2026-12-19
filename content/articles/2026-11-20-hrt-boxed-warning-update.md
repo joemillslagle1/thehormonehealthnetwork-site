@@ -91,3 +91,4 @@ In 2025 the FDA asked makers to remove heart disease, breast cancer and dementia
 - [Hot flash medications compared](/menopause-hrt/hot-flash-medication/)
 - [Estradiol and memory](/menopause-hrt/estradiol-memory-brain/)
 - [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
+- [Estrogen patch vs pill: blood clot risk](/menopause-hrt/transdermal-vs-oral-estrogen-clot-risk/)
