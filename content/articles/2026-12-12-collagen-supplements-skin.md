@@ -162,3 +162,4 @@ Collagen supplements are a great example of why you have to look under the hood 
 - [Tretinoin and collagen: the anti-aging ingredient with receipts](/skin-aesthetics/tretinoin-retinoids-collagen/)
 - [GHK-Cu copper peptide](/skin-aesthetics/ghk-cu-copper-peptide/)
 - [Protein per meal](/strength-nutrition/protein-per-meal-older-adults/)
+- [Vitamin C serums: what the skin research supports](/skin-aesthetics/vitamin-c-serum-skin/)

@@ -180,3 +180,8 @@ No. Vaginal creams, tablets and rings are mainly used for vaginal symptoms such 
 Estrogen patch vs pill isn't just about convenience. In the BMJ 2019 study of more than 80,000 women with VTE, oral HRT was linked to higher clot risk while transdermal HRT was not, and NICE guidelines recommend considering transdermal rather than oral HRT for people at increased clot risk. The evidence is mostly observational, and no form is risk-free, so talk with a qualified clinician about which option fits your health history and symptoms.
 
 *This article is for educational purposes only and is not personal medical advice. Always discuss hormone therapy choices with a qualified healthcare provider.*
+
+## Related guides
+
+- [Micronized progesterone vs medroxyprogesterone in menopause hormone therapy](/menopause-hrt/micronized-progesterone-vs-medroxyprogesterone/)
+- [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)

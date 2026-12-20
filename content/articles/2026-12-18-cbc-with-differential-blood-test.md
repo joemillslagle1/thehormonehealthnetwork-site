@@ -112,7 +112,7 @@ A CBC rarely lives on an island. Clinicians read it alongside:
 
 - **[Ferritin and iron studies](/labs-testing/ferritin-iron-hormone-labs/):** Explains low MCV/anemia or checks iron depletion from blood donations.
 - **[Total and free testosterone](/labs-testing/total-free-testosterone-blood-test/):** Core pairing for baseline and ongoing TRT safety monitoring.
-- **Comprehensive metabolic panel (CMP) and [hs-CRP](/labs-testing/hs-crp-test/):** Helps separate kidney, liver or systemic inflammatory drivers when WBC, platelets or red cells are off.
+- **[Comprehensive metabolic panel (CMP)](/labs-testing/comprehensive-metabolic-panel/) and [hs-CRP](/labs-testing/hs-crp-test/):** Helps separate kidney, liver or systemic inflammatory drivers when WBC, platelets or red cells are off.
 - **[Thyroid panel](/labs-testing/thyroid-panel-self-order/):** Hypothyroidism can contribute to anemia and macrocytosis.
 
 If you are ordering your own routine bloodwork to take to your clinician, see our overview of [how to order your own blood work](/labs-testing/order-your-own-blood-work/) and [labs before and on TRT](/labs-testing/labs-before-and-on-trt/).

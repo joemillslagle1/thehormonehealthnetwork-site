@@ -179,3 +179,4 @@ The "collagen" claim on most skincare is marketing. Tretinoin is the exception w
 - [Menopause & HRT hub](/menopause-hrt/)
 - [Peptides hub](/peptides/)
 - [Daily sunscreen and skin aging](/skin-aesthetics/daily-sunscreen-skin-aging/)
+- [Vitamin C serums: what the skin research supports](/skin-aesthetics/vitamin-c-serum-skin/)

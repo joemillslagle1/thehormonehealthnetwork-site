@@ -189,7 +189,8 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: (see title)
   - link: every article in that hub; sister hubs
   - note: Rendered above the card grid on the existing hub.
-- **S-fatigue** | status: open | seq: 26 | release: 2026-12-20 | type: symptom | url: `/symptoms/fatigue/`
+- **S-fatigue** | status: used | seq: 26 | release: 2026-12-20 | type: symptom | url: `/symptoms/fatigue/`
+  - used: content/articles/2026-12-20-fatigue.md -> https://thehormonehealthnetwork.com/symptoms/fatigue/ (2026-12-20)
   - title: Fatigue: Which Hormones Can Be Behind It (and What Else Could Be)
   - kw: fatigue hormone imbalance; fatigue causes; what hormone causes fatigue
   - link: hormone profiles named on the page; lab tests; symptom explorer tool

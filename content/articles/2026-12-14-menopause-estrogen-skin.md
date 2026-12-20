@@ -133,3 +133,4 @@ Your skin isn't imagining it. Falling estrogen is a plausible part of the story,
 - [Collagen supplements for skin](/skin-aesthetics/collagen-supplements-skin/)
 - [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
 - [Menopause belly fat](/menopause-hrt/menopause-belly-fat/)
+- [Vitamin C serums: what the skin research supports](/skin-aesthetics/vitamin-c-serum-skin/)

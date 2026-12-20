@@ -154,7 +154,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `tirzepatide-weight-maintenance`
 
 ### 6. What Happens When You Stop a GLP-1
-- status: open
+- status: published (Dec 19, 2026, America/New_York; PR #20) — file: content/articles/2026-12-19-what-happens-when-you-stop-glp1.md — https://thehormonehealthnetwork.com/glp1-weight-loss/what-happens-when-you-stop-glp1/
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto
