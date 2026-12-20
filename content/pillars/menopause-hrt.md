@@ -12,7 +12,7 @@ takeaways:
 - The Menopause Society says hormone therapy "remains the most effective treatment" for hot flashes and genitourinary symptoms and prevents bone loss and fracture.
 - For women under 60 or within 10 years of menopause without contraindications, it calls the benefit-risk ratio favorable. Starting later looks less favorable because absolute risks of heart disease, stroke, blood clots and dementia are higher.
 - In November 2025, FDA asked makers to remove heart disease, breast cancer and dementia language from the boxed warning. It's happening product by product: 9 products had the new labeling on FDA's Oct 30, 2026 list, and labels like Prempro, Premarin vaginal cream and Climara Pro still carry the full boxed warning.
-- If you have a uterus, estrogen generally needs a progestogen to protect the uterine lining. Without a uterus, you don't need one.
+- If you have a uterus, estrogen generally needs a progestogen to protect the uterine lining. Without a uterus, you don't need one. See [micronized progesterone vs medroxyprogesterone](/menopause-hrt/micronized-progesterone-vs-medroxyprogesterone/).
 - Women with breast cancer, past blood clots, stroke or heart attack, liver disease or unexplained vaginal bleeding generally can't use it.
 sources:
 - The 2022 hormone therapy position statement of The North American Menopause Society, Menopause 2022 | https://pubmed.ncbi.nlm.nih.gov/35797481/

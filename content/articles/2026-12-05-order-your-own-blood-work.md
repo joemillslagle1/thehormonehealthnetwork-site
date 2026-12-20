@@ -162,3 +162,4 @@ Ordering your own labs is a handy way to get data faster and sometimes cheaper, 
 - [Lab range lookup](/tools/lab-ranges/)
 - [Coronary calcium score guide](/labs-testing/coronary-calcium-score-guide/)
 - [Labs & testing hub](/labs-testing/)
+- [Comprehensive metabolic panel (CMP): what the 14 results mean](/labs-testing/comprehensive-metabolic-panel/)

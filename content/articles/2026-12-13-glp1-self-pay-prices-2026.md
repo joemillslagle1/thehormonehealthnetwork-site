@@ -111,3 +111,4 @@ Brand GLP-1 cash prices in December 2026 start at $149 a month for the lowest pi
 - [State Medicaid GLP-1 coverage in 2026: CA, NC, PA, SC and WI](/glp1-weight-loss/state-medicaid-glp1-coverage-2026/)
 - [Medicare GLP-1 Bridge: who qualifies](/glp1-weight-loss/medicare-glp-1-bridge/)
 - [GLP-1 microdosing: what the evidence says](/glp1-weight-loss/glp1-microdosing/)
+- [Generic semaglutide in Canada, not the US: what FDA says about importing](/glp1-weight-loss/generic-semaglutide-canada-us-importation/)

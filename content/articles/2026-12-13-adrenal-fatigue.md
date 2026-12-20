@@ -88,3 +88,7 @@ The review's point is that the research doesn't support "adrenal fatigue" as a d
 ## The bottom line
 
 A systematic review of 58 studies found conflicting results from the cortisol tests used to assess "adrenal fatigue" and concluded there is no substantiation that it's an actual medical condition. Being tired is real, though, and the better move is a proper workup with your provider.
+
+## Related guides
+
+- [Fatigue: which hormones can be behind it (and what else could be)](/symptoms/fatigue/)

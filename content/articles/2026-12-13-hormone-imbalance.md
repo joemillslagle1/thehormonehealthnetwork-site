@@ -142,3 +142,4 @@ Don't wait on a quiz result if you notice any of these:
 ## Related guides
 
 - [PCOS is now PMOS: what the new name means](/thyroid-metabolism/pcos-renamed-pmos/)
+- [Fatigue: which hormones can be behind it (and what else could be)](/symptoms/fatigue/)

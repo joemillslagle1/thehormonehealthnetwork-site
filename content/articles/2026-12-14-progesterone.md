@@ -183,3 +183,4 @@ Progesterone is the second-half-of-the-cycle hormone that prepares the uterus, s
 - [Perimenopause starts earlier than you think](/menopause-hrt/perimenopause-starts-earlier/)
 - [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
 - [Oxytocin: the "love hormone" explained](/hormones/oxytocin/)
+- [Micronized progesterone vs medroxyprogesterone in menopause hormone therapy](/menopause-hrt/micronized-progesterone-vs-medroxyprogesterone/)

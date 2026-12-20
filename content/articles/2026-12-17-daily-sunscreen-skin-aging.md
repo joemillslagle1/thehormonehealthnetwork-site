@@ -157,3 +157,4 @@ The most boring skin habit also has some of the best evidence. In a 4.5-year ran
 - [Collagen supplements for skin](/skin-aesthetics/collagen-supplements-skin/)
 - [Menopause and your skin](/skin-aesthetics/menopause-estrogen-skin/)
 - [GHK-Cu copper peptide](/skin-aesthetics/ghk-cu-copper-peptide/)
+- [Vitamin C serums: what the skin research supports](/skin-aesthetics/vitamin-c-serum-skin/)

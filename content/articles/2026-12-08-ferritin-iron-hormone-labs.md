@@ -196,3 +196,4 @@ Ferritin is a useful, sometimes confusing lab. It shows how much iron you've got
 - [Order your own blood work](/labs-testing/order-your-own-blood-work/)
 - [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
 - [ApoB and Lp(a) tests](/labs-testing/apob-lp-a-guide/)
+- [Fatigue: which hormones can be behind it (and what else could be)](/symptoms/fatigue/)

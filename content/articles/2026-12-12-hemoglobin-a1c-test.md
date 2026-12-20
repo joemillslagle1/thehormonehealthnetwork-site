@@ -189,3 +189,4 @@ A1C is the easiest blood sugar marker to get and one of the most useful, as long
 - [A1c, fasting insulin and HOMA-IR](/labs-testing/a1c-fasting-insulin-homa-ir/)
 - [Ferritin and iron on hormone labs](/labs-testing/ferritin-iron-hormone-labs/)
 - [Lab range lookup](/tools/lab-ranges/)
+- [Comprehensive metabolic panel (CMP): what the 14 results mean](/labs-testing/comprehensive-metabolic-panel/)

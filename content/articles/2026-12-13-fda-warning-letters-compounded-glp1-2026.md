@@ -108,3 +108,4 @@ FDA's message to telehealth GLP-1 sellers is consistent: don't imply FDA approva
 ## Related guides
 
 - [GLP-1 microdosing: what the evidence says](/glp1-weight-loss/glp1-microdosing/)
+- [Generic semaglutide in Canada, not the US: what FDA says about importing](/glp1-weight-loss/generic-semaglutide-canada-us-importation/)
