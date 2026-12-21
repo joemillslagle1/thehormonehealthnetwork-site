@@ -1,7 +1,7 @@
 ---
 title: Levothyroxine at Bedtime vs Morning: What a Randomized Trial Found
-seo_title: Levothyroxine at Bedtime vs Morning: Trial Results
-description: In a crossover trial of 90 people, bedtime levothyroxine lowered TSH by 1.25 mIU/L more than morning dosing, with no change in quality of life.
+seo_title: Can You Take Levothyroxine at Bedtime? What a Trial Found
+description: Yes, bedtime dosing is an option to discuss with your provider. In a 90-person trial it lowered TSH 1.25 mIU/L vs morning, with no change in quality of life.
 slug: levothyroxine-bedtime
 date: 2026-12-13
 topic: thyroid-metabolism
