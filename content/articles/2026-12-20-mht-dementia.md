@@ -57,7 +57,7 @@ In their words: "There is no evidence that MHT initiated around menopause preven
 - **It's not about symptom relief.** HRT is used for hot flashes, sleep disruption and other menopause symptoms, and this study didn't look at those benefits.
 - **Some of the statistics were messy.** The studies varied a lot from each other (high heterogeneity), which is common when you combine trials and observational studies.
 
-If you want the broader brain picture, we covered estrogen and memory research in [estradiol, memory and the brain](/menopause-hrt/estradiol-memory-brain/), and the FDA label changes in [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/).
+If you want the broader brain picture, we covered estrogen and memory research in [estradiol, memory and the brain](/menopause-hrt/estradiol-memory-brain/), and the FDA label changes in [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/). For how age and timing affect safety more broadly, see [is HRT safe after 60 or 65?](/menopause-hrt/is-hrt-safe-after-60/)
 
 ## Practical takeaways
 

@@ -39,7 +39,7 @@ For 20 years, hormone therapy had the scariest reputation in women's health. A l
 The Menopause Society's 2022 position statement says hormone therapy "remains the most effective treatment for vasomotor symptoms (VMS) and the genitourinary syndrome of menopause and has been shown to prevent bone loss and fracture."
 
 - **Hot flashes and night sweats** (vasomotor symptoms). See [how long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/) and [all hot flash medications compared](/menopause-hrt/hot-flash-medication/).
-- **Vaginal dryness and urinary symptoms** (genitourinary syndrome of menopause). When over-the-counter products don't help, the statement points to low-dose vaginal estrogen or other prescription options. Related: [estrogen and UTIs](/menopause-hrt/estrogen-uti/).
+- **Vaginal dryness and urinary symptoms** (genitourinary syndrome of menopause). When over-the-counter products don't help, the statement points to low-dose vaginal estrogen or other prescription options. Related: [estrogen and UTIs](/menopause-hrt/estrogen-uti/). For how estriol differs from estradiol and what FDA listings show, see [estriol explained](/menopause-hrt/estriol-vs-estradiol/).
 - **Bone loss prevention.** Prempro's label lists prevention of postmenopausal osteoporosis. Climara Pro's label says women using it only for bone should first consider non-estrogen medicines.
 
 ## Timing matters: the "under 60 or within 10 years" rule

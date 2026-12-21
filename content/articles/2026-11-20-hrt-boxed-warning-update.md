@@ -69,6 +69,8 @@ This wasn't a blanket "it's totally risk-free" announcement. Some important piec
 
 There's also been a big rise in women seeking hormone therapy. (See [menopause hormone therapy prescriptions have more than doubled](/menopause-hrt/menopause-hormone-therapy-prescriptions-doubled/).)
 
+Age and timing raise a separate question: is it about starting HRT later, or continuing therapy you began earlier? We break that down in [is HRT safe after 60 or 65?](/menopause-hrt/is-hrt-safe-after-60/)
+
 ## Is HRT right for you?
 
 That's still a personal decision you make with your provider, based on:

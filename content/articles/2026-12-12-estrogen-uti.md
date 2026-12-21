@@ -72,7 +72,7 @@ The treatment also increased the presence of immune cells that help fight infect
 
 The researchers say the findings provide new insight into how estrogen helps protect the bladder and support further investigation of targeted estrogen delivery as a potential **non-antibiotic** strategy for preventing recurrent UTIs. They could lead to new approaches to prevention, particularly in postmenopausal women.
 
-If you deal with recurring UTIs, talk with your provider about what's known and what options fit you. More on the menopause transition: [when perimenopause starts](/menopause-hrt/perimenopause-starts-earlier/), [menopause and belly fat](/menopause-hrt/menopause-belly-fat/), and our [list of hormones and what each one does](/hormones/list/).
+If you deal with recurring UTIs, talk with your provider about what's known and what options fit you. One estrogen studied for this is estriol: see [estriol explained](/menopause-hrt/estriol-vs-estradiol/) for a randomized trial of an ultra-low-dose estriol vaginal gel. More on the menopause transition: [when perimenopause starts](/menopause-hrt/perimenopause-starts-earlier/), [menopause and belly fat](/menopause-hrt/menopause-belly-fat/), and our [list of hormones and what each one does](/hormones/list/).
 
 ## The bottom line
 
