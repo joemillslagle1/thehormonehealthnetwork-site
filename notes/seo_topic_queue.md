@@ -195,22 +195,26 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: fatigue hormone imbalance; fatigue causes; what hormone causes fatigue
   - link: hormone profiles named on the page; lab tests; symptom explorer tool
   - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
-- **S-hot-flashes** | status: open | seq: 27 | release: 2026-12-21 | type: symptom | url: `/symptoms/hot-flashes/`
+- **S-hot-flashes** | status: used | seq: 27 | release: 2026-12-21 | type: symptom | url: `/symptoms/hot-flashes/`
+  - used: content/articles/2026-12-21-hot-flashes.md -> https://thehormonehealthnetwork.com/symptoms/hot-flashes/ (2026-12-21)
   - title: Hot Flashes: Which Hormones Can Be Behind It (and What Else Could Be)
   - kw: hot flashes hormone imbalance; hot flashes causes; what hormone causes hot flashes
   - link: hormone profiles named on the page; lab tests; symptom explorer tool
   - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
-- **S-low-libido** | status: open | seq: 28 | release: 2026-12-21 | type: symptom | url: `/symptoms/low-libido/`
+- **S-low-libido** | status: used | seq: 28 | release: 2026-12-21 | type: symptom | url: `/symptoms/low-libido/`
+  - used: content/articles/2026-12-21-low-libido.md -> https://thehormonehealthnetwork.com/symptoms/low-libido/ (2026-12-21)
   - title: Low Libido: Which Hormones Can Be Behind It (and What Else Could Be)
   - kw: low libido hormone imbalance; low libido causes; what hormone causes low libido
   - link: hormone profiles named on the page; lab tests; symptom explorer tool
   - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
-- **S-weight-gain** | status: open | seq: 29 | release: 2026-12-22 | type: symptom | url: `/symptoms/weight-gain/`
+- **S-weight-gain** | status: used | seq: 29 | release: 2026-12-22 | type: symptom | url: `/symptoms/weight-gain/`
+  - used: content/articles/2026-12-22-weight-gain.md -> https://thehormonehealthnetwork.com/symptoms/weight-gain/ (2026-12-22)
   - title: Weight Gain: Which Hormones Can Be Behind It (and What Else Could Be)
   - kw: weight gain hormone imbalance; weight gain causes; what hormone causes weight gain
   - link: hormone profiles named on the page; lab tests; symptom explorer tool
   - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
-- **S-irregular-periods** | status: open | seq: 30 | release: 2026-12-22 | type: symptom | url: `/symptoms/irregular-periods/`
+- **S-irregular-periods** | status: used | seq: 30 | release: 2026-12-22 | type: symptom | url: `/symptoms/irregular-periods/`
+  - used: content/articles/2026-12-22-irregular-periods.md -> https://thehormonehealthnetwork.com/symptoms/irregular-periods/ (2026-12-22)
   - title: Irregular Periods: Which Hormones Can Be Behind It (and What Else Could Be)
   - kw: irregular periods hormone imbalance; irregular periods causes; what hormone causes irregular periods
   - link: hormone profiles named on the page; lab tests; symptom explorer tool

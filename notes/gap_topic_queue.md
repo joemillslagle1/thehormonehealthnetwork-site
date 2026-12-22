@@ -178,7 +178,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `tirzepatide-vs-semaglutide-surmount-5`
 
 ### 7. The GLP-1 Pill: How Oral Semaglutide and Orforglipron Differ From the Shots
-- status: open
+- status: published (Dec 21, 2026, America/New_York; PR #22) — file: content/articles/2026-12-21-glp1-pill-oral-semaglutide-orforglipron.md — https://thehormonehealthnetwork.com/glp1-weight-loss/glp1-pill-oral-semaglutide-orforglipron/
 - note (Dec 12, 2026): prices for the Wegovy pill and Foundayo now live in /glp1-weight-loss/glp1-self-pay-prices-2026/ (ships Dec 13). When this article is written, link there for cost instead of repeating prices.
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
