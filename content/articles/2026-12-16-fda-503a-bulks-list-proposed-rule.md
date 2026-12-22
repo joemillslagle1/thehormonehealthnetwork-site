@@ -118,3 +118,5 @@ This new FDA rule is a different track. It's a formal rulemaking about the bulks
 ## Bottom line
 
 FDA wants oral melatonin and oral 5-HTP on the 503A bulks list, and it wants 17 others, including CJC-1295, ipamorelin, thymosin alpha-1, kisspeptin-10, AOD-9604, ibutamoren and enclomiphene, left off, mostly over thin effectiveness data and safety questions. It's still a proposal, it runs separately from the HHS six-peptide policy, and the final word comes after the comment period closes. Talk to your healthcare provider before making any change to a medication or compounded product.
+
+For how state-licensed compounding differs from gray-market online vials labeled "for research use only," see our guide on [2026 FDA warning letters for research-use-only peptides and retatrutide](/peptides/gray-market-research-peptides-fda-warnings/).

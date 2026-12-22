@@ -87,3 +87,5 @@ We explained the GLP-1 and NAION issue in [GLP-1s and NAION](/glp1-weight-loss/g
 ## Bottom line
 
 Foundayo is now FDA-approved for both type 2 diabetes and weight management, as a once-daily pill. The trials showed meaningful A1C drops, and the side effects and warnings look like the rest of the GLP-1 class. Talk with your healthcare provider about whether it makes sense for you.
+
+For broader clinical context on how diabetes and obesity guidelines position GLP-1 therapies in 2027, see our breakdown of the [ADA Standards of Care in Diabetes—2027](/glp1-weight-loss/ada-standards-of-care-2027-glp1/).
