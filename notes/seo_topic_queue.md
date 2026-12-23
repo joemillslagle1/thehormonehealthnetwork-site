@@ -219,12 +219,14 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: irregular periods hormone imbalance; irregular periods causes; what hormone causes irregular periods
   - link: hormone profiles named on the page; lab tests; symptom explorer tool
   - note: Template: top non-hormonal causes first (honesty), then hormones, then labs to ask about, then red flags. Never imply diagnosis.
-- **L-menstrual-cycle-hormones** | status: open | seq: 31 | release: 2026-12-23 | type: life-stage | url: `/life-stages/menstrual-cycle-hormones/`
+- **L-menstrual-cycle-hormones** | status: used | seq: 31 | release: 2026-12-23 | type: life-stage | url: `/life-stages/menstrual-cycle-hormones/`
+  - used: content/articles/2026-12-23-menstrual-cycle-hormones.md -> https://thehormonehealthnetwork.com/life-stages/menstrual-cycle-hormones/ (2026-12-23)
   - title: Menstrual Cycle Hormones: What Changes and What's Normal
   - kw: menstrual cycle hormones; hormones menstrual cycle hormones
   - link: relevant hub guides, hormone profiles
   - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
-- **L-perimenopause-symptoms** | status: open | seq: 32 | release: 2026-12-23 | type: life-stage | url: `/life-stages/perimenopause-symptoms/`
+- **L-perimenopause-symptoms** | status: used | seq: 32 | release: 2026-12-23 | type: life-stage | url: `/life-stages/perimenopause-symptoms/`
+  - used: content/articles/2026-12-23-perimenopause-symptoms.md -> https://thehormonehealthnetwork.com/life-stages/perimenopause-symptoms/ (2026-12-23)
   - title: Perimenopause Symptoms: What Changes and What's Normal
   - kw: perimenopause symptoms; hormones perimenopause symptoms
   - link: relevant hub guides, hormone profiles

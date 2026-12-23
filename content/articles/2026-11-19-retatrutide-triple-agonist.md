@@ -115,7 +115,7 @@ Lilly Cardiometabolic Health president Kenneth Custer said in a statement that t
 - **Don't buy gray-market "retatrutide."** The FDA says it can't be compounded, and unapproved products can be mislabeled, contaminated or dosed wrong.
 - **Approved options already work.** Semaglutide and tirzepatide have strong data and are available with a prescription.
 - **Protect your muscle** on any of these drugs. Strength training and enough protein matter. (See [tirzepatide plus lifting](/glp1-weight-loss/tirzepatide-strength-training/).)
-- **Ask about trials.** If you want access to newer drugs, a clinical trial is the legitimate way in.
+- **Ask about trials.** If you want access to newer drugs, a clinical trial is the legitimate way in. For another glucagon-pathway drug with full Phase 3 weight-loss and heart-safety data, see our guide to [survodutide's Phase 3 SYNCHRONIZE trials](/glp1-weight-loss/survodutide-phase-3-trials/).
 
 ## FAQ
 
