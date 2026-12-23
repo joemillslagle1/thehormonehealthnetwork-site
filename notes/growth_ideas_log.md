@@ -31,3 +31,18 @@ Data: Search Console Nov 21–Dec 20, 2026 (query+page, dataState=all), plus the
 Rules for all: official, PubMed, guideline or FDA sources only; dated figures; no invented data; no Ignite, no GetBloodWorx, no millslaglemethod.com links, no "medically reviewed" claims; politically neutral; no new outside links.
 Decisions for Joe: none (no spend, no new outside links, no direction change).
 Delivery note: this routine run has no tool to message the Research bot directly; the request is handed to H.I.E Bot's main chat to relay (non-urgent).
+
+## 2026-12-23 (Wed) — weekly site scout from Research
+Brief: /workspace/seo-aeo-briefs/market-scout/2026-12-23-scout.md. Recommendations only. Nothing drafted for publishing and nothing published; Joe has not approved these changes.
+
+Corrections applied when logging:
+- Levothyroxine bedtime title and description are already live (Joe approved Dec 21; PR #23): "Can You Take Levothyroxine at Bedtime? What a Trial Found". Do not treat the rewrite as pending or deferred. Watch click-through over the next couple of weeks.
+- Do not add a named reviewer. The site bars "medically reviewed" claims unless a real reviewer exists. Use a dated sources block instead.
+
+Logged recommendations, awaiting Joe:
+1. /ed-sexual-health/ already lists /ed-sexual-health/hormone-therapy-for-erectile-dysfunction/ as a card. The scout wants a short answer on when hormone therapy matters for ED, with a descriptive anchor. Also a short OTC answer block on /menopause-hrt/hot-flash-medication/.
+2. Upgrade the direct-answer block on /labs-testing/estradiol-sensitive-test-men-women/ using /workspace/seo-aeo-briefs/thehormonehealthnetwork/data-packs/estradiol-levels-by-age.md. "normal estradiol levels by age" around position 12.
+3. Refresh /peptides/hhs-compounding-six-peptides/ only after the final policy text is read. Federal Register doc 2026-26219 filed Dec 22, 2026; hhs.gov policy PDF returned 403, so what changed is UNVERIFIED.
+4. Hormone-peptides page, intent distinct from the /peptides/ hub and from the live /peptides/what-are-peptides/ (published Dec 23). Check overlap before any build.
+5. Later: HH-N042 MenoMEC and HH-N043 GLP-1 plateaus. Verify the 2027-dated GLP-1 citation before using it. Keep diagnosing the impression drop since Dec 14; Dec 28 recheck still planned. Dec 21 URL Inspection showed sampled pages indexed.
+New topics, volume not available: HH-N042, HH-N043, HH-N044 migraines in perimenopause and menopause, HH-N045 sleep apnea, low testosterone and ED, HH-N047 nonhormonal menopause options beyond hot flashes. HH-N046 progesterone-only HRT held until its source is read beyond the title.

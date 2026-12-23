@@ -205,7 +205,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `glp1-naion-eye-warning`
 
 ### 8. What Are Peptides, Really? A Plain-English Map of GLP-1s, Tesamorelin, and the Gray Area
-- status: open
+- status: published (Dec 23, 2026, America/New_York; PR #25) — file: content/articles/2026-12-23-what-are-peptides.md — https://thehormonehealthnetwork.com/peptides/what-are-peptides/
 - topic: peptides
 - kind: Guide/Explainer
 - graphic: auto
