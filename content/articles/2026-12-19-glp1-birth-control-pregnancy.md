@@ -112,7 +112,7 @@ The 2026 *Maturitas* review looked at whether tirzepatide's delayed gastric empt
 - Because the effect on gastric emptying is greatest after the first dose and diminishes with continued treatment, any risk would be concentrated during starting and dose increases.
 - Whether tirzepatide meaningfully changes how well oral progestogens work is **untested**: biologically plausible, but unproven.
 
-So this is a reasonable question to raise with your clinician, especially if you use oral progesterone with hormone therapy, but it isn't a proven interaction. If you're weighing hormone therapy options in menopause, our guide to [Wegovy and weight loss across menopause stages](/glp1-weight-loss/wegovy-menopause-weight-loss/) covers related research.
+So this is a reasonable question to raise with your clinician, especially if you use oral progesterone with hormone therapy, but it isn't a proven interaction. For a full deep dive on oral progestogen absorption, endometrial protection, and co-prescribing guidance, see our guide to [taking GLP-1 medications and menopause HRT together](/menopause-hrt/glp1-and-hrt-together/) (and our look at [Wegovy and weight loss across menopause stages](/glp1-weight-loss/wegovy-menopause-weight-loss/)).
 
 ## Frequently asked questions
 
