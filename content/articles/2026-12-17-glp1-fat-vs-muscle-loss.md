@@ -92,6 +92,8 @@ If some lean loss comes with weight loss, can you push back on it? The studies s
 
 Neither trial proves you'll keep every ounce of muscle. But both point the same way: moving, and especially lifting, changes what kind of weight you lose.
 
+Some men also wonder whether adding testosterone therapy would protect muscle on a GLP-1. A November 2026 systematic review found that idea unsupported; see [GLP-1 medications and TRT together in men](/testosterone-trt/glp1-and-trt-together-men/).
+
 ## 5. Protein and the rest of the plan
 
 In 2025, four groups (the American College of Lifestyle Medicine, the American Society for Nutrition, the Obesity Medicine Association and The Obesity Society) published a **joint advisory on nutrition for people on GLP-1s** (Mozaffarian et al., *American Journal of Clinical Nutrition*).
@@ -165,3 +167,4 @@ GLP-1 drugs mostly take off fat, but about a quarter of the weight lost in trial
 - [DEXA body composition scan](/labs-testing/dexa-body-composition-scan/)
 - [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
 - [Tirzepatide and weight maintenance](/glp1-weight-loss/tirzepatide-weight-maintenance/)
+- [GLP-1 medications and TRT together in men](/testosterone-trt/glp1-and-trt-together-men/)

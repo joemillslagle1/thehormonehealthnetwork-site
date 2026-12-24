@@ -67,6 +67,7 @@ If you're on tirzepatide or another GLP-1, a few practical points:
 - **Build habits while the medication helps.** The appetite quieting from GLP-1s is a window to lock in protein, movement and sleep habits that help long term.
 - **Protect your muscle.** Strength training during weight loss helps preserve lean mass and strength. (See [tirzepatide plus lifting](/glp1-weight-loss/tirzepatide-strength-training/).)
 - **Expect it to take effort.** Maintenance is its own phase with its own plan.
+- **Know the real-world odds of staying on.** In everyday care, many people stop tirzepatide within a year or two. See [real-world tirzepatide weight loss vs. clinical trials](/glp1-weight-loss/real-world-tirzepatide-weight-loss-persistence/).
 
 ## The bottom line
 

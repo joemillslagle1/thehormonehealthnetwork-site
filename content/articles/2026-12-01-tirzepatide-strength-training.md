@@ -81,6 +81,8 @@ If you're on a GLP-1 medication:
 
 And if you're comparing medications, see [tirzepatide vs semaglutide head-to-head](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/) and [what happens when you stop tirzepatide](/glp1-weight-loss/tirzepatide-weight-maintenance/).
 
+Men sometimes ask about adding testosterone therapy to protect muscle instead. The evidence for that is thin so far; see [GLP-1 medications and TRT together in men](/testosterone-trt/glp1-and-trt-together-men/).
+
 ## The bottom line
 
 In a 40-week trial, adding resistance training to tirzepatide didn't change how much weight or fat people lost. But it reduced lean mass loss by about 1 kg and turned strength losses into strength gains. The shot handles the scale. The weights protect your muscle and strength.
