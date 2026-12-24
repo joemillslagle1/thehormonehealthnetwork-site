@@ -231,12 +231,14 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: perimenopause symptoms; hormones perimenopause symptoms
   - link: relevant hub guides, hormone profiles
   - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
-- **L-male-hormones-aging** | status: open | seq: 33 | release: 2026-12-24 | type: life-stage | url: `/life-stages/male-hormones-aging/`
+- **L-male-hormones-aging** | status: used | seq: 33 | release: 2026-12-24 | type: life-stage | url: `/life-stages/male-hormones-aging/`
+  - used: content/articles/2026-12-24-male-hormones-aging.md -> https://thehormonehealthnetwork.com/life-stages/male-hormones-aging/ (2026-12-24)
   - title: Male Hormones Aging: What Changes and What's Normal
   - kw: male hormones aging; hormones male hormones aging
   - link: relevant hub guides, hormone profiles
   - note: Menstrual cycle page: include an original Pillow cycle chart (FSH, LH, estradiol, progesterone across 28 days).
-- **X-sleep-and-hormones** | status: open | seq: 34 | release: 2026-12-24 | type: lifestyle | url: `/hormones/sleep-and-hormones/`
+- **X-sleep-and-hormones** | status: used | seq: 34 | release: 2026-12-24 | type: lifestyle | url: `/hormones/sleep-and-hormones/`
+  - used: content/articles/2026-12-24-sleep-and-hormones.md -> https://thehormonehealthnetwork.com/hormones/sleep-and-hormones/ (2026-12-24)
   - title: Sleep And Hormones: What the Research Shows
   - kw: sleep and hormones
   - PAA / people-also-search it answers: What can mess your hormones up?
@@ -253,7 +255,8 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: cortisol test
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
   - note: Overlaps queued item: biomarker queue: Cortisol (morning). Write once; do not duplicate.
-- **T-tsh-test** | status: open | seq: 37 | release: 2026-12-26 | type: test | url: `/labs-testing/tsh-test/`
+- **T-tsh-test** | status: used | seq: 37 | release: 2026-12-26 | type: test | url: `/labs-testing/tsh-test/`
+  - used: content/articles/2026-12-24-tsh-test.md -> https://thehormonehealthnetwork.com/labs-testing/tsh-test/ (2026-12-24)
   - title: Tsh Test: What It Measures, Prep and How to Read It
   - kw: tsh test
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests

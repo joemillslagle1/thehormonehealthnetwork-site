@@ -98,6 +98,8 @@ It's easy to mix up two very different situations:
 
 Our article on [tirzepatide weight maintenance](/glp1-weight-loss/tirzepatide-weight-maintenance/) covers a newer look at SURMOUNT-MAINTAIN, where adults took tirzepatide for 60 weeks and then stayed on their dose, stepped down to 5 mg, or stopped. In that analysis, 117 of 138 people who stayed on their dose kept at least 75% of their loss, compared with 77 of 142 who stepped down to 5 mg.
 
+Trials assume people follow the plan, but in routine care many people stop early. For how long people actually stay on tirzepatide and GLP-1s, and how often they restart, see [real-world tirzepatide weight loss vs. clinical trials](/glp1-weight-loss/real-world-tirzepatide-weight-loss-persistence/).
+
 Put simply, the maintenance data ask "what happens if you keep going, possibly at a lower dose?" The withdrawal data ask "what happens if the medication goes away?" Those are different questions, and the results look different too.
 
 ## Appetite, "food noise" and metabolic adaptation
