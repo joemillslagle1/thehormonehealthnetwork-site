@@ -244,13 +244,15 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - PAA / people-also-search it answers: What can mess your hormones up?
   - link: pillar, what-messes-up page, relevant news articles
   - note: Evidence-graded. Distinguish human trials from animal and lab work.
-- **X-endocrine-disruptors-guide** | status: open | seq: 35 | release: 2026-12-25 | type: lifestyle | url: `/hormones/endocrine-disruptors-guide/`
+- **X-endocrine-disruptors-guide** | status: used | seq: 35 | release: 2026-12-25 | type: lifestyle | url: `/hormones/endocrine-disruptors-guide/`
+  - used: content/articles/2026-12-25-endocrine-disruptors-guide.md -> https://thehormonehealthnetwork.com/hormones/endocrine-disruptors-guide/ (2026-12-25)
   - title: Endocrine Disruptors Guide: What the Research Shows
   - kw: endocrine disruptors guide
   - PAA / people-also-search it answers: What can mess your hormones up?
   - link: pillar, what-messes-up page, relevant news articles
   - note: Evidence-graded. Distinguish human trials from animal and lab work.
-- **T-cortisol-test** | status: open | seq: 36 | release: 2026-12-25 | type: test | url: `/labs-testing/cortisol-test/`
+- **T-cortisol-test** | status: used | seq: 36 | release: 2026-12-25 | type: test | url: `/labs-testing/cortisol-test/`
+  - used: content/articles/2026-12-25-cortisol-test.md -> https://thehormonehealthnetwork.com/labs-testing/cortisol-test/ (2026-12-25)
   - title: Cortisol Test: What It Measures, Prep and How to Read It
   - kw: cortisol test
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
