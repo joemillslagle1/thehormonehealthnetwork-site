@@ -56,7 +56,7 @@ Dr. Stephanie Faubion, medical director of The Menopause Society, said in the pr
 - **Data gaps weren't random.** Women without enough menstrual calendar data were more likely to be Black or Hispanic and to face tougher social conditions, which could affect results.
 - **It's about prevalence, not cause.** The study didn't test hormones or treatments.
 
-This fits with other research we've covered, like [perimenopause hormone shifts starting 10+ years before the last period](/menopause-hrt/perimenopause-starts-earlier/) and the [higher depression risk in perimenopause](/menopause-hrt/perimenopause-depression/).
+This fits with other research we've covered, like [perimenopause hormone shifts starting 10+ years before the last period](/menopause-hrt/perimenopause-starts-earlier/), the [higher depression risk in perimenopause](/menopause-hrt/perimenopause-depression/), and the [menopause-specific surge in LDL cholesterol and ApoB found in SWAN](/menopause-hrt/menopause-cholesterol-apob-swan/).
 
 ## Practical takeaways
 

@@ -127,6 +127,7 @@ Your lipid panel is a foundational cardiovascular snapshot—not just a "good or
 ## Related guides
 
 - [ApoB and Lp(a): the heart-risk markers missing from a standard lipid panel](/labs-testing/apob-lp-a-guide/)
+- [Cholesterol and ApoB across the menopause transition: what SWAN found](/menopause-hrt/menopause-cholesterol-apob-swan/)
 - [Comprehensive metabolic panel (CMP) explained](/labs-testing/comprehensive-metabolic-panel/)
 - [Hemoglobin A1c blood test](/labs-testing/hemoglobin-a1c-test/)
 - [hs-CRP blood test](/labs-testing/hs-crp-test/)

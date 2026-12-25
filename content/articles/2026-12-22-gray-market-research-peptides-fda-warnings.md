@@ -101,5 +101,6 @@ FDA's BeSafeRx program advises checking that an online pharmacy requires a valid
 
 - [Peptides hub](/peptides/)
 - [FDA 503A bulks list proposed rule for peptides](/peptides/fda-503a-bulks-list-proposed-rule/)
+- [KPV peptide explained: evidence gap and HHS's Dec. 2026 503A policy](/peptides/kpv-peptide-evidence-hhs-policy/)
 - [Retatrutide triple-agonist Phase 3 overview](/glp1-weight-loss/retatrutide-triple-agonist-phase-3/)
 - [FDA warning letters on compounded GLP-1s (2026)](/glp1-weight-loss/fda-warning-letters-compounded-glp1-2026/)

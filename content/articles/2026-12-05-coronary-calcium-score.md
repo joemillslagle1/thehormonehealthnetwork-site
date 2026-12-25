@@ -170,3 +170,4 @@ A calcium score is one of the more useful things you can buy yourself, because a
 - [A1c, fasting insulin and HOMA-IR](/labs-testing/a1c-fasting-insulin-homa-ir/)
 - [Lab range lookup](/tools/lab-ranges/)
 - [Longevity scan costs](/longevity/longevity-scan-costs/)
+- [Cholesterol, ApoB, and arterial plaque across the menopause transition](/menopause-hrt/menopause-cholesterol-apob-swan/)
