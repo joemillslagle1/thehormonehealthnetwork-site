@@ -91,7 +91,7 @@ The full prescribing information lists all risks.
 - Like other weight-loss medications, it's meant to be used **alongside diet and physical activity**.
 - If you're curious whether it fits you, talk with a licensed healthcare provider about your health history and the risks.
 
-Related reading: [GLP-3 vs GLP-1: how the newer weight-loss drugs compare](/glp1-weight-loss/glp-3-vs-glp-1/), [Zepbound vs Wegovy in SURMOUNT-5](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/), and [the GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/).
+Related reading: [GLP-3 vs GLP-1: how the newer weight-loss drugs compare](/glp1-weight-loss/glp-3-vs-glp-1/), [Zepbound vs Wegovy in SURMOUNT-5](/glp1-weight-loss/tirzepatide-vs-semaglutide-surmount-5/), [the GLP-1 NAION eye warning](/glp1-weight-loss/glp1-naion-eye-warning/), and [eloralintide and amylin agonists](/glp1-weight-loss/eloralintide-amylin-agonist-weight-loss/).
 
 ## The bottom line
 

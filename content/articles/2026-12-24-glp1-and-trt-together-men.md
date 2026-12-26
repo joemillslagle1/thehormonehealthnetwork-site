@@ -130,3 +130,4 @@ GLP-1 medications can raise testosterone in men with obesity-related low testost
 - [Losing fat or muscle on a GLP-1?](/glp1-weight-loss/glp1-fat-vs-muscle-loss/)
 - [Scaled testosterone](/testosterone-trt/scaled-testosterone/)
 - [Tirzepatide and strength training](/glp1-weight-loss/tirzepatide-strength-training/)
+- [Do GLP-1s change testosterone in men?](/testosterone-trt/do-glp1s-change-testosterone-in-men/)

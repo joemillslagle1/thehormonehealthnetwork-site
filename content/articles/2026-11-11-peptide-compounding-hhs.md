@@ -94,3 +94,4 @@ The final HHS policy gives licensed pharmacies a more defined path for compoundi
 - [FDA's Dec 2026 503A bulks list proposal: which peptides were left off](/peptides/fda-503a-bulks-list-proposed-rule/)
 - [FDA warnings on gray-market research peptides](/peptides/gray-market-research-peptides-fda-warnings/)
 - [KPV peptide explained: human evidence and HHS's topical/oral 503A rules](/peptides/kpv-peptide-evidence-hhs-policy/)
+- [MOTS-c peptide explained: human evidence and HHS's injectable 503A rules](/peptides/mots-c-peptide-evidence-hhs-policy/)

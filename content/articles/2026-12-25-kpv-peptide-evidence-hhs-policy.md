@@ -1,7 +1,7 @@
 ---
 title: "KPV Peptide Explained: What It Is, What Human Evidence Exists, and What HHS's Final 503A Policy Allows"
 seo_title: "KPV Peptide: Human Evidence & HHS 503A Compounding Rules"
-description: "What KPV (Lys-Pro-Val) peptide is, why there are zero registered human clinical trials, and what HHS's Dec. 2026 final 503A policy allows for topical and oral use."
+description: "What KPV (Lys-Pro-Val) peptide is, why no human clinical trials are registered, and what HHS's Dec. 2026 final 503A policy allows for topical and oral use."
 slug: kpv-peptide-evidence-hhs-policy
 date: 2026-12-25
 topic: peptides
@@ -100,3 +100,7 @@ A state-licensed 503A pharmacy operating under HHS's policy must fill a patient-
 ## Bottom line
 
 KPV is an interesting three-amino-acid fragment of α-MSH with promising preclinical gut and skin data—and **zero registered human clinical trials** so far. HHS's December 23, 2026 final 503A policy puts KPV acetate on Appendix A strictly for **topical and oral** compounding under tight pharmacy guardrails (with oral bioavailability documentation required), while leaving **injectable KPV** and gray-market "research use only" vials outside the rules. Stay clear-eyed about the difference between "allowed to be compounded under conditions" and "proven in humans," and work with a licensed clinician before touching any unapproved peptide.
+
+## Related guides
+
+- [MOTS-c peptide explained: human evidence and HHS's injectable 503A rules](/peptides/mots-c-peptide-evidence-hhs-policy/)

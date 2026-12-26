@@ -263,7 +263,8 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: tsh test
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
   - note: Overlaps queued item: biomarker queue: TSH. Write once; do not duplicate.
-- **T-hormone-blood-test-prep-checklist** | status: open | seq: 38 | release: 2026-12-26 | type: test | url: `/labs-testing/hormone-blood-test-prep-checklist/`
+- **T-hormone-blood-test-prep-checklist** | status: used | seq: 38 | release: 2026-12-26 | type: test | url: `/labs-testing/hormone-blood-test-prep-checklist/`
+  - used: content/articles/2026-12-26-hormone-blood-test-prep-checklist.md -> https://thehormonehealthnetwork.com/labs-testing/hormone-blood-test-prep-checklist/ (2026-12-26)
   - title: Hormone Blood Test Prep Checklist: What It Measures, Prep and How to Read It
   - kw: hormone blood test prep checklist
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests

@@ -232,7 +232,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `tirzepatide-vs-semaglutide-surmount-5`
 
 ### 9. "Ozempic Face" and Loose Skin After Rapid Weight Loss: What's Real, What's Hype
-- status: open
+- status: published (Dec 25, 2026, America/New_York; PR #28) — file: content/articles/2026-12-25-ozempic-face-loose-skin-weight-loss.md — https://thehormonehealthnetwork.com/glp1-weight-loss/ozempic-face-loose-skin-weight-loss/
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto
