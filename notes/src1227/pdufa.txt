@@ -1,0 +1,49 @@
+ 
+ CORT PDUFA date: Relacorilant, Mar 17, 2027 | pdufa.bio Skip to content pdufa .bio Calendar Decisions Readouts Patents Explore Drug Index Stocks Screener Conferences Advisory Committees 
+ Research Studies Run-up by Year Learn Glossary Methodology API Account 
+ Pro 
+ Home › PDUFA Calendar › CORT
+ CORT PDUFA Date: Relacorilant 
+ Page updated December 25, 2026 · next FDA decision on our calendar: COGT on December 30, 2026 (Cogent expects this date to be extended) · Data as of Dec 26, 2026 8:03 PM ET 
+ What the FDA said the last time · this application (NDA 219398) received a Complete Response Letter with an action date of December 30, 2025 ( the FDA's letter, PDF , released under FDA's CRL transparency program). The letter's own section headings, read against the PDF: Clinical and statistical: substantial evidence of effectiveness. The two phase 3 trials do not demonstrate effectiveness for the proposed indication. CORT125134-455 met its primary endpoint but in a highly enriched population: of 102 subjects with baseline hypertension, 40 (39%) discontinued during the open-label phase and only 46 (45%) entered the randomized-withdrawal phase, so the observed effect 'likely overestimates the treatment effect'. CORT125134-456 did not meet its primary endpoint (between-arm difference in 24-hour systolic blood pressure -0.85 mmHg, 95% CI -6.7 to 4.9, p = 0.77); a post-hoc subgroup analysis was not pre-specified, was small, had substantial missing data, and did not reach nominal significance under FDA's own imputation. FDA states it had told the sponsor at pre-submission meetings to expect significant review issues.
+ Benefit-risk assessment: drug-induced liver injury. With effectiveness not demonstrated, no final benefit-risk assessment could be made. FDA's safety review concluded relacorilant is associated with drug-induced liver injury: four cases assessed as probable DILI, one with an ALT of 1,952 U/L (more than 50 times the upper limit of normal), with no alternative etiology identified.
+ The application under review is Corcept's resubmission of this NDA, with a PDUFA goal date of December 17, 2026. The letter is the FDA's statement of what the resubmission has to answer.
+ This states what the FDA wrote; it is not a view on the resubmission's outcome.
+ FDA decision (PDUFA) target Mar 17, 2027 · Corcept Therapeutics Inc · Cushing's syndrome (hypercortisolism)
+ Goal date moved: 2026-12-17 → 2027-03-17 (recorded 2026-12-11). The FDA told Corcept it needed additional time to complete its review, while the two were in detailed negotiations on relacorilant's product label, and extended the target action date by 90 days; Corcept's release of 2026-12-11 states the new date is…
+ Source: Corcept release, December 11, 2026 (Corcept investor site) . “extended the Prescription Drug User Fee Act (PDUFA) target action date for Corcept’s New Drug Application (NDA) for relacorilant to treat patients with hypercortisolism by 90 days, to March 17, 2027” 
+ This is a resubmission: the FDA issued a complete response letter on this application on December 30, 2025 ( that decision ).
+ Copy as Markdown 
+ Add to calendar: Download .ics Google Calendar (opens in a new tab) Subscribe to all PDUFA dates Subscribe in Google Calendar (opens in a new tab) All-day on the Eastern date. Subscribing keeps it current if the FDA date moves or a decision comes in. 
+ Follow CORT: Follow CORT in Apple or Outlook Follow CORT in Google Calendar (opens in a new tab) Feed link (to paste in any calendar) Calendar feeds are free, with no sign-up. CORT's catalysts on pdufa.bio with a day, month or quarter (FDA goal dates and outcomes, readouts, conferences) appear in your calendar and stay current when a date moves or a decision comes in; one known only to a year is added once a month or day is announced. Calendar apps refresh subscriptions on their own schedule, and Google can take a day or longer. 
+ Key facts
+ FDA PDUFA target date 2027-03-17 
+ Drug / candidate Relacorilant 
+ Indication Cushing's syndrome (hypercortisolism) 
+ Company Corcept Therapeutics Inc 
+ ClinicalTrials.gov NCT06108219 
+ Cash in Corcept Therapeutics Inc’s SEC filing for the period ended September 30, 2026 ( 10-Q filed November 3, 2026 ), as the company tagged it in its XBRL filing data. Investments the filing lists under other names, or as long-term, are not shown; its balance sheet has them all ( how we read these ).
+ Cash and cash equivalents $98.7 million at September 30, 2026 
+ Marketable securities, current $272.0 million at September 30, 2026 
+ Cash provided by operations, quarter ended September 30, 2026 $142.9 million: nine months to September 30, 2026, cash provided $159.7 million ( 10-Q filed November 3, 2026 ), less six months to June 30, 2026, cash provided $16.8 million ( 10-Q filed July 29, 2026 ) 
+ New to FDA decisions? Read what a PDUFA date is and how often the FDA approves drugs .
+ See every 2027 PDUFA date → All March 2027 PDUFA dates → Every CORT FDA decision date, past and upcoming → 
+ FAQ
+ When is the CORT PDUFA date? The FDA PDUFA target date for CORT (Corcept Therapeutics Inc) is 2027-03-17 for Relacorilant. Dates are company/FDA-sourced and can slip. Verify against primary filings.
+ What is CORT's drug Relacorilant? Relacorilant is Corcept Therapeutics Inc's candidate under FDA review for Cushing's syndrome (hypercortisolism).
+ Drug page: Relacorilant .
+ Other upcoming FDA decisions: NTLA 2027-03-10: Lonvoguran ziclumeran (lonvo-z) · BMY 2027-03-11: Reblozyl (luspatercept) with a JAK inhibitor · AQST 2027-03-16: Anaphylm (dibutepinephrine) sublingual film · MRK 2027-03-22: ENFLONSIA (clesrovimab) · AQST 2027-03-23: LIBERVANT (diazepam) buccal film · GILD 2027-03-25: Biktarvy · All March 2027 PDUFA dates · CORT catalyst hub Browse pdufa.bio
+ Calendar
+ FDA calendar 2026 2027 PDUFA dates 2025 PDUFA calendar FDA decisions today This week This month Earnings dates What is a PDUFA date 
+ Decisions
+ Decisions 2026 Decisions 2025 PDUFA date changes FDA approval letters FDA approval rate 
+ Approvals
+ FDA approvals by month FDA approvals by company FDA approvals by drug FDA approvals by NDA type Approval weekdays Device approvals 
+ CRLs
+ CRL database CRL facts CRLs by company CRL review clock What is a CRL 
+ Trials
+ Readouts Oncology readouts Conferences Trial success rates 
+ Studies and data
+ Decision timing study Early or late since 2024 Run-up study Data coverage Dataset changes Corrections llms.txt for AI assistants 
+ All pages → Not affiliated with or endorsed by the FDA. pdufa.bio is an independent publication with no affiliation with, endorsement by, sponsorship by, or connection to the U.S. Food and Drug Administration or any other government agency. “FDA”, “PDUFA” and all company, drug and ticker names are used descriptively and remain the property of their respective owners. Informational and educational purposes only. Not investment advice. Nothing on this page is investment, legal, tax or medical advice, or an offer or solicitation to buy or sell any security. pdufa.bio is not a registered investment adviser or broker-dealer and does not recommend trades or publish individual-drug approval probabilities. Verify every date and outcome against primary FDA, SEC or company filings. Data is provided as is, without warranty of any kind, and past behaviour does not predict future outcomes. Privacy and analytics . © 2026 pdufa.bio. All rights reserved. 
+ 

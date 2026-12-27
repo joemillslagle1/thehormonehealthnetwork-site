@@ -1,0 +1,52 @@
+ Home 
+ News 
+ FDA Extends Relacorilant Review for Hypercortisolism by 90 Days to March 17, 2027 
+ Regulatory · 4 min read 
+ FDA Extends Relacorilant Review for Hypercortisolism by 90 Days to March 17, 2027
+ December 11, 2026 · 5 sources 
+ Key Insights
+ The FDA has extended the PDUFA target action date for Corcept's relacorilant NDA in hypercortisolism by 90 days, moving the decision from December 17, 2026 to March 17, 2027. 
+ Corcept and the FDA have spent several weeks negotiating the drug's product label, and the agency said this week it needed more time to complete its review. 
+ The resubmitted NDA rests on the phase 3 GRACE randomized-withdrawal trial, the placebo-controlled phase 3 GRADIENT trial, a long-term extension study and a global statistical test the FDA requested. 
+ The US Food and Drug Administration has extended its review period for Corcept Therapeutics ' New Drug Application for relacorilant in hypercortisolism by 90 days, setting a new Prescription Drug User Fee Act target action date of March 17, 2027. The original PDUFA date was December 17, 2026. Corcept announced the extension on December 11, 2026. 
+ According to Corcept, the company and the FDA have been in detailed negotiations over relacorilant 's product label for several weeks. The agency had earlier stated it expected to complete its review by the December 17 date, then informed Corcept this week that it needed additional time. 
+ Regulatory path after a complete response letter
+ The FDA declined to approve relacorilant in December 2025, citing insufficient evidence of effectiveness. Corcept received a complete response letter on December 30, 2025, and resubmitted the NDA on June 17, 2026. The resubmission is based on pre-clinical and clinical data submitted with the original application plus the positive results of a global statistical test that the FDA asked Corcept to perform on that data. Corcept has not released details of the GST results. 
+ The NDA draws on the pivotal GRACE trial, data from the double-blind, placebo-controlled phase 3 GRADIENT trial, relacorilant 's long-term extension study and earlier-stage development data. 
+ GRACE trial design and results
+ GRACE was a multicenter, phase 3, double-blind, placebo-controlled, randomized-withdrawal study conducted at 77 centers in 11 countries. It enrolled adults with endogenous hypercortisolism and hypertension, hyperglycemia, or both. Patients received open-label oral relacorilant once daily, titrated from 100 mg up to 400 mg over 22 weeks. Responders were then randomized 1:1 to continue relacorilant or switch to placebo for 12 weeks. 
+ Of 152 enrolled patients, 95 completed the open-label phase and 62 met response criteria for randomization to relacorilant (n = 30) or placebo (n = 32). The primary outcome was loss of hypertension response at week 12 of the randomized-withdrawal phase. Patients randomized to placebo after open-label relacorilant were significantly more likely to lose hypertension control than those continuing the drug (proportion difference, 34%; OR, 0.17; 95% CI, 0.04-0.77; P = .022). 
+ Safety findings in the randomized-withdrawal phase
+ The most common adverse events with relacorilant versus placebo were back pain (17% vs 19%), acne (10% vs 0%), arthralgia (10% vs 9%), bursitis (10% vs 0%), headache (10% vs 13%) and insomnia (0% vs 13%). Investigators reported no cases of excessive glucocorticoid receptor antagonism, adrenal insufficiency, vaginal bleeding associated with endometrial hypertrophy, drug-induced hypokalemia or drug-induced QT interval prolongation. 
+ Corcept said it believes the submitted data and the GST results show that relacorilant provides meaningful, durable improvements in the signs and symptoms of Cushing's syndrome without causing some of the serious adverse events associated with currently approved medications. 
+ Mechanism and existing Corcept portfolio
+ Relacorilant is a selective glucocorticoid receptor antagonist that competes with cortisol for glucocorticoid receptor binding, reducing the clinical effects of excess cortisol without lowering cortisol production. Cushing's syndrome is caused by prolonged exposure to excess cortisol and can lead to high blood pressure, elevated blood sugar, weight gain, muscle weakness and fatigue. 
+ If approved for hypercortisolism , relacorilant would become Corcept's second treatment for Cushing's syndrome , after Korlym ( mifepristone ). The FDA approved Korlym on February 17, 2012, to control hyperglycemia secondary to hypercortisolism in adults with endogenous Cushing's syndrome who have type 2 diabetes or glucose intolerance. Corcept describes Korlym as the first FDA-approved medication for endogenous Cushing's syndrome . 
+ Relacorilant is already approved under the brand name Lifyorli . The FDA approved it on March 25, 2026, in combination with nab-paclitaxel for adults with platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer after one to three prior systemic regimens, at least one of which included bevacizumab . Corcept describes Lifyorli as the first selective glucocorticoid receptor antagonist approved for the treatment of any disease. 
+ Corcept, headquartered in Redwood City, California, has focused on cortisol modulation for more than 25 years and has discovered more than 1,000 proprietary selective glucocorticoid receptor antagonists. Its development activities include advanced clinical trials in hypercortisolism , solid tumors, amyotrophic lateral sclerosis and liver disease, with product candidates including relacorilant , miricorilant, dazucorilant and nenocorilant. 
+ Related Coverage
+ FDA Issues Complete Response Letter for Corcept's Relacorilant in Hypercortisolism Treatment Dec 22, 2025 
+ CHMP Backs Corcept's Lifyorli Plus Nab-Paclitaxel for Platinum-Resistant Ovarian Cancer Sep 18, 2026 
+ European Commission Approves Corcept's Lifyorli (Relacorilant) With Nab-Paclitaxel for Platinum-Resistant Ovarian Cancer Dec 7, 2026 
+ Weekly Digest
+ Get a weekly summary of the top clinical trial and drug development news delivered to your inbox.
+ Subscribe 
+ Sources
+ 5 
+ Corcept Receives Extension of FDA Review Period for Its New Drug Application for ... Markets data markets.ft.com Dec 11, 2026 
+ Corcept Receives Extension of FDA Review Period for Its New Drug Application ... Yahoo Finance finance.yahoo.com Dec 11, 2026 
+ US FDA extends review of Corcept's hormonal disorder drug Yahoo Finance finance.yahoo.com Dec 11, 2026 
+ Corcept Receives Extension of FDA Review Period for Its New Drug Application for ... Morningstar morningstar.com Dec 11, 2026 
+ FDA Extends Relacorilant Review for Hypercortisolism to March 2027 HCPLive hcplive.com Dec 11, 2026 
+ Organizations mentioned
+ 1 
+ Corcept Therapeutics 
+ Top Stories This Week
+ 1 AbbVie Licenses Raynovent's Biweekly GLP-1/GIP Dual Agonist RAY1225 in Deal Worth Up to $2.2 Billion Dec 21, 2026 
+ 2 Six-Year JUPITER-02 Data Show 64.8-Month Median OS With Toripalimab in Nasopharyngeal Carcinoma Dec 25, 2026 
+ 3 Italy's Antitrust Authority Finds Samsung Bioepis, Biogen, Genentech and Novartis Breached EU Competition Rules Over Ranibizumab Biosimilar Dec 23, 2026 
+ 4 FDA Approves Mineralys' Lorundrostat (Lohypto) as Second Aldosterone Synthase Inhibitor for Uncontrolled Hypertension Dec 21, 2026 
+ 5 FDA Grants Priority Review to Merck and Moderna's Individualized mRNA Cancer Therapy Intismeran Plus KEYTRUDA in Resected Stage IIB-IV Melanoma Dec 22, 2026 
+ Disclaimer : News content is aggregated from regulatory agencies and third-party publications. MedPath does not guarantee accuracy. This information is for reference only and does not constitute medical advice.
+ Back to News 
+ 

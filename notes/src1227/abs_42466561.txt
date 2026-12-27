@@ -1,0 +1,61 @@
+1. Eur Thyroid J. 2026 Aug 1;15(4):ETJ260011. doi: 10.1530/ETJ-26-0011.
+
+2026 ETA guideline on interference in immunoassay measurements used in 
+assessment of thyroid function.
+
+Campi I(1), Feldt-Rasmussen U(2)(3), Gruson D(4), Halsall D(5), Raverot V(6), 
+van den Berg S(7)(8), Moran C(9)(10)(11).
+
+Author information:
+(1)Department of Endocrine and Metabolic Diseases, IRCCS Istituto Auxologico 
+Italiano , Milan, Italy.
+(2)Department of Nephrology and Endocrinology, Copenhagen University Hospital, 
+Rigshospitalet , Copenhagen, Denmark.
+(3)Department of Clinical Medicine, Faculty of Health and Medical Sciences, 
+University of Copenhagen , Copenhagen, Denmark.
+(4)Department of Clinical Biochemistry, Cliniques Universitaires St-Luc, UC 
+Louvain , Brussels, Belgium.
+(5)Department of Clinical Biochemistry, Addenbrooke's Hospital, Cambridge 
+University Hospitals NHS Foundation Trust , Cambridge, UK.
+(6)Service de Biochimie et Biologie Moléculaire, Laboratoire de Biologie 
+Médicale Multi-Sites (LBMMS), Hospices Civils de Lyon , Lyon, France.
+(7)Department of Internal Medicine, Division of Endocrinology, Erasmus MC, 
+University Medical Center Rotterdam , Rotterdam, Netherlands.
+(8)Department of Clinical Chemistry, Erasmus MC, University Medical Center 
+Rotterdam , Rotterdam, Netherlands.
+(9)Endocrine Section, Beacon Hospital , Dublin, Ireland.
+(10)Endocrinology Department, St Vincent's University Hospital , Dublin, 
+Ireland.
+(11)UCD School of Medicine, Health Sciences Centre , Dublin, Ireland.
+
+Although measurement of thyroid hormones (THs), TSH and thyroid autoantibodies, 
+is usually straightforward, erroneous results are occasionally generated, 
+raising the possibility of incorrect or delayed diagnoses, unwarranted 
+investigations, and provision of inappropriate treatments. Assay interference 
+can be acquired (e.g. antibodies), genetic (e.g. variant TH-binding proteins), 
+or pharmaceutical (e.g. displacing agents and biotin) in nature. In those with 
+discordant thyroid function, assay interference must be excluded prior to the 
+diagnosis of rare inherited (resistance to thyroid hormone) or tumoural 
+conditions (TSHoma). Liaison between the clinician and clinical biochemistry 
+teams is essential when assay interference is being investigated; appropriate 
+further biochemical testing depends on the clinical picture, initial 
+biochemistry, and local biochemical expertise. In a subset of cases, access to a 
+regional centre where patients can be clinically assessed, in conjunction with 
+performance of specialised clinical laboratory testing (biochemical, +/- 
+genetic), may be required. When assay interference is identified, clear 
+communication with the patient (ideally aided by reliable, accessible patient 
+literature) and documentation to their physician are necessary. Professionals 
+must stay updated on advances in testing and be alert for evolving assay 
+interferences. An accompanying plain language summary is intended to provide an 
+accessible overview of the key messages and recommendations contained in this 
+guideline for non-specialist readers, including patients, carers, healthcare 
+professionals outside the speciality, and the wider public.
+
+© the author(s).
+
+DOI: 10.1530/ETJ-26-0011
+PMCID: PMC13482799
+PMID: 42466561 [Indexed for MEDLINE]
+
+Conflict of interest statement: The task force had no commercial support, and 
+the task force members declare no conflicts of interest.

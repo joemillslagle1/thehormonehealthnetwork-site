@@ -119,3 +119,4 @@ Same hormones, different bookkeeping. And chemical structure isn't the only way 
 - [The endocrine system](/glands/)
 - [Hormone blood tests](/labs-testing/at-home-hormone-tests/)
 - [Lab range lookup](/tools/lab-ranges/)
+- [Hormones vs neurotransmitters: side-by-side comparison](/hormones/hormones-vs-neurotransmitters/)

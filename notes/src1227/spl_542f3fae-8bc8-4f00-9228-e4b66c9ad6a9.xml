@@ -1,0 +1,2400 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="https://www.accessdata.fda.gov/spl/stylesheet/spl.xsl"?>
+<document xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 https://www.accessdata.fda.gov/spl/schema/spl.xsd">
+   <id root="f9fd7845-859c-49d4-a1f9-b96b591c4021"/>
+   <code code="34391-3" codeSystem="2.16.840.1.113883.6.1" displayName="HUMAN PRESCRIPTION DRUG LABEL"/>
+   <title>These highlights do not include all the information needed to use KORLYM<sup>®</sup> safely and effectively.  See full prescribing information for KORLYM<sup>®</sup>. <br/>KORLYM<sup>®</sup> (mifepristone) 300 mg Tablets <br/>Initial U.S. Approval 2000
+</title>
+   <effectiveTime value="20250925"/>
+   <setId root="542f3fae-8bc8-4f00-9228-e4b66c9ad6a9"/>
+   <versionNumber value="26"/>
+   <author>
+      <time/>
+      <assignedEntity>
+         <representedOrganization>
+            <id extension="069540610" root="1.3.6.1.4.1.519.1"/>
+            <name>Corcept Therapeutics Incorporated</name>
+            <assignedEntity>
+               <assignedOrganization/>
+            </assignedEntity>
+         </representedOrganization>
+      </assignedEntity>
+   </author>
+   <component>
+      <structuredBody>
+         <component>
+            <section ID="dcl-dpl">
+               <id root="e8ee2f43-8372-4192-a5fd-0dd753189162"/>
+               <code code="48780-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL PRODUCT DATA ELEMENTS SECTION"/>
+               <effectiveTime value="20250925"/>
+               <subject>
+                  <manufacturedProduct>
+                     <manufacturedProduct>
+                        <code code="76346-073" codeSystem="2.16.840.1.113883.6.69"/>
+                        <name>Korlym</name>
+                        <formCode code="C42998" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="TABLET"/>
+                        <asEntityWithGeneric>
+                           <genericMedicine>
+                              <name>Mifepristone</name>
+                           </genericMedicine>
+                        </asEntityWithGeneric>
+                        <ingredient classCode="ACTIB">
+                           <quantity>
+                              <numerator value="300" unit="mg"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <ingredientSubstance>
+                              <code code="320T6RNW1F" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MIFEPRISTONE</name>
+                              <activeMoiety>
+                                 <activeMoiety>
+                                    <code code="320T6RNW1F" codeSystem="2.16.840.1.113883.4.9"/>
+                                    <name>MIFEPRISTONE</name>
+                                 </activeMoiety>
+                              </activeMoiety>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="5856J3G2A2" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM STARCH GLYCOLATE TYPE A POTATO</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="RFW2ET671P" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYDROXYPROPYL CELLULOSE (1600000 WAMW)</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="OP1R32D61U" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MICROCRYSTALLINE CELLULOSE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="ETJ7Z6XBU4" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SILICON DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="368GB5141J" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>SODIUM LAURYL SULFATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="70097M6I30" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>MAGNESIUM STEARATE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="3NXW29V3WO" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>HYPROMELLOSE, UNSPECIFIED</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="XHX3C3X673" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TRIACETIN</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="15FIX9V2JP" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>TITANIUM DIOXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="6OZP39ZG8H" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>POLYSORBATE 80</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="35SW5USQ3G" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>D&amp;C YELLOW NO. 10</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="LMI26O6933" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>ALUMINUM OXIDE</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <ingredient classCode="IACT">
+                           <ingredientSubstance>
+                              <code code="H77VEI93A8" codeSystem="2.16.840.1.113883.4.9"/>
+                              <name>FD&amp;C YELLOW NO. 6</name>
+                           </ingredientSubstance>
+                        </ingredient>
+                        <asContent>
+                           <quantity>
+                              <numerator value="28" unit="1"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="76346-073-01" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20120217"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CV" displayName="Type 0: Not a Combination Product"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                        <asContent>
+                           <quantity>
+                              <numerator value="280" unit="1"/>
+                              <denominator value="1" unit="1"/>
+                           </quantity>
+                           <containerPackagedProduct>
+                              <code code="76346-073-02" codeSystem="2.16.840.1.113883.6.69"/>
+                              <formCode code="C43169" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="BOTTLE"/>
+                           </containerPackagedProduct>
+                           <subjectOf>
+                              <marketingAct>
+                                 <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                 <statusCode code="active"/>
+                                 <effectiveTime>
+                                    <low value="20120217"/>
+                                 </effectiveTime>
+                              </marketingAct>
+                           </subjectOf>
+                           <subjectOf>
+                              <characteristic>
+                                 <code code="SPLCMBPRDTP" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                                 <value code="C112160" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CV" displayName="Type 0: Not a Combination Product"/>
+                              </characteristic>
+                           </subjectOf>
+                        </asContent>
+                     </manufacturedProduct>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLCOLOR" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48330" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="yellow">
+                              <originalText>YELLOW</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSHAPE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="CE" code="C48345" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="OVAL">
+                              <originalText>OVAL</originalText>
+                           </value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSIZE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="PQ" value="16" unit="mm"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLSCORE" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="INT" value="1"/>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <characteristic classCode="OBS">
+                           <code code="SPLIMPRINT" codeSystem="2.16.840.1.113883.1.11.19255"/>
+                           <value xsi:type="ST">CORCEPT;300
+</value>
+                        </characteristic>
+                     </subjectOf>
+                     <subjectOf>
+                        <marketingAct>
+                           <code code="C53292" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                           <statusCode code="active"/>
+                           <effectiveTime>
+                              <low value="20120217"/>
+                           </effectiveTime>
+                        </marketingAct>
+                     </subjectOf>
+                     <subjectOf>
+                        <approval>
+                           <id extension="NDA202107" root="2.16.840.1.113883.3.150"/>
+                           <code code="C73594" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="NDA"/>
+                           <author>
+                              <territorialAuthority>
+                                 <territory>
+                                    <code code="USA" codeSystem="2.16.840.1.113883.5.28"/>
+                                 </territory>
+                              </territorialAuthority>
+                           </author>
+                        </approval>
+                     </subjectOf>
+                     <consumedIn>
+                        <substanceAdministration>
+                           <routeCode code="C38288" codeSystem="2.16.840.1.113883.3.26.1.1" displayName="ORAL"/>
+                        </substanceAdministration>
+                     </consumedIn>
+                  </manufacturedProduct>
+               </subject>
+            </section>
+         </component>
+         <component>
+            <section ID="s1">
+               <id root="fdedd5f3-b89b-467d-aace-825a04ec1302"/>
+               <code code="43683-2" codeSystem="2.16.840.1.113883.6.1" displayName="RECENT MAJOR CHANGES SECTION"/>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <table width="100%">
+                           <col width="75.700%" align="left"/>
+                           <col width="24.300%" align="left"/>
+                           <tbody>
+                              <tr>
+                                 <td align="left" valign="top">Dosage and Administration (<linkHtml href="#s10">2.5</linkHtml>)
+</td>
+                                 <td align="right" valign="top">11/2019
+</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="s2">
+               <id root="9dd30d93-ff36-487f-b233-aabd24421b36"/>
+               <code code="34066-1" codeSystem="2.16.840.1.113883.6.1" displayName="BOXED WARNING SECTION"/>
+               <title>WARNING:  TERMINATION OF PREGNANCY
+</title>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold">Mifepristone is a potent antagonist of progesterone and cortisol via the progesterone and glucocorticoid (GR-II) receptors, respectively.  The antiprogestational effects will result in the termination of pregnancy. Pregnancy must therefore be excluded before the initiation of treatment with KORLYM and prevented during treatment and for one month after stopping treatment by the use of a non-hormonal medically acceptable method of contraception unless the patient has had a surgical sterilization, in which case no additional contraception is needed. Pregnancy must also be excluded if treatment is interrupted for more than 14 days in females of reproductive potential.</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>
+                           <content styleCode="bold">WARNING:  TERMINATION OF PREGNANCY</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="bold italics">See full prescribing information for complete boxed warning.</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="bold">Mifepristone has potent antiprogestational effects and will result in the termination of pregnancy. Pregnancy must therefore be excluded before the initiation of treatment with KORLYM, or if treatment is interrupted for more than 14 days in females of reproductive potential.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="s3">
+               <id root="adcb1a3a-9b78-40fb-9f8b-591853fd0032"/>
+               <code code="34067-9" codeSystem="2.16.840.1.113883.6.1" displayName="INDICATIONS &amp; USAGE SECTION"/>
+               <title>1  INDICATIONS AND USAGE
+</title>
+               <text>
+                  <paragraph>KORLYM (mifepristone) is a cortisol receptor blocker indicated to control hyperglycemia secondary to hypercortisolism in adult patients with endogenous Cushing's syndrome who have type 2 diabetes mellitus or glucose intolerance and have failed surgery or are not candidates for surgery.
+</paragraph>
+                  <paragraph>LIMITATIONS OF USE:
+</paragraph>
+                  <list listType="unordered" styleCode="Disc">
+                     <item>KORLYM should not be used in the treatment of patients with type 2 diabetes unless it is secondary to Cushing's syndrome.
+</item>
+                  </list>
+               </text>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>KORLYM (mifepristone) is a cortisol receptor blocker indicated to control hyperglycemia secondary to hypercortisolism in adult patients with endogenous Cushing's syndrome who have type 2 diabetes mellitus or glucose intolerance and have failed surgery or are not candidates for surgery (<linkHtml href="#s3">1</linkHtml>).
+</paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="bold">Important Limitations of Use:</content> Do not use for the treatment of type 2 diabetes mellitus unrelated to endogenous Cushing's syndrome.
+</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="s4">
+               <id root="0248a47b-1989-4e25-b59e-b9ffa5f88b81"/>
+               <code code="34068-7" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE &amp; ADMINISTRATION SECTION"/>
+               <title>2  DOSAGE AND ADMINISTRATION
+</title>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Obtain a negative pregnancy test in females of reproductive potential prior to initiating treatment with KORLYM or if treatment is interrupted for more than 14 days. (<linkHtml href="#s5">2.1</linkHtml>)
+</item>
+                           <item>Administer once daily orally with a meal (<linkHtml href="#s6">2.2</linkHtml>).
+</item>
+                           <item>The recommended starting dose is 300 mg once daily (<linkHtml href="#s6">2.2</linkHtml>).
+</item>
+                           <item>Based on clinical response and tolerability, the dose may be increased in 300 mg increments to a maximum of 1200 mg once daily. Do not exceed 20 mg/kg per day (<linkHtml href="#s6">2.2</linkHtml>).
+</item>
+                           <item>Renal impairment:  do not exceed 600 mg once daily (<linkHtml href="#s8">2.3</linkHtml>).
+</item>
+                           <item>Mild-to-moderate hepatic impairment:  do not exceed 600 mg once daily.  Do not use in severe hepatic impairment (<linkHtml href="#s9">2.4</linkHtml>).
+</item>
+                           <item>Concomitant administration with strong CYP3A inhibitors: Do not exceed 900 mg once daily (<linkHtml href="#s10">2.5</linkHtml>).
+</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="s5">
+                     <id root="5df89783-74fa-4159-8eed-3770428ea01d"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.1  Testing Prior to and During KORLYM Administration
+</title>
+                     <text>
+                        <paragraph>Obtain a negative pregnancy test in females of reproductive potential prior to initiating treatment with KORLYM or if treatment is interrupted for more than 14 days <content styleCode="italics">[see Contraindications (<linkHtml href="#s12">4</linkHtml>), Warnings and Precautions (<linkHtml href="#s15">5.2</linkHtml>), Use in Specific Populations (<linkHtml href="#s38">8.1</linkHtml>, <linkHtml href="#s47">8.3</linkHtml>)].</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s6">
+                     <id root="cbdc9c89-b281-4adf-9fc4-13827ce3c2c6"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.2   Adult Dosage
+</title>
+                     <text>
+                        <paragraph>The recommended starting dose is 300 mg orally once daily. KORLYM must be given as a single daily dose. KORLYM should always be taken with a meal. Patients should swallow the tablet whole. Do not split, crush, or chew tablets.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="s7">
+                           <id root="a82cea2a-3469-4a38-9f5f-c26a64776b3a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Dosing and titration</content>
+                              </paragraph>
+                              <paragraph>The daily dose of KORLYM may be increased in 300 mg increments. The dose of KORLYM may be increased to a maximum of 1200 mg once daily but should not exceed 20 mg/kg per day. Increases in dose should not occur more frequently than once every 2-4 weeks. Decisions about dose increases should be based on a clinical assessment of tolerability and degree of improvement in Cushing's syndrome manifestations. Changes in glucose control, anti-diabetic medication requirements, insulin levels, and psychiatric symptoms may provide an early assessment of response (within 6 weeks) and may help guide early dose titration. Improvements in cushingoid appearance, acne, hirsutism, striae, and body weight occur over a longer period of time and, along with measures of glucose control, may be used to determine dose changes beyond the first 2 months of therapy. Careful and gradual titration of KORLYM accompanied by monitoring for recognized adverse reactions [<content styleCode="italics">See Warnings and Precautions (<linkHtml href="#s14">5.1</linkHtml>) and (<linkHtml href="#s15">5.2</linkHtml>)</content>] may reduce the risk of severe adverse reactions. Dose reduction or even dose discontinuation may be needed in some clinical situations. If KORLYM treatment is interrupted, it should be reinitiated at the lowest dose (300 mg). If treatment was interrupted because of adverse reactions, the titration should aim for a dose lower than the one that resulted in treatment interruption.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s8">
+                     <id root="9527bf5f-c624-4440-9d32-0d73c679249b"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.3  Dosing in Renal Impairment
+</title>
+                     <text>
+                        <paragraph>No change in initial dose of KORLYM is required in renal impairment. The maximum dose should be limited to 600 mg. <content styleCode="italics">[See Renal Impairment (<linkHtml href="#s52">8.6</linkHtml>) and Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s9">
+                     <id root="0edae5df-97d1-46ce-b13a-2f087f803e08"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.4  Dosing in Hepatic Impairment
+</title>
+                     <text>
+                        <paragraph>No change in the initial dose of KORLYM is required in mild to moderate hepatic impairment. The maximum dose should be limited to 600 mg. KORLYM should not be used in severe hepatic impairment. <content styleCode="italics">[See Hepatic Impairment (<linkHtml href="#s53">8.7</linkHtml>) and Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s10">
+                     <id root="4f43ba73-3673-43ef-bb87-a3e24b727981"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>2.5  Concomitant Administration with CYP3A Inhibitors
+</title>
+                     <text>
+                        <paragraph>Ketoconazole and other strong inhibitors of CYP3A, such as itraconazole, nefazodone, ritonavir, nelfinavir, indinavir, atazanavir, amprenavir and fosamprenavir, clarithromycin, conivaptan, lopinavir/ritonavir, posaconazole, saquinavir, telithromycin, or voriconazole may increase exposure to mifepristone. KORLYM should be used in combination with strong CYP3A inhibitors only when necessary.  <content styleCode="italics">[See Warnings and Precautions (<linkHtml href="#s19">5.6</linkHtml>), Drug Interactions (<linkHtml href="#s32">7.2</linkHtml>)]</content>
+                        </paragraph>
+                        <paragraph>
+                           <content styleCode="italics">Administration of KORLYM to patients already being treated with strong CYP3A inhibitors:</content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Start at a dose of 300 mg.  If clinically indicated, titrate to a maximum of 900 mg.
+</item>
+                        </list>
+                        <paragraph>
+                           <content styleCode="italics">Administration of strong CYP3A inhibitors to patients already being treated with KORLYM:</content>
+                        </paragraph>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Adjust the dose of KORLYM according to <linkHtml href="#t1">Table 1</linkHtml>.
+</item>
+                        </list>
+                        <table ID="t1" width="100%">
+                           <caption>Table 1. Dose adjustment of KORLYM when strong CYP3A inhibitor is added
+</caption>
+                           <col width="32.250%" align="left"/>
+                           <col width="67.750%" align="left"/>
+                           <tbody>
+                              <tr>
+                                 <td align="center" valign="top" styleCode="Toprule Botrule Lrule Rrule">
+                                    <content styleCode="bold">Current dose of KORLYM</content>
+                                 </td>
+                                 <td align="center" valign="top" styleCode="Toprule Botrule Rrule">
+                                    <content styleCode="bold">Adjustment to dose of KORLYM</content>
+                                    <br/>
+                                    <content styleCode="bold">if adding a strong CYP3A inhibitor</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">300 mg
+</td>
+                                 <td align="left" valign="top" styleCode="Botrule Rrule">No change
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">600 mg
+</td>
+                                 <td align="left" valign="top" styleCode="Botrule Rrule">Reduce dose to 300 mg.  If clinically indicated,<br/>titrate to a maximum of 600 mg
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">900 mg
+</td>
+                                 <td align="left" valign="top" styleCode="Botrule Rrule">Reduce dose to 600 mg. If clinically indicated,<br/>titrate to a maximum of 900 mg
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">1200 mg
+</td>
+                                 <td align="left" valign="top" styleCode="Botrule Rrule">Reduce dose to 900 mg
+</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s11">
+               <id root="bf3395c4-5ae6-420d-b2ff-d51aec740d05"/>
+               <code code="43678-2" codeSystem="2.16.840.1.113883.6.1" displayName="DOSAGE FORMS &amp; STRENGTHS SECTION"/>
+               <title>3  DOSAGE FORMS AND STRENGTHS
+</title>
+               <text>
+                  <paragraph>Tablets: 300 mg
+</paragraph>
+                  <paragraph>Oval shaped, light yellow to yellow tablets debossed with “Corcept” on one side and “300” on the other side. The tablets are not scored.
+</paragraph>
+               </text>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Tablets: 300 mg  (<linkHtml href="#s11">3</linkHtml>)
+</paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="s12">
+               <id root="589da1c9-34fd-4283-9010-f143a7718f69"/>
+               <code code="34070-3" codeSystem="2.16.840.1.113883.6.1" displayName="CONTRAINDICATIONS SECTION"/>
+               <title>4 CONTRAINDICATIONS
+</title>
+               <text>
+                  <paragraph>KORLYM is contraindicated in:
+</paragraph>
+                  <list listType="unordered" styleCode="Disc">
+                     <item>Pregnancy  <content styleCode="italics">[See Dosage and Administration (<linkHtml href="#s5">2.1</linkHtml>), Use in Specific Populations (<linkHtml href="#s38">8.1</linkHtml>,<linkHtml href="#s47">8.3</linkHtml>)]</content>
+                     </item>
+                     <item>Patients taking drugs metabolized by CYP3A such as simvastatin, lovastatin, and CYP3A substrates with narrow therapeutic ranges, such as cyclosporine, dihydroergotamine, ergotamine, fentanyl, pimozide, quinidine, sirolimus, and tacrolimus, due to an increased risk of adverse events. <content styleCode="italics">[See Drug Interactions (<linkHtml href="#s31">7.1</linkHtml>) and Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                     </item>
+                     <item>Patients receiving systemic corticosteroids for lifesaving purposes (e.g., immunosuppression after organ transplantation) because KORLYM antagonizes the effect of glucocorticoids.
+</item>
+                     <item>Women with a history of unexplained vaginal bleeding or with endometrial hyperplasia with atypia or endometrial carcinoma.
+</item>
+                     <item>Patients with known hypersensitivity to mifepristone or to any of the product components.
+</item>
+                  </list>
+               </text>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Pregnancy (<linkHtml href="#s12">4</linkHtml>, <linkHtml href="#s38">8.1</linkHtml>)
+</item>
+                           <item>Patients taking drugs metabolized by CYP3A such as simvastatin, lovastatin, and CYP3A substrates with narrow therapeutic ranges (<linkHtml href="#s12">4</linkHtml>)
+</item>
+                           <item>Patients receiving systemic corticosteroids for lifesaving purposes (<linkHtml href="#s12">4</linkHtml>)
+</item>
+                           <item>Women with a history of unexplained vaginal bleeding or endometrial hyperplasia with atypia or endometrial carcinoma (<linkHtml href="#s12">4</linkHtml>)
+</item>
+                           <item>Patients with known hypersensitivity to mifepristone or to any of the product components (<linkHtml href="#s12">4</linkHtml>)
+</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+            </section>
+         </component>
+         <component>
+            <section ID="s13">
+               <id root="587f31f5-4da4-411c-aa20-686decd420c6"/>
+               <code code="43685-7" codeSystem="2.16.840.1.113883.6.1" displayName="WARNINGS AND PRECAUTIONS SECTION"/>
+               <title>5  WARNINGS AND PRECAUTIONS
+</title>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>
+                              <content styleCode="italics">Adrenal insufficiency</content>: Patients should be closely monitored for signs and symptoms of adrenal insufficiency (<linkHtml href="#s14">5.1</linkHtml>).
+</item>
+                           <item>
+                              <content styleCode="italics">Hypokalemia</content>: Hypokalemia should be corrected prior to treatment and monitored for during treatment (<linkHtml href="#s15">5.2</linkHtml>).
+</item>
+                           <item>
+                              <content styleCode="italics">Vaginal bleeding and endometrial changes</content>: Women may experience endometrial thickening or unexpected vaginal bleeding. Use with caution if patient also has a hemorrhagic disorder or is on anti-coagulant therapy (<linkHtml href="#s16">5.3</linkHtml>).
+</item>
+                           <item>
+                              <content styleCode="italics">QT interval prolongation</content>: Avoid use with QT interval-prolonging drugs, or in patients with potassium channel variants resulting in a long QT interval (<linkHtml href="#s17">5.4</linkHtml>).
+</item>
+                           <item>
+                              <content styleCode="italics">Use of Strong CYP3A Inhibitors:</content> Concomitant use can increase mifepristone plasma levels. Use only when necessary and limit mifepristone dose to 900 mg (<linkHtml href="#s19">5.6</linkHtml>).
+</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="s14">
+                     <id root="65da0b57-62bc-4257-9134-841ca607df0b"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.1  Adrenal Insufficiency
+</title>
+                     <text>
+                        <paragraph>Patients receiving mifepristone may experience adrenal insufficiency. Because serum cortisol levels remain elevated and may even increase during treatment with KORLYM, serum cortisol levels do not provide an accurate assessment of hypoadrenalism in patients receiving KORLYM. Patients should be closely monitored for signs and symptoms of adrenal insufficiency, including weakness, nausea, increased fatigue, hypotension, and hypoglycemia. If adrenal insufficiency is suspected, discontinue treatment with KORLYM immediately and administer glucocorticoids without delay. High doses of supplemental glucocorticoids may be needed to overcome the glucocorticoid receptor blockade produced by mifepristone. Factors considered in deciding on the duration of glucocorticoid treatment should include the long half-life of mifepristone (85 hours).
+</paragraph>
+                        <paragraph>Treatment with KORLYM at a lower dose can be resumed after resolution of adrenal insufficiency. Patients should also be evaluated for precipitating causes of hypoadrenalism (infection, trauma, etc.).
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s15">
+                     <id root="4b70f050-2b01-4c01-b651-6f0d35d96614"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.2  Hypokalemia
+</title>
+                     <text>
+                        <paragraph>In a study of patients with Cushing's syndrome, hypokalemia was observed in 44% of subjects during treatment with KORLYM. Hypokalemia should be corrected prior to initiating KORLYM. During KORLYM administration, serum potassium should be measured 1 to 2 weeks after starting or increasing the dose of KORLYM and periodically thereafter. Hypokalemia can occur at any time during KORLYM treatment. Mifepristone-induced hypokalemia should be treated with intravenous or oral potassium supplementation based on event severity. If hypokalemia persists in spite of potassium supplementation, consider adding mineralocorticoid antagonists.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s16">
+                     <id root="6436c593-7d61-478b-8f07-6c862c5bd252"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.3  Vaginal Bleeding and Endometrial Changes
+</title>
+                     <text>
+                        <paragraph>Being an antagonist of the progesterone receptor, mifepristone promotes unopposed endometrial proliferation that may result in endometrium thickening, cystic dilatation of endometrial glands, and vaginal bleeding. KORLYM should be used with caution in women who have hemorrhagic disorders or are receiving concurrent anticoagulant therapy. Women who experience vaginal bleeding during KORLYM treatment should be referred to a gynecologist for further evaluation.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s17">
+                     <id root="182e1524-f946-4825-997c-492f147ce2fe"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.4  QT Interval Prolongation
+</title>
+                     <text>
+                        <paragraph>Mifepristone and its metabolites block IKr. KORLYM prolongs the QTc interval in a dose-related manner. There is little or no experience with high exposure, concomitant dosing with other QT-prolonging drugs, or potassium channel variants resulting in a long QT interval. <content styleCode="italics">[See Warnings &amp; Precautions (<linkHtml href="#s19">5.6</linkHtml>)]</content> To minimize risk, the lowest effective dose should always be used.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s18">
+                     <id root="3803f4d5-fa9d-4ba1-b8f5-9dcb2d0087b5"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.5  Exacerbation/Deterioration of Conditions Treated with Corticosteroids
+</title>
+                     <text>
+                        <paragraph>Use of KORLYM in patients who receive corticosteroids for other conditions (e.g., autoimmune disorders) may lead to exacerbation or deterioration of such conditions, as KORLYM antagonizes the desired effects of glucocorticoid in these clinical settings. For medical conditions in which chronic corticosteroid therapy is lifesaving (e.g., immunosuppression in organ transplantation), KORLYM is contraindicated. <content styleCode="italics">[See Contraindications (4.3)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s19">
+                     <id root="a6133030-9d74-4bb9-a62a-221ff8101caa"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.6  Use of Strong CYP3A Inhibitors
+</title>
+                     <text>
+                        <paragraph>KORLYM should be used with caution in patients taking ketoconazole and other strong inhibitors of CYP3A, such as itraconazole, nefazodone, ritonavir, nelfinavir, indinavir, atazanavir, amprenavir, fosamprenavir, clarithromycin, conivaptan, lopinavir/ritonavir, posaconazole, saquinavir, telithromycin, or voriconazole, as these could increase the concentration of mifepristone in the blood. The benefit of concomitant use of these agents should be carefully weighed against the potential risks. KORLYM should be used in combination with strong CYP3A inhibitors only when necessary, and in such cases the dose should be limited to 900 mg per day. <content styleCode="italics">[See Warnings &amp; Precautions (<linkHtml href="#s17">5.4</linkHtml>), Drug Interactions (<linkHtml href="#s32">7.2</linkHtml>), and Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s20">
+                     <id root="86d0d299-9472-433c-b077-987df5fa8f81"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.7  <content styleCode="italics">Pneumocystis jiroveci</content> Infection
+</title>
+                     <text>
+                        <paragraph>Patients with endogenous Cushing's syndrome are at risk for opportunistic infections such as <content styleCode="italics">Pneumocystis jiroveci</content> pneumonia during KORLYM treatment. Patients may present with respiratory distress shortly after initiation of KORLYM. Appropriate diagnostic tests should be undertaken and treatment for <content styleCode="italics">Pneumocystis jiroveci</content> should be considered.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s21">
+                     <id root="a41c33db-cdb7-4c34-86de-eaa87b2201b6"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>5.8  Potential Effects of Hypercortisolemia
+</title>
+                     <text>
+                        <paragraph>KORLYM does not reduce serum cortisol levels. Elevated cortisol levels may activate mineralocorticoid receptors which are also expressed in cardiac tissues. Caution should be used in patients with underlying heart conditions including heart failure and coronary vascular disease.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s22">
+               <id root="abb77404-6c0e-46cf-b0a5-225988c95335"/>
+               <code code="34084-4" codeSystem="2.16.840.1.113883.6.1" displayName="ADVERSE REACTIONS SECTION"/>
+               <title>6  ADVERSE REACTIONS
+</title>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <paragraph>Most common adverse reactions in Cushing's syndrome (≥ 20%): nausea, fatigue, headache, decreased blood potassium, arthralgia, vomiting, peripheral edema, hypertension, dizziness, decreased appetite, endometrial hypertrophy (<linkHtml href="#s22">6</linkHtml>).
+</paragraph>
+                        <paragraph>
+                           <content styleCode="bold">To report suspected adverse reactions, contact Corcept Therapeutics at 1-855-844-3270 or FDA at 1-800-FDA-1088 or
+</content>
+                           <content styleCode="bold italics">www.fda.gov/medwatch.</content>
+                        </paragraph>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="s23">
+                     <id root="a89c588d-7158-46a7-b1cf-0f2beed73110"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>6.1  Clinical Trials Experience
+</title>
+                     <text>
+                        <paragraph>Because clinical trials are conducted under widely varying conditions, the adverse reaction rates observed cannot be directly compared to rates in other clinical trials and may not reflect the rates observed in clinical practice.
+</paragraph>
+                        <paragraph>Safety data on the use of KORLYM are available from 50 patients with Cushing's syndrome enrolled in an uncontrolled, open-label, multi-center trial (Study 400). Forty-three patients had Cushing's disease and all except one had previously undergone pituitary surgery. Four patients had ectopic ACTH secretion, and three had adrenal carcinoma. Patients were treated for up to 24 weeks. A dose of 300 mg per day was administered for the initial 14 days; thereafter, the dose could be escalated in increments of 300 mg per day based on assessments of tolerability and clinical response. Doses were escalated up to 900 mg per day for patients &lt;60 kg, or 1200 mg per day for patients &gt;60 kg.
+</paragraph>
+                        <paragraph>The most frequently reported adverse reactions (reported in ≥20% of patients, regardless of relationship to KORLYM) were nausea, fatigue, headache, decreased blood potassium, arthralgia, vomiting, peripheral edema, hypertension, dizziness, decreased appetite, and endometrial hypertrophy. Drug-related adverse events resulted in dose interruption or reduction in study drug in 40% of patients.
+</paragraph>
+                        <paragraph>The adverse reactions that occurred in ≥10% of the Cushing's syndrome patients receiving KORLYM, regardless of relationship to KORLYM, are shown in <linkHtml href="#t2">Table 2</linkHtml>.
+</paragraph>
+                        <table ID="t2" width="100%">
+                           <caption>Table 2.  Treatment Emergent Adverse Events Occurring in ≥10% of Cushing's Syndrome Patients Receiving KORLYM
+</caption>
+                           <col width="67.650%" align="left"/>
+                           <col width="32.350%" align="left"/>
+                           <thead>
+                              <tr>
+                                 <th align="left" valign="top" styleCode="Toprule Botrule Lrule Rrule">
+                                    <content styleCode="bold">Body System/Adverse Reaction</content>
+                                 </th>
+                                 <th align="center" valign="top" styleCode="Toprule Botrule Rrule">
+                                    <content styleCode="bold">Percent (%) of Patients Reporting Event</content>
+                                    <br/>
+                                    <content styleCode="bold">(n = 50)</content>
+                                 </th>
+                              </tr>
+                           </thead>
+                           <tfoot>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top">
+                                    <paragraph styleCode="footnote">*The denominator was 26 females who had baseline and end-of-trial transvaginal ultrasound
+</paragraph>
+                                 </td>
+                              </tr>
+                           </tfoot>
+                           <tbody>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Gastrointestinal disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Nausea
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">48
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Vomiting
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">26
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Dry mouth
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">18
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Diarrhea
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">12
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Constipation
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">10
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">General disorders and administration/site conditions</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Fatigue
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">48
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Edema peripheral
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">26
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Pain
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">14
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Nervous system disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Headache
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">44
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Dizziness
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">22
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Somnolence
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">10
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Musculoskeletal and connective tissue disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Arthralgia
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">30
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Back pain
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">16
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Myalgia
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">14
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Pain in extremity
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">12
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Investigations</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Blood potassium decreased
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">34
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Thyroid function test abnormal
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">18
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Infections and infestations</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Sinusitis
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">14
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Nasopharyngitis
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">12
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Metabolism and nutrition disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Decreased appetite
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">20
+</td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Anorexia
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">10
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Vascular disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Hypertension
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">24
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Reproductive system and breast disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Endometrial hypertrophy
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">38*
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Respiratory, thoracic, and mediastinal disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Dyspnea
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">16
+</td>
+                              </tr>
+                              <tr>
+                                 <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                    <content styleCode="bold">Psychiatric disorders</content>
+                                 </td>
+                              </tr>
+                              <tr>
+                                 <td align="left" valign="top" styleCode="Botrule Lrule Rrule">Anxiety
+</td>
+                                 <td align="center" valign="top" styleCode="Botrule Rrule">10
+</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="s24">
+                           <id root="2fdca147-4e2b-4337-9e12-d29c67252e83"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Laboratory Tests</content>
+                              </paragraph>
+                              <paragraph>Reductions in high density lipoprotein-cholesterol (HDL-C) levels have been observed following treatment with KORLYM. In study subjects that experienced declines in HDL-C, levels returned to baseline following discontinuation of drug. The clinical significance of the treatment-related reduction in HDL-C levels in patients with Cushing's syndrome is not known.
+</paragraph>
+                              <paragraph>In a study of patients with Cushing's syndrome, hypokalemia was observed in 44% of subjects during treatment with KORLYM. In these cases, hypokalemia responded to treatment with potassium supplementation and/or mineralocorticoid antagonist therapy (e.g., spironolactone or eplerenone). Hypokalemia should be corrected prior to initiating KORLYM. <content styleCode="italics">[See Warnings and Precautions (<linkHtml href="#s15">5.2</linkHtml>)]</content>
+                              </paragraph>
+                              <paragraph>Elevations of thyroid-stimulating hormone (TSH) were seen in subjects treated with KORLYM. Of the 42 subjects with detectable TSH at baseline, eight (19%) had increases in TSH above the normal range, while remaining asymptomatic. The TSH levels returned to normal in most patients without intervention when KORLYM was discontinued at the end of the study.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s25">
+                           <id root="afb4debf-3048-48cb-bdf6-1f04aae4cce9"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Vaginal Bleeding and Endometrial Changes</content>
+                              </paragraph>
+                              <paragraph>In Study 400, the thickness of the endometrium increased from a mean of 6.14 mm at baseline (n=23) to 15.7 mm at end-of-trial (n=18) in premenopausal women; in postmenopausal women the increase was from 2.75 mm (n=6) to 7.35 mm (n=8). Endometrial thickness above the upper limit of normal was reported in 10/26 females who had baseline and end-of-trial transvaginal ultrasound (38%). The endometrial thickness returned to the normal range in 3 out of 10 patients 6 weeks after treatment cessation at the end of the study. Vaginal bleeding occurred in 5 out of 35 females (14%). Two of five subjects with vaginal bleeding had normal endometrial thickness. Endometrial biopsies were performed in six patients; five of these patients had endometrial thickening. No endometrial carcinoma was detected in the sampled cases.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s26">
+                           <id root="0bb6d53d-4db9-4e31-b89d-d701841ea869"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Additional Data from Clinical Trials</content>
+                              </paragraph>
+                              <paragraph>The following are adverse events that were reported in Study 400 at frequencies of ≥ 5% to 10%, and may be related to KORLYM's mechanism of action:
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">Gastrointestinal disorders:</content> gastroesophageal reflux, abdominal pain
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">General disorders and administration site conditions:</content> asthenia, malaise, edema, pitting edema, thirst
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">Investigations:</content> blood triglycerides increased
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">Metabolism and nutrition disorders:</content> hypoglycemia
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">Musculoskeletal and connective tissue disorders:</content> muscular weakness, flank pain, musculoskeletal chest pain
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">Psychiatric disorders:</content> insomnia
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">Reproductive system and breast disorders:</content> vaginal hemorrhage, metrorrhagia <content styleCode="italics">[See Warnings and Precautions (<linkHtml href="#s16">5.3</linkHtml>)]</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s27">
+                           <id root="1b27c059-5942-446e-a213-9df512487251"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Adrenal Insufficiency</content>
+                              </paragraph>
+                              <paragraph>Adrenal insufficiency was reported in two subjects (4%) in Study 400. The most typical symptoms of adrenal insufficiency were nausea and decreased appetite. No hypotension or hypoglycemia was reported during the events. Adrenal insufficiency resolved in both cases with KORLYM interruption and /or dexamethasone administration.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s28">
+                           <id root="8f960f5f-2f4b-4660-9dcb-b01f6eb06dbf"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Rash</content>
+                              </paragraph>
+                              <paragraph>Generalized, maculo-papular rash was reported in 2 subjects (4%) in Study 400. Two additional subjects developed pruritus (4%). None resulted in discontinuation of KORLYM, and all the events resolved by the end of the study.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s29">
+                     <id root="1f3b0126-760c-457f-a5cf-bdc67d1f6af1"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>6.2  Postmarketing Experience
+</title>
+                     <text>
+                        <paragraph>The following adverse reaction has been identified during post approval use of KORLYM. Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
+</paragraph>
+                        <list listType="unordered">
+                           <item>
+                              <caption>-
+</caption>Angioedema
+</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s30">
+               <id root="5d3fef9f-c822-4f20-8eb5-194afbb41f12"/>
+               <code code="34073-7" codeSystem="2.16.840.1.113883.6.1" displayName="DRUG INTERACTIONS SECTION"/>
+               <title>7  DRUG INTERACTIONS
+</title>
+               <text>
+                  <paragraph>Based on the long terminal half-life of mifepristone after reaching steady state, at least 2 weeks should elapse after cessation of KORLYM before initiating or increasing the dose of any interacting concomitant medication.
+</paragraph>
+               </text>
+               <effectiveTime value="20191108"/>
+               <excerpt>
+                  <highlight>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Drugs metabolized by CYP3A: Administer drugs that are metabolized by    CYP3A at the lowest dose when used with KORLYM (<linkHtml href="#s31">7.1</linkHtml>).
+</item>
+                           <item>CYP3A inhibitors: Caution should be used when KORLYM is used with strong CYP3A inhibitors.  Limit mifepristone dose to 900 mg per day when used with strong CYP3A inhibitors (<linkHtml href="#s32">7.2</linkHtml>).
+</item>
+                           <item>CYP3A inducers: Do not use KORLYM with CYP3A inducers (<linkHtml href="#s33">7.3</linkHtml>).
+</item>
+                           <item>Drugs metabolized by CYP2C8/2C9: Use the lowest dose of CYP2C8/2C9 substrates when used with KORLYM (<linkHtml href="#s34">7.4</linkHtml>).
+</item>
+                           <item>Drugs metabolized by CYP2B6: Use of KORLYM should be done with caution with bupropion and efavirenz (<linkHtml href="#s35">7.5</linkHtml>).
+</item>
+                           <item>Hormonal contraceptives: Do not use with KORLYM (<linkHtml href="#s36">7.6</linkHtml>).
+</item>
+                        </list>
+                     </text>
+                  </highlight>
+               </excerpt>
+               <component>
+                  <section ID="s31">
+                     <id root="876c9c8e-b883-4646-876c-09a6057f7b2c"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.1  Drugs Metabolized by CYP3A
+</title>
+                     <text>
+                        <paragraph>Because KORLYM is an inhibitor of CYP3A, concurrent use of KORLYM with a drug whose metabolism is largely or solely mediated by CYP3A is likely to result in increased plasma concentrations of the drug. Discontinuation or dose reduction of such medications may be necessary with KORLYM co-administration.
+</paragraph>
+                        <paragraph>KORLYM increased the exposure to simvastatin and simvastatin acid significantly in healthy subjects. Concomitant use of simvastatin or lovastatin is contraindicated because of the increased risk of myopathy and rhabdomyolysis. <content styleCode="italics">[See Contraindications (4.2), Clinical Pharmacology <linkHtml href="#s59">12.3</linkHtml>]</content>
+                        </paragraph>
+                        <paragraph>The exposure of other substrates of CYP3A with narrow therapeutic ranges, such as cyclosporine, dihydroergotamine, ergotamine, fentanyl, pimozide, quinidine, sirolimus, and tacrolimus, may be increased by concomitant administration with KORLYM. Therefore, the concomitant use of such CYP3A substrates with KORLYM is contraindicated. <content styleCode="italics">[See Contraindications (4.2)]</content>
+                        </paragraph>
+                        <paragraph>Other drugs with similar high first pass metabolism in which CYP3A is the primary route of metabolism should be used with extreme caution if co-administered with KORLYM. The lowest possible dose and/or a decreased frequency of dosing must be used with therapeutic drug monitoring when possible. Use of alternative drugs without these metabolic characteristics is advised when possible with concomitant KORLYM.
+</paragraph>
+                        <paragraph>If drugs that undergo low first pass metabolism by CYP3A or drugs in which CYP3A is not the major metabolic route are co-administered with KORLYM, use the lowest dose of concomitant medication necessary, with appropriate monitoring and follow-up. <content styleCode="italics">[See Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s32">
+                     <id root="0853f566-ecdc-4ce2-ba15-a57634383c43"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.2  CYP3A Inhibitors
+</title>
+                     <text>
+                        <paragraph>Medications that inhibit CYP3A could increase plasma mifepristone concentrations and dose reduction of KORLYM may be required.
+</paragraph>
+                        <paragraph>Ketoconazole and other strong inhibitors of CYP3A, such as itraconazole, nefazodone, ritonavir, nelfinavir, indinavir, atazanavir, amprenavir and fosamprenavir, clarithromycin, conivaptan, lopinavir /ritonavir, posaconazole, saquinavir, telithromycin, or voriconazole may increase exposure to mifepristone. Caution should be used when strong CYP3A inhibitors are prescribed in combination with KORLYM. The benefit of concomitant use of these agents should be carefully weighed against the potential risks. The dose of KORLYM should be limited to 900 mg, and strong inhibitors of CYP3A should be used only when necessary. <content styleCode="italics">[See Dosage and Administration (<linkHtml href="#s9">2.4</linkHtml>), Warnings &amp; Precautions (<linkHtml href="#s19">5.6</linkHtml>), and Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s33">
+                     <id root="58adbd6a-1ea1-468f-898c-f35d9d64e53d"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.3  CYP3A Inducers
+</title>
+                     <text>
+                        <paragraph>No medications that induce CYP3A have been studied when co-administered with KORLYM. Avoid co-administration of KORLYM and CYP3A inducers such as rifampin, rifabutin, rifapentin, phenobarbital, phenytoin, carbamazepine, and St. John's wort.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s34">
+                     <id root="234fd51b-76e0-4f98-b9b9-0511829cce77"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.4  Drugs Metabolized by CYP2C8/2C9
+</title>
+                     <text>
+                        <paragraph>Because KORLYM is an inhibitor of CYP2C8/2C9, concurrent use of KORLYM with a drug whose metabolism is largely or solely mediated by CYP2C8/2C9 is likely to result in increased plasma concentrations of the drug.
+</paragraph>
+                        <paragraph>KORLYM significantly increased exposure of fluvastatin, a typical CYP2C8/2C9 substrate, in healthy subjects. When given concomitantly with KORLYM, drugs that are substrates of CYP2C8/2C9 (including non-steroidal anti-inflammatory drugs, warfarin, and repaglinide) should be used at the smallest recommended doses, and patients should be closely monitored for adverse effects. <content styleCode="italics">[See Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s35">
+                     <id root="36157d6b-cccb-409f-8a47-932a2641d13a"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.5  Drugs Metabolized by CYP2B6
+</title>
+                     <text>
+                        <paragraph>Mifepristone is an inhibitor of CYP2B6 and may cause significant increases in exposure of drugs that are metabolized by CYP2B6 such as bupropion and efavirenz. Since no study has been conducted to evaluate the effect of mifepristone on substrates of CYP2B6, the concomitant use of bupropion and efavirenz should be undertaken with caution. <content styleCode="italics">[See Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s36">
+                     <id root="9b869e57-376b-4114-9e58-4e575725f1e8"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>7.6  Use of Hormonal Contraceptives
+</title>
+                     <text>
+                        <paragraph>Mifepristone is a progesterone-receptor antagonist and will interfere with the effectiveness of hormonal contraceptives. Therefore, non-hormonal contraceptive methods should be used. <content styleCode="italics">[See Use In Specific Populations (<linkHtml href="#s47">8.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s37">
+               <id root="3e78389b-1866-4a48-b1f2-2db7f5cc06a5"/>
+               <code code="43684-0" codeSystem="2.16.840.1.113883.6.1" displayName="USE IN SPECIFIC POPULATIONS SECTION"/>
+               <title>8  USE IN SPECIFIC POPULATIONS
+</title>
+               <effectiveTime value="20191108"/>
+               <component>
+                  <section ID="s38">
+                     <id root="6c47d894-a584-440f-beb9-2d3ad3ac908e"/>
+                     <code code="42228-7" codeSystem="2.16.840.1.113883.6.1" displayName="PREGNANCY SECTION"/>
+                     <title>8.1  Pregnancy
+</title>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="s39">
+                           <id root="404109e2-9447-48ba-b13a-3d1e095a48ef"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Risk Summary</content>
+                              </paragraph>
+                              <paragraph>KORLYM is contraindicated in pregnancy because the use of KORLYM results in pregnancy loss. There are no data that assess the risk of birth defects in women exposed to KORLYM during pregnancy. Available data limited to exposure following a single dose of mifepristone during pregnancy showed a higher rate of major birth defects compared to the general population comparator <content styleCode="italics">(See <linkHtml href="#s40">Data</linkHtml>)</content>. Mifepristone administered to pregnant mice, rats, and rabbits during organogenesis caused  pregnancy loss in all species at clinically relevant doses based on body surface area comparisons <content styleCode="italics">(See <linkHtml href="#s40">Data</linkHtml>)</content>. The inhibition of both endogenous and exogenous progesterone by mifepristone at the progesterone receptor results in pregnancy loss. If KORLYM is used during pregnancy or if the patient becomes pregnant while taking this drug, the patient should be apprised of the potential hazard to a fetus. <content styleCode="italics">[See Contraindications (<linkHtml href="#s12">4</linkHtml>)]</content>
+                              </paragraph>
+                              <paragraph>The estimated risk of fetal loss is elevated in patients with active Cushing's syndrome (24-30%), and the risk of major birth defects is unknown. In the U.S. general population, the estimated background risks of major birth defects and miscarriage in clinically recognized pregnancies are 2-4% and 15-20%, respectively.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s40">
+                           <id root="34b117de-8c20-4757-84e7-85c6de99d094"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Data</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                           <component>
+                              <section ID="s41">
+                                 <id root="6150951c-2476-477f-9373-b0a28eb253f7"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Human Data</content>
+                                    </paragraph>
+                                    <paragraph>There are no data on long term exposure to mifepristone in pregnancy. Available data are limited to exposure to a single dose of mifepristone for pregnancy termination. In a prospective study in France of 46 pregnancies exposed to a single dose of mifepristone alone and 59 pregnancies exposed to a single dose of mifepristone and misoprostol, the overall major birth defect rate (4%) was greater than the general population background rate of 2 to 3% (2 birth defects in each group).  There was no pattern of birth defects identified.
+</paragraph>
+                                 </text>
+                                 <effectiveTime value="20191108"/>
+                              </section>
+                           </component>
+                           <component>
+                              <section ID="s42">
+                                 <id root="02922798-73bb-43ca-a584-c6499e8ec64f"/>
+                                 <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                                 <text>
+                                    <paragraph>
+                                       <content styleCode="italics">Animal Data</content>
+                                    </paragraph>
+                                    <paragraph>Reproductive studies were performed in mice, rats and rabbits at doses of 0.25 to 4.0 mg/kg (less than human exposure at the maximum clinical dose, based on body surface area). Because of the anti-progestational activity of mifepristone, fetal losses were much higher than in control animals. Skull deformities were detected in rabbit studies at less than human exposure, although mifepristone did not cause any adverse developmental effects  in rats or mice during organogenesis. These deformities were most likely due to the mechanical effects of uterine contractions resulting from antagonism of the progesterone receptor.
+</paragraph>
+                                 </text>
+                                 <effectiveTime value="20191108"/>
+                              </section>
+                           </component>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s43">
+                     <id root="ad2128c4-fa7d-4e5d-815a-688c5d1017f8"/>
+                     <code code="77290-5" codeSystem="2.16.840.1.113883.6.1" displayName="LACTATION SECTION"/>
+                     <title>8.2  Lactation
+</title>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="s44">
+                           <id root="a74b1087-e489-4e44-bf32-319131405dcd"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Risk Summary</content>
+                              </paragraph>
+                              <paragraph>Mifepristone is present in human milk, however, there are no data on the amount of mifepristone in human milk, the effects on the breastfed infant, or the effects on milk production during long term use of mifepristone <content styleCode="italics">(see <linkHtml href="#s46">Data</linkHtml>)</content>. The developmental and health benefits of breastfeeding should be considered along with the mother's clinical need for KORLYM and any potential adverse effects on the breastfed child from KORLYM or from the underlying maternal condition.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s45">
+                           <id root="d53a90e3-b8f6-45e6-ba41-25765077e0d7"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Clinical Considerations</content>
+                              </paragraph>
+                              <paragraph>To minimize exposure to a breastfed infant, women who discontinue or interrupt KORLYM treatment may consider pumping and discarding milk during treatment and for 18-21 days  (5-6 half-lives) after the last dose, before breastfeeding.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s46">
+                           <id root="9dff4c36-de5c-4b97-a129-ef7de79f6170"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Data</content>
+                              </paragraph>
+                              <paragraph>Available published data based on intake of a single dose of 600 mg of mifepristone in 10 breastfeeding women who were 6-12 months postpartum showed a small amount in breast milk (the estimated relative infant dose was 0.5%). The half-life of mifepristone is longer with repeat dosing compared to a single dose; therefore, there may be greater exposure with long term use.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s47">
+                     <id root="b8675063-5eff-4c80-a4e9-cf9ead3bfbe0"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.3 Females and Males of Reproductive Potential
+</title>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="s48">
+                           <id root="b942c068-c516-441d-91cf-0e92bb90911c"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Pregnancy Testing</content>
+                              </paragraph>
+                              <paragraph>Due to its anti-progestational activity, KORLYM causes pregnancy loss. Perform pregnancy testing before the initiation of treatment with KORLYM or if treatment is interrupted for more than 14 days in females of reproductive potential.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s49">
+                           <id root="e1a49061-2698-42ef-be77-600d693203e7"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="underline">Contraception</content>
+                              </paragraph>
+                              <paragraph>Recommend non-hormonal contraception for the duration of treatment and for one month after stopping treatment .  KORLYM interferes with the effectiveness of hormonal contraceptives. <content styleCode="italics">[See Drug Interactions (<linkHtml href="#s36">7.6</linkHtml>)]</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s50">
+                     <id root="b4167960-acf6-445b-92df-936aba19ecf5"/>
+                     <code code="34081-0" codeSystem="2.16.840.1.113883.6.1" displayName="PEDIATRIC USE SECTION"/>
+                     <title>8.4  Pediatric Use
+</title>
+                     <text>
+                        <paragraph>Safety and effectiveness of KORLYM in pediatric patients have not been established.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s51">
+                     <id root="c9b9c210-75f4-4edf-b705-7b541a23fa2a"/>
+                     <code code="34082-8" codeSystem="2.16.840.1.113883.6.1" displayName="GERIATRIC USE SECTION"/>
+                     <title>8.5  Geriatric Use
+</title>
+                     <text>
+                        <paragraph>Clinical studies with KORLYM did not include sufficient numbers of patients aged 65 and over to determine whether they respond differently than younger people.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s52">
+                     <id root="ff09dfc7-286f-4baf-aa46-eb52fc1784c8"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.6  Renal Impairment
+</title>
+                     <text>
+                        <paragraph>The maximum dose should not exceed 600 mg per day in renally impaired patients. <content styleCode="italics">[See Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s53">
+                     <id root="f9044a93-478d-4f58-b0ab-e288df4f18b6"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>8.7  Hepatic Impairment
+</title>
+                     <text>
+                        <paragraph>In patients with mild to moderate hepatic impairment, the maximum dose should not exceed 600 mg per day. The pharmacokinetics of mifepristone in patients with severe hepatic impairment has not been studied, and KORLYM should not be used in these patients<content styleCode="italics">. [See Clinical Pharmacology (<linkHtml href="#s59">12.3</linkHtml>)]</content>
+                        </paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s54">
+               <id root="742ccb6c-a8c8-46bf-88bc-aa13d1684441"/>
+               <code code="34088-5" codeSystem="2.16.840.1.113883.6.1" displayName="OVERDOSAGE SECTION"/>
+               <title>10  OVERDOSAGE
+</title>
+               <text>
+                  <paragraph>There is no experience with overdosage of KORLYM.
+</paragraph>
+               </text>
+               <effectiveTime value="20191108"/>
+            </section>
+         </component>
+         <component>
+            <section ID="s55">
+               <id root="558ba0c6-52b3-4456-b735-30608b0a9c39"/>
+               <code code="34089-3" codeSystem="2.16.840.1.113883.6.1" displayName="DESCRIPTION SECTION"/>
+               <title>11  DESCRIPTION
+</title>
+               <text>
+                  <paragraph>KORLYM (mifepristone) is a cortisol receptor blocker for oral administration. The chemical name of mifepristone is 11β-(4-dimethylaminophenyl)-17β-hydroxy-17α-(1-propynyl)-estra-4, 9-dien-3-one. The chemical formula is C<sub>29</sub>H<sub>35</sub>NO<sub>2</sub>; the molecular weight is 429.60, and the structural formula is:
+</paragraph>
+                  <paragraph>
+                     <renderMultiMedia ID="f01" referencedObject="mm01"/>
+                  </paragraph>
+                  <paragraph>Mifepristone demonstrates a pH-related solubility profile. The greatest solubility is achieved in acidic media (~ 25 mg/mL at pH 1.5) and solubility declines rapidly as the pH is increased. At pH values above 2.5 the solubility of mifepristone is less than 1 mg/mL.
+</paragraph>
+                  <paragraph>Each KORLYM tablet for oral use contains 300 mg of mifepristone. The inactive ingredients of KORLYM tablets are silicified microcrystalline cellulose, sodium starch glycolate, hydroxypropylcellulose, sodium lauryl sulfate, magnesium stearate, hypromellose, titanium dioxide, triacetin, D&amp;C yellow 10 aluminum lake, polysorbate 80, and FD&amp;C yellow 6 aluminum lake.
+</paragraph>
+               </text>
+               <effectiveTime value="20240930"/>
+               <component>
+                  <observationMedia ID="mm01">
+                     <text>Structural Formula
+</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="kor00-0031-01.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s56">
+               <id root="f674a1f2-49c7-482c-9146-1c401f73d8f0"/>
+               <code code="34090-1" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL PHARMACOLOGY SECTION"/>
+               <title>12  CLINICAL PHARMACOLOGY
+</title>
+               <effectiveTime value="20191108"/>
+               <component>
+                  <section ID="s57">
+                     <id root="12f3d553-1652-482e-b207-b9bfbaf93e18"/>
+                     <code code="43679-0" codeSystem="2.16.840.1.113883.6.1" displayName="MECHANISM OF ACTION SECTION"/>
+                     <title>12.1  Mechanism of Action
+</title>
+                     <text>
+                        <paragraph>Mifepristone is a selective antagonist of the progesterone receptor at low doses and blocks the glucocorticoid receptor (GR-II) at higher doses. Mifepristone has high affinity for the GR-II receptor but little affinity for the GR-I (MR, mineralocorticoid) receptor. In addition, mifepristone appears to have little or no affinity for estrogen, muscarinic, histaminic, or monoamine receptors.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s58">
+                     <id root="415c61c0-84f1-40bd-8aea-5b8798a860b7"/>
+                     <code code="43681-6" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACODYNAMICS SECTION"/>
+                     <title>12.2  Pharmacodynamics
+</title>
+                     <text>
+                        <paragraph>Because mifepristone acts at the receptor level to block the effects of cortisol, its antagonistic actions affect the hypothalamic-pituitary-adrenal (HPA) axis in such a way as to further increase circulating cortisol levels while, at the same time, blocking their effects.
+</paragraph>
+                        <paragraph>Mifepristone and the three active metabolites have greater affinity for the glucocorticoid receptor [100% (mifepristone), 61% (metabolite 1), 48% (metabolite 2), and 45% (metabolite 3)] than either dexamethasone (23%) or cortisol (9%).
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+               <component>
+                  <section ID="s59">
+                     <id root="7da35329-9f6a-4a8d-9fa1-e12c734a88f0"/>
+                     <code code="43682-4" codeSystem="2.16.840.1.113883.6.1" displayName="PHARMACOKINETICS SECTION"/>
+                     <title>12.3  Pharmacokinetics
+</title>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="s60">
+                           <id root="c3dc3ac6-ffe2-46cf-a8d9-979430643f9e"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Absorption</content>
+                              </paragraph>
+                              <paragraph>Following oral administration, time to peak plasma concentrations of mifepristone occurred between 1 and 2 hours following single dose, and between 1 and 4 hours following multiple doses of 600 mg of KORLYM in healthy volunteers. Mean plasma concentrations of three active metabolites of mifepristone peak between 2 and 8 hours after multiple doses of 600 mg/day, and the combined concentrations of the metabolites exceed that of the parent mifepristone. Exposure to mifepristone is substantially less than dose proportional. Time to steady state is within 2 weeks, and the mean (SD) half-life of the parent mifepristone was 85 (61) hours following multiple doses of 600 mg/day of KORLYM.
+</paragraph>
+                              <paragraph>Studies evaluating the effects of food on the pharmacokinetics of KORLYM demonstrate a significant increase in plasma levels of mifepristone when dosed with food. To achieve consistent plasma drug concentrations, patients should be instructed to always take their medication with meals.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s61">
+                           <id root="4faa8c17-3fff-4fa0-b360-e32b5196769d"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Distribution</content>
+                              </paragraph>
+                              <paragraph>Mifepristone is highly bound to alpha-1-acid glycoprotein (AAG) and approaches saturation at doses of 100 mg (2.5 μM) or more. Mifepristone and its metabolites also bind to albumin and are distributed to other tissues, including the central nervous system (CNS). As determined in vitro by equilibrium dialysis, binding of mifepristone and its three active metabolites to human plasma proteins was concentration-dependent. Binding was approximately 99.2% for mifepristone, and ranged from 96.1 to 98.9% for the three active metabolites at clinically relevant concentrations.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s62">
+                           <id root="fdb71fcf-c769-4d54-a393-731124d46462"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Metabolism</content>
+                              </paragraph>
+                              <paragraph>Cytochrome P450 3A4 (CYP3A4) has been shown to be involved in mifepristone metabolism in human liver microsomes. Two of the known active metabolites are the product of demethylation (one monodemethylated and one di-demethylated), while a third active metabolite results from hydroxylation (monohydroxylated).
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s63">
+                           <id root="dbcdbc4a-1fa5-4340-b1fc-4e3c735d2e5a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Elimination and Excretion</content>
+                              </paragraph>
+                              <paragraph>Excretion is primarily (approximately 90%) via the fecal route.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s64">
+                           <id root="110b09f0-a3cd-4999-b19f-e503bf5eec8d"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Specific Populations</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s65">
+                           <id root="5f8150e5-0204-4064-a8b3-fd3cd1c80c24"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Renal Impairment</content>
+                              </paragraph>
+                              <paragraph>The pharmacokinetics of mifepristone in subjects with severe renal impairment (creatinine clearance [CrCL] &lt; 30 mL/min, but not on dialysis) was evaluated following multiple doses of 1200 mg KORLYM for 7 days. Mean exposure to mifepristone increased 31%, with similar or smaller increases in metabolite exposure as compared to subjects with normal renal function (CrCL ≥ 90 mL/min). There was large variability in the exposure of mifepristone and its metabolites in subjects with severe renal impairment as compared to subjects with normal renal function (geometric least square mean ratio [CI] for AUC of mifepristone: 1.21 [0.71-2.06]; metabolite 1: 1.43 [0.84-2.44]; metabolite 2: 1.18 [0.64-2.17] and metabolite 3: 1.19 [0.71-1.99]). No change in the initial dose of KORLYM is needed for renal impairment; the maximum dose should not exceed 600 mg per day.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s66">
+                           <id root="04b65487-bf53-4f27-a4d0-aabb78b8e4c7"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Hepatic Impairment</content>
+                              </paragraph>
+                              <paragraph>The pharmacokinetics of mifepristone in subjects with moderate hepatic impairment (Child-Pugh Class B) was evaluated in a single- and multiple-dose study (600 mg for 7 days). The pharmacokinetics in subjects with moderate hepatic impairment was similar to those with normal hepatic function. There was large variability in the exposure of mifepristone and its metabolites in subjects with moderate hepatic impairment as compared to subjects with normal hepatic function (geometric least square mean ratio [CI] for AUC of mifepristone: 1.02 [0.59-1.76]; metabolite 1: 0.95 [0.52-1.71]; metabolite 2: 1.37 [0.71-2.62] and metabolite 3: 0.62 [0.33-1.16]).  Due to limited information on safety in patients with mild-to-moderate hepatic impairment, the maximum dose should not exceed 600 mg per day. The pharmacokinetics of mifepristone in patients with severe hepatic disease has not been studied. KORLYM is not recommended in patients with severe hepatic disease.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s67">
+                           <id root="82489b53-26cc-4d5a-b337-d4a0f010ae4a"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="bold">Drug-Drug Interactions</content>
+                              </paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s68">
+                           <id root="52a4f157-63d0-4780-9385-07be5cbc03ab"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">In Vitro Assessment of Drug Interactions</content>
+                              </paragraph>
+                              <paragraph>In vitro studies indicate a potential for CYP-mediated drug interactions by mifepristone and/or its metabolites with substrates of CYP2A6, CYP2C8/2C9, CYP2C19, CYP3A4, CYP1A2, CYP2B6, CYP2D6, and CYP2E1. In vitro studies also indicated an interaction potential for drug transport mediated by P-glycoprotein (P-gp) and breast cancer resistance protein (BCRP). In vitro studies indicate mifepristone metabolism is mediated by CYP3A, and that mifepristone also inhibits and induces CYP3A.
+</paragraph>
+                              <paragraph>
+                                 <content styleCode="italics">In Vivo Assessment of Drug Interactions (see <linkHtml href="#t3">Table 3</linkHtml>)</content>
+                              </paragraph>
+                              <table ID="t3" width="100%">
+                                 <caption>Table 3.  Summary Table of KORLYM Drug-Drug Interaction Effects
+</caption>
+                                 <col width="22.167%" align="left"/>
+                                 <col width="19.117%" align="left"/>
+                                 <col width="21.317%" align="left"/>
+                                 <col width="21.050%" align="left"/>
+                                 <col width="7.933%" align="left"/>
+                                 <col width="8.417%" align="left"/>
+                                 <tfoot>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">*No effect = 90% CI within range 0.80 – 1.25
+</paragraph>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">†See Section 12.2 for the relative potencies of the three metabolites<br/>
+                                             <br/>
+                                          </paragraph>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">
+                                             <sup>1</sup> Simvastatin 40 mg dose used as reference for the comparison.  Result could be representative of other oral drugs with CYP3A metabolism and high first pass effect: cyclosporine, midazolam, triazolam, pimozide, sildenafil, sirolimus, and tacrolimus
+</paragraph>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">
+                                             <sup>2</sup> Result could be representative of other oral drugs with CYP3A metabolism and low first pass effect. Clinical significance of any interaction will depend on the therapeutic margin of the drug.
+</paragraph>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">
+                                             <sup>3</sup> Result could be representative of other oral drugs with CYP2C8/C9 metabolism
+</paragraph>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">
+                                             <sup>4</sup> Plasma digoxin concentration should be measured after 1 to 2 weeks of concomitant use and following usual clinical practice at appropriate intervals thereafter.
+</paragraph>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top">
+                                          <paragraph styleCode="footnote">
+                                             <sup>5</sup>Result could be representative of other mild inhibitors of CYP3A
+</paragraph>
+                                       </td>
+                                    </tr>
+                                 </tfoot>
+                                 <tbody>
+                                    <tr>
+                                       <td rowspan="2" align="center" valign="middle" styleCode="Toprule Botrule Lrule Rrule">
+                                          <content styleCode="bold">Dosing of<br/>Mifepristone</content>
+                                       </td>
+                                       <td rowspan="2" align="center" valign="middle" styleCode="Toprule Botrule Rrule">
+                                          <content styleCode="bold">Coadministered<br/>Drug</content>
+                                       </td>
+                                       <td rowspan="2" align="center" valign="middle" styleCode="Toprule Botrule Rrule">
+                                          <content styleCode="bold">Dosing of<br/>Coadministered<br/>Drug</content>
+                                       </td>
+                                       <td colspan="3" align="center" valign="middle" styleCode="Toprule Botrule Rrule">
+                                          <content styleCode="bold">Geometric Mean Ratio<br/>(analyte ratio with/without<br/>drug coadministration)<br/>
+                                          </content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="top" styleCode="Botrule Rrule">
+                                          <content styleCode="bold">Analyte</content>
+                                       </td>
+                                       <td align="left" valign="top" styleCode="Botrule Rrule">
+                                          <content styleCode="bold">AUC</content>
+                                       </td>
+                                       <td align="left" valign="top" styleCode="Botrule Rrule">
+                                          <content styleCode="bold">Cmax</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">Effect of KORLYM on Coadministered Drug</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">Contraindicated with mifepristone
+</content>
+                                          <content styleCode="italics">[See Contraindications (<linkHtml href="#s12">4</linkHtml>)]</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">1200 mg once daily for<br/>10 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">simvastatin<sup>1</sup>
+                                       </td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">80 mg single dose
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">simvastatin<br/>acid<br/>simvastatin
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">15.70<br/>
+                                          <br/>10.40
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">18.20<br/>
+                                          <br/>7.02
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">Use lowest dose of coadministered drug,</content> based on clinical experience and/or use of therapeutic drug monitoring
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">1200 mg once daily for<br/>10 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">alprazolam<sup>2</sup>
+                                       </td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1 mg single dose
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">alprazolam<br/>4-hydroxy-alprazolam
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.80<br/>
+                                          <br/>0.76
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">0.81<br/>
+                                          <br/>0.39
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">1200 mg once daily for<br/>7 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">fluvastatin<sup>3</sup>
+                                       </td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">40 mg single dose
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">fluvastatin
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">3.57
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.76
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">1200 mg once daily for<br/>10 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">digoxin<sup>4</sup>
+                                       </td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">0.125 mg once daily
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">digoxin
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.40
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.64
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="middle" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">Effect of Coadministered Drug on KORLYM</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="middle" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">Dose adjustment required</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">600 mg once daily for<br/>17 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">ketoconazole
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">200 mg bid on<br/>days 13-17
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">mifepristone<br/>Metabolite 1†<br/>Metabolite 2†<br/>Metabolite 3†
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.38<br/>1.02<br/>1.67<br/>0.95
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.28<br/>1.06<br/>1.69<br/>0.96
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">900 mg once daily for<br/>14 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">itraconazole
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">200 mg daily for<br/>14 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">mifepristone<br/>Metabolite 1†<br/>Metabolite 2†<br/>Metabolite 3†
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.10<br/>1.04<br/>1.23<br/>0.97
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">1.20<br/>1.00<br/>1.19<br/>0.94
+</td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="middle" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">Effect of Coadministered Drug on KORLYM</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td colspan="6" align="left" valign="middle" styleCode="Botrule Lrule Rrule">
+                                          <content styleCode="bold">No dosing adjustment required</content>
+                                       </td>
+                                    </tr>
+                                    <tr>
+                                       <td align="center" valign="middle" styleCode="Botrule Lrule Rrule">300 mg once daily for<br/>14 days
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">cimetidine<sup>5</sup>
+                                       </td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">800 mg once daily
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">mifepristone
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">0.85*
+</td>
+                                       <td align="center" valign="middle" styleCode="Botrule Rrule">0.75
+</td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s69">
+               <id root="540f783b-490e-4170-8b5a-53290ad6adf0"/>
+               <code code="43680-8" codeSystem="2.16.840.1.113883.6.1" displayName="NONCLINICAL TOXICOLOGY SECTION"/>
+               <title>13  NONCLINICAL TOXICOLOGY
+</title>
+               <effectiveTime value="20191108"/>
+               <component>
+                  <section ID="s70">
+                     <id root="1ed30481-3808-4924-a045-edfaafb4fa71"/>
+                     <code code="34083-6" codeSystem="2.16.840.1.113883.6.1" displayName="CARCINOGENESIS &amp; MUTAGENESIS &amp; IMPAIRMENT OF FERTILITY SECTION"/>
+                     <title>13.1  Carcinogenesis, Mutagenesis, Impairment of Fertility
+</title>
+                     <text>
+                        <paragraph>Mifepristone was evaluated for carcinogenicity potential in rats and mice. Rats were dosed for up to two years at doses of 5, 25, and 125 mg/kg of mifepristone. The high dose was the maximum tolerated dose, but exposure at all doses was below exposure at the maximum clinical dose based on AUC comparison. Female rats had a statistically significant increase in follicular cell adenomas/carcinomas and liver adenomas. It is plausible that these tumors are due to drug-induced enzyme metabolism, a mechanism not considered clinically relevant, but studies confirming this mechanism were not conducted with mifepristone. Mice were also tested for up to 2 years at mifepristone doses up to the maximum tolerated dose of 125 mg/kg, which provided exposure below the maximum clinical dose based on AUC. No drug-related tumors were seen in mice.
+</paragraph>
+                        <paragraph>Mifepristone was not genotoxic in a battery of bacterial, yeast, and mammalian in vitro assays, and an in vivo micronucleus study in mice.
+</paragraph>
+                        <paragraph>The pharmacological activity of mifepristone disrupts the estrus cycle of adult rats at a dose of 0.3 mg/kg (less than human exposure at the maximum clinical dose, based on body surface area). However, following withdrawal of treatment and subsequent resumption of the estrus cycle, there was no effect on reproductive function when mated.
+</paragraph>
+                        <paragraph>A single subcutaneous dose of mifepristone (up to 100 mg/kg) to rats on the first day after birth did not adversely affect future reproductive function in males or females, although the onset of puberty was slightly premature in dosed females. Repeated doses of mifepristone (1 mg every other day) to neonatal rats resulted in potentially adverse fertility effects, including oviduct and ovary malformations in females, delayed male puberty, deficient male sexual behavior, reduced testicular size, and lowered ejaculation frequency.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s71">
+               <id root="1eddf15c-3e9f-4e09-9c27-909204a69220"/>
+               <code code="34092-7" codeSystem="2.16.840.1.113883.6.1" displayName="CLINICAL STUDIES SECTION"/>
+               <title>14  CLINICAL STUDIES
+</title>
+               <effectiveTime value="20191108"/>
+               <component>
+                  <section ID="s72">
+                     <id root="791fb7ee-22ca-4fae-a9b4-c84528f22cbf"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>14.1  Cushing's Syndrome
+</title>
+                     <text>
+                        <paragraph>An uncontrolled, open-label, 24-week, multicenter clinical study was conducted to evaluate the safety and efficacy of KORLYM in the treatment of endogenous Cushing's syndrome. The study enrolled 50 subjects with clinical and biochemical evidence of hypercortisolemia despite prior surgical treatment and radiotherapy. The reasons for medical treatment were failed surgery, recurrence of disease, and poor medical candidate for surgery. Forty-three patients (86%) had Cushing's disease, four patients (8%) had ectopic ACTH secretion, and three (6%) had adrenal carcinoma. Baseline characteristics included: mean age of 45 years (range 26 to 71), mean BMI of 36 kg/m<sup>2</sup> (range 24 to 66), mean weight 100 kg (range 61 to 199), and mean waist circumference was 119 cm (range 89 to 178); 70% were female; 84% were white and 16% were black or African American. Baseline mean urinary free cortisol level was 365 μg per 24 hr.
+</paragraph>
+                        <paragraph>Patients belonged to one of two cohorts: a “diabetes” cohort (29 patients, 26 with type 2 diabetes and 3 with glucose intolerance), and a “hypertension” cohort (21 patients). Efficacy was evaluated separately in the two cohorts. KORLYM treatment was started in all patients at a dose of 300 mg once a day. The study protocol allowed an increase in dose to 600 mg after 2 weeks, and then by additional 300 mg increments every 4 weeks to a maximum of 900 mg per day for patients &lt;60 kg, or 1200 mg per day for patients &gt;60 kg, based on clinical tolerance and clinical response.
+</paragraph>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                     <component>
+                        <section ID="e73">
+                           <id root="c23494cc-30f3-41b8-8ef8-6da78e096e9b"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Results in the diabetes cohort</content>
+                              </paragraph>
+                              <paragraph>Patients in the diabetes cohort underwent standard oral glucose tolerance tests at baseline and periodically during the clinical study. Anti-diabetic medications were allowed but had to be kept stable during the trial and patients had to be on stable anti-diabetic regimens prior to enrollment. The primary efficacy analysis for the diabetes cohort was an analysis of responders. A responder was defined as a patient who had a ≥ 25% reduction from baseline in glucose AUC. The primary efficacy analysis was conducted in the modified intent-to-treat population (n=25) defined as all patients who received a minimum of 30 days on KORLYM. Fifteen of 25 patients (60%) were treatment responders (95% CI: 39%,78%).
+</paragraph>
+                              <paragraph>Mean HbA1c was 7.4% in the 24 patients with HbA1c values at baseline and Week 24. For these 24 patients mean reduction in HbA1c was 1.1% (95% CI -1.6, -0.7) from baseline to the end of the trial. Fourteen of 24 patients had above normal HbA1c levels at baseline, ranging between 6.7% and 10.4%; all of these patients had reductions in HbA1c by the end of the study (range -0.4 to -4.4%) and eight of 14 patients (57%) normalized HbA1c levels at trial end. Antidiabetic medications were reduced in 7 of the 15 DM subjects taking antidiabetic medication and remained constant in the others.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="s73">
+                           <id root="e945a821-1bf6-4d44-bacf-801ef686cdcd"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Results in the hypertension cohort</content>
+                              </paragraph>
+                              <paragraph>There were no changes in mean systolic and diastolic blood pressures at the end of the trial relative to baseline in the modified intent-to-treat population (n=21).
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                     <component>
+                        <section ID="e74">
+                           <id root="f7ffb94a-5aaf-4d16-9d70-87680612a994"/>
+                           <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                           <text>
+                              <paragraph>
+                                 <content styleCode="italics">Signs and symptoms of Cushing's syndrome in both cohorts</content>
+                              </paragraph>
+                              <paragraph>Individual patients showed varying degrees of improvement in Cushing's syndrome manifestations such as cushingoid appearance, acne, hirsutism, striae, psychiatric symptoms, and excess total body weight. Because of the variability in clinical presentation and variability of response in this open label trial, it is uncertain whether these changes could be ascribed to the effects of KORLYM.
+</paragraph>
+                           </text>
+                           <effectiveTime value="20191108"/>
+                        </section>
+                     </component>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s74">
+               <id root="efc3b6ab-87cf-48af-9c5b-5aa1ba6d9ea7"/>
+               <code code="34069-5" codeSystem="2.16.840.1.113883.6.1" displayName="HOW SUPPLIED SECTION"/>
+               <title>16  HOW SUPPLIED/STORAGE AND HANDLING
+</title>
+               <text>
+                  <paragraph>KORLYM is supplied as a light yellow to yellow, film-coated, oval-shaped tablet debossed with “Corcept” on one side and “300” on the other. Each tablet contains 300 mg of mifepristone. KORLYM tablets are available in bottles of 28 tablets (NDC 76346-073-01) and bottles of 280 tablets (NDC 76346-073-02).
+</paragraph>
+                  <paragraph>Store at controlled room temperature, 25 °C (77 °F); excursions permitted to 15 to 30 °C (59 – 86 °F). <content styleCode="italics">[See USP Controlled Room Temperature]</content>
+                  </paragraph>
+               </text>
+               <effectiveTime value="20191108"/>
+            </section>
+         </component>
+         <component>
+            <section ID="s75">
+               <id root="0b908898-6c1e-4ed8-b8d5-82a6bdca9ae2"/>
+               <code code="34076-0" codeSystem="2.16.840.1.113883.6.1" displayName="INFORMATION FOR PATIENTS SECTION"/>
+               <title>17  PATIENT COUNSELING INFORMATION
+</title>
+               <text>
+                  <paragraph>As a part of patient counseling, doctors must review the KORLYM <linkHtml href="#s77">Medication Guide</linkHtml> with every patient.
+</paragraph>
+               </text>
+               <effectiveTime value="20191108"/>
+               <component>
+                  <section ID="s76">
+                     <id root="1f875b3a-6de4-4508-ad76-ca9054445f02"/>
+                     <code code="42229-5" codeSystem="2.16.840.1.113883.6.1" displayName="SPL UNCLASSIFIED SECTION"/>
+                     <title>17.1  Importance of Preventing Pregnancy
+</title>
+                     <text>
+                        <list listType="unordered" styleCode="Disc">
+                           <item>Advise patients that KORLYM will cause termination of pregnancy. KORLYM is contraindicated in pregnant patients.
+</item>
+                           <item>KORLYM reduces the effectiveness of hormonal contraceptives. Counsel females of reproductive potential regarding pregnancy prevention and planning with a non-hormonal contraceptive prior to use of KORLYM and up to one month after the end of treatment.
+</item>
+                           <item>Instruct patients to contact their physician immediately if they suspect or confirm they are pregnant.
+</item>
+                        </list>
+                     </text>
+                     <effectiveTime value="20191108"/>
+                  </section>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s77">
+               <id root="ca940857-9541-4b86-9079-249f0e0b7b75"/>
+               <code code="42231-1" codeSystem="2.16.840.1.113883.6.1" displayName="SPL MEDGUIDE SECTION"/>
+               <text>
+                  <table width="100%">
+                     <col width="63.150%" align="left"/>
+                     <col width="36.850%" align="left"/>
+                     <tbody>
+                        <tr>
+                           <td colspan="2" align="center" valign="top" styleCode="Toprule Botrule Lrule Rrule">
+                              <content styleCode="bold">Medication Guide</content>
+                              <br/>
+                              <content styleCode="bold">KORLYM</content>
+                              <content styleCode="bold">
+                                 <sup>®
+</sup>
+                              </content>
+                              <content styleCode="bold">(KOR-Lim)</content>
+                              <br/>
+                              <content styleCode="bold">(mifepristone)</content>
+                              <br/>
+                              <content styleCode="bold">tablets</content>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">What is the most important information I should know about KORLYM?</content>
+                              <br/>
+                              <content styleCode="bold">KORLYM can cause serious side effects, including:</content>
+                              <br/>
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>
+                                    <content styleCode="bold">Loss of a pregnancy.</content> Women who can become pregnant must:<list listType="unordered" styleCode="Circle">
+                                       <item>have a negative pregnancy test before starting KORLYM
+</item>
+                                       <item>have a negative pregnancy test before restarting KORLYM if you stop taking it for more than 14 days
+</item>
+                                       <item>use a non-hormonal form of birth control while taking KORLYM and for 1 month after stopping KORLYM. Talk  to your doctor about how to prevent pregnancy. Tell your doctor right away if you think you may be pregnant.
+</item>
+                                    </list>
+                                 </item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">What is KORLYM?</content>
+                              <br/>KORLYM is a prescription medicine used to treat high blood sugar (hyperglycemia) caused by high cortisol levels in the blood (hypercortisolism) in adults with endogenous Cushing's syndrome who have type 2 diabetes mellitus or glucose intolerance and have failed surgery or cannot have surgery.<br/>KORLYM is not for people who have type 2 diabetes mellitus not caused by Cushing's syndrome.<br/>It is not known if KORLYM is safe and effective in children.
+</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Lrule Rrule">
+                              <content styleCode="bold">Do not take KORLYM if you:</content>
+                              <br/>
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>
+                                    <content styleCode="bold">are pregnant.</content> See “What is the most important information I should know about KORLYM?”
+</item>
+                                 <item>
+                                    <content styleCode="bold">are taking:</content>
+                                    <list listType="unordered" styleCode="Circle">
+                                       <item>simvastatin (Zocor<sup>®</sup>, Vytorin<sup>®</sup>, Simcor<sup>®</sup>)
+</item>
+                                       <item>lovastatin (Mevacor<sup>®</sup>, Altoprev<sup>®</sup>, Advicor<sup>®</sup>)
+</item>
+                                       <item>cyclosporine (Gengraf<sup>®</sup>, Neoral<sup>®</sup>, Restasis<sup>®</sup>, Sandimmune<sup>®</sup>)
+</item>
+                                       <item>dihydroergotamine (Migranal<sup>®</sup>)
+</item>
+                                       <item>ergotamine (Ergomar<sup>®</sup>, Migergot<sup>®</sup>)
+</item>
+                                       <item>fentanyl (Abstral<sup>®</sup>, Actiq<sup>®</sup>, Duragesic<sup>®</sup>, Fentora<sup>®</sup>, Lazanda<sup>®</sup>, Onsolis<sup>®</sup>, Sublimaze Preservative Free<sup>®</sup>, Subsys<sup>®</sup>)
+</item>
+                                       <item>pimozide (Orap<sup>®</sup>)
+</item>
+                                       <item>quinidine (Nuedexta<sup>®</sup>)
+</item>
+                                       <item>sirolimus (Rapamune<sup>®</sup>, Torisel<sup>®</sup>)
+</item>
+                                       <item>tacrolimus (Prograf<sup>®</sup>, Protopic<sup>®</sup>)
+</item>
+                                    </list>
+                                 </item>
+                                 <item>must take corticosteroid medicines for other serious medical problems
+</item>
+                                 <item>are a woman who still has her uterus (womb) <content styleCode="bold">and</content> have:<list listType="unordered" styleCode="Circle">
+                                       <item>unexplained bleeding from your vagina
+</item>
+                                       <item>changes in the cells lining your uterus (endometrial hyperplasia) or cancer of the lining of your uterus (endometrial cancer)
+</item>
+                                    </list>
+                                 </item>
+                                 <item>are allergic to mifepristone or any of the ingredients in KORLYM. See the end of this Medication Guide for a complete list of ingredients in KORLYM.
+</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">Talk to your doctor before taking KORLYM if you have any of these conditions.
+</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Lrule Rrule">
+                              <content styleCode="bold">What should I tell my doctor before taking KORLYM?</content>
+                              <br/>
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>Before taking KORLYM, tell your doctor if you:
+</item>
+                                 <item>are pregnant or plan to become pregnant
+</item>
+                                 <item>have low potassium in your blood (hypokalemia)
+</item>
+                                 <item>have or have had a bleeding problem or are taking medicines to thin your blood
+</item>
+                                 <item>have or have had heart problems
+</item>
+                                 <item>have had an organ transplant
+</item>
+                                 <item>have been taking medicines called corticosteroids (cortisone, dexamethasone, methylprednisolone, prednisolone, prednisone)
+</item>
+                                 <item>are breastfeeding or plan to breastfeed.
+</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Lrule Rrule">
+                              <content styleCode="bold">Tell your doctor about all of the medicines you take,</content> including prescription and nonprescription medicines, vitamins and herbal supplements.<br/>Using <content styleCode="bold">KORLYM</content> with certain other medicines can affect each other.  Using KORLYM with other medicines can cause serious side effects.<br/>Especially tell your doctor if you take:<br/>
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>medicines to treat:<list listType="unordered" styleCode="Circle">
+                                       <item>fungal infections (such as ketoconazole)
+</item>
+                                       <item>depression
+</item>
+                                       <item>HIV infection
+</item>
+                                       <item>Hepatitis C infection
+</item>
+                                       <item>certain bacterial infections
+</item>
+                                       <item>high blood pressure
+</item>
+                                    </list>
+                                 </item>
+                                 <item>steroid medicines such as prednisone
+</item>
+                                 <item>thyroid hormones
+</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">Ask your doctor or pharmacist for a list of these medicines if you are not sure. Know the medicines you take. Keep a list of them to show to your doctor and pharmacist.
+</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">How should I take KORLYM?</content>
+                              <br/>
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>Take KORLYM exactly as your doctor tells you.<br/>
+                                 </item>
+                                 <item>Your doctor may change your dose if needed.<br/>
+                                 </item>
+                                 <item>KORLYM is usually taken 1 time each day.<br/>
+                                 </item>
+                                 <item>Take KORLYM with food.<br/>
+                                 </item>
+                                 <item>Swallow KORLYM whole. <content styleCode="bold">Do not</content> split, crush or chew KORLYM tablets.  If you cannot swallow KORLYM tablets whole, tell your doctor.<br/>
+                                 </item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">What should I avoid while taking KORLYM?</content>
+                              <br/>You should not drink grapefruit juice while you take KORLYM. Grapefruit juice may increase the amount of KORLYM in your blood and increase your chance of having side effects.
+</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Lrule Rrule">
+                              <content styleCode="bold">What are the possible side effects of KORLYM?</content>
+                              <br/>
+                              <content styleCode="bold">KORLYM can cause serious side effects including:</content>
+                              <br/>
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>
+                                    <content styleCode="bold">See “What is the most important information I should know about KORLYM?”</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">loss of pregnancy</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">reduced effects of adrenal hormones (adrenal insufficiency)</content>. KORLYM stops an adrenal hormone in your body called cortisol from working. Tell your doctor right away if you have any symptoms of adrenal insufficiency. Symptoms may include:<list listType="unordered" styleCode="Circle">
+                                       <item>unusual tiredness or weakness
+</item>
+                                       <item>nausea
+</item>
+                                       <item>fatigue
+</item>
+                                       <item>low blood pressure (hypotension)
+</item>
+                                       <item>low blood sugar (hypoglycemia)
+</item>
+                                    </list>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">low blood potassium (hypokalemia)</content>. Your doctor should check the level of potassium in your blood before you start taking KORLYM and while you take it. Tell your doctor if you have any signs of low potassium. Signs may include:<list listType="unordered" styleCode="Circle">
+                                       <item>muscle weakness, aches, or cramps
+</item>
+                                       <item>abnormal or irregular heartbeats (palpitations)
+</item>
+                                    </list>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">bleeding from the vagina.</content> KORLYM may cause the lining of your uterus to become thick and may cause your uterus to bleed. Tell your doctor right away about any bleeding from your vagina that is not normal for you.
+</item>
+                                 <item>
+                                    <content styleCode="bold">disruption of  menstrual cycle</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">problems with the electrical system of your heart (QT interval prolongation).</content>
+                                 </item>
+                                 <item>
+                                    <content styleCode="bold">worsening of symptoms of other medical problems that are treated with corticosteroids when you take corticosteroids and KORLYM at the same time.</content>
+                                 </item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Lrule Rrule">The most common side effects of <content styleCode="bold">KORLYM</content> include:
+</td>
+                        </tr>
+                        <tr>
+                           <td align="left" valign="top" styleCode="Lrule">
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>nausea
+</item>
+                                 <item>headache
+</item>
+                                 <item>pain in your arms and legs (arthralgia)
+</item>
+                                 <item>swelling of your arms and legs (peripheral edema)
+</item>
+                                 <item>dizziness
+</item>
+                                 <item>thickening of the lining of the uterus (endometrial hypertrophy)<br/>
+                                 </item>
+                              </list>
+                           </td>
+                           <td align="left" valign="top" styleCode="Rrule">
+                              <list listType="unordered" styleCode="Disc">
+                                 <item>fatigue
+</item>
+                                 <item>low potassium in your blood
+</item>
+                                 <item>vomiting
+</item>
+                                 <item>high blood pressure
+</item>
+                                 <item>decreased appetite
+</item>
+                              </list>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">Tell your doctor if you have any side effect that bothers you or that does not go away.<br/>These are not all the possible side effects of KORLYM.<br/>Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.
+</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">How should I store KORLYM?</content>
+                              <br/>Store KORLYM at room temperature, between 68°F to 77°F (20°C to 25°C).<br/>
+                              <content styleCode="bold">Keep KORLYM and all medicines out of the reach of children.</content>
+                           </td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">General information about the safe and effective use of KORLYM</content>
+                              <br/>Medicines are sometimes prescribed for purposes other than those listed in a Medication Guide.<br/>Do not use KORLYM for a condition for which it was not prescribed. Do not give KORLYM to other people, even if they have the same symptoms you have. It may harm them. You can ask your pharmacist or healthcare provider for information about KORLYM that is written for healthcare professionals.
+</td>
+                        </tr>
+                        <tr>
+                           <td colspan="2" align="left" valign="top" styleCode="Botrule Lrule Rrule">
+                              <content styleCode="bold">What are the ingredients in KORLYM?</content>
+                              <br/>
+                              <content styleCode="bold">Active ingredient</content>: mifepristone<br/>
+                              <content styleCode="bold">Inactive ingredients</content>: silicified microcrystalline cellulose, sodium starch glycolate, hydroxypropylcellulose, sodium lauryl sulfate, magnesium stearate, hypromellose, titanium dioxide, triacetin, D&amp;C yellow 10 aluminum lake, polysorbate 80, and FD&amp;C yellow 6 aluminum lake.<br/>Manufactured for: Corcept Therapeutics Incorporated, Redwood City, CA 94065<br/>KORLYM<content styleCode="bold">
+                                 <sup>®</sup>
+                              </content> is a registered trademark of Corcept Therapeutics Incorporated.<br/>©2019 Corcept Therapeutics Incorporated. All rights reserved.<br/>K-00004 SEPTEMBER 2024<br/>For more information, go to <content styleCode="underline">www.korlym.com</content> or <content styleCode="underline">www.corcept.com</content> or call 1-855-456-7596.
+</td>
+                        </tr>
+                     </tbody>
+                  </table>
+                  <paragraph>This Medication Guide has been approved by the U.S. Food and Drug Administration
+</paragraph>
+                  <paragraph>Revised: 09/2024
+</paragraph>
+               </text>
+               <effectiveTime value="20240930"/>
+            </section>
+         </component>
+         <component>
+            <section ID="s78">
+               <id root="2a82e336-09e5-4c96-afc7-bdb012772720"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold underline">PRINCIPAL DISPLAY PANEL  - for 28 Tablets Bottle Label (2000017689)</content>
+                  </paragraph>
+                  <paragraph>NDC 76346-073-01
+</paragraph>
+                  <paragraph>28 Tablets        <content styleCode="bold">Rx only</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Korlym
+</content>
+                     <sup>®</sup> mifepristone
+</paragraph>
+                  <paragraph>       <content styleCode="bold">300 mg Tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Take tablets whole. Do not split, crush or chew.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">ATTENTION PHARMACIST</content>: Dispense attached Medication Guide to each patient.
+</paragraph>
+                  <renderMultiMedia ID="f02" referencedObject="mm02"/>
+               </text>
+               <effectiveTime value="20240930"/>
+               <component>
+                  <observationMedia ID="mm02">
+                     <text>PRINCIPAL DISPLAY PANEL  - for 28 Tablets Bottle Label (2000017689)
+</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="kor00-0031-02.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+         <component>
+            <section ID="s79">
+               <id root="691d434d-ad5a-49e3-a985-0baacf034c0d"/>
+               <code code="51945-4" codeSystem="2.16.840.1.113883.6.1" displayName="PACKAGE LABEL.PRINCIPAL DISPLAY PANEL"/>
+               <text>
+                  <paragraph>
+                     <content styleCode="bold underline">PRINCIPAL DISPLAY PANEL - for 280 Tablets Bottle Label (2000017690)</content>
+                  </paragraph>
+                  <paragraph>NDC 76346-073-02
+</paragraph>
+                  <paragraph>280 Tablets        <content styleCode="bold">Rx only</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Korlym
+</content>
+                     <sup>®</sup> mifepristone
+</paragraph>
+                  <paragraph>       <content styleCode="bold">300 mg Tablets</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">Take tablets whole. Do not split, crush or chew.</content>
+                  </paragraph>
+                  <paragraph>
+                     <content styleCode="bold">ATTENTION PHARMACIST</content>:  Dispense attached Medication Guide to each patient.
+</paragraph>
+                  <renderMultiMedia ID="f03" referencedObject="mm03"/>
+               </text>
+               <effectiveTime value="20240930"/>
+               <component>
+                  <observationMedia ID="mm03">
+                     <text>PRINCIPAL DISPLAY PANEL - for 280 Tablets Bottle Label (2000017690)
+</text>
+                     <value xsi:type="ED" mediaType="image/jpeg">
+                        <reference value="kor00-0031-03.jpg"/>
+                     </value>
+                  </observationMedia>
+               </component>
+            </section>
+         </component>
+      </structuredBody>
+   </component>
+</document>

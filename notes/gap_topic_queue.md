@@ -257,7 +257,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `dexa-body-composition-scan`
 
 ### 10. Do GLP-1s Change Testosterone in Men?
-- status: open
+- status: published (Dec 26, 2026, America/New_York; PR #29) — file: content/articles/2026-12-26-do-glp1s-change-testosterone-in-men.md — https://thehormonehealthnetwork.com/testosterone-trt/do-glp1s-change-testosterone-in-men/
 - topic: testosterone-trt
 - kind: Guide/Explainer
 - graphic: auto

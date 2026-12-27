@@ -1,0 +1,53 @@
+1. Thyroid. 2021 Aug;31(8):1160-1170. doi: 10.1089/thy.2020.0866. Epub 2021 May
+26.
+
+Biotin Interference in Assays for Thyroid Hormones, Thyrotropin and 
+Thyroglobulin.
+
+Ylli D(1)(2), Soldin SJ(3), Stolze B(3), Wei B(3), Nigussie G(3), Nguyen H(3), 
+Mendu DR(4), Mete M(1), Wu D(1), Gomes-Lima CJ(1), Klubo-Gwiezdzinska J(5), 
+Burman KD(1), Wartofsky L(1).
+
+Author information:
+(1)MedStar Health Research Institute, MedStar Washington Hospital Center, 
+Washington, District of Columbia, USA.
+(2)Faculty of Medicine, University of Medicine, Tirana, Albania.
+(3)Department of Laboratory Medicine, NIH Clinical Center, Bethesda, Maryland, 
+USA.
+(4)Department of Laboratory Medicine, Mount Sinai Hospital NY, New York, New 
+York, USA.
+(5)National Institute of Diabetes and Digestive and Kidney Diseases, National 
+Institutes of Health, Bethesda, Maryland, USA.
+
+Background: Biotin has been reported to interfere with several commonly used 
+laboratory assays resulting in misleading values and possible erroneous 
+diagnosis and treatment. This report describes a prospective study of possible 
+biotin interference in thyroid-related laboratory assays, with a comparison of 
+different commonly used assay platforms. Materials and Methods: Thirteen adult 
+subjects (mean age 45 ± 13 years old) were administered biotin 10 mg/day for 
+eight days. Blood specimens were collected at three time points on day 1 and on 
+day 8 (baseline, two, and five hours after biotin ingestion). Thyrotropin (TSH), 
+free triiodothyronine (fT3), free thyroxine (fT4), total triiodothyronine (TT3), 
+total thyroxine (TT4), thyroxine binding globulin (TBG), and thyroglobulin (Tg) 
+levels were analyzed with four different platforms: Abbott Architect, Roche 
+Cobas 6000, Siemens IMMULITE 2000, and liquid chromatography with tandem mass 
+spectrometry (LC-MS/MS). TSH, fT3, fT4, TT3, and TT4 were measured with Abbott 
+Architect and Roche Cobas 6000. fT3, fT4, TT3, and TT4 were also measured by 
+LC-MS/MS. Tg was measured by Siemens IMMULITE 2000. TBG was assessed with 
+Siemens IMMULITE 2000. Results: Significant changes in TSH, fT4, and TT3 
+measurements were observed after biotin exposure when the Roche Cobas 6000 
+platform was used. Biotin intake resulted in a falsely lower Tg level when 
+measurements were performed with Siemens IMMULITE 2000. At the time points 
+examined, maximal biotin interference was observed two hours after biotin 
+exposure both on day 1 and day 8. Conclusions: A daily dose of 10 mg was shown 
+to interfere with specific assays for TSH, fT4, TT3, and Tg. Physicians must be 
+aware of the potential risk of erroneous test results in subjects taking biotin 
+supplements. Altered test results for TSH and Tg can be particularly problematic 
+in patients requiring careful titration of levothyroxine therapy such as those 
+with thyroid cancer.
+
+DOI: 10.1089/thy.2020.0866
+PMCID: PMC8420951
+PMID: 34042535 [Indexed for MEDLINE]
+
+Conflict of interest statement: No competing financial interests exist.
