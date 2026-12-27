@@ -1,0 +1,85 @@
+1. Thyroid. 2024 Nov;34(11):1346-1355. doi: 10.1089/thy.2024.0346. Epub 2024 Sep 
+30.
+
+Age-Specific Reference Intervals for Thyroid-Stimulating Hormones and Free 
+Thyroxine to Optimize Diagnosis of Thyroid Disease.
+
+Jansen HI(1)(2)(3), Dirks NF(3)(4)(5), Hillebrand JJ(2)(3), Ten Boekel E(5), 
+Brinkman JW(6), Buijs MM(4), Demir AY(7), Dijkstra IM(8), Endenburg SC(9), 
+Engbers P(10), Gootjes J(4), Janssen MJW(11), Kamphuis S(12), Kniest-de Jong 
+WHA(13)(14), Kruit A(15), Michielsen E(16), Wolthuis A(17), van Trotsenburg 
+ASP(2)(18), den Heijer M(2)(19), Bruinstroop E(2)(20), Boelen A(2)(3)(21), 
+Heijboer AC(1)(2)(3)(21), den Elzen WPJ(2)(22)(23).
+
+Author information:
+(1)Amsterdam UMC location Vrije Universiteit Amsterdam, Department of Laboratory 
+Medicine, Endocrine Laboratory, Amsterdam, The Netherlands.
+(2)Amsterdam Gastroenterology, Endocrinology and Metabolism, Amsterdam, The 
+Netherlands.
+(3)Amsterdam UMC location University of Amsterdam, Department of Laboratory 
+Medicine, Endocrine Laboratory, Amsterdam, The Netherlands.
+(4)Atalmedial Diagnostic Centers, Amsterdam, The Netherlands.
+(5)Department of Clinical Chemistry, Hematology & Immunology, Northwest Clinics, 
+Alkmaar, The Netherlands.
+(6)Department of Clinical Chemistry, St. Jansdal Hospital, Harderwijk, The 
+Netherlands.
+(7)Laboratory for Clinical Chemistry and Hematology, Meander Medical Center, 
+Amersfoort, The Netherlands.
+(8)Department of Clinical Chemistry, St Antonius Hospital, Nieuwegein, The 
+Netherlands.
+(9)Department of Clinical Chemistry and Hematology, Dicoon, Gelderse Vallei 
+Hospital, Ede, The Netherlands.
+(10)Department of Clinical Chemistry, Treant Zorggroep, Hoogeveen, The 
+Netherlands.
+(11)Laboratory of Clinical Chemistry and Hematology, VieCuri Medical Center, 
+Venlo, The Netherlands.
+(12)Eurofins Clinical Diagnostics, Eurofins Gelre, Apeldoorn, The Netherlands.
+(13)Saltro Diagnostic Center, Unilabs Netherlands, Utrecht, The Netherlands.
+(14)Department Clinical Sciences, Division Internal Medicine of Companion 
+Animals, Faculty of Veterinary Medicine, Utrecht University, Utrecht, The 
+Netherlands.
+(15)Medical Laboratory, Nij Smellinghe Hospital, Drachten, The Netherlands.
+(16)Diagnostiek voor U, Eindhoven, The Netherlands.
+(17)Stichting Certe Medische Diagnostiek en Advies, Groningen, The Netherlands.
+(18)Department of Paediatric Endocrinology, Emma Children's Hospital, Amsterdam 
+UMC, University of Amsterdam, Amsterdam, the Netherlands.
+(19)Department of Endocrinology and Metabolism, Amsterdam UMC location Vrije 
+Universiteit Amsterdam, Amsterdam, The Netherlands.
+(20)Department of Endocrinology and Metabolism, Amsterdam UMC location 
+University of Amsterdam, Amsterdam, The Netherlands.
+(21)Amsterdam Reproduction & Development Research Institute, Amsterdam, The 
+Netherlands.
+(22)Laboratory Specialized Diagnostics & Research, Department of Laboratory 
+Medicine, Amsterdam UMC, University of Amsterdam, Amsterdam, the Netherlands.
+(23)Amsterdam Public Health, Amsterdam, The Netherlands.
+
+Background: Thyroid-stimulating hormone (TSH) and subsequent free thyroxine 
+(FT4) concentrations outside the reference interval (RI) are used to diagnose 
+thyroid diseases. Most laboratories do not provide age-specific RIs for TSH and 
+FT4 beyond childhood, although TSH concentrations vary with age. Therefore, we 
+aimed to establish TSH and FT4 age-specific RIs throughout life and aimed to 
+determine whether using these RIs would result in reclassification of thyroid 
+disease diagnoses in adults. Methods: This multicenter retrospective 
+cross-sectional study used big data to determine indirect RIs for TSH and FT4. 
+These RIs were determined by TMC and refineR-analysis, respectively, using four 
+different immunoassay platforms (Roche, Abbott, Siemens, and Beckman Coulter). 
+Retrospective data (2008-2022) from 13 Dutch laboratories for general 
+practitioners and local hospitals were used. RIs were evaluated per 
+manufacturer. Age groups were established from 2 to 20 years by 2-year 
+categories and decade categories between 20 and 100 years. Results: We included 
+totally 7.6 million TSH and 2.2 million FT4 requests. TSH upper reference limits 
+(URLs) and FT4 lower reference limits were higher in early childhood and 
+decreased toward adulthood. In adulthood, TSH URLs increased from 60 years in 
+men, and from 50 years in women, while FT4 URLs increased from 70 years onward. 
+Using adult age-specific RIs resulted in a decrease in diagnoses of subclinical 
+and overt hypothyroidism in women above 50 and men above 60 years in our Roche 
+dataset. Conclusion: This study stressed the known importance of using 
+age-specific RIs for TSH and FT4 in children. This study also showed the 
+clinical relevance of using age-specific RIs for TSH in adulthood to reduce 
+diagnoses of subclinical hypothyroidism in older persons. Therefore, 
+implementation of adult TSH age-specific RIs should be strongly considered. Data 
+are less uniform regarding FT4 age-specific RIs and more research should be 
+performed before implementing these in clinical practice.
+
+DOI: 10.1089/thy.2024.0346
+PMID: 39283820 [Indexed for MEDLINE]

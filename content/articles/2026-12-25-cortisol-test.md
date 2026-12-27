@@ -110,6 +110,8 @@ A morning cortisol number rarely stands alone. Clinicians commonly pair it with:
 - **Electrolytes (sodium and potassium on a CMP)**—low sodium and high potassium can be red flags for primary adrenal insufficiency
 - **TSH and free T4**, **CBC**, **ferritin**, and **A1c** when evaluating fatigue, weight changes, or mood shifts
 
+For what happens when cortisol stays too low or too high, see [adrenal insufficiency and Addison's disease](/hormones/adrenal-insufficiency-addisons-hormone-replacement/) and [Cushing's syndrome and hypercortisolism](/hormones/cushings-syndrome-hypercortisolism/).
+
 Reach out to a healthcare provider promptly if you have:
 - **Red flags for possible low cortisol / adrenal insufficiency:** unexplained weight loss, severe fatigue, dizziness when standing up, nausea/abdominal pain, salt cravings, or darkening of skin creases/scars (NIDDK).
 - **Red flags for possible excess cortisol / Cushing's:** progressive central weight gain with thin arms/legs, rounding of the face, easy bruising, wide purple stretch marks, new high blood pressure or high blood sugar, or proximal muscle weakness (NIDDK).

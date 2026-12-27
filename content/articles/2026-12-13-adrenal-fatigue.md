@@ -92,3 +92,4 @@ A systematic review of 58 studies found conflicting results from the cortisol te
 ## Related guides
 
 - [Fatigue: which hormones can be behind it (and what else could be)](/symptoms/fatigue/)
+- [Adrenal insufficiency and Addison's disease: how cortisol replacement works](/hormones/adrenal-insufficiency-addisons-hormone-replacement/)

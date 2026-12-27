@@ -143,6 +143,8 @@ If you use injections, gels or another form, don't assume the gel timing applies
 - **Look for confirmation.** The Endocrine Society recommends diagnosing hypogonadism only with symptoms and signs plus unequivocally and consistently low testosterone, and confirming with a repeat morning measurement.
 - **Expect follow-up tests.** MedlinePlus notes that a testosterone or cortisol result alone can't diagnose the cause of an abnormal level, and abnormal results usually lead to more testing.
 
+For a step-by-step walkthrough of the report itself, see [how to read hormone blood test results](/labs-testing/how-to-read-hormone-blood-test-results/).
+
 If you ordered tests yourself, read [how to order your own blood work](/labs-testing/order-your-own-blood-work/) and [at-home hormone tests](/labs-testing/at-home-hormone-tests/) before you interpret a result on your own.
 
 ## Practical takeaways

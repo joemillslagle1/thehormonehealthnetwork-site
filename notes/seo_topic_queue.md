@@ -269,11 +269,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: hormone blood test prep checklist
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
   - note: Overlaps queued item: tool candidate. Write once; do not duplicate.
-- **T-how-to-read-hormone-blood-test-results** | status: open | seq: 39 | release: 2026-12-27 | type: test | url: `/labs-testing/how-to-read-hormone-blood-test-results/`
+- **T-how-to-read-hormone-blood-test-results** | status: used | seq: 39 | release: 2026-12-27 | type: test | url: `/labs-testing/how-to-read-hormone-blood-test-results/`
+  - used: content/articles/2026-12-27-how-to-read-hormone-blood-test-results.md -> https://thehormonehealthnetwork.com/labs-testing/how-to-read-hormone-blood-test-results/ (2026-12-27)
   - title: How To Read Hormone Blood Test Results: What It Measures, Prep and How to Read It
   - kw: how to read hormone blood test results
   - link: /tools/lab-ranges/, order-your-own-blood-work, at-home-hormone-tests
-- **C-hormones-vs-neurotransmitters** | status: open | seq: 40 | release: 2026-12-27 | type: comparison | url: `/hormones/hormones-vs-neurotransmitters/`
+- **C-hormones-vs-neurotransmitters** | status: used | seq: 40 | release: 2026-12-27 | type: comparison | url: `/hormones/hormones-vs-neurotransmitters/`
+  - used: content/articles/2026-12-27-hormones-vs-neurotransmitters.md -> https://thehormonehealthnetwork.com/hormones/hormones-vs-neurotransmitters/ (2026-12-27)
   - title: Hormones Vs Neurotransmitters: Side-by-Side Comparison Table
   - kw: hormones vs neurotransmitters; difference between hormones and neurotransmitters
   - link: the two profile pages; pillar

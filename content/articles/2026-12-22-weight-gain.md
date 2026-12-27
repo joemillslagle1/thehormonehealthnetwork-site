@@ -114,3 +114,4 @@ Weight gain can be linked to hormones—especially thyroid underactivity, insuli
 - [Cortisol: the hormone profile](/hormones/cortisol/)
 - [Insulin: the hormone profile](/hormones/insulin/)
 - [Symptoms hub](/symptoms/)
+- [Cushing's syndrome and hypercortisolism](/hormones/cushings-syndrome-hypercortisolism/)

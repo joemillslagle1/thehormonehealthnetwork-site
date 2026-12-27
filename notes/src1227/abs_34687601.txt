@@ -1,0 +1,233 @@
+1. Lancet Diabetes Endocrinol. 2021 Dec;9(12):847-875. doi: 
+10.1016/S2213-8587(21)00235-7. Epub 2021 Oct 20.
+
+Consensus on diagnosis and management of Cushing's disease: a guideline update.
+
+Fleseriu M(1), Auchus R(2), Bancos I(3), Ben-Shlomo A(4), Bertherat J(5), 
+Biermasz NR(6), Boguszewski CL(7), Bronstein MD(8), Buchfelder M(9), Carmichael 
+JD(10), Casanueva FF(11), Castinetti F(12), Chanson P(13), Findling J(14), 
+Gadelha M(15), Geer EB(16), Giustina A(17), Grossman A(18), Gurnell M(19), Ho 
+K(20), Ioachimescu AG(21), Kaiser UB(22), Karavitaki N(23), Katznelson L(24), 
+Kelly DF(25), Lacroix A(26), McCormack A(20), Melmed S(4), Molitch M(27), 
+Mortini P(17), Newell-Price J(28), Nieman L(29), Pereira AM(6), Petersenn S(30), 
+Pivonello R(31), Raff H(32), Reincke M(33), Salvatori R(34), Scaroni C(35), 
+Shimon I(36), Stratakis CA(29), Swearingen B(37), Tabarin A(38), Takahashi 
+Y(39), Theodoropoulou M(33), Tsagarakis S(40), Valassi E(41), Varlamov EV(42), 
+Vila G(43), Wass J(44), Webb SM(45), Zatelli MC(46), Biller BMK(37).
+
+Author information:
+(1)Oregon Health & Science University, Portland, OR, USA. Electronic address: 
+fleseriu@ohsu.edu.
+(2)University of Michigan, Ann Arbor, MI, USA.
+(3)Mayo Clinic, Rochester, MN, USA.
+(4)Cedars-Sinai Medical Center, Los Angeles, CA, USA.
+(5)Université de Paris, Assistance Publique-Hôpitaux de Paris, Centre de 
+Référence Maladies Rares de la Surrénale, Service d'Endocrinologie, Hôpital 
+Cochin, Paris, France.
+(6)Leiden University Medical Center and European Reference Center for Rare 
+Endocrine Conditions (Endo-ERN), Leiden, Netherlands.
+(7)Federal University of Parana, Curitiba, Brazil.
+(8)University of Sao Paulo, Sao Paulo, Brazil.
+(9)University Hospital Erlangen, Erlangen, Germany.
+(10)Keck School of Medicine, University of Southern California, Los Angeles, CA, 
+USA.
+(11)Santiago de Compostela University and Ciber OBN, Santiago de Compostela, 
+Spain.
+(12)Aix Marseille Université, Marseille Medical Genetics, INSERM, Marseille, 
+France; Assistance Publique Hopitaux de Marseille, Marseille, France; Department 
+of Endocrinology, La Conception Hospital, Marseille, France.
+(13)Université Paris-Saclay, Assistance Publique-Hôpitaux de Paris, Hôpital 
+Bicêtre, Le Kremlin-Bicêtre, France.
+(14)Medical College of Wisconsin, Milwaukee, WI, USA.
+(15)Universidade Federal do Rio de Janeiro, Rio de Janeiro, Brazil.
+(16)Memorial Sloan-Kettering Cancer Center, New York, NY, USA.
+(17)San Raffaele Vita-Salute University, Milan, Italy.
+(18)University of London, London, UK; University of Oxford, Oxford, UK.
+(19)University of Cambridge, Cambridge, UK; NIHR Cambridge Biomedical Research 
+Center, Cambridge, UK; Addenbrooke's Hospital, Cambridge, UK.
+(20)The Garvan Institute of Medical Research, Sydney, NSW, Australia.
+(21)Emory University School of Medicine, Atlanta, GA, USA.
+(22)Brigham & Women's Hospital, Boston, MA, USA; Harvard Medical School, Boston, 
+MA, USA.
+(23)Institute of Metabolism and Systems Research, College of Medical and Dental 
+Sciences, University of Birmingham, Birmingham, UK; Centre for Endocrinology, 
+Diabetes and Metabolism, Birmingham Health Partners, Birmingham, UK; Department 
+of Endocrinology, Queen Elizabeth Hospital, University Hospitals Birmingham NHS 
+Foundation Trust, Birmingham, UK.
+(24)Stanford University, Stanford, CA, USA.
+(25)Pacific Neuroscience Institute, Santa Monica, CA, USA.
+(26)Centre Hospitalier de l'Université de Montréal, Montréal, QC, Canada.
+(27)Northwestern University Feinberg School of Medicine, Chicago, IL, USA.
+(28)University of Sheffield, Sheffield, UK.
+(29)National Institutes of Health, Bethesda, MD, USA.
+(30)ENDOC Center for Endocrine Tumors, Hamburg, Germany and University of 
+Duisburg-Essen, Essen, Germany.
+(31)Università Federico II di Napoli, Naples, Italy.
+(32)Medical College of Wisconsin, Milwaukee, WI, USA; Advocate Aurora Research 
+Institute, Aurora St. Luke's Medical Center, Milwaukee, WI, USA.
+(33)Department of Medicine IV, University Hospital of LMU, 
+Ludwig-Maximilians-Universität, Munich, Germany.
+(34)Johns Hopkins University, Baltimore, MD, USA.
+(35)University of Padova, Padova, Italy.
+(36)Rabin Medical Center, Beilinson Hospital, Petah-Tikva, Israel.
+(37)Massachusetts General Hospital, Boston, MA, USA.
+(38)CHU de Bordeaux, Hôpital Haut Lévêque, University of Bordeaux, Bordeaux, 
+France.
+(39)Nara Medical University, Kashihara, Japan.
+(40)Evangelismos Hospital, Athens, Greece.
+(41)Endocrinology Unit, Hospital General de Catalunya, Barcelona, Spain; 
+Research Center for Pituitary Diseases (CIBERER Unit 747), Hospital Sant Pau, 
+Barcelona, Spain.
+(42)Oregon Health & Science University, Portland, OR, USA.
+(43)Medical University of Vienna, Vienna, Austria.
+(44)Churchill Hospital, Oxford, United Kingdom.
+(45)Research Center for Pituitary Diseases (CIBERER Unit 747), Hospital Sant 
+Pau, Barcelona, Spain; Universitat Autònoma de Barcelona, Barcelona, Spain.
+(46)University of Ferrara, Ferrara, Italy.
+
+Comment in
+    Lancet Diabetes Endocrinol. 2022 Jun;10(6):384-385. doi: 
+10.1016/S2213-8587(22)00134-6.
+    Lancet Diabetes Endocrinol. 2022 Jun;10(6):385-387. doi: 
+10.1016/S2213-8587(22)00135-8.
+
+Cushing's disease requires accurate diagnosis, careful treatment selection, and 
+long-term management to optimise patient outcomes. The Pituitary Society 
+convened a consensus workshop comprising more than 50 academic researchers and 
+clinical experts to discuss the application of recent evidence to clinical 
+practice. In advance of the virtual meeting, data from 2015 to present about 
+screening and diagnosis; surgery, medical, and radiation therapy; and 
+disease-related and treatment-related complications of Cushing's disease 
+summarised in recorded lectures were reviewed by all participants. During the 
+meeting, concise summaries of the recorded lectures were presented, followed by 
+small group breakout discussions. Consensus opinions from each group were 
+collated into a draft document, which was reviewed and approved by all 
+participants. Recommendations regarding use of laboratory tests, imaging, and 
+treatment options are presented, along with algorithms for diagnosis of 
+Cushing's syndrome and management of Cushing's disease. Topics considered most 
+important to address in future research are also identified.
+
+Copyright © 2021 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S2213-8587(21)00235-7
+PMCID: PMC8743006
+PMID: 34687601 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests MF has received grants 
+to her institution from Novartis, Strongbridge, Novo Nordisk, Crinetics, 
+Millendo, Ascendis, and Pfizer; personal honoraria for consulting and advisory 
+boards from Crinetics, HRA Pharma, Novartis, Recordati, Strongbridge, Sparrow, 
+Ascendis, Novo Nordisk, and Pfizer; and has served on the Board of the Pituitary 
+Society. RA has received grants to his institution from Strongbridge Biopharma, 
+Novartis Pharmaceuticals, and Corcept Therapeutics, and personal honoraria for 
+consulting and advisory boards from Strongbridge Biopharma, Recordati Rare 
+Diseases, Corcept Therapeutics, and Novartis Pharmaceuticals. IB has received 
+grants and fees for consulting, advisory boards, and authorship to her 
+institution from the National Institutes of Health (NIH), Strongbridge, Corcept, 
+HRA Pharma, Sparrow Pharmaceutics, Adrenas Pharmaceutics, and Elsevier, and 
+non-financial support to her institution from HRA Pharma. AB-S has received 
+personal honoraria for advisory boards from Recordati. JB has received grants to 
+his institution from Novartis, HRA Pharma, and Recordati, and personal honoraria 
+for consulting, lectures, and meeting attendance from Novartis, HRA Pharma, 
+Ipsen, and Recordati. NRB has served on the Board or as an advisor for European 
+Neuroendocrine Association and the European Reference Network on Rare Endocrine 
+Conditions. CLB has received grants and personal honoraria for lectures from 
+Novartis and served on the Board or as an advisor for Sociedade Brasileira de 
+Endocrinologia e Metabologia, Endocrine Society, and European Society of 
+Endocrinology. MDB has received grants as principal investigator from Novartis. 
+JDC has received grants to his institution from Novartis, Strongbridge, and 
+Crinetics; personal honoraria for consulting and authorship from Recordati, Novo 
+Nordisk, Corcept, and Merck Manual; and served on the Board or as an advisor for 
+Pituitary Society, Endocrine Society, and American Association of Clinical 
+Endocrinologists. FFC has served on the Board of the Pituitary Society. FC has 
+received personal honoraria for consulting, lectures, and support for meeting 
+attendance from Recordati Rare Diseases, Ipsen, and HRA Pharma. PC has received 
+grants and honoraria to his institution for consulting and lectures from 
+Novartis and Recordati. JF has received grants to his institution from Novartis 
+and personal honoraria for consulting and advisory boards from Corcept, 
+Recordati, and Novartis. MGa has received non-financial support from Novartis 
+and Recordati and served on the Board or as an advisor for Pituitary Society and 
+Brazilian Society of Endocrinology and Metabolism. EBG has received grants and 
+personal honoraria for consulting, lectures, and advisory boards from Novartis, 
+Corcept, Strongbridge, Bristol-Myers Squibb, Recordati, and HRA Pharma; and has 
+served as an advisor for Cushing's Support & Research Foundation. AGi has 
+received grants to his institution from Pfizer and personal honoraria for 
+consulting and advisory boards from Abiogen, Novo Nordisk, and Recordati; and 
+has served on the Board or as an advisor to European Society of Endocrinology 
+and Glucocorticoid Induced Osteoporosis Skeletal Endocrinology Group. AGr has 
+served as an advisor to Novartis and as an editor for Neuroendocrinology and 
+Journal of Neuroendocrinology. MGu has received personal honoraria for 
+consulting and lectures from Recordati Rare Diseases UK, HRA Pharma, and Ipsen; 
+and is a Board member or advisor for UK Society for Endocrinology and European 
+Society of Endocrinology. AGI has received grants to her institution from 
+Recordati, Novartis, and Strongbridge; and personal honoraria for consulting 
+from Recordati, HRA Pharma, and Strongbridge. UBK has received grants as 
+co-investigator from Corcept; personal honoraria for consulting, advisory board, 
+and lectures from Acerus Pharmaceuticals and Novo Nordisk; and serves as editor 
+for Journal of Clinical Endocrinology and Metabolism and as Board member for 
+Endocrine Society. NK has received personal honoraria for consulting from 
+Recordati Rare Diseases and HRA Pharma, and has served as Board member or 
+advisor for Pituitary Society, European Neuroendocrine Association, Endocrine 
+Society, and European Society of Endocrinology. LK has received personal 
+honoraria for consulting from Strongbridge and Recordati. DFK has received 
+royalties from Mizuho. AL has received grants from Recordati and Corcept; 
+personal honoraria for lectures, support for meeting attendance, and advisory 
+boards from Pfizer, Ipsen, Corcept, and the European Journal of Endocrinology; 
+royalties from UpToDate Endocrinology; and served as a Board member for 
+International Society of Endocrinology. AM has received grants and personal 
+honoraria for lectures or presentations and support for meeting attendance from 
+Pfizer, Ipsen, Novartis, and Novo Nordisk, and served as a Council member for 
+Endocrine Society of Australia. SM has received grants to his institution from 
+US Food and Drug Administration and non-financial support from Cyclacel. MM has 
+received grants to his institution from Corcept, Novartis, and Strongbridge; 
+fees for expert testimony from Janssen and Corcept; and personal honoraria for 
+advisory boards for Merck, Pfizer, Recordati, and Strongbridge. JN-P has 
+received grants and honoraria to the institution for consulting and advisory 
+boards from Diurnal Ltd and HRA Pharma, Recordati, and Novartis; and served as a 
+Board member or advisor for Pituitary Foundation and Endocrine Society. LN has 
+received royalties from UpToDate and support for meeting attendance from the 
+NIH, and has served as a Board member for Endocrine Society. AMP has received 
+grants to his institution from HRA Pharma and served as advisor for European 
+Reference Network on Rare Endocrine Conditions and European Endocrine Society. 
+SP has received personal honoraria for lectures and advisory boards from HRA 
+Pharma, Recordati Pharma, Novartis Pharma, and Crinetics Pharmaceuticals. RP has 
+received grants to his institution from Novartis, Pfizer, Ipsen, Shire, IBSA 
+Farmaceutici, HRA Pharma, Cortendo AB, Corcept Therapeutics, and Merck Serono, 
+and personal honoraria for consulting, lectures, support for meeting attendance, 
+and advisory boards from Novartis, Shire, HRA Pharma, Cortendo AB, Pfizer, 
+Recordati, IBSA Farmaceutici, and Crinetics Pharmaceuticals. HR has received 
+personal honoraria for consulting from Cerium and non-financial support from 
+Corcept. MR has received personal honoraria for consulting, lectures, and 
+advisory boards from Novartis, Recordati, HRA Pharma, and Ipsen. RS has received 
+grants to his institution from Corcept and Crinetics, and personal honoraria for 
+consulting from Strongbridge, Corcept, HRA Pharma, and Sterotherapeutics. CS has 
+received grants and personal honoraria for lectures from Pfizer, Novartis, 
+Recordati Rare Diseases, and HRA Pharma. IS has received personal honoraria for 
+consulting from Medison Pharma. CAS has received grants from Pfizer; personal 
+honoraria for consulting and support for meeting attendance from Lundbeck Pharma 
+and the NIH; holds patents on the genetics of PRKAR1A, PDE11A, and GPR101; and 
+has served as a Board member or advisor for Society for Pediatric Research, 
+Children's Inn at NIH, and Cushing's Foundation. AT has received grants to his 
+institution from HRA Pharma, and personal honoraria for consulting, lectures, 
+and support for meeting attendance from HRA Pharma, Recordati Rare Diseases, and 
+Ipsen. YT has received personal honoraria for consulting and lectures from Novo 
+Nordisk, Recordati Rare Diseases, Bohringer Ingelheim, and Sumitomo Dainippon 
+Pharma. MT has served as an advisor to European Society of Endocrinology. ST has 
+received grants to his institution from Strongbridge, Crinetics, and Novartis, 
+and personal honoraria for lectures, advisory boards, and support for meeting 
+attendance from Recordati, Pfizer, and Ipsen. EV has received grants through the 
+European Society of Endocrinology from HRA Pharma, Novartis, Recordati, and 
+Corcept, and received personal honoraria for consulting, lectures, and advisory 
+boards from HRA Pharma, HRA Pharma Spain, and Recordati Rare Diseases. GV has 
+received grants to her institution from Novartis, Recordati, and Corcept; 
+personal honoraria and honoraria to the institution for consulting and lectures 
+from HRA Pharma and Recordati; and served as an advisor for Cushing's Hub. SMW 
+has received grants through the European Society of Endocrinology from HRA 
+Pharma, Novartis, Recordati, and Corcept, and received personal honoraria for 
+consulting and lectures from HRA Pharma and Recordati Rare Diseases. MCZ has 
+served as a Board member for European Neuroendocrine Association. BMKB has 
+received grants to her institution from Novartis, Opko, Strongbridge, and 
+Millendo; personal honoraria for consulting from Aeterna Zentaris, Ascendis, 
+Crinetics, Merck Serono, Novartis, Novo Nordisk, Recordati, Strongbridge, and 
+Sparrow; and served as an advisor for Endocrine Society. MB, KH, PM, BS, EVV, 
+and JW have no competing interests.
