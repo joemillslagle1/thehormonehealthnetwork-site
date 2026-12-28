@@ -118,6 +118,11 @@ h3{font-size:1.2rem}
 .tile .ti{width:44px;height:44px;border-radius:12px;background:#fff}
 .tile strong{font:600 1.05rem/1.2 var(--serif)}
 .tile span.count{font:600 .75rem/1 var(--sans);color:var(--t-color);margin-top:auto}
+/* Count badges: slightly darker text so each clears 4.5:1 on its tile tint. Icons keep the topic color. */
+.tile[style*="--t-color:#b4472f"]>span.count{color:#b0432b}
+.tile[style*="--t-color:#8a6a1f"]>span.count{color:#836318}
+.tile[style*="--t-color:#a45a3c"]>span.count{color:#9d5335}
+.tile[style*="--t-color:#3f7a3a"]>span.count{color:#3a7535}
 .tile .tile-desc{display:none;font-size:.88rem;color:var(--ink-2);line-height:1.45}
 .tile-dark{background:var(--ink);color:#fff}.tile-dark:hover{color:#fff}.tile-dark .tile-desc{color:#d6dbe3}.tile-dark span.count{color:#f3b49f}
 .tile::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;border:14px solid var(--t-color);opacity:.08}
@@ -207,7 +212,7 @@ h3{font-size:1.2rem}
 .state-chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .state-block{margin:0 0 26px}
 .state-guide{margin:4px 0 12px;font-weight:600}
-.state-guide a{color:var(--accent-2,#1d6b67)}
+.state-guide a{color:#b85037}
 .article-body .state-cities{margin:1em 0 1.4em}
 .article-body .state-cities ul{padding:0}
 .article-body .status-box{background:var(--tint,#eef6f5);border-left:4px solid #1d6b67;border-radius:var(--r-sm);padding:14px 18px;margin:1.4em 0}
@@ -238,6 +243,7 @@ mark{background:#fde6c8;color:inherit;border-radius:3px;padding:0 1px}
 .site-footer h2{font:700 .72rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#93a0b2;margin:0 0 12px}
 .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .foot-brand .brand{color:#fff}
+.foot-brand .brand-the{color:#d36b53}
 .foot-brand p{max-width:40ch;margin:12px 0 0}
 .foot-legal{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;font-size:.82rem;color:#a3aebd;line-height:1.55}
 .foot-legal a{text-decoration:underline}
