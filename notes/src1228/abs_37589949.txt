@@ -1,0 +1,60 @@
+1. J Clin Endocrinol Metab. 2024 Jan 18;109(2):569-580. doi: 
+10.1210/clinem/dgad484.
+
+Effect of Testosterone Replacement Therapy on Sexual Function and Hypogonadal 
+Symptoms in Men with Hypogonadism.
+
+Pencina KM(1), Travison TG(2), Cunningham GR(3), Lincoff AM(4), Nissen SE(4), 
+Khera M(3), Miller MG(5), Flevaris P(5), Li X(5), Wannemuehler K(6), Bhasin 
+S(1).
+
+Author information:
+(1)Research Program in Men's Health: Aging and Metabolism, Boston Claude D. 
+Pepper Older Americans Independence Center, Brigham and Women's Hospital, 
+Harvard Medical School, Boston, MA 02115, USA.
+(2)Marcus Institute for Aging Research, Hebrew Senior Life, Division of 
+Gerontology, Beth Israel Deaconess Medical Center, Harvard Medical School, 
+Boston, MA 02131, USA.
+(3)Departments of Medicine and Surgery, Baylor College of Medicine, Houston, TX 
+77030, USA.
+(4)Cleveland Clinic Coordinating Center for Clinical Research (C5Research), 
+Department of Cardiovascular Medicine, Cleveland Clinic, Cleveland, OH 44195, 
+USA.
+(5)AbbVie Inc., North Chicago, IL 60044, USA.
+(6)Department of Biostatistics and Medical Informatics, Statistical Data 
+Analysis Center, University of Wisconsin-Madison, Madison, WI 53706, USA.
+
+CONTEXT: Few long-term randomized trials have evaluated the efficacy of 
+testosterone replacement therapy (TRT) in improving sexual function and 
+hypogonadal symptoms in men with hypogonadism and whether effects are sustained 
+beyond 12 months.
+OBJECTIVE: The Testosterone Replacement therapy for Assessment of long-term 
+Vascular Events and efficacy ResponSE in hypogonadal men (TRAVERSE) study 
+evaluated the effect of TRT on major adverse cardiovascular events in 
+middle-aged and older men with hypogonadism. The Sexual Function Study, nested 
+within the parent trial, determined testosterone's efficacy in improving sexual 
+activity, hypogonadal symptoms, libido, and erectile function among men 
+reporting low libido.
+METHODS: Among 5204 men, 45-80 years, with 2 testosterone concentrations <300 
+ng/dL, hypogonadal symptoms, and cardiovascular disease (CVD) or increased CVD 
+risk enrolled in the TRAVERSE trial, 1161 with low libido were enrolled in the 
+Sexual Function Study (587 randomized to receive 1.62% testosterone gel and 574 
+to placebo gel for the duration of their participation in the study). Primary 
+outcome was change from baseline in sexual activity score. Secondary outcomes 
+included hypogonadal symptoms, erectile function, and sexual desire.
+RESULTS: TRT was associated with significantly greater improvement in sexual 
+activity than placebo (estimated mean [95% CI] between-group difference 0.49 
+[0.19,0.79] and 0.47 [0.11, 0.83] acts per day at 6 and 12 months, respectively; 
+omnibus test P = .011); treatment effect was maintained at 24 months. TRT 
+improved hypogonadal symptoms and sexual desire, but not erectile function, 
+compared with placebo.
+CONCLUSION: In middle-aged and older men with hypogonadism and low libido, TRT 
+for 2 years improved sexual activity, hypogonadal symptoms, and sexual desire, 
+but not erectile function.
+
+© The Author(s) 2023. Published by Oxford University Press on behalf of the 
+Endocrine Society. All rights reserved. For permissions, please e-mail: 
+journals.permissions@oup.com.
+
+DOI: 10.1210/clinem/dgad484
+PMID: 37589949 [Indexed for MEDLINE]

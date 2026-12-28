@@ -1,0 +1,16 @@
+1. JAMA. 2026 Nov 24;336(20):1793-1794. doi: 10.1001/jama.2026.22482.
+
+Analysis Asks: Are GLP-1 Drugs Safe in People With Frailty?
+
+Bock A(1).
+
+Author information:
+(1)Freelance Journalist and Physician Assistant Student, Northwestern University 
+Feinberg School of Medicine, Chicago, Illinois.
+
+Plain Language Summary: This Medical News article discusses an analysis of 
+cardiovascular benefits and safety of semaglutide use in trial participants with 
+frailty, defined by accumulated age-related health deficits.
+
+DOI: 10.1001/jama.2026.22482
+PMID: 42961402

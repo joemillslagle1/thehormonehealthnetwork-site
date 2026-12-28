@@ -97,3 +97,5 @@ Curious how long hot flashes usually last? See [how long hot flashes last](/meno
 ## Bottom line
 
 Lynkuet and Veozah both calm the brain's overactive thermostat signals without hormones. Veozah blocks NK3 and carries a Boxed Warning for liver injury; Lynkuet blocks NK1 and NK3, needs fewer liver checks, but can cause daytime sleepiness and isn't for pregnancy. Neither has been tested against the other. If hot flashes are running your life, there are more real options than there used to be. Talk with a licensed provider about which, if any, fits you.
+
+For what ACOG's 2026 menopause guideline says about these non-hormonal options and hormone therapy timing, see [ACOG's new menopause guideline](/menopause-hrt/acog-menopause-guideline-2026/).

@@ -150,3 +150,4 @@ A 2026 meta-analysis found no clear link between starting around menopause and l
 - [Estrogen patch vs pill: blood clot risk](/menopause-hrt/transdermal-vs-oral-estrogen-clot-risk/)
 - [HRT and dementia risk](/menopause-hrt/mht-dementia/)
 - [Menopause hormone therapy prescriptions have more than doubled](/menopause-hrt/menopause-hormone-therapy-prescriptions-doubled/)
+- [ACOG's 2026 menopause guideline](/menopause-hrt/acog-menopause-guideline-2026/)

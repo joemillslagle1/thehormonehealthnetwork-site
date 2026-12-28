@@ -185,3 +185,4 @@ Estrogen patch vs pill isn't just about convenience. In the BMJ 2019 study of mo
 
 - [Micronized progesterone vs medroxyprogesterone in menopause hormone therapy](/menopause-hrt/micronized-progesterone-vs-medroxyprogesterone/)
 - [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
+- [ACOG's 2026 menopause guideline](/menopause-hrt/acog-menopause-guideline-2026/)

@@ -280,11 +280,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - kw: hormones vs neurotransmitters; difference between hormones and neurotransmitters
   - link: the two profile pages; pillar
   - note: Table first (6-10 rows), then 3 short sections. 900-1,300 words.
-- **H-glucagon** | status: open | seq: 41 | release: 2026-12-28 | type: hormone-profile | url: `/hormones/glucagon/`
+- **H-glucagon** | status: used | seq: 41 | release: 2026-12-28 | type: hormone-profile | url: `/hormones/glucagon/`
+  - used: content/articles/2026-12-28-glucagon.md -> https://thehormonehealthnetwork.com/hormones/glucagon/ (2026-12-28)
   - title: Glucagon: What It Does, High vs Low Levels and Testing
   - kw: glucagon function; high glucagon; low glucagon; glucagon test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-fsh** | status: open | seq: 42 | release: 2026-12-28 | type: hormone-profile | url: `/hormones/fsh/`
+- **H-fsh** | status: used | seq: 42 | release: 2026-12-28 | type: hormone-profile | url: `/hormones/fsh/`
+  - used: content/articles/2026-12-28-fsh.md -> https://thehormonehealthnetwork.com/hormones/fsh/ (2026-12-28)
   - title: FSH (Follicle-Stimulating Hormone): What It Does, High vs Low Levels and Testing
   - kw: fsh function; high fsh; low fsh; fsh test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists

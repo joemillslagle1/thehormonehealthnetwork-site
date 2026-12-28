@@ -121,3 +121,5 @@ Let's clear up one last source of confusion:
 If you are investigating low testosterone, **LH, FSH and prolactin are the roadmap, not optional extras.** They tell your clinician whether to look at the testes or the pituitary, flag reversible causes like medications, prolactin elevation or iron overload, and protect men who care about future fertility. Get your baseline labs drawn early in the morning, fasted and rested, before starting any hormone therapy — and if prolactin comes back clearly elevated or gonadotropins look inappropriately low with very low testosterone, bring those results to a physician or endocrinologist for a proper workup.
 
 *This article is for educational purposes only and is not personal medical advice. Talk with a qualified healthcare provider about your lab results, fertility goals and treatment options.*
+
+For a full profile of FSH in women, men and children, including normal ranges by age and sex, see [FSH (follicle-stimulating hormone)](/hormones/fsh/).
