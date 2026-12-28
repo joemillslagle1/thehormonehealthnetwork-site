@@ -240,6 +240,7 @@ mark{background:#fde6c8;color:inherit;border-radius:3px;padding:0 1px}
 .foot-brand .brand{color:#fff}
 .foot-brand p{max-width:40ch;margin:12px 0 0}
 .foot-legal{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;font-size:.82rem;color:#a3aebd;line-height:1.55}
+.foot-legal a{text-decoration:underline}
 .cols-2{columns:2;column-gap:18px}
 .cols-2 li{break-inside:avoid;margin-bottom:8px}
 
