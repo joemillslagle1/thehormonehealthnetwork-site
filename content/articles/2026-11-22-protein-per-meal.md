@@ -78,3 +78,4 @@ In this pooled analysis, older men needed about 0.40 g/kg of protein in a meal t
 - [Light vs heavy weights for older adults](/strength-nutrition/lighter-lifting-older-adults/)
 - [Grip strength and health](/strength-nutrition/grip-strength-health/)
 - [Sit-to-rise test](/strength-nutrition/sit-to-rise-test/)
+- [GLP-1s and frailty: the SELECT analysis](/glp1-weight-loss/glp1-semaglutide-frailty-select/)

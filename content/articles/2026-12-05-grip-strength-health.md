@@ -99,3 +99,4 @@ In nearly 140,000 adults across 17 countries, every 5 kg drop in grip strength w
 - [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
 - [Strength, fitness & nutrition hub](/strength-nutrition/)
 - [Steps per day and longevity](/longevity/steps-per-day/)
+- [GLP-1s and frailty: the SELECT analysis](/glp1-weight-loss/glp1-semaglutide-frailty-select/)

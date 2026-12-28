@@ -123,5 +123,6 @@ ED is common and treatable. The best approach starts with finding the cause, the
 - [Low testosterone by age](/testosterone-trt/low-testosterone-by-age/)
 - [ED & sexual health hub](/ed-sexual-health/)
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [If the first ED pill doesn't help: next steps](/ed-sexual-health/first-ed-pill-doesnt-help-next-steps/)
 
 For a deeper look at when low testosterone actually plays a role in ED — and what the TRAVERSE trial and urology guidelines say about TRT versus PDE5 inhibitors — read our guide to [hormone therapy for erectile dysfunction](/ed-sexual-health/hormone-therapy-for-erectile-dysfunction/).

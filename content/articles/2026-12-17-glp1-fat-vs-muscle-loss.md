@@ -168,3 +168,4 @@ GLP-1 drugs mostly take off fat, but about a quarter of the weight lost in trial
 - [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
 - [Tirzepatide and weight maintenance](/glp1-weight-loss/tirzepatide-weight-maintenance/)
 - [GLP-1 medications and TRT together in men](/testosterone-trt/glp1-and-trt-together-men/)
+- [GLP-1s and frailty: the SELECT analysis](/glp1-weight-loss/glp1-semaglutide-frailty-select/)

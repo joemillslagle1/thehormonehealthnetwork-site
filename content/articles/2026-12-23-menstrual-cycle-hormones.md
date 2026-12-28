@@ -113,3 +113,5 @@ Occasional small shifts—like a period arriving a few days early or late during
 ## Bottom line
 
 Your menstrual cycle isn't a fragile machine that breaks the second it isn't 28 days long—it's a dynamic monthly conversation between FSH, LH, estradiol, and progesterone. Knowing how those four hormones rise and fall helps you spot what's normal for your body, time blood work accurately, and recognize when a persistent change deserves a real conversation with your clinician.
+
+For more on what FSH does and what high or low levels can mean, see [FSH (follicle-stimulating hormone)](/hormones/fsh/).

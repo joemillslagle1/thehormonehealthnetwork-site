@@ -1,0 +1,48 @@
+1. N Engl J Med. 2007 Dec 6;357(23):2359-70. doi: 10.1056/NEJMoa072375.
+
+Metabolic effects of a growth hormone-releasing factor in patients with HIV.
+
+Falutz J(1), Allas S, Blot K, Potvin D, Kotler D, Somero M, Berger D, Brown S, 
+Richmond G, Fessel J, Turner R, Grinspoon S.
+
+Author information:
+(1)Montreal General Hospital, McGill University Health Centre, Montreal.
+
+Comment in
+    N Engl J Med. 2007 Dec 6;357(23):2397-9. doi: 10.1056/NEJMe0707201.
+    N Engl J Med. 2008 Feb 28;358(9):969; author reply 969-70. doi: 
+10.1056/NEJMc073595.
+
+BACKGROUND: Visceral adipose tissue accumulates during antiretroviral therapy in 
+many patients who are infected with the human immunodeficiency virus (HIV); this 
+process is associated with an increased cardiovascular risk. We assessed the use 
+of a growth hormone-releasing factor analogue, tesamorelin, to decrease visceral 
+adiposity.
+METHODS: We randomly assigned 412 patients with HIV (86% of whom were men) who 
+had an accumulation of abdominal fat to receive a daily subcutaneous injection 
+of either 2 mg of tesamorelin or placebo for 26 weeks. The primary end point was 
+the percent change from baseline in visceral adipose tissue as shown on computed 
+tomography. Secondary end points included triglyceride levels, the ratio of 
+total cholesterol to high-density lipoprotein (HDL) cholesterol, the level of 
+insulin-like growth factor I (IGF-I), and self-assessed body image. Glycemic 
+measures included glucose and insulin levels.
+RESULTS: The measure of visceral adipose tissue decreased by 15.2% in the 
+tesamorelin group and increased by 5.0% in the placebo group; the levels of 
+triglycerides decreased by 50 mg per deciliter and increased by 9 mg per 
+deciliter, respectively, and the ratio of total cholesterol to HDL cholesterol 
+decreased by 0.31 and increased by 0.21, respectively (P<0.001 for all 
+comparisons). Levels of total cholesterol and HDL cholesterol also improved 
+significantly in the tesamorelin group. Levels of IGF-I increased by 81.0% in 
+the tesamorelin group and decreased by 5.0% in the placebo group (P<0.001). 
+Adverse events did not differ significantly between the two study groups, but 
+more patients in the tesamorelin group withdrew from the study because of an 
+adverse event. No significant differences were observed in glycemic measures.
+CONCLUSIONS: Daily tesamorelin for 26 weeks decreased visceral fat and improved 
+lipid profiles, effects that might be useful in HIV-infected patients who have 
+treatment-associated central fat accumulation. (ClinicalTrials.gov number, 
+NCT00123253 [ClinicalTrials.gov] .).
+
+Copyright 2007 Massachusetts Medical Society.
+
+DOI: 10.1056/NEJMoa072375
+PMID: 18057338 [Indexed for MEDLINE]

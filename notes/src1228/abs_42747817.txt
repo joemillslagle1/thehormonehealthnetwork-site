@@ -1,0 +1,234 @@
+1. JAMA Cardiol. 2026 Nov 1;11(11):1103-1112. doi: 10.1001/jamacardio.2026.3566.
+
+Efficacy and Safety of Semaglutide According to Frailty Status: A Post Hoc 
+Analysis of the SELECT Randomized Clinical Trial.
+
+Ostrominski JW(1)(2), Plutzky J(1), Scirica BM(1), Hovingh GK(3)(4), Jeppesen 
+OK(3), Lincoff AM(5), Lingvay I(6), Hoffmann Morville T(3), Quiroga M(3), Sofer 
+Y(7)(8), Urina-Triana M(9), Aroda VR(2); SELECT Trial Investigators.
+
+Collaborators: Nibouche DE, Chettibi M, Hammoudi N, Porto A, Oviedo A, Sanabria 
+HD, Casas M, Farias E, Duronto E, Chacon C, Villarino A, Farias JM, Zaidman CJ, 
+Morbey C, Colquhoun DM, Ekinci EI, Leung M, William M, Kostner K, Shirazi M, 
+Cross D, Amerena J, Purnell P, Arstall M, Abhayaratna WP, Toplak H, Prager R, 
+Ludvik B, Kautzky-Willer A, Hanusch U, Aigner E, Kaser S, De Pauw M, 
+Vanduynhoven P, Van De Borne P, Vercammen C, Verwerft J, Vrolix M, Turatti LA, 
+Saraiva JF, Cercato C, Kormann AP, Leite SO, Rossi P, Arantes FB, Maia LN, 
+Kaiser SE, Fonseca AG, Kurtz Lisboa HR, Franco DR, Nicolau JC, Farsky PS, Ritt 
+LE, Goudev A, Vassilev D, Runev N, Georgiev B, Katova T, Petrov I, Gelev V, 
+Milanova M, Postadzhiyan A, Tokmakova M, Yotov Y, Tisheva-Gospodinova S, Minkova 
+DA, Prakova-Teneva ZR, Vasileva SP, Egan A, Tsoukas GM, Verma S, Bourgeois R, 
+Filteau P, Vijayaraghavan R, Hartleib M, Spaic T, Stewart J, Pandey AS, 
+Rabasa-Lhoret R, St-Maurice F, Cha JY, Pedersen S, Allison R, Poirier P, 
+Langlois MF, Lau D, Robitaille Y, Weisnagel J, Constance C, Datta S, Garg N, 
+Salter T, Vale N, Vallieres G, Peters K, Tellier G, Botero Lopez R, Urina Triana 
+MA, Cadena Bonfanti AJ, Accini Mendoza JL, Rodriguez Plazas JA, Martinez Cano 
+CA, Milicic D, Canecki Varzic S, Budincevic H, Delic-Brkljacic D, Ruzic A, 
+Kruljac I, Fuckar K, Linhart A, Malecha J, Cermak O, Koleckar P, Klimsa Z, 
+Kuchar L, Malicherova E, Stasek J, Haluzik M, Vesela A, Mæng M, Hove JD, Egstrup 
+K, Jensen SE, Gislason G, Bôttcher M, Pietilä M, Ilveskoski E, Lakka T, 
+Ahtiainen P, Ukkola O, Niskanen L, Keski-Opas T, Schiele F, Stephan D, Petit C, 
+Kerneis M, Cariou B, Steg G, Verges B, Hulot JS, Demicheli T, Thuan JF, Barone 
+Rochette G, Gatta-Cherifi B, Serusclat P, Al-Zoebi A, Appel KF, Kreutzmann K, 
+Chevts J, Denger RJ, Eggebrecht H, Von Engelhardt C, Hagenow A, Heymer P, Jacob 
+S, Jungmair W, Kahrmann G, Kempe HP, Von Münchhausen C, Lehrke M, Wagner J, 
+Froer M, Sauter J, Meyhöfer S, Zeller H, Segner A, Stahl HD, Steindorf J, Sturm 
+K, Schaum T, Wendisch U, Liberopoulos E, Bargiota A, Tziomalos K, Lambadiari V, 
+Pagkalos E, Kokkinos A, Argyrakopoulou G, Siasos G, Patsilinakos S, Lanaras L, 
+Kartalis A, Ntaios G, Stamatelopoulos K, Tsougos E, Páll D, Kocsis G, Takács R, 
+Baranyai M, Lupkovics G, Piros A, Könyves L, Kaul U, Mittal S, Jitendra Pal 
+Singh S, Garg S, Ambuj R, Gandotra D, Thomas N, Kahali D, Abhaichand RK, 
+Christopher J, Hiremath S, Kannan J, Sethi R, Shah MK, Ajay N, Prafulla KG, 
+Varghese K, Abhyankar A, Bhagwat A, Wander GS, Chopra AK, Parvathareddy KM, 
+Bansal S, Mahajan AU, Pothineni RB, Desai D, Vijan V, Agarwal DK, Fulwani M, 
+Arneja J, Desai P, Maher V, Molony D, Mcdonald K, Byrne M, O'shea D, Sreenan S, 
+Le Roux C, Mosenzon O, Durst R, Bashkin A, Sofer Y, Vishlitzky V, Segal 
+Lieberman G, Shechter M, Dicker D, Zornitzki T, Liberty I, Shehadeh N, Arbel Y, 
+Buscemi S, Pagotto U, Vettor R, Santini F, Mingrone G, Dotta F, Cortinovis F, 
+Cogni G, Bo S, Frittitta L, Malavazos A, Bucci M, Mannucci E, Sbraccia P, Colao 
+AM, Zatelli MC, Muratori F, Leonetti F, Tuccinardi D, Mirani M, Berra C, Ohsugi 
+M, Tanaka H, Onaka H, Watanabe A, Sugiura T, Morisaki K, Nagano T, Doi M, 
+Natsuaki M, Miyamoto N, Fujii K, Oh F, Mitomo S, Kawanishi M, Kitamura R, Maeda 
+H, Miyake T, Kinoshita N, Sato A, Takeuchi Y, Ueda O, Kiyosue A, Kodera S, 
+Manita M, Fukushima Y, Kinoshita M, Yamasaki M, Sueyoshi A, Ando T, Hanaoka K, 
+Isawa T, Hata Y, Kunishige H, Oguri M, Abe M, Matsumoto T, Ono Y, Okada Y, Kato 
+T, Koga T, Fujita R, Sakamoto T, Okayama H, Kadokami T, Yamaguchi H, Iwasawa T, 
+Maeda I, Teragawa H, Ezaki H, Lace A, Veze I, Rezgale I, Latkovskis G, Sime I, 
+Teterovska D, Rancane G, Klavina I, Bang LH, Ong TK, Krishinan S, Lee LY, Ali N, 
+Ruhani AI, Hussein Z, Rosman DA, Abidin IB, Wan Mohamed WM, Kasim SS, Morales 
+Villegas EC, García Reza R, Arenas León JL, Lazcano Soto JR, Bazzoni Ruiz AE, 
+Garcia Hernandez PA, Jimenez-Ramos SA, Arias Mendoza MA, De Los Rios Ibarra MO, 
+Van Beek AP, Schaap J, Swart H, Martens FMAC, Nierop P, Vossenberg T, Van Der 
+Zwaan C, Dorman R, Groenemeijer B, Römer TJ, Hjelmesaeth J, Tonstad S, Halvorsen 
+S, Gullestad L, Gretland Valderhaug T, Høivik HO, Høgalmen RG, Nygård OK, Rice 
+E, Bogdanski P, Franek E, Gajos G, Ostrowska L, Szyprowska E, Lukaszewicz M, 
+Kania G, Skoczylas G, Kujawiak M, Wozniak I, Chrustowski W, Jozefowska M, 
+Leksycka A, Jurowiecki J, Czochra W, Pulka G, Karczmarczyk A, Stogowska-Nikiciuk 
+B, Kalmucki P, Beckowski M, França S, Fonseca L, Martins C, Monteiro P, Pinto F, 
+Hancu N, Vlad A, Pop L, Onaca A, Cif A, Kurtinecz M, Vladu IM, Constantin C, 
+Nafornita V, Toarba C, Constantinescu S, Avram R, Nicolescu G, Popa B, Cosma D, 
+Marin L, Reurean Pintilei DV, Morosanu M, Mîndrescu NM, Mistodie CV, Badiu CV, 
+Lupu S, Enculescu D, Caceaune E, Enache G, Gordeev IG, Shaydyuk O, Kobalava Z, 
+Khlevchuk T, Ezhov M, Mareev V, Vorobyeva O, Markova T, Ermakova P, Bolshakova 
+OO, Alpenidze D, Zrazhevskiy K, Sardinov R, Obrezan A, Zalevskaya A, 
+Zagrebelnaya O, Dvoryashina IV, Platonov D, Khaisheva L, Shutemova E, 
+Sergeeva-Kondrachenko MY, Smolenskaya O, Suplotova LA, Shalaev S, Gilinskaya O, 
+Barbarash O, Ryabov VV, Boshchenko AA, Samoilova Y, Veselovskaya NG, Lysenko TA, 
+Zhdanova EA, Zykov M, Belousova L, Peskov AB, Ipatko I, Gurieva I, Ruyatkin D, 
+Antonova E, Kazakova EE, Ershova O, Vinogradova O, Guseva GN, Pergaeva Y, 
+Kharakhulakh M, Sorokin M, Krivosheeva I, Galyavich A, Sveklina T, Lalic N, 
+Lalic K, Djenic N, Vukicevic M, Stokic E, Asanin M, Stankovic G, Ristic A, 
+Ebrahim IO, Urbach D, Corbett C, Lombard L, Badat A, Fulat M, Kapp C, Bandezi 
+VN, Moosa N, De Jong DM, Tsabedze N, Van Der Walt E, Van Nieuwenhuizen E, 
+Wadvalla S, Burgess L, Coetzee K, Dawood SY, Peter J, Van Zyl L, Fourie N, 
+Lombaard JJ, Makotoko EM, Jugnundan P, Punt ZE, Klug E, Tinahones F, De Pablo C, 
+De La Cuesta C, Soto González A, Merino Torres JF, Masmiquel Comas L, Rivas 
+Fernández M, Castro A, Morales Portillo C, Mezquita Raya P, González Albarrán O, 
+Rydén L, Eliasson B, Holmer H, Mooe T, Eliasson K, Lindholm CJ, Wu CC, Hsieh IC, 
+Yeh HI, Liu ME, Lee TL, Suwanwalaikorn S, Suwanagool A, Piyayotai D, Buranapin 
+S, Vathesatogkit P, Udommongkol C, Sansanayudh N, Kiatchoosakun S, Wongcharoen 
+W, Dagdelen S, Sonmez YA, Sancak S, Kayikcioglu M, Unubol M, Sari R, Bakiner OS, 
+Celik A, Altuntas Y, Gogas Yavuz D, Ozpelit E, Gul I, Ozdogan O, Yazici D, Araz 
+M, Adas M, Tuna MM, Soyluk Selcukbiricik O, Kanadasi M, Oguzhan A, Parkhomenko 
+O, Lysak Z, Rudenko L, Velychko V, Levchenko O, Mostovoy Y, Stanislavchuk M, 
+Kushnir M, Vyshnyvetskyy I, Ilashchuk T, Buriakovska O, Leonidova V, Kyyak Y, 
+Horoshko O, Todoriuk L, Myshanych G, Wilding J, Andrews R, Asamoah NJ, Barber M, 
+Bellary S, Broadley A, Capehorn M, Clark R, Clifford P, Stoker J, Creely S, Dang 
+C, Dobson S, English P, Jackson-Voyzey E, Tatovic D, Keeling P, Khoo J, Lynch M, 
+Lee K, Mcgowan B, Beerachee Y, Miras A, Myint M, Nair S, Paul N, Price H, 
+Randeva H, Sathyapalan T, Senior R, Sharma R, Sharma S, Strzelecka A, Swanson N, 
+Tait G, Vaidya B, Vincent R, Wakeling J, Wilson P, Wong YK, Wyatt N, Agaiby JM, 
+Al-Karadsheh A, Apovian C, Arif AA, Aroda VR, Shea HC, Barnum O, Berk M, Pereira 
+I, Biggs WC, Billings L, Brautigam D, Brockmyre AP, Budoff MJ, Buffman B, 
+Burguera B, Busch R, Buse JB, Call RS, Cannon K, Curtis B, Chochinov RH, 
+Calinescu CV, Clark W, Lewis M, Swenson BP, Cornett GM, Daboul NY, Desouza CV, 
+Buljubasic N, Finneran MP, Fordan S, Gandy JW, Garvey WT, Geller SA, Geohas JG, 
+Gilbert MP, Dukes CE, Hartman AN, Herman L, Houser PM, Issa M, Jackson RA, 
+Jardula MF, Jerkins T, Joyce JM, Kastelic R, Nayak BM, Kereiakes DJ, Klein EJ, 
+Kubicki T, Ledesma GN, Ruffin O, Lenzmeier T, Lepor N, Liu J, Lofton H, Lovell 
+CF, Marso SP, Folkens EM, Mclean BK, Meyers P, Murthy A, Johnson W, Nakhle SN, 
+O'donnell P, Perkelvald A, Philis-Tsimikas A, Powell T, Pratley RE, Purighalla 
+RS, Raikhel MA, Rasouli N, Zacher J, Risser JA, Correia M, Rosen G, Samal AK, 
+Sargeant W, Sathananthan A, Anderson RJ, Shlesinger Y, Poremba J, Siraj E, 
+Sivalingam K, Smith SK, Snyder B, Murray R, Sofley CW, Still C, Oaks JB, Warren 
+ML, Harris K, Wierum C, Wynne A, Saggar S, Chaicha-Brom T, Yuan Q, Klonoff D, 
+Patel MB, Singh N, Sultan S, Garza JC, Morin RP, Riley TH, Shneker A, Jastreboff 
+A, Wallace J, Condit J, Koren MJ, Munir I, Weber B, Jaffrani NA, Hewitt E, 
+Delibasic M, Lupovitch S, Davuluri AK, Krishnasamy SS, Ward K, Sotolongo C, 
+Concha M, Ahmed A, Carr J, Heimer B, Zarich S, Morawski EJ, Potu RP, Lorraine R, 
+Agha M, Ariani M, Bakdash W, Bernstein M, Breton CF, Dela Llana A, Opsahl PJ, 
+Harris B, Iteld B, Abou Assi H, Logemann T, Siddiqui IA, Ong S, Perez-Vargas EA, 
+Sangrigoli R, Wenocur HS, Levy LJ, Mcpherson DD, Block B, Gorton SC, Qureshi M, 
+Sigal F, Tripathy D, Brodie SK, Vo A, Weintraub H, Wilson JP, Aronne LJ, Audish 
+H, Baum S, Beshay I, Herzog W, Jabbar D, Levins P, Miller G, Mills RE, Oneil P, 
+Pop-Busui R, Pullman J, Robbins D, Robertson DG, Rodbard HW, Solano R, Soufer J, 
+Tamirisa A, Usdan L, Lash J, Doran JA, Bosworth H, Iranmanesh A, Sidey J, Mcgrew 
+F, Reyes CR, Gambill ML, D'agostino R, Welker J, Tran H, Kandath D, Bays HE, 
+Buynak R, Carrillo-Jimenez R, Martinez C, Bitar F, Ghazi A, Bhan A, Scott J, 
+Serota H, Pereira ES, Friedman K, Allison DC, Chandra S, Trusau A, Shah N, 
+Khadra S, Spriggs D.
+
+Author information:
+(1)Cardiovascular Division, Brigham and Women's Hospital, Harvard Medical 
+School, Boston, Massachusetts.
+(2)Division of Endocrinology, Diabetes and Hypertension, Brigham and Women's 
+Hospital, Harvard Medical School, Boston, Massachusetts.
+(3)Novo Nordisk A/S, Søborg, Denmark.
+(4)Department of Vascular Medicine, Amsterdam University Medical Center, 
+Amsterdam, the Netherlands.
+(5)Department of Cardiovascular Medicine, Cleveland Clinic and Cleveland Clinic 
+Lerner College of Medicine of Case Western Reserve University School of 
+Medicine, Cleveland, Ohio.
+(6)Department of Internal Medicine/Endocrinology and Peter O' Donnell Jr. School 
+of Public Health, University of Texas Southwestern Medical Center, Dallas, 
+Texas.
+(7)Institute of Endocrinology, Diabetes, Metabolism and Hypertension, Tel 
+Aviv-Sourasky University Medical Center, Tel Aviv, Israel.
+(8)Gray Faculty of Medical and Health Sciences, Tel Aviv University, Tel Aviv, 
+Israel.
+(9)Faculty of Health Sciences, Simón Bolívar University, Barranquilla, Colombia.
+
+Erratum in
+    JAMA Cardiol. 2026 Nov 25. doi: 10.1001/jamacardio.2026.5638.
+
+IMPORTANCE: Whether frailty influences the benefit-risk balance of glucagon-like 
+peptide-1 receptor agonists (GLP-1 RA) is uncertain.
+OBJECTIVE: To evaluate whether frailty modifies the efficacy and safety of the 
+GLP-1 RA semaglutide in adults with cardiovascular disease and 
+overweight/obesity.
+DESIGN, SETTING, AND PARTICIPANTS: In this secondary analysis of a randomized 
+clinical trial, participants were adults with a body mass index of 27 or higher 
+and established cardiovascular disease without diabetes. A 31-item frailty index 
+(FI) was constructed using the Rockwood cumulative deficit approach; 
+participants were categorized as not frail (FI ≤0.210), more frail (FI 
+0.211-0.310), and most frail (FI ≥0.311).
+INTERVENTIONS: Semaglutide, 2.4 mg, once weekly or placebo.
+MAIN OUTCOMES AND MEASURES: The primary composite outcome was cardiovascular 
+death, nonfatal myocardial infarction, and nonfatal stroke. Key secondary 
+clinical outcomes, health-related quality-of-life (assessed by EuroQol 
+5-Dimension 5-Level [EQ-5D-5L] score), and safety events were additionally 
+examined.
+RESULTS: Of 17 604 participants, the mean (SD) age was 61.6 (8.9) years; 12 732 
+patients (72.3%) were male and 4872 were female (27.7%). A total of 5432 
+patients (31%) had an FI up to 0.210, 8349 (47%) had an FI of 0.211 to 0.310, 
+and 3823 (22%) had an FI 0.311 or higher. The incidence of the primary outcome 
+increased with higher baseline FI. Benefits of semaglutide vs placebo on the 
+primary outcome appeared consistent across the FI categories (hazard ratio [HR], 
+0.84; 95% CI, 0.65-1.07, if the FI was ≤0.210; HR, 0.70; 95% CI, 0.59-0.82, if 
+the FI was 0.211-0.310; HR, 0.92; 95% CI, 0.76-1.10, if the FI was ≥0.311; 
+P = .09 for interaction). Similar findings were observed when the FI was 
+examined continuously (P = .30 for interaction). Semaglutide additionally 
+reduced the composite heart failure outcome (P = .82 for interaction), all-cause 
+hospitalization (P = .71 for interaction), and all-cause mortality (P = .28 for 
+interaction) regardless of FI category. Benefits of semaglutide on EQ-5D-5L 
+scores appeared larger with higher FI (P = .02 for interaction). Between 
+baseline and week 104, FI category was more likely to improve (odds ratio [OR], 
+2.46; 95% CI, 1.80-3.37), and less likely to worsen (OR, 0.47; 95% CI, 
+0.34-0.65) with semaglutide vs placebo. The HRs for adverse events leading to 
+permanent discontinuation of semaglutide vs placebo appeared lower among 
+participants with higher baseline FI (P < .001 for interaction).
+CONCLUSIONS AND RELEVANCE: This study found that semaglutide demonstrated 
+beneficial effects on a broad range of clinical outcomes in SELECT, without 
+detectable heterogeneity by baseline FI. Benefits of semaglutide on 
+health-related quality of life appeared greater with higher FI.
+TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03574597.
+
+DOI: 10.1001/jamacardio.2026.3566
+PMCID: PMC13583892
+PMID: 42747817 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of Interest Disclosures: Dr Ostrominski 
+reported personal fees from Bayer AG, Corcept Therapeutics, and Viking 
+Therapeutics outside the submitted work. Dr Plutzky reported steering committee 
+and consultant fees from Novo Nordisk during the conduct of the study and 
+consultant fees from Boehringer Ingelheim, Merck, Amgen, Corcept, and New 
+Amsterdam outside the submitted work. Dr Scirica reported research grants from 
+Novo Nordisk via their institution and consulting fees from Novo Nordisk during 
+the conduct of the study; grants from Amgen, AstraZeneca, and Boehringer 
+Ingelheim; being an employee of AstraZeneca; and consulting fees from Lexeo and 
+Bayer outside the submitted work. Dr Hovingh reported being an employee and 
+shareholder of Novo Nordisk during the conduct of the study. Dr Jeppesen 
+reported being an employee and shareholder of Novo Nordisk. Dr Lincoff reported 
+steering committee fees from Novo Nordisk during the conduct of the study; 
+consulting fees from Eli Lilly, Amgen, and Canary Cure; and research funding to 
+their institution from Novartis, Eli Lilly, and Esperion outside the submitted 
+work. Dr Lingvay reported nonfinancial support, personal fees, and grants from 
+Novo Nordisk during the conduct of the study; personal fees from Aardvark 
+Therapeutics, AbbVie, Adarx, Altasciences, Alveus Therapeutics, Amgen, Antag 
+Therapeutics, Arrowhead Pharmaceuticals, AstraZeneca, Baim Institute, Bain 
+Capital, Bayer (2024), Betagenon AB (2024), Bioio Inc, Biomea, Boehringer 
+Ingelheim, Boston Scientific, Corxel, Cytoki Pharma, Dexoligo, Eli Lilly, Gan & 
+Lee, Genentech, Janssen/J&J, Juvena (2024), Kailera Therapeutics, Keros 
+Therapeutic, Metsera, Neurocrine, Novo Nordisk, Penguin Bio, Pfizer, Regeneron, 
+Response Pharmaceutical, Roche, Shionogi, Sparrow, Skye Bioscience, Source Bio, 
+Structure Therapeutics, SUMMIT, Tenvie, TERNS Pharma (2024), Verdiva Bio, Viking 
+Therapeutics, and Zealand Pharma; and grants from Dexcom, Boehringer Ingelheim, 
+Pfizer, and Roche outside the submitted work. Dr Hoffmann Morville reported 
+being an employee of Novo Nordisk. Dr Quiroga reported being an employee and 
+shareholder of Novo Nordisk during the conduct of the study. Dr Aroda reported 
+grants from Novo Nordisk during the conduct of the study; institutional 
+contracts/grants from Applied Therapeutics, Amgen, AstraZeneca, Biomea, 
+Boehringer Ingelheim, Corcept, Eli Lilly, Fractyl, Kailera, Novo Nordisk, 
+Pfizer, Recordati, Rhythm, and Servier; and personal fees from Baim Institute 
+for Clinical Research, Mediflix, Roche, Sanofi, and Structure outside the 
+submitted work. No other disclosures were reported.
