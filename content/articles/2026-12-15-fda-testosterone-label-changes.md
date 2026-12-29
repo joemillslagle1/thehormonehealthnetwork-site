@@ -158,3 +158,4 @@ The testosterone label is clearly moving in a less restrictive direction, driven
 - [TRT and prostate cancer risk](/testosterone-trt/trt-prostate-cancer-risk/)
 - [TRT, sex life and TRAVERSE](/testosterone-trt/trt-sex-life-traverse/)
 - [Starting TRT: forms, labs and the fertility tradeoff](/testosterone-trt/starting-trt/)
+- [Testosterone therapy benefits and risks in the T Trials and TRAVERSE](/testosterone-trt/t-trials-traverse-benefits-risks/)
