@@ -4,6 +4,7 @@ seo_title: "Is HRT Safe After 60 or 65? Starting vs Continuing"
 description: "Starting HRT after 60 or 65 differs from continuing it. What FDA, the 2022 menopause guideline and a 2026 study say about age and timing."
 slug: is-hrt-safe-after-60
 date: 2026-12-21
+updated: 2026-12-28
 topic: menopause-hrt
 kind: Guide
 hero: hhn-site-graphics/2026-12-21_is-hrt-safe-after-60.png
@@ -25,6 +26,8 @@ sources:
 
 **Short answer:** It depends on whether you're talking about **starting** HRT after 60 or 65, or **continuing** HRT you started earlier. FDA says randomized studies show women who start HRT within 10 years of menopause, generally before age 60, have a reduction in all-cause mortality and fractures. The Menopause Society's 2022 statement says the benefit-risk ratio appears less favorable when hormone therapy is started more than 10 years after menopause or after age 60. For women already on therapy, the statement supports longer use for documented reasons like persistent hot flashes, with regular reevaluation. A 2026 study linked starting at 65 or older with higher risks of cancer and stroke, but it was retrospective and the authors said to interpret it with caution. No age is an automatic cutoff, and this isn't advice to start or stop.
 
+*Editorial review: December 28, 2026, by the Hormone Health Network Editorial Team. We re-checked this page against the linked sources and added inline citations. This is an editorial fact-check, not a medical review.*
+
 Age comes up in almost every HRT conversation. "Am I too old to start?" "Do I have to stop at 65?" These are fair questions, and the internet often answers them with a single number. The research is more specific than that. Let's separate the questions.
 
 For the label story, see our [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/). This page is about age and timing.
@@ -41,7 +44,7 @@ Mixing these up leads to confusing headlines. A finding about starting late does
 
 ## 2. What FDA said in 2026 about timing
 
-On **February 12, 2026**, FDA announced approved labeling changes to six menopausal hormone therapy products. Risk statements related to cardiovascular disease, breast cancer and probable dementia were removed from the boxed warning.
+On **February 12, 2026**, [FDA announced](https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products) approved labeling changes to six menopausal hormone therapy products. Risk statements related to cardiovascular disease, breast cancer and probable dementia were removed from the boxed warning.
 
 On timing, FDA said: "Randomized studies show that women who initiate HRT within 10 years of the onset of menopause (generally before age 60) have a reduction in all-cause mortality and fractures."
 
@@ -51,7 +54,7 @@ Our label tracker explains how the boxed warning change is rolling out product b
 
 ## 3. What the 2022 menopause position statement says
 
-We re-read the abstract of The Menopause Society's 2022 hormone therapy position statement. It says:
+We re-read the abstract of [The Menopause Society's 2022 hormone therapy position statement](https://pubmed.ncbi.nlm.nih.gov/35797481/). It says:
 
 - Hormone therapy "remains the most effective treatment for vasomotor symptoms (VMS) and the genitourinary syndrome of menopause and has been shown to prevent bone loss and fracture."
 - Risks differ depending on type, dose, duration of use, route of administration, timing of initiation, and whether a progestogen is used.
@@ -64,7 +67,7 @@ MedlinePlus makes a similar distinction: HRT may be started in women who have re
 
 ## 4. What the 2026 study of women 65 and older found
 
-A study published in *Menopause* on June 1, 2026 looked specifically at older women.
+A [study published in *Menopause*](https://pubmed.ncbi.nlm.nih.gov/41632236/) on June 1, 2026 looked specifically at older women.
 
 ### The setup
 
