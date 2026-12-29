@@ -199,7 +199,7 @@ Hormone levels can be measured in blood, and sometimes in urine or saliva (Medli
 - **Ranges vary.** Different labs and assays use different reference ranges. The range printed on your own report is the one that applies.
 - **Supplements and meds can interfere.** Tell whoever's ordering the test about everything you take.
 
-Want to see what each marker measures, with cited ranges and prep tips? Try our [Lab Range Lookup](/tools/lab-ranges/) and the guides on [ordering your own blood work](/labs-testing/order-your-own-blood-work/) and [at-home hormone tests](/labs-testing/at-home-hormone-tests/).
+Want to see what each marker measures, with cited ranges and prep tips? Try our [Lab Range Lookup](/tools/lab-ranges/) and the guides on [ordering your own blood work](/labs-testing/order-your-own-blood-work/) and [at-home hormone tests](/labs-testing/at-home-hormone-tests/). Got your results back? Here's [how to read hormone blood test results](/labs-testing/how-to-read-hormone-blood-test-results/), step by step: reference ranges, H and L flags, units and patterns.
 
 ## How hormone problems are treated
 

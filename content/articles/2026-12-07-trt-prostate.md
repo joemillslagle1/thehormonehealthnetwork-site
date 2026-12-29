@@ -4,6 +4,7 @@ seo_title: TRT and Prostate Cancer Risk: What TRAVERSE Shows
 description: Does testosterone cause prostate cancer? A review of the big trials led by TRAVERSE found high-grade cancer was rare and similar to placebo.
 slug: trt-prostate-cancer-risk
 date: 2026-12-07
+updated: 2026-12-28
 topic: testosterone-trt
 kind: Explainer
 featured: true
@@ -23,11 +24,13 @@ sources:
 
 **Short answer:** A 2024 review of the big testosterone trials, led by TRAVERSE, found that in men with low T screened to rule out high prostate cancer risk, high-grade prostate cancer was rare and about the same on testosterone as on placebo.
 
+*Editorial review: December 28, 2026, by the Hormone Health Network Editorial Team. We re-checked this page against the linked sources and added inline citations. This is an editorial fact-check, not a medical review.*
+
 "Testosterone causes prostate cancer." A lot of men have heard this, and it scares plenty of them away from even asking about TRT. So what do the actual trials show?
 
 ## The review
 
-A 2024 review in the *Journal of Clinical Endocrinology & Metabolism* pulled together prostate safety data from the **largest randomized testosterone trials**, where men got testosterone or placebo for **a year or longer**:
+A [2024 review in the *Journal of Clinical Endocrinology & Metabolism*](https://pubmed.ncbi.nlm.nih.gov/38753865/) pulled together prostate safety data from the **largest randomized testosterone trials**, where men got testosterone or placebo for **a year or longer**:
 
 - **The Testosterone Trials (TTrials)**
 - **TEAAM** (testosterone and atherosclerosis in aging men)
@@ -53,11 +56,11 @@ Among those screened men, the following were **low and did not differ between te
 
 And **testosterone did not worsen lower urinary tract symptoms.**
 
-The review's conclusion: testosterone treatment of men with hypogonadism, **screened to exclude those at high risk**, is associated with **low risk of adverse prostate events.**
+The [review's conclusion](https://pubmed.ncbi.nlm.nih.gov/38753865/): testosterone treatment of men with hypogonadism, **screened to exclude those at high risk**, is associated with **low risk of adverse prostate events.**
 
 ## The one thing to know: PSA
 
-**PSA (prostate-specific antigen) went up more on TRT than on placebo in the first year.**
+**PSA (prostate-specific antigen) went up more on TRT than on placebo in the first year** ([Bhasin & Thompson, 2024](https://pubmed.ncbi.nlm.nih.gov/38753865/)).
 
 That doesn't mean cancer. But it's exactly why the review emphasized **a baseline evaluation of prostate cancer risk and a standardized monitoring plan** before and during treatment.
 

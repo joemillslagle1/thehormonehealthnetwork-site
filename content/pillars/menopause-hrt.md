@@ -4,6 +4,7 @@ seo_title: "Menopause Hormone Therapy: Benefits, Risks and Types"
 slug: menopause-hrt
 date: 2026-12-15
 topic: menopause-hrt
+updated: 2026-12-28
 kind: Guide
 description: Menopause hormone therapy explained: benefits, WHI risks by age, estrogen types, who should avoid HRT, the boxed warning status and non-hormonal options.
 dek: Menopause hormone therapy (HRT or MHT) is the most effective treatment for hot flashes, and its FDA warning label is being rewritten product by product. Here's the full picture, from benefits and real risk numbers to types, who shouldn't take it and the nonhormonal options, with links to every guide in this hub.
@@ -34,9 +35,11 @@ For 20 years, hormone therapy had the scariest reputation in women's health. A l
 
 *Label status checked against FDA's list (content current as of Oct 30, 2026) and DailyMed labels on Dec 14, 2026. This is education, not a treatment plan.*
 
+*Editorial review: December 28, 2026, by the Hormone Health Network Editorial Team. We re-checked this page against the linked sources and added inline citations. This is an editorial fact-check, not a medical review.*
+
 ## What hormone therapy treats
 
-The Menopause Society's 2022 position statement says hormone therapy "remains the most effective treatment for vasomotor symptoms (VMS) and the genitourinary syndrome of menopause and has been shown to prevent bone loss and fracture."
+[The Menopause Society's 2022 position statement](https://pubmed.ncbi.nlm.nih.gov/35797481/) says hormone therapy "remains the most effective treatment for vasomotor symptoms (VMS) and the genitourinary syndrome of menopause and has been shown to prevent bone loss and fracture."
 
 - **Hot flashes and night sweats** (vasomotor symptoms). See [how long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/) and [all hot flash medications compared](/menopause-hrt/hot-flash-medication/).
 - **Vaginal dryness and urinary symptoms** (genitourinary syndrome of menopause). When over-the-counter products don't help, the statement points to low-dose vaginal estrogen or other prescription options. Related: [estrogen and UTIs](/menopause-hrt/estrogen-uti/). For how estriol differs from estradiol and what FDA listings show, see [estriol explained](/menopause-hrt/estriol-vs-estradiol/).
@@ -44,7 +47,7 @@ The Menopause Society's 2022 position statement says hormone therapy "remains th
 
 ## Timing matters: the "under 60 or within 10 years" rule
 
-The 2022 statement says that for women **under 60 or within 10 years of menopause onset** with no contraindications, the benefit-risk ratio is favorable for bothersome hot flashes and bone-loss prevention. Starting **more than 10 years out or after 60** "appears less favorable because of the greater absolute risks of coronary heart disease, stroke, venous thromboembolism, and dementia."
+The [2022 statement](https://pubmed.ncbi.nlm.nih.gov/35797481/) says that for women **under 60 or within 10 years of menopause onset** with no contraindications, the benefit-risk ratio is favorable for bothersome hot flashes and bone-loss prevention. Starting **more than 10 years out or after 60** "appears less favorable because of the greater absolute risks of coronary heart disease, stroke, venous thromboembolism, and dementia."
 
 It also says risks "differ depending on type, dose, duration of use, route of administration, timing of initiation, and whether a progestogen is used." Longer use can be reasonable "for documented indications such as persistent VMS, with shared decision-making and periodic reevaluation."
 
@@ -57,14 +60,14 @@ The Women's Health Initiative is where the fear came from. Here's what it found,
 | Estrogen plus progestin (JAMA 2002, average 5.2 years) | 7 more heart disease events, 8 more strokes, 8 more pulmonary emboli, 8 more invasive breast cancers | 6 fewer colorectal cancers, 5 fewer hip fractures |
 | Estrogen alone, women with hysterectomy (JAMA 2004, average 6.8 years) | 12 more strokes | 6 fewer hip fractures |
 
-*Sources: Rossouw et al., JAMA 2002; Anderson et al., JAMA 2004.*
+*Sources: [Rossouw et al., JAMA 2002](https://pubmed.ncbi.nlm.nih.gov/12117397/); [Anderson et al., JAMA 2004](https://pubmed.ncbi.nlm.nih.gov/15082697/).*
 
 The longer follow-ups add context:
 
-- **Breast cancer split by regimen.** In 13-year follow-up, estrogen plus progestin raised invasive breast cancer (hazard ratio 1.24 during the intervention), while estrogen alone was linked to **lower** breast cancer (cumulative hazard ratio 0.79).
+- **Breast cancer split by regimen.** In [13-year follow-up](https://pubmed.ncbi.nlm.nih.gov/24084921/), estrogen plus progestin raised invasive breast cancer (hazard ratio 1.24 during the intervention), while estrogen alone was linked to **lower** breast cancer (cumulative hazard ratio 0.79).
 - **Age changes the math.** For estrogen plus progestin, the overall harm index ran from 12 excess events per 10,000 women a year in their 50s to 38 in their 70s. For estrogen alone, it ran from **19 fewer** events in women in their 50s to 51 excess in their 70s.
-- **Death rates didn't change.** After 18 years, all-cause mortality was 27.1% on hormones vs 27.6% on placebo (hazard ratio 0.99).
-- **What WHI doesn't support:** the 2013 authors said the results don't support hormone therapy for chronic disease prevention, "although it is appropriate for symptom management in some women."
+- **Death rates didn't change.** [After 18 years](https://pubmed.ncbi.nlm.nih.gov/28898378/), all-cause mortality was 27.1% on hormones vs 27.6% on placebo (hazard ratio 0.99).
+- **What WHI doesn't support:** the [2013 authors](https://pubmed.ncbi.nlm.nih.gov/24084921/) said the results don't support hormone therapy for chronic disease prevention, "although it is appropriate for symptom management in some women."
 
 Want to go deeper on the brain question? See [estradiol and memory](/menopause-hrt/estradiol-memory-brain/).
 
@@ -72,16 +75,16 @@ Want to go deeper on the brain question? See [estradiol and memory](/menopause-h
 
 ![Comparison of hormone therapy labels: 9 products with new labeling on FDA's Oct 30, 2026 list vs Prempro, Premarin vaginal cream and Climara Pro still carrying the full boxed warning](mht-boxed-warning-status.png "The HRT label rewrite is rolling out product by product. Sources: FDA list (current as of Oct 30, 2026); DailyMed labels checked Dec 14, 2026")
 
-In **November 2025**, FDA asked makers of menopause hormone therapy to remove heart disease, breast cancer and probable dementia language from the boxed warning. On **Feb 12, 2026**, FDA announced it had approved the first labeling changes, for six products, and said 29 companies had submitted proposed changes.
+In **November 2025**, [FDA](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations) asked makers of menopause hormone therapy to remove heart disease, breast cancer and probable dementia language from the boxed warning. On **Feb 12, 2026**, [FDA announced](https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products) it had approved the first labeling changes, for six products, and said 29 companies had submitted proposed changes.
 
-That rollout is still going. **FDA's list, current as of Oct 30, 2026, shows 9 products with the updated prescribing information:**
+That rollout is still going. [FDA's list](https://www.fda.gov/drugs/drug-safety-and-availability/menopausal-hormone-therapies-updated-prescribing-information), current as of Oct 30, 2026, shows 9 products with the updated prescribing information:**
 
 - Progestogen alone: **Prometrium**
 - Systemic estrogen alone: **Divigel, Cenestin, Enjuvia, Minivelle, Vivelle, Vivelle-Dot**
 - Vaginal estrogen: **Estring**
 - Estrogen plus progestogen: **Bijuva**
 
-Other labels haven't changed yet. When we checked on Dec 14, 2026, the current labels for **Prempro/Premphase, Premarin vaginal cream and Climara Pro** still carried the full boxed warning, which on Prempro reads "WARNING: CARDIOVASCULAR DISORDERS, BREAST CANCER, ENDOMETRIAL CANCER and PROBABLE DEMENTIA."
+Other labels haven't changed yet. When we checked on Dec 14, 2026, the current labels for **[Prempro/Premphase](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd0c0836-5d23-2183-da81-9dc7f4287052), Premarin vaginal cream and Climara Pro** still carried the full boxed warning, which on Prempro reads "WARNING: CARDIOVASCULAR DISORDERS, BREAST CANCER, ENDOMETRIAL CANCER and PROBABLE DEMENTIA."
 
 So if you've heard "the FDA removed the HRT black box," that's ahead of reality. It's being removed product by product. Ask your pharmacist which version your exact product carries. Full backstory: [the HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/) and [why hormone therapy prescriptions doubled](/menopause-hrt/menopause-hormone-therapy-prescriptions-doubled/).
 
@@ -97,7 +100,7 @@ So if you've heard "the FDA removed the HRT black box," that's ahead of reality.
 
 ## Who should not take hormone therapy
 
-The contraindications on the Prempro, Premarin vaginal cream and Climara Pro labels include:
+The contraindications on the [Prempro](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd0c0836-5d23-2183-da81-9dc7f4287052), Premarin vaginal cream and Climara Pro labels include:
 
 - Unexplained abnormal genital bleeding
 - Breast cancer, or a history of it

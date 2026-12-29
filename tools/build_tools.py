@@ -336,7 +336,7 @@ def build_labs(c, B, refs, L, css_v, js_v):
   </ul>
   <h3 class="sub">What we left out and why</h3>
   <ul class="plain">{left}</ul>
-  <p class="muted">Want help thinking through your TRT options? Try the <a href="/tools/trt-options/">Which TRT option fits me?</a> guide.</p>
+  <p class="muted">Want help thinking through your TRT options? Try the <a href="/tools/trt-options/">Which TRT option fits me?</a> guide. Found a range on your report and not sure what it means? Here's <a href="/labs-testing/how-to-read-hormone-blood-test-results/">how to read hormone blood test results</a>.</p>
  </section>
  <div class="disclaimer tool-disc" role="note"><strong>Educational only, not medical advice.</strong>Reference ranges are population statistics. Whether your number matters depends on you. Talk to a licensed clinician about your results and don't change any medication based on this page. <a href="/medical-disclaimer/">Full medical disclaimer</a>.</div>
 </div>

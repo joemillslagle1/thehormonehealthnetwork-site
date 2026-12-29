@@ -5,7 +5,7 @@ description: How HRT and TRT work in Florida: published clinic price examples, w
 slug: florida
 state: FL
 date: 2026-12-11
-updated: 2026-12-13
+updated: 2026-12-28
 kind: State guide
 dek: What hormone therapy costs in Florida, what Florida law says about getting testosterone or menopause HRT by telehealth, how the new federal DEA rule changes things in 2027, who can prescribe, and the questions to ask before you sign up anywhere.
 keywords: hormone replacement therapy florida, hrt florida cost, trt florida telehealth, online trt florida legal, testosterone controlled substance florida, schedule iii florida, menopause hormone therapy florida, nurse practitioner prescribe testosterone florida, florida telehealth law 456.47, DEA telemedicine rule 2027
@@ -30,11 +30,28 @@ sources:
 - Florida Board of Pharmacy | https://floridaspharmacy.gov
 - Bhasin et al., J Clin Endocrinol Metab 2018: Testosterone Therapy in Men With Hypogonadism, an Endocrine Society Clinical Practice Guideline | https://pubmed.ncbi.nlm.nih.gov/29562364/
 ---
+**How do you get hormone therapy in Florida?** You get HRT in Florida through a prescriber licensed in Florida (or registered with Florida if they're out of state), either in person or by telehealth. That can be a physician, or a nurse practitioner or physician assistant working within Florida's rules. Testosterone is a Schedule III controlled substance in Florida, so a telehealth prescriber also has to follow the federal DEA telemedicine rules, and a good provider confirms low levels with labs before prescribing. Most Florida hormone clinics are self-pay, so ask for the all-in monthly cost up front.
+
 **Short answer:** In Florida, hormone therapy is usually self-pay. Clinics typically charge a consult or evaluation fee plus a monthly membership, with medications and labs billed separately. Testosterone is a Schedule III controlled substance under Florida law (s. 893.03), and Florida's telehealth statute (s. 456.47) allows Schedule III-V prescribing by telehealth, subject to federal DEA rules that change on Jan 1, 2027.
 
 That's the 30-second version. Below is everything else Floridians ask us about: what it costs, what the law actually says (quoted, with links), the new federal rule, who's allowed to prescribe, insurance, and how to pick a provider without getting upsold.
 
 *Status as of December 11, 2026; the federal DEA section was re-checked against the full final rule on December 12, 2026. Laws and prices change, so every section shows its date and source. This is education, not legal or medical advice.*
+
+### Florida cost and telehealth snapshot (as of December 2026)
+
+Here's the quick version of cost, telehealth and the rules, all re-checked on December 28, 2026. Prices are published examples from clinic websites, not averages, and we don't link to clinics.
+
+| Question | What we found (as of December 2026) |
+|---|---|
+| **What does a Florida hormone clinic charge?** | Published examples: a **$200 per month** membership at a Sarasota physician-led clinic, with a **$400** comprehensive first appointment; a Florida telehealth membership of **$129 per month** after a **$329** one-time initial consultation; and a **$250** hormone evaluation from a Florida nurse practitioner. Medication and labs are usually billed separately. |
+| **Can I get TRT by telehealth in Florida?** | Yes, under state law. Florida's telehealth law (s. 456.47) bars telehealth prescribing of Schedule II drugs outside a few settings, and it doesn't bar Schedule III. Testosterone is Schedule III in Florida (s. 893.03). |
+| **Do I need an in-person visit?** | Florida law doesn't require one if the telehealth evaluation is enough to diagnose and treat you. Federal DEA rules require a two-way, real-time audio-video visit to prescribe controlled substances like testosterone by telemedicine without an in-person exam. |
+| **What changes in 2027?** | DEA's final telemedicine rule takes effect **Jan 1, 2027**. A bridge keeps current telemedicine prescribing going until the end of the day on **Aug 15, 2027**. After that, prescribers who haven't examined you in person will need DEA's new special registration (or a pending application filed by then). |
+| **Can a nurse practitioner prescribe testosterone?** | Yes, if the APRN meets the education requirement in s. 464.012 and has DEA registration. Florida's 7-day cap on APRN prescribing applies to Schedule II, not Schedule III. |
+| **Is menopause HRT treated the same?** | No. Estradiol and progesterone aren't anabolic steroids under Florida's definition, so the controlled-substance rules for testosterone don't apply to them. Florida's general telehealth standard of care still does. |
+
+Sources for this snapshot, checked December 28, 2026: clinic price pages (plain text, not links, because we don't promote clinics): leshlifestyle.com hormone therapy cost page and pricing page; irevivehrt.com concierge membership and pricing page; wellness-np.com home page. Florida law: 2026 Florida Statutes ss. 456.47, 893.03 and 464.012 on flsenate.gov. Federal rule: DEA final rule, 91 FR 77660 (Federal Register, Dec 2, 2026).
 
 ![Timeline graphic: Florida law treats testosterone as Schedule III and doesn't bar Schedule III telehealth prescribing; federal DEA dates are Dec 2, 2026 final rule, Dec 31, 2026 end of the fourth extension, Jan 1, 2027 effective date and bridge, June 15, 2027 expected portal, Aug 15, 2027 bridge ends](fl-telehealth-timeline.png "Two layers of rules: Florida statute plus the federal DEA telemedicine rule. Built by The Hormone Health Network from flsenate.gov and the Federal Register, Dec 11, 2026.")
 
@@ -58,11 +75,11 @@ These are **examples of published prices**, not averages and not recommendations
 
 | Example | Model | Published price | What the page says is separate |
 |---|---|---|---|
-| Lesh Lifestyle, Sarasota | Physician-led membership | **$200 per month** Integrative Membership; the new-patient consult is a flat fee (amount not shown) | Medication is paid to the pharmacy; labs billed separately |
+| Lesh Lifestyle, Sarasota | Physician-led membership | **$200 per month** Integrative Membership; the comprehensive first appointment is **$400** (pricing page, checked Dec 28, 2026) | Medication is paid to the pharmacy; labs billed separately |
 | iRevive HRT (Florida telehealth, Sarasota location page) | Telehealth membership | Membership **starts at $129 per month** | Testing and prescriptions billed separately through third parties |
 | Wellness by NP, Sarasota (nurse practitioner) | Evaluation, then membership | **$250 hormone evaluation** (initial consult plus a results visit) | Labs billed separately; ongoing membership price not shown |
 
-Sources for this table (plain text, not links, because we don't promote clinics): leshlifestyle.com hormone therapy cost page; irevivehrt.com Sarasota location page; wellness-np.com home page. All checked Dec 11, 2026.
+Sources for this table (plain text, not links, because we don't promote clinics): leshlifestyle.com hormone therapy cost page and pricing page; irevivehrt.com Sarasota location page; wellness-np.com home page. All checked Dec 11, 2026.
 
 **What drives your real cost up or down:**
 
@@ -185,6 +202,12 @@ DEA's final rule takes effect, but a bridge provision keeps current telemedicine
 
 **How do I check a Florida provider's license?**
 Use the Verify a License link on the Florida Board of Medicine site, which goes to the state's license lookup. Out-of-state telehealth providers must be registered with Florida.
+
+**How do I choose a hormone therapy provider in Florida?**
+Start with the license: confirm the prescriber has an active Florida license, or a Florida telehealth registration if they're out of state. Then ask whether they'll confirm low levels with repeat morning labs before prescribing, how often they'll check safety labs like hematocrit, whether the medication is FDA-approved or compounded, and what the all-in monthly cost is for membership, medication, labs and supplies. Our 10 questions above cover the rest.
+
+**Can I get menopause HRT by telehealth in Florida?**
+Yes. Estradiol and progesterone aren't controlled substances under Florida's anabolic steroid definition, so the DEA telemedicine timeline for testosterone mostly doesn't apply to them. Florida's general telehealth rules still do: the same standard of care as in person, and an evaluation sufficient to diagnose and treat you.
 
 ## Bottom line
 
