@@ -114,3 +114,5 @@ Use this page as your home base, then dive deeper into the specific topics you c
 ## Bottom line
 
 Peptides aren't a mysterious underground class—they're simply short amino-acid chains that include some of modern medicine's most rigorously tested drugs alongside completely unproven gray-market vials. Once you separate **FDA-approved peptide medicines**, **compounded prescriptions**, and **unapproved "research" products**, the hype fades fast and you can evaluate every option on real human evidence with your clinician.
+
+Related reading: [Peptides for hormone balance: approved drugs vs unapproved products](/peptides/peptides-for-hormone-balance/).

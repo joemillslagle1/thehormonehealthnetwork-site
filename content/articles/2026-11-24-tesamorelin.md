@@ -80,3 +80,4 @@ Tesamorelin is an FDA-approved GHRH analog that boosts your own growth hormone. 
 - [Peptides hub](/peptides/)
 - [HHS compounding of six peptides](/peptides/hhs-compounding-six-peptides/)
 - [Teriparatide for bone](/peptides/teriparatide-bone-building-peptide/)
+- [Peptides for hormone balance: approved drugs vs unapproved products](/peptides/peptides-for-hormone-balance/)

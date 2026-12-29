@@ -37,7 +37,7 @@ A peptide is just a short chain of amino acids. That word covers two very differ
 - **Peptide hormones your body makes.** Insulin, glucagon, GLP-1, growth hormone, oxytocin and many others are peptides or proteins. When people search "hormone peptides" or "peptides for hormone balance," they often mean these. Our [hormones guide](/hormones/) explains how they work.
 - **Peptide drugs.** These are manufactured peptides used as medicine. Some went through FDA review and are approved. Others are sold as compounded products or "research chemicals" with little or no human safety data.
 
-Keeping those two apart is most of the battle. There's no FDA-approved peptide "for hormone balance" as a general goal. Approved peptide drugs are approved for specific conditions on their labels.
+Keeping those two apart is most of the battle. For a side-by-side look at approved and unapproved options, read our guide to [peptides for hormone balance](/peptides/peptides-for-hormone-balance/). There's no FDA-approved peptide "for hormone balance" as a general goal. Approved peptide drugs are approved for specific conditions on their labels.
 
 Shopping for compounded GLP-1s or peptides online? Read [what FDA's warning letters say about "FDA-registered" claims](/glp1-weight-loss/fda-warning-letters-compounded-glp1-2026/) first.
 

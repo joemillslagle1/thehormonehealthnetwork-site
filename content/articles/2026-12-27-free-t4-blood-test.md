@@ -143,3 +143,5 @@ Talk with a clinician if your free T4 is outside your lab's range, if it doesn't
 ## Bottom line
 
 The free T4 blood test tells you how much active thyroxine is available to your tissues, and it makes the most sense next to TSH. Know the typical range, use your lab's range, watch for biotin and other interference, and bring the whole report to a licensed clinician who can read it with your symptoms and history.
+
+Related reading: [Free T3 blood test](/labs-testing/free-t3-blood-test/).

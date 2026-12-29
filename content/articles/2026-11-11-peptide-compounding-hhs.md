@@ -95,3 +95,4 @@ The final HHS policy gives licensed pharmacies a more defined path for compoundi
 - [FDA warnings on gray-market research peptides](/peptides/gray-market-research-peptides-fda-warnings/)
 - [KPV peptide explained: human evidence and HHS's topical/oral 503A rules](/peptides/kpv-peptide-evidence-hhs-policy/)
 - [MOTS-c peptide explained: human evidence and HHS's injectable 503A rules](/peptides/mots-c-peptide-evidence-hhs-policy/)
+- [Peptides for hormone balance: approved drugs vs unapproved products](/peptides/peptides-for-hormone-balance/)

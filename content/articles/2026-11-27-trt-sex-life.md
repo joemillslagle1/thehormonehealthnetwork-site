@@ -98,3 +98,4 @@ In a 2-year TRAVERSE sub-study of 1,161 men with low T and low libido, testoster
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
 - [TRT and prostate cancer risk](/testosterone-trt/trt-prostate-cancer-risk/)
 - [Testosterone & TRT hub](/testosterone-trt/)
+- [Testosterone therapy benefits and risks in the T Trials and TRAVERSE](/testosterone-trt/t-trials-traverse-benefits-risks/)

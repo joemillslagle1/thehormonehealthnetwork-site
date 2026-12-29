@@ -123,3 +123,5 @@ If you are investigating low testosterone, **LH, FSH and prolactin are the roadm
 *This article is for educational purposes only and is not personal medical advice. Talk with a qualified healthcare provider about your lab results, fertility goals and treatment options.*
 
 For a full profile of FSH in women, men and children, including normal ranges by age and sex, see [FSH (follicle-stimulating hormone)](/hormones/fsh/).
+
+Related reading: [Prolactin: high and low levels and testing](/hormones/prolactin/).
