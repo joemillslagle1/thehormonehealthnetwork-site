@@ -286,7 +286,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
 ## Remaining 12 ideas (suggested order)
 
 ### 11. Sermorelin vs Tesamorelin: Two "Growth Hormone" Peptides, Very Different Jobs
-- status: open
+- status: skipped (Dec 28, 2026, America/New_York): covered by https://thehormonehealthnetwork.com/peptides/sermorelin-gh-peptides/ (published Dec 24; has a "How is sermorelin different from tesamorelin and teriparatide?" section with the Geref discontinuation history, tesamorelin's approval and the Falutz 2007 trial) and https://thehormonehealthnetwork.com/peptides/tesamorelin-belly-fat-peptide/
 - topic: peptides
 - kind: Guide/Explainer
 - graphic: auto
@@ -311,7 +311,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `endocrine-society-peptide-pushback`
 
 ### 12. If the First ED Pill Doesn't Help: Next Steps, Not a Dead End
-- status: open
+- status: published (Dec 28, 2026, America/New_York; PR #31) — file: content/articles/2026-12-28-first-ed-pill-doesnt-help-next-steps.md — https://thehormonehealthnetwork.com/ed-sexual-health/first-ed-pill-doesnt-help-next-steps/ (item 11 skipped as already covered, so this was the next open item; AUA guideline cited at abstract level only)
 - topic: ed-sexual-health
 - kind: Guide/Explainer
 - graphic: auto
@@ -336,7 +336,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `ed-heart-health-warning-sign`
 
 ### 13. Topical vs Oral Finasteride (and Why Combo Treatments Keep Coming Up)
-- status: open
+- status: used (Dec 30, 2026, America/New_York) — file: content/articles/2026-12-30-topical-vs-oral-finasteride.md — https://thehormonehealthnetwork.com/hair-loss/topical-vs-oral-finasteride/
 - topic: hair-loss
 - kind: Guide/Explainer
 - graphic: auto

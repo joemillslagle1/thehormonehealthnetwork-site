@@ -111,6 +111,8 @@ Use this page as your home base, then dive deeper into the specific topics you c
 - **Check the exact indication.** Even FDA-approved peptides like tesamorelin or setmelanotide were studied and approved for very specific conditions, not blanket anti-aging or general weight loss.
 - **Bring specific questions to a licensed clinician.** Before starting any peptide-based prescription, ask whether it is FDA-approved for your goal, what human evidence backs it, and what labs or side effects need follow-up.
 
+For specific regulatory and safety deep dives, see our coverage of the [February 2027 FDA peptide advisory meeting](/peptides/fda-pcac-february-2027-peptides/) and our safety guide on [melanotan II vs. FDA-approved melanocortin drugs](/peptides/melanotan-ii-risks-vs-approved-melanocortin-drugs/).
+
 ## Bottom line
 
 Peptides aren't a mysterious underground class—they're simply short amino-acid chains that include some of modern medicine's most rigorously tested drugs alongside completely unproven gray-market vials. Once you separate **FDA-approved peptide medicines**, **compounded prescriptions**, and **unapproved "research" products**, the hype fades fast and you can evaluate every option on real human evidence with your clinician.

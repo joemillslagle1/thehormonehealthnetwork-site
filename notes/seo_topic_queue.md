@@ -290,19 +290,23 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: FSH (Follicle-Stimulating Hormone): What It Does, High vs Low Levels and Testing
   - kw: fsh function; high fsh; low fsh; fsh test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-lh** | status: open | seq: 43 | release: 2026-12-29 | type: hormone-profile | url: `/hormones/lh/`
+- **H-lh** | status: used | seq: 43 | release: 2026-12-29 | type: hormone-profile | url: `/hormones/lh/`
+  - used: content/articles/2026-12-29-lh.md -> https://thehormonehealthnetwork.com/hormones/lh/ (2026-12-29)
   - title: LH (Luteinizing Hormone): What It Does, High vs Low Levels and Testing
   - kw: lh function; high lh; low lh; lh test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-prolactin** | status: open | seq: 44 | release: 2026-12-29 | type: hormone-profile | url: `/hormones/prolactin/`
+- **H-prolactin** | status: used | seq: 44 | release: 2026-12-29 | type: hormone-profile | url: `/hormones/prolactin/`
+  - used: content/articles/2026-12-29-prolactin.md -> https://thehormonehealthnetwork.com/hormones/prolactin/ (2026-12-29)
   - title: Prolactin: What It Does, High vs Low Levels and Testing
   - kw: prolactin function; high prolactin; low prolactin; prolactin test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-leptin** | status: open | seq: 45 | release: 2026-12-30 | type: hormone-profile | url: `/hormones/leptin/`
+- **H-leptin** | status: used | seq: 45 | release: 2026-12-30 | type: hormone-profile | url: `/hormones/leptin/`
+  - used: content/articles/2026-12-30-leptin.md -> https://thehormonehealthnetwork.com/hormones/leptin/ (2026-12-30)
   - title: Leptin: The Satiety Hormone: What It Does, High vs Low Levels and Testing
   - kw: leptin function; high leptin; low leptin; leptin test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-ghrelin** | status: open | seq: 46 | release: 2026-12-30 | type: hormone-profile | url: `/hormones/ghrelin/`
+- **H-ghrelin** | status: used | seq: 46 | release: 2026-12-30 | type: hormone-profile | url: `/hormones/ghrelin/`
+  - used: content/articles/2026-12-30-ghrelin.md -> https://thehormonehealthnetwork.com/hormones/ghrelin/ (2026-12-30)
   - title: Ghrelin: The Hunger Hormone: What It Does, High vs Low Levels and Testing
   - kw: ghrelin function; high ghrelin; low ghrelin; ghrelin test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
