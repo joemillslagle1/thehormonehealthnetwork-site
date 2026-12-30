@@ -65,6 +65,36 @@ def popular_html(c, path, heading="Popular guides"):
     return unlink_missing(f'<div class="popular"><h2>{E(heading)}</h2><div class="chips">{chips}</div></div>', c)
 
 
+def load_start_here():
+    """Start-here paths shown near the top of selected hubs (content/start_here.json)."""
+    p = os.path.join(CONTENT, "start_here.json")
+    if not os.path.exists(p):
+        return {}
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
+START_HERE = {}
+
+
+def start_here_html(c, topic):
+    """Numbered 'start here' list for a hub. Links to articles not in this build become plain text (unlink_missing)."""
+    cfg = START_HERE.get(topic)
+    if not cfg:
+        return ""
+    lis = []
+    for it in cfg.get("items", []):
+        links = " · ".join(f'<a href="{E(u)}">{E(t_)}</a>' for t_, u in it["links"])
+        lis.append(f'<li><b>{E(it["label"])}:</b> {links}</li>')
+    more = ""
+    if cfg.get("more"):
+        more = '<p class="start-here-more">' + " · ".join(f'<a href="{E(u)}">{E(t_)}</a>' for t_, u in cfg["more"]) + "</p>"
+    hid = "start-here-" + topic
+    htm = (f'<nav class="start-here" aria-labelledby="{hid}"><h2 id="{hid}">{E(cfg["heading"])}</h2>'
+           f'<ol>{"".join(lis)}</ol>{more}</nav>')
+    return unlink_missing(htm, c)
+
+
 def h1_text(path, default):
     return SEO_OV.get(path, {}).get("h1") or default
 
@@ -781,6 +811,7 @@ def build_topic(c, t):
  <p>{E(t['intro'])}</p>
  {answer_html(f"/{t['slug']}/", t["intro"])}
  {popular_html(c, f"/{t['slug']}/")}
+ {start_here_html(c, t['slug'])}
 </div></section>
 <section class="section"><div class="wrap">
  <div class="section-head"><h2>{len(items)} article{'s' if len(items) != 1 else ''}</h2></div>
@@ -824,6 +855,7 @@ def build_pillar(c, t, pil, items, others):
  <h1>{E(pil['title'])}</h1>
  <p class="dek">{E(pil['dek'])}</p>
  {byline_html(pil)}
+ {start_here_html(c, t['slug'])}
 </div></header>
 <div class="article-body">
  <aside class="takeaways" aria-labelledby="kt"><h2 id="kt">Key takeaways</h2><ul>{tk}</ul></aside>
@@ -1288,6 +1320,8 @@ def main():
         OUT = os.path.abspath(args.out)
         GEN = os.path.join(OUT, "_gen")
     load_seo_overrides()
+    START_HERE.clear()
+    START_HERE.update(load_start_here())
     c = Ctx()
     c.seo_rows = []
     c.today = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(ZoneInfo("America/New_York")).date()

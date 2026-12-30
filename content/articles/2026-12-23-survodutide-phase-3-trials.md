@@ -4,6 +4,7 @@ seo_title: "Survodutide Phase 3 Trials: SYNCHRONIZE-1, -2 & CVOT Data"
 description: "What Phase 3 SYNCHRONIZE-1, SYNCHRONIZE-2, and SYNCHRONIZE-CVOT trials show about survodutide weight loss, heart safety, side effects, and FDA status."
 slug: survodutide-phase-3-trials
 date: 2026-12-23
+updated: 2026-12-30
 topic: glp1-weight-loss
 kind: Guide
 hero: auto
@@ -19,10 +20,14 @@ takeaways:
 sources:
 - le Roux CW, et al. Survodutide Once Weekly for the Treatment of Adults with Obesity (SYNCHRONIZE-1). N Engl J Med. 2026 (PMID 42253238) | https://pubmed.ncbi.nlm.nih.gov/42253238/
 - Wharton S, et al. Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes (SYNCHRONIZE-2). N Engl J Med. 2026 (PMID 42820639) | https://pubmed.ncbi.nlm.nih.gov/42820639/
+- ClinicalTrials.gov: NCT06066515, SYNCHRONIZE-1 results (first posted Dec 28, 2026) | https://clinicaltrials.gov/study/NCT06066515
+- ClinicalTrials.gov: NCT07850050, SYNCHRONIZE-HERA, survodutide in peri- and postmenopausal women (recruiting; updated Dec 28, 2026) | https://clinicaltrials.gov/study/NCT07850050
 - Bozkurt B, et al. Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial. Lancet. 2026 (PMID 43003106) | https://pubmed.ncbi.nlm.nih.gov/43003106/
 ---
 
 **Short answer:** Three major Phase 3 trials published in 2026—**SYNCHRONIZE-1**, **SYNCHRONIZE-2**, and **SYNCHRONIZE-CVOT**—show that survodutide produces statistically significant weight loss in adults with obesity (with and without type 2 diabetes) and does **not** increase major cardiovascular risk compared with placebo. At the same time, gastrointestinal side effects caused roughly 1 in 5 participants in the large cardiovascular safety trial to stop the drug, and **survodutide remains investigational—not FDA-approved—as of December 23, 2026.**
+
+> **Updated December 30, 2026:** ClinicalTrials.gov posted the SYNCHRONIZE-1 results on December 28, 2026. The registry reports the same treatment-regimen numbers covered below: -12.21% (3.6 mg), -12.97% (6.0 mg) and -5.43% (placebo) at week 76.
 
 Most people following obesity medicine know semaglutide (GLP-1) and tirzepatide (GIP + GLP-1), and plenty have heard the buzz around retatrutide (the triple agonist). Survodutide takes a distinct two-receptor path: pairing **GLP-1** with **glucagon**. Now that its core Phase 3 weight-loss and cardiovascular trials are all published in peer-reviewed journals, we can look at the real numbers without guesswork.
 
@@ -60,6 +65,8 @@ At **week 76** (treatment-regimen estimand):
 - **Placebo:** **-5.4%** mean weight change (95% CI, -6.9 to -4.0); **46.3%** lost ≥ 5% body weight.
 - All comparisons against placebo were statistically significant (*P* < 0.001). No deaths were reported.
 
+These numbers were confirmed when [ClinicalTrials.gov posted the SYNCHRONIZE-1 results](https://clinicaltrials.gov/study/NCT06066515) on December 28, 2026. The registry lists the treatment-regimen results as **-12.21%**, **-12.97%** and **-5.43%**, with differences vs placebo of -6.78 and -7.54 percentage points.
+
 ### Obesity With Type 2 Diabetes (SYNCHRONIZE-2, *NEJM* Dec 3, 2026)
 
 In [SYNCHRONIZE-2 (NCT06066528; PMID 42820639)](https://pubmed.ncbi.nlm.nih.gov/42820639/), published December 3, 2026, researchers randomized **752 adults** with both type 2 diabetes and a BMI of 27 or higher (mean age 55.7 years, 49.3% men, mean BMI 36.5, baseline HbA1c 7.4%).
@@ -77,6 +84,8 @@ Notice a familiar pattern from across obesity medicine: people living with type 
 Notice that both *NEJM* papers report their primary numbers using the **treatment-regimen estimand**. That statistical method includes *everyone* randomized—even participants who stopped survodutide early because of side effects, interrupted treatment, or had prolonged dose escalation.
 
 Why does that matter? Because the treatment-regimen estimand reflects **real-world intent-to-treat reality**, including dropouts. When a drug has higher gastrointestinal discontinuation rates, the treatment-regimen average looks more modest than an "efficacy estimand" (which models what happens only if nobody quits). Always check which estimand a headline is quoting before comparing any two obesity trials.
+
+The registry shows both side by side for SYNCHRONIZE-1. Under the **efficacy estimand**, which estimates the effect if everyone had stayed on treatment and had not used other anti-obesity therapy, week-76 weight change was **-15.32%** (3.6 mg) and **-16.55%** (6.0 mg) vs **-3.16%** on placebo. Under the **treatment-regimen estimand**, which counts discontinuations and interruptions, it was -12.21%, -12.97% and -5.43%. Same trial, different question. We use the treatment-regimen numbers on this page.
 
 ## Cardiovascular Safety in SYNCHRONIZE-CVOT (*The Lancet*, Dec 12, 2026)
 
@@ -108,6 +117,10 @@ If there is one glaring caution flag across all three SYNCHRONIZE papers, it is 
   - Overall, **56.0%** (3.6 mg), **56.6%** (6.0 mg), and **59.0%** (placebo) remained on assigned treatment through study closeout.
 
 That roughly **20% GI discontinuation rate** in SYNCHRONIZE-CVOT is substantial—and it directly helps explain why the treatment-regimen weight-loss averages in SYNCHRONIZE-1 and SYNCHRONIZE-2 look lower than some people expected from earlier Phase 2 headlines.
+
+## What's next: SYNCHRONIZE-HERA in peri- and postmenopausal women
+
+A newer Phase 3b trial, [SYNCHRONIZE-HERA (NCT07850050)](https://clinicaltrials.gov/study/NCT07850050), is recruiting peri- and postmenopausal women with overweight or obesity and without diabetes. It plans to enroll about 600 women and measure percentage change in body weight at week 52. Its primary completion is estimated for July 26, 2028, so results are a while off.
 
 ## Regulatory Status: Is Survodutide FDA-Approved?
 
