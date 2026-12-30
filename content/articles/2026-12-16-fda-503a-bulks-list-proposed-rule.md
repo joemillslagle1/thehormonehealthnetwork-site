@@ -115,6 +115,8 @@ This new FDA rule is a different track. It's a formal rulemaking about the bulks
 - If you're on a compounded peptide or enclomiphene, don't stop or switch anything on your own. Bring the question to your clinician.
 - Watch for the final rule after Feb 16, 2027.
 
+For the latest federal review schedule, see our breakdown of the [FDA's February 2027 Pharmacy Compounding Advisory Committee meeting](/peptides/fda-pcac-february-2027-peptides/) covering GHK-Cu, melanotan II, dihexa, PEG-MGF, and LL-37.
+
 ## Bottom line
 
 FDA wants oral melatonin and oral 5-HTP on the 503A bulks list, and it wants 17 others, including CJC-1295, ipamorelin, thymosin alpha-1, kisspeptin-10, AOD-9604, ibutamoren and enclomiphene, left off, mostly over thin effectiveness data and safety questions. It's still a proposal, it runs separately from the HHS six-peptide policy, and the final word comes after the comment period closes. Talk to your healthcare provider before making any change to a medication or compounded product.
