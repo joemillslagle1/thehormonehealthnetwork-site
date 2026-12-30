@@ -1,0 +1,319 @@
+{
+  "testosterone-trt": {
+    "heading": "New to TRT? Start here.",
+    "items": [
+      {
+        "label": "Am I a candidate",
+        "links": [
+          [
+            "Starting TRT: who it's for and what to expect",
+            "/testosterone-trt/starting-trt/"
+          ]
+        ]
+      },
+      {
+        "label": "What gets tested",
+        "links": [
+          [
+            "Total and free testosterone blood test",
+            "/labs-testing/total-free-testosterone-blood-test/"
+          ],
+          [
+            "Labs before and on TRT",
+            "/labs-testing/labs-before-and-on-trt/"
+          ]
+        ]
+      },
+      {
+        "label": "What gets monitored",
+        "links": [
+          [
+            "Hematocrit on TRT",
+            "/labs-testing/hematocrit-on-trt/"
+          ]
+        ]
+      },
+      {
+        "label": "What about fertility",
+        "links": [
+          [
+            "Enclomiphene, testosterone and fertility",
+            "/testosterone-trt/enclomiphene-testosterone-fertility/"
+          ]
+        ]
+      },
+      {
+        "label": "Telehealth rules",
+        "links": [
+          [
+            "TRT by telehealth and the 2027 DEA rule",
+            "/testosterone-trt/trt-telehealth-dea-rule-2027/"
+          ]
+        ]
+      },
+      {
+        "label": "Thinking about stopping",
+        "links": [
+          [
+            "Stopping TRT: what to know",
+            "/testosterone-trt/stopping-trt-what-to-know/"
+          ]
+        ]
+      }
+    ],
+    "more": [
+      [
+        "Drug pipeline tracker",
+        "/pipeline-tracker/"
+      ]
+    ]
+  },
+  "menopause-hrt": {
+    "heading": "New to menopause or HRT? Start here.",
+    "items": [
+      {
+        "label": "What's happening",
+        "links": [
+          [
+            "Perimenopause symptoms",
+            "/menopause-hrt/perimenopause-symptoms/"
+          ]
+        ]
+      },
+      {
+        "label": "What do guidelines say",
+        "links": [
+          [
+            "ACOG menopause guideline 2026",
+            "/menopause-hrt/acog-menopause-guideline-2026/"
+          ]
+        ]
+      },
+      {
+        "label": "Treatment options",
+        "links": [
+          [
+            "Hot flash medication",
+            "/menopause-hrt/hot-flash-medication/"
+          ],
+          [
+            "HRT boxed warning update",
+            "/menopause-hrt/hrt-boxed-warning-update/"
+          ]
+        ]
+      },
+      {
+        "label": "Intimacy",
+        "links": [
+          [
+            "Low libido",
+            "/symptoms/low-libido/"
+          ]
+        ]
+      },
+      {
+        "label": "Bleeding",
+        "links": [
+          [
+            "Bleeding after menopause or on HRT",
+            "/menopause-hrt/bleeding-after-menopause-or-on-hrt/"
+          ]
+        ]
+      }
+    ],
+    "more": [
+      [
+        "Menopause visit worksheet",
+        "/checklists/#menopause-visit-worksheet"
+      ],
+      [
+        "All printable checklists",
+        "/checklists/"
+      ]
+    ]
+  },
+  "glp1-weight-loss": {
+    "heading": "New to GLP-1s? Start here.",
+    "items": [
+      {
+        "label": "Pills vs shots",
+        "links": [
+          [
+            "GLP-1 pills: oral semaglutide and orforglipron",
+            "/glp1-weight-loss/glp1-pill-oral-semaglutide-orforglipron/"
+          ]
+        ]
+      },
+      {
+        "label": "Protecting muscle",
+        "links": [
+          [
+            "GLP-1 fat vs muscle loss",
+            "/glp1-weight-loss/glp1-fat-vs-muscle-loss/"
+          ]
+        ]
+      },
+      {
+        "label": "Stopping",
+        "links": [
+          [
+            "What happens when you stop a GLP-1",
+            "/glp1-weight-loss/what-happens-when-you-stop-glp1/"
+          ]
+        ]
+      },
+      {
+        "label": "Safety",
+        "links": [
+          [
+            "FDA warning letters on compounded GLP-1s",
+            "/glp1-weight-loss/fda-warning-letters-compounded-glp1-2026/"
+          ]
+        ]
+      },
+      {
+        "label": "Newest approval",
+        "links": [
+          [
+            "Glemway (CagriSema) FDA approval",
+            "/glp1-weight-loss/glemway-cagrisema-fda-approval/"
+          ]
+        ]
+      },
+      {
+        "label": "Switching",
+        "links": [
+          [
+            "Switching to Glemway from another GLP-1",
+            "/glp1-weight-loss/switching-to-glemway-from-another-glp1/"
+          ]
+        ]
+      },
+      {
+        "label": "Injection sites",
+        "links": [
+          [
+            "GLP-1 injection-site reactions",
+            "/glp1-weight-loss/glp1-injection-site-reactions/"
+          ]
+        ]
+      }
+    ],
+    "more": [
+      [
+        "GLP-1 switching questions checklist",
+        "/checklists/#glp-1-switching-questions"
+      ],
+      [
+        "Drug pipeline tracker",
+        "/pipeline-tracker/"
+      ]
+    ]
+  },
+  "hair-loss": {
+    "heading": "New to hair loss treatment? Start here.",
+    "items": [
+      {
+        "label": "Men",
+        "links": [
+          [
+            "Finasteride and minoxidil for men's hair loss",
+            "/hair-loss/finasteride-minoxidil-mens-hair-loss/"
+          ]
+        ]
+      },
+      {
+        "label": "Women",
+        "links": [
+          [
+            "Female pattern hair loss",
+            "/hair-loss/female-pattern-hair-loss/"
+          ]
+        ]
+      },
+      {
+        "label": "Shedding after weight loss",
+        "links": [
+          [
+            "Shedding on a GLP-1",
+            "/hair-loss/glp1-weight-loss-hair-shedding/"
+          ]
+        ]
+      },
+      {
+        "label": "Shedding after starting treatment",
+        "links": [
+          [
+            "Shedding after starting minoxidil",
+            "/hair-loss/minoxidil-shedding-after-starting/"
+          ]
+        ]
+      }
+    ],
+    "more": [
+      [
+        "Drug pipeline tracker",
+        "/pipeline-tracker/"
+      ]
+    ]
+  },
+  "labs-testing": {
+    "heading": "New to hormone labs? Start here.",
+    "items": [
+      {
+        "label": "Prepare",
+        "links": [
+          [
+            "Hormone blood test prep checklist",
+            "/labs-testing/hormone-blood-test-prep-checklist/"
+          ]
+        ]
+      },
+      {
+        "label": "Understand results",
+        "links": [
+          [
+            "How to read hormone blood test results",
+            "/labs-testing/how-to-read-hormone-blood-test-results/"
+          ]
+        ]
+      },
+      {
+        "label": "Common panels",
+        "links": [
+          [
+            "CBC with differential",
+            "/labs-testing/cbc-with-differential-blood-test/"
+          ],
+          [
+            "Lipid panel",
+            "/labs-testing/lipid-panel-blood-test/"
+          ],
+          [
+            "Thyroid blood tests explained",
+            "/thyroid-metabolism/thyroid-blood-tests-explained/"
+          ]
+        ]
+      },
+      {
+        "label": "Hormone tests",
+        "links": [
+          [
+            "Estradiol sensitive test",
+            "/labs-testing/estradiol-sensitive-test-men-women/"
+          ]
+        ]
+      }
+    ],
+    "more": [
+      [
+        "January lab-prep checklist",
+        "/checklists/#january-lab-prep-checklist"
+      ],
+      [
+        "All printable checklists",
+        "/checklists/"
+      ]
+    ]
+  }
+}

@@ -299,3 +299,19 @@ mark{background:#fde6c8;color:inherit;border-radius:3px;padding:0 1px}
 .popular{margin-top:18px}
 .popular h2{font:600 .78rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#667);margin:0 0 10px}
 .hero .popular{margin-top:14px}
+
+/* start-here paths on topic hubs (content/start_here.json) */
+.start-here{margin-top:20px;max-width:760px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--t-color,var(--teal));border-radius:var(--r-sm);padding:16px 18px 12px}
+.start-here h2{font:700 1.05rem/1.3 var(--sans);color:var(--ink);margin:0 0 8px}
+.start-here ol{margin:0;padding-left:1.4em}
+.start-here li{margin:.35em 0;color:var(--ink-2);line-height:1.5}
+.start-here li b{color:var(--ink)}
+.start-here a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
+.start-here-more{margin:10px 0 2px;font-size:.95rem}
+.article-head .start-here{margin-top:18px}
+
+/* tables on standalone pages (pipeline tracker, checklists) */
+.prose table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.3em 0 1.6em;font-size:.94rem;line-height:1.45}
+.prose th,.prose td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:96px}
+.prose th{font:700 .78rem/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);background:var(--tint);border-bottom:2px solid var(--line)}
+.prose tbody tr:nth-child(even) td{background:rgba(22,32,46,.025)}
