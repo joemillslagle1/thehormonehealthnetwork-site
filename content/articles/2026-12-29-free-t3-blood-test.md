@@ -146,3 +146,5 @@ No special preparation is needed for the T3 test itself, according to MedlinePlu
 ## Bottom line
 
 Free T3 gives a look at the active thyroid hormone that's available to your tissues, and it responds noticeably to fasting and calorie restriction. It's a supporting test, though, not the main one. Bring your full thyroid panel and your questions to a clinician before drawing conclusions or changing treatment.
+
+Related reading: [Reverse T3 blood test: what it measures](/labs-testing/reverse-t3-blood-test/).

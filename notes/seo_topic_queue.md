@@ -310,11 +310,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: Ghrelin: The Hunger Hormone: What It Does, High vs Low Levels and Testing
   - kw: ghrelin function; high ghrelin; low ghrelin; ghrelin test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-glp-1** | status: open | seq: 47 | release: 2026-12-31 | type: hormone-profile | url: `/hormones/glp-1/`
+- **H-glp-1** | status: used | seq: 47 | release: 2026-12-31 | type: hormone-profile | url: `/hormones/glp-1/`
+  - used: content/articles/2026-12-31-glp-1.md -> https://thehormonehealthnetwork.com/hormones/glp-1/ (2026-12-31)
   - title: GLP-1: The Gut Hormone Behind Ozempic, Wegovy and Zepbound: What It Does, High vs Low Levels and Testing
   - kw: glp-1 function; high glp-1; low glp-1; glp-1 test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-igf-1** | status: open | seq: 48 | release: 2026-12-31 | type: hormone-profile | url: `/hormones/igf-1/`
+- **H-igf-1** | status: used | seq: 48 | release: 2026-12-31 | type: hormone-profile | url: `/hormones/igf-1/`
+  - used: content/articles/2026-12-31-igf-1.md -> https://thehormonehealthnetwork.com/hormones/igf-1/ (2026-12-31)
   - title: IGF-1: What It Does, High vs Low Levels and Testing
   - kw: igf-1 function; high igf-1; low igf-1; igf-1 test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists

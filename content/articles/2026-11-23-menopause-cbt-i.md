@@ -76,3 +76,4 @@ In this trial, phone-based CBT-I helped 70% of perimenopausal and postmenopausal
 - [Veozah non-hormonal pill](/menopause-hrt/veozah-fezolinetant-non-hormonal/)
 - [Sleep regularity and longevity](/sleep-energy-recovery/sleep-regularity-longevity/)
 - [Menopause & HRT hub](/menopause-hrt/)
+- [Understanding perimenopause anxiety](/menopause-hrt/perimenopause-anxiety/)
