@@ -164,3 +164,4 @@ GH matters, and when the pituitary doesn't make enough, replacement can be a rea
 - [Endocrine Society peptide pushback](/peptides/endocrine-society-peptide-pushback/)
 - [Types of hormones](/hormones/types/)
 - [Protein per meal for older adults](/strength-nutrition/protein-per-meal-older-adults/)
+- [IGF-1: what it does, high vs low levels and testing](/hormones/igf-1/)

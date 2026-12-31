@@ -82,3 +82,4 @@ In an Australian study of women in perimenopause and menopause, sleep quality ha
 - [How long hot flashes last](/menopause-hrt/how-long-hot-flashes-last/)
 - [Perimenopause starts earlier](/menopause-hrt/perimenopause-starts-earlier/)
 - [Estradiol and memory](/menopause-hrt/estradiol-memory-brain/)
+- [Perimenopause anxiety and nighttime symptoms](/menopause-hrt/perimenopause-anxiety/)

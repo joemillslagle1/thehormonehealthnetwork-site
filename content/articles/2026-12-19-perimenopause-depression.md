@@ -70,3 +70,5 @@ The authors' conclusion was practical: the higher risk "highlights the clinical 
 ## Bottom line
 
 Perimenopause looks like a real window of higher depression risk, about 40% higher odds compared with before the transition, while the risk after menopause wasn't significantly higher. You're not imagining it, and you don't have to white-knuckle it. Talk with your healthcare provider about how you're feeling and what support fits you.
+
+Related reading: [Perimenopause anxiety: why it happens and what helps](/menopause-hrt/perimenopause-anxiety/).

@@ -169,3 +169,4 @@ GLP-1 drugs mostly take off fat, but about a quarter of the weight lost in trial
 - [Tirzepatide and weight maintenance](/glp1-weight-loss/tirzepatide-weight-maintenance/)
 - [GLP-1 medications and TRT together in men](/testosterone-trt/glp1-and-trt-together-men/)
 - [GLP-1s and frailty: the SELECT analysis](/glp1-weight-loss/glp1-semaglutide-frailty-select/)
+- [Do GLP-1 medications cause bone loss? What trials show](/glp1-weight-loss/glp1-bone-density/)

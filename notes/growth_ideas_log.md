@@ -60,3 +60,14 @@ Data: Search Console Nov 28–Dec 27, 2026 (query+page, dataState=all): 1,399 im
 Rules for all: official, PubMed, guideline or FDA sources only; dated figures; no invented data; no Ignite, no GetBloodWorx, no millslaglemethod.com links, no "medically reviewed" claims; politically neutral; no new outside links.
 Decisions for Joe: none (no spend, no new outside links, no direction change).
 Delivery note: this routine run has no tool to message the Research bot directly; the request is handed to H.I.E Bot's main chat to relay (non-urgent).
+
+## 2026-12-30 (Wed) — weekly site scout from Research
+Brief: /workspace/seo-aeo-briefs/market-scout/2026-12-30-scout.md. Recommendations only. Nothing drafted or published; Joe has not approved these changes.
+Context: impression drop was reviewed with Joe Dec 28 (sampled pages indexed, robots.txt fine, cause unpinned). Joe agreed to keep publishing daily and watch the weekly search numbers rather than rewrite pages.
+
+Logged recommendations, awaiting Joe:
+1. Deeper diagnosis of the drop (Research: 2,320 impressions on 104 pages Dec 2–15, 168 on 31 pages Dec 16–29): page, query, device, template, Crawl Stats, indexing reasons, manual actions, security issues, Dec 13–15 site changes. No redirects or consolidation meanwhile.
+2. Strengthen /glp1-weight-loss/, /menopause-hrt/, /labs-testing/, /thyroid-metabolism/ hubs with direct answers, takeaways and summaries tying single-study posts together.
+3. Expand /about/ and /editorial-policy/. Keep the editorial team byline; no reviewer.
+4. Consistent plain-text citations; separate bone-density from body-composition DEXA on /labs-testing/dexa-body-composition-scan/.
+5. New topics in backlog: HH-N048 GLP-1s and bone loss, HH-N049 perimenopause anxiety, HH-N050 GLP-1s and MASH, HH-N051 high testosterone in men, HH-N052 thyroid and bone, HH-N053 GLP-1s and alcohol cravings.

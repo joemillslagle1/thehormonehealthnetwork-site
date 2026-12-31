@@ -108,3 +108,5 @@ Perimenopause makes cycles irregular, but **it should never be used to brush off
 ## Bottom line
 
 Perimenopause is a normal multi-year transition, not a personal failing—and because hormones swing rather than drop smoothly, symptoms can start years before your last period and look different from month to month. Understanding the stages, tracking your patterns, ruling out common look-alikes, and working with a clinician puts you back in the driver's seat.
+
+Related reading: [Perimenopause anxiety: why it happens and what helps](/menopause-hrt/perimenopause-anxiety/).

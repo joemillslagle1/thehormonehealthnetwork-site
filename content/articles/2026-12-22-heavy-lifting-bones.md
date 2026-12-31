@@ -80,3 +80,5 @@ This is the part that surprised people. Compliance was high (92% in the lifting 
 ## Bottom line
 
 In LIFTMOR, supervised heavy lifting and impact training improved spine and hip bone density and every function test in postmenopausal women with low bone mass, with just one minor adverse event. The old "too risky" rule doesn't hold up for screened, coached women. Get cleared and coached before you load up, and talk with your healthcare provider about the right plan for your bones.
+
+Related reading: [GLP-1s and bone density during weight loss](/glp1-weight-loss/glp1-bone-density/).
