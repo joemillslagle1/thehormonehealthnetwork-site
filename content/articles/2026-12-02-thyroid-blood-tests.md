@@ -104,3 +104,4 @@ TSH is the best first thyroid test, and free T4 alongside it helps pinpoint the 
 - [Lab range lookup](/tools/lab-ranges/)
 - [Thyroid & metabolism hub](/thyroid-metabolism/)
 - [Free T4 blood test: ranges, what moves it, and how to read it with TSH](/labs-testing/free-t4-blood-test/)
+- [Thyroid and bone health: hyperthyroidism, low TSH, levothyroxine and recovery](/thyroid-metabolism/thyroid-and-bone-health/)

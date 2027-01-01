@@ -320,12 +320,14 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
   - title: IGF-1: What It Does, High vs Low Levels and Testing
   - kw: igf-1 function; high igf-1; low igf-1; igf-1 test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **G-ovaries** | status: open | seq: 49 | release: 2027-01-01 | type: gland | url: `/glands/ovaries/`
+- **G-ovaries** | status: used | seq: 49 | release: 2027-01-01 | type: gland | url: `/glands/ovaries/`
+  - used: content/articles/2027-01-01-ovaries.md -> https://thehormonehealthnetwork.com/glands/ovaries/ (2027-01-01)
   - title: Ovaries: Location, Hormones, Function and What Can Go Wrong
   - kw: ovaries gland function; ovaries hormones
   - link: its hormone profiles; relevant conditions
   - note: Model on yourhormones.info gland pages (location, what it makes, how controlled, what goes wrong, tests, treatment) plus our practical angle.
-- **G-testes** | status: open | seq: 50 | release: 2027-01-01 | type: gland | url: `/glands/testes/`
+- **G-testes** | status: used | seq: 50 | release: 2027-01-01 | type: gland | url: `/glands/testes/`
+  - used: content/articles/2027-01-01-testes.md -> https://thehormonehealthnetwork.com/glands/testes/ (2027-01-01)
   - title: Testes: Location, Hormones, Function and What Can Go Wrong
   - kw: testes gland function; testes hormones
   - link: its hormone profiles; relevant conditions
