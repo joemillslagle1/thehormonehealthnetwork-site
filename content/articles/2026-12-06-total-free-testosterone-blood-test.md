@@ -150,3 +150,4 @@ A testosterone result is a snapshot that depends on the method, the time of day,
 - [SHBG and free testosterone](/labs-testing/free-testosterone-shbg-normal-range/)
 - [Lab range lookup](/tools/lab-ranges/)
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
+- [High testosterone in men: common causes and how doctors evaluate it](/labs-testing/high-testosterone-in-men/)

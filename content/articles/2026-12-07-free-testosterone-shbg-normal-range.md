@@ -183,3 +183,4 @@ If your labs and how you feel don't match, that's worth a real conversation. Bri
 - [Lab range lookup](/tools/lab-ranges/)
 - [Starting TRT guide](/testosterone-trt/starting-trt/)
 - [Which TRT option fits me](/tools/trt-options/)
+- [High testosterone in men: common causes and how doctors evaluate it](/labs-testing/high-testosterone-in-men/)
