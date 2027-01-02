@@ -335,11 +335,13 @@ Scheduled: 162 pages, Dec 8 to Feb 26, 2027 at 2/day. On hold: 30. Blocked: 1. S
 
 ## Phase 2: Expansion (Jan 2 to Jan 30, 2 pages/day)
 
-- **H-gip** | status: open | seq: 51 | release: 2027-01-02 | type: hormone-profile | url: `/hormones/gip/`
+- **H-gip** | status: used | seq: 51 | release: 2027-01-02 | type: hormone-profile | url: `/hormones/gip/`
+  - used: content/articles/2027-01-02-gip.md -> https://thehormonehealthnetwork.com/hormones/gip/ (2027-01-02)
   - title: GIP: The Other Gut Hormone (Why Tirzepatide Hits Two): What It Does, High vs Low Levels and Testing
   - kw: gip function; high gip; low gip; gip test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists
-- **H-parathyroid-hormone** | status: open | seq: 52 | release: 2027-01-02 | type: hormone-profile | url: `/hormones/parathyroid-hormone/`
+- **H-parathyroid-hormone** | status: used | seq: 52 | release: 2027-01-02 | type: hormone-profile | url: `/hormones/parathyroid-hormone/`
+  - used: content/articles/2027-01-02-parathyroid-hormone.md -> https://thehormonehealthnetwork.com/hormones/parathyroid-hormone/ (2027-01-02)
   - title: Parathyroid Hormone (PTH): What It Does, High vs Low Levels and Testing
   - kw: parathyroid hormone function; high parathyroid hormone; low parathyroid hormone; parathyroid hormone test
   - link: relevant existing guides; /tools/lab-ranges/ where a marker exists

@@ -66,3 +66,5 @@ The authors' conclusion: in men with obesity, low testosterone with proportionat
 ## Bottom line
 
 Scaled testosterone is an interesting new way to ask whether a low testosterone number is just following a low SHBG, which is common in men with obesity. It isn't ready for the clinic yet, but the message is solid: read testosterone in context. Talk with your healthcare provider about your full panel before making any treatment decision.
+
+*Related guide:* If snoring or daytime fatigue shows up alongside low T, read our breakdown of [sleep apnea, low testosterone, and erectile dysfunction](/testosterone-trt/sleep-apnea-testosterone-erectile-dysfunction/).

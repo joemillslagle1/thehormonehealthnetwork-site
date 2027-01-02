@@ -184,3 +184,5 @@ Progesterone is the second-half-of-the-cycle hormone that prepares the uterus, s
 - [HRT boxed warning update](/menopause-hrt/hrt-boxed-warning-update/)
 - [Oxytocin: the "love hormone" explained](/hormones/oxytocin/)
 - [Micronized progesterone vs medroxyprogesterone in menopause hormone therapy](/menopause-hrt/micronized-progesterone-vs-medroxyprogesterone/)
+
+*Related testing guide:* See our full [progesterone blood test guide for men and women](/labs-testing/progesterone-blood-test/) for cycle timing, prep, and how to read your results.

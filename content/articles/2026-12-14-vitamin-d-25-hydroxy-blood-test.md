@@ -152,3 +152,5 @@ Vitamin D is a cheap, easy blood test with a real use: finding deficiency in peo
 - [Total and free testosterone blood test](/labs-testing/total-free-testosterone-blood-test/)
 - [Vitamin D in summer vs winter: what the study found](/vitamins-iv-supplements/vitamin-d-summer-levels/)
 - [Lab range lookup](/tools/lab-ranges/)
+
+*Related hormone profile:* See how vitamin D and blood calcium work together with PTH in our [parathyroid hormone (PTH) guide](/hormones/parathyroid-hormone/).

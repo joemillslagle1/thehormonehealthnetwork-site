@@ -382,7 +382,7 @@ Every **non-approved peptide** article must say clearly that the peptide is not 
   - `glp1-naion-eye-warning`
 
 ### 15. Nausea, Sulfur Burps, and Slowed Stomach Emptying: A Practical GLP-1 Side-Effect Guide
-- status: open
+- status: published (Jan 1, 2027, America/New_York; PR #39) — file: content/articles/2027-01-01-glp1-gi-side-effects-guide.md — https://thehormonehealthnetwork.com/glp1-weight-loss/glp1-gi-side-effects-guide/
 - topic: glp1-weight-loss
 - kind: Guide/Explainer
 - graphic: auto
