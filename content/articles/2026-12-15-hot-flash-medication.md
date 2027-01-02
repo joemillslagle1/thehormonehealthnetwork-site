@@ -132,3 +132,5 @@ Not one the FDA has approved for hot flashes. All four options here need a presc
 You've got more real options for hot flashes than ever. Hormone therapy is still the most effective, and its label is being updated product by product. Veozah and Lynkuet work on the brain's thermostat without hormones, with very different liver and sleepiness warnings. Brisdelle is an older nonhormonal choice with SSRI-type cautions. The right one depends on your history, not a leaderboard, so take this table to a licensed provider and decide together.
 
 For ACOG's 2026 recommendations on hormone therapy timing, non-hormonal drugs and supplements, see [ACOG's new menopause guideline](/menopause-hrt/acog-menopause-guideline-2026/).
+
+*Related guide:* For options beyond hot flashes—including sleep, mood, and vaginal symptoms—see our [2026 non-hormonal menopause treatment guide](/menopause-hrt/non-hormonal-menopause-treatment/).
